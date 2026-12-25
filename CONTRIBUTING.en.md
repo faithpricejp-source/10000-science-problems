@@ -26,6 +26,8 @@ Any article marked 尚未核查 (not yet checked) in a volume's `README.md` can 
 
 The full gate (without `--shape`) checks two more things. It cannot run in the public repository, so the maintainers run it before merging: every evidence quote must be a contiguous run of text on the page it cites (you can check this yourself after `tools/lit.py fetch <url>` puts the page in the cache), and `posed` must be the article's own words.
 
+A pull request is not merged with the button: the pages and indexes are generated from the record files, so the maintainers check the change, bring it in, regenerate, then close the pull request with a note naming the commit that took it. That commit credits you as co-author.
+
 Records are currently written in Chinese. If you cannot write Chinese, write the record in English and say so; the maintainers will translate it.
 
 Writing records with an AI is fine; that is how these were made. Say which model you used, and make sure every quote really is on the page you cite.

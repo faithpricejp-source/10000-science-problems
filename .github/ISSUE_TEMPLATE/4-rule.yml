@@ -1,0 +1,31 @@
+name: 对判法有意见 / About the rules of judgement
+description: 什么算「已解决」「部分解决」「有解决声称」，或 README 里列的还没定的判法。 What counts as solved, partially solved or claimed, or one of the undecided rules listed in the README.
+title: 判法：
+labels:
+- rule
+body:
+- type: markdown
+  attributes:
+    value: '用什么语言写都可以。请不要贴原书正文或大段第三方原文。
+
+
+      Any language is fine. Please do not paste the book''s text or long passages from third parties.'
+- type: textarea
+  id: rule
+  attributes:
+    label: 哪一条判法 / Which rule
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: 你的意见和理由 / Your proposal and reasons
+  validations:
+    required: true
+- type: textarea
+  id: examples
+  attributes:
+    label: 受影响的篇目 / Articles affected
+    description: 篇号，一行一个。 Article numbers, one per line.
+  validations:
+    required: false

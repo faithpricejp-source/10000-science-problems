@@ -1,0 +1,41 @@
+name: 我解决了一个问题 / I solved a problem
+description: 登记一个解决声称。这里只登记状态，不评审证明。 Register a claimed solution. This repository records status; it does not referee proofs.
+title: '[math-000] 解决声称 / claimed solution'
+labels:
+- solution
+body:
+- type: markdown
+  attributes:
+    value: '记录怎么更新见 CONTRIBUTING 第三节：具名作者公开给出完整解决并为它负责的，记「有解决声称，待确认」；经同行评审发表或被综述写明已解决的，记「已解决」。
+
+
+      How the record is updated is in section 3 of CONTRIBUTING: a complete solution made public by a named author who stands behind it is recorded as claimed; one published after peer review, or stated as solved in a survey, is recorded as solved.'
+- type: input
+  id: article
+  attributes:
+    label: 篇号 / Article
+    description: 卷名加三位编号，见各卷索引。 Volume and number, as in the volume index.
+    placeholder: math-085
+  validations:
+    required: true
+- type: textarea
+  id: statement
+  attributes:
+    label: 结果 / The result
+    description: 结果的准确陈述，以及它对应记录里的哪一条子问题。 The exact statement, and which sub-problem of the record it answers.
+  validations:
+    required: true
+- type: textarea
+  id: link
+  attributes:
+    label: 链接 / Link
+    description: 论文、预印本或形式化证明仓库的链接。 A paper, a preprint, or a repository with a formal proof.
+  validations:
+    required: true
+- type: textarea
+  id: who
+  attributes:
+    label: 谁负责 / Who stands behind it
+    description: 具名的负责人，有没有别人核对过，证明里有没有用到 AI。 The named person responsible, whether anyone else has checked it, and whether an AI was used in the proof.
+  validations:
+    required: true

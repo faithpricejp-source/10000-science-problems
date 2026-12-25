@@ -1,0 +1,19 @@
+name: check records
+on:
+  pull_request:
+    paths: ["data/status/**", "tools/**", ".github/workflows/check.yml"]
+  push:
+    branches: [main]
+    paths: ["data/status/**", "tools/**", ".github/workflows/check.yml"]
+permissions:
+  contents: read
+jobs:
+  shape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: fields, values and how each article's status is derived
+        run: python3 tools/check_status.py --shape

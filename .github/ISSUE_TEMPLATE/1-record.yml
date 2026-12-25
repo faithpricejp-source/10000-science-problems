@@ -1,0 +1,54 @@
+name: 记录有错，或要补文献 / Fix or add to a record
+description: 状态判错、漏了文献、引文被误读、说法过头或太保守，或者确认某条记录没问题。 A wrong status, a missing paper, a misread quote, an overstatement, or a confirmation that a record is right.
+title: '[math-000] '
+labels:
+- record
+body:
+- type: markdown
+  attributes:
+    value: '用什么语言写都可以。请不要贴原书正文或大段第三方原文。
+
+
+      Any language is fine. Please do not paste the book''s text or long passages from third parties.'
+- type: input
+  id: article
+  attributes:
+    label: 篇号 / Article
+    description: 卷名加三位编号，见各卷索引。 Volume and number, as in the volume index.
+    placeholder: math-085
+  validations:
+    required: true
+- type: dropdown
+  id: kind
+  attributes:
+    label: 哪一类 / What kind
+    options:
+    - 状态判错了 / Wrong status
+    - 漏了文献或新进展 / Missing paper or new progress
+    - 引文被误读 / A quote is misread
+    - 说法过头或太保守 / Overstated or too cautious
+    - 子问题拆得不对 / Sub-problems split wrongly
+    - 我是这个方向的，这条没问题 / I work in this area and the record is right
+    - 其他 / Other
+  validations:
+    required: true
+- type: textarea
+  id: what
+  attributes:
+    label: 哪里不对，应该怎么改 / What is wrong, and what it should say
+  validations:
+    required: true
+- type: textarea
+  id: sources
+  attributes:
+    label: 依据 / Sources
+    description: 论文、预印本、综述或问题列表的链接，一行一个。只是确认记录无误的填「无」。 Links to papers, preprints, surveys or problem lists, one per line. Write "none" if you are only confirming.
+  validations:
+    required: true
+- type: textarea
+  id: quote
+  attributes:
+    label: 原句 / The sentence
+    description: 文献里支持你说法的那一两句，照原样抄下来，并注明出自哪个链接、哪条定理。记录里的每条证据都带这样一句。 The one or two sentences in the source that support your point, copied word for word, with the link and the theorem they come from. Every piece of evidence in a record carries such a sentence.
+  validations:
+    required: false

@@ -26,6 +26,8 @@ Se puede solicitar cualquier artículo marcado como 尚未核查 (aún sin revis
 
 El control completo (sin `--shape`) comprueba dos cosas más. No se puede ejecutar en el repositorio público, así que los responsables lo ejecutan antes de integrar los cambios: cada cita de respaldo debe ser un fragmento continuo del texto de la página que cita (puede comprobarlo usted mismo después de que `tools/lit.py fetch <url>` guarde la página en la caché), y `posed` debe reproducir las palabras del propio artículo.
 
+Un pull request no se fusiona con el botón: las páginas y los índices se generan a partir de las fichas, así que los responsables comprueban el cambio, lo incorporan, regeneran y luego cierran el pull request indicando el commit que lo recoge. Ese commit le acredita como coautor.
+
 Por ahora las fichas se escriben en chino. Si no puede escribir en chino, redacte la ficha en inglés e indíquelo; los responsables la traducirán.
 
 Se pueden escribir fichas con una IA; así se hicieron estas. Diga qué modelo ha usado y asegúrese de que cada cita está realmente en la página que cita.

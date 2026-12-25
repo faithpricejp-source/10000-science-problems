@@ -26,6 +26,8 @@ Tout article marqué 尚未核查 (pas encore vérifié) dans le `README.md` d'u
 
 Le contrôle complet (sans `--shape`) vérifie deux choses de plus. Il ne peut pas être exécuté dans le dépôt public ; les responsables le lancent donc avant la fusion : chaque citation servant de preuve doit être un passage continu du texte de la page citée (vous pouvez le vérifier vous-même une fois que `tools/lit.py fetch <url>` a placé la page dans le cache), et `posed` doit reprendre les termes mêmes de l'article.
 
+Une pull request n'est pas fusionnée avec le bouton : les pages et les index sont générés à partir des fiches ; les responsables vérifient donc la modification, l'intègrent, régénèrent, puis ferment la pull request en indiquant le commit qui l'a reprise. Ce commit vous crédite comme co-auteur.
+
 Les fiches sont actuellement rédigées en chinois. Si vous ne pouvez pas écrire en chinois, rédigez la fiche en anglais et signalez-le ; les responsables la traduiront.
 
 Rédiger des fiches avec une IA ne pose pas de problème ; c'est ainsi que celles-ci ont été faites. Indiquez quel modèle vous avez utilisé et assurez-vous que chaque citation figure réellement sur la page citée.

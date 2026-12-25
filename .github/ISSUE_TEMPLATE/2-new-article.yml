@@ -1,0 +1,35 @@
+name: 认领还没核查的篇目 / Take on an unchecked article
+description: 各卷索引里标「尚未核查」的篇目都可以认领。 Any article marked as not yet checked in a volume index.
+title: '[认领 / taking] '
+labels:
+- new-article
+body:
+- type: markdown
+  attributes:
+    value: '原文不在仓库里，需要自己有原书。写法见 CONTRIBUTING 第二节和 docs/核查规程.md。
+
+
+      The articles are not in this repository; you need your own copy of the book. See section 2 of CONTRIBUTING and docs/核查规程.md.'
+- type: textarea
+  id: articles
+  attributes:
+    label: 篇号 / Articles
+    description: 一行一个，如 chemistry-012。 One per line, for example chemistry-012.
+  validations:
+    required: true
+- type: dropdown
+  id: how
+  attributes:
+    label: 怎么交 / How you will deliver
+    options:
+    - 我会发 PR / I will open a pull request
+    - 我写在这个 issue 里，请维护者整理成记录 / I will write it up here for the maintainers to turn into a record
+  validations:
+    required: true
+- type: textarea
+  id: notes
+  attributes:
+    label: 补充 / Notes
+    description: 你的专业方向、打算用什么模型，等等。 Your field, the model you plan to use, and so on.
+  validations:
+    required: false

@@ -26,6 +26,8 @@ Jeder Artikel, der in der `README.md` eines Bandes mit 尚未核查 (noch nicht 
 
 Die vollständige Prüfung (ohne `--shape`) kontrolliert zwei weitere Punkte. Sie kann im öffentlichen Repository nicht laufen, deshalb führen die Betreuer sie vor dem Merge aus: Jedes als Beleg angeführte Zitat muss ein zusammenhängendes Textstück der angegebenen Seite sein (das können Sie selbst kontrollieren, nachdem `tools/lit.py fetch <url>` die Seite in den Cache gelegt hat), und `posed` muss der Wortlaut des Artikels sein.
 
+Ein Pull Request wird nicht per Knopfdruck zusammengeführt: Die Seiten und Verzeichnisse werden aus den Eintragsdateien erzeugt. Die Betreuer prüfen daher die Änderung, übernehmen sie, erzeugen alles neu und schließen dann den Pull Request mit einem Hinweis auf den Commit, der sie übernommen hat. Dieser Commit nennt Sie als Mitautorin oder Mitautor.
+
 Die Einträge werden derzeit auf Chinesisch geschrieben. Wenn Sie kein Chinesisch schreiben, verfassen Sie den Eintrag auf Englisch und weisen Sie darauf hin; die Betreuer übersetzen ihn.
 
 Einträge mit einer KI zu schreiben ist in Ordnung; so sind auch die vorhandenen entstanden. Geben Sie an, welches Modell Sie verwendet haben, und stellen Sie sicher, dass jedes Zitat wirklich auf der angegebenen Seite steht.

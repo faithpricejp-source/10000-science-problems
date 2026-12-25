@@ -1,0 +1,32 @@
+name: 权利人的异议 / Request from a rights holder
+description: 你对这里的某些内容享有权利，认为它不该出现在这里。 You hold rights in something here and think it should not be here.
+title: '[rights] '
+labels:
+- rights
+body:
+- type: markdown
+  attributes:
+    value: '这个项目与科学出版社和丛书编委会没有关系，不是官方项目。维护者会尽快处理。
+
+
+      This project is not affiliated with Science Press or the editorial committees of the series. The maintainers will deal with your request promptly.'
+- type: textarea
+  id: who
+  attributes:
+    label: 你是谁 / Who you are
+    description: 你与这些内容的关系。 Your relation to the content.
+  validations:
+    required: true
+- type: textarea
+  id: content
+  attributes:
+    label: 哪些内容 / Which content
+    description: 文件、篇号或链接。 Files, article numbers or links.
+  validations:
+    required: true
+- type: textarea
+  id: ask
+  attributes:
+    label: 你的要求 / What you ask
+  validations:
+    required: true
