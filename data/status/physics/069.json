@@ -1,0 +1,137 @@
+{
+  "id": "physics-069",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲两件相连的事：超弦理论按耦合强度逐阶展开时，每一阶的结果是不是都有限，成书时没有完全证明；而要证明它，先得有一个好的基本表叙，成书时也没有。前一件成书后有了完整的解决声称：Sen 等人 2015 年前后建成超弦场论，称它给出了微扰论的完整定义，2017 年的综述写明，非紧致时空维数大于 4 时，这样算出的散射矩阵没有任何发散。这套论证还只见于他们一系的论文和综述，没有查到别的专家综述把它当作已证明来用，所以整篇仍记未解决。后一件也没有闭合：几种表叙各有缺陷，还没有一种既明显超对称、又有清楚的几何基础、还便于做高阶计算；原文寄望的纯旋量表叙，2025 年发表了与老表叙等价的证明，但三圈以上的一类振幅仍有细节待处理。",
+  "subproblems": [
+    {
+      "name": "超弦微扰论的各阶有限性",
+      "statement": "原文：人们认为弱耦合的超弦理论是各阶有限的，但证据主要来自单圈图的计算；各阶有限性还没有完全证明和理解。",
+      "posed": "超弦理论的各阶有限性还没有完全证明和理解。",
+      "status": "claimed",
+      "progress": "Sen 等人 2015 年写出杂化弦和 II 型弦的超弦场论作用量，把任意阶的振幅改写成场论式的费曼图之和。每个相互作用顶点对大动量有指数压低，所以没有紫外发散；剩下的红外发散（真空移动、质量修正引起的）按量子场论的标准办法处理。2017 年的综述写明：非紧致时空维数大于 4 时，散射矩阵没有任何发散，并且幺正。2024 年 Sen 与 Zwiebach 的综述说弦场论给出了弦微扰论的第一个完整定义，使「微扰紫外有限」有了坚实依据。做弦振幅的 Berkovits 等人 2022 年的两篇综述也直接把紫外有限当作前提来写。这是物理学标准的论证，不是严格数学证明。记有解决声称而不是已解决：把它说成已有完整论证的，查到的都是 Sen 及合作者的论文和综述；别的综述只是把紫外有限当前提，这种说法成书前就有，不能算对新论证的确认；Berkovits 2025 年的论文仍把纯旋量路线上「多圈振幅微扰有限性的证明」当作要做的事。"
+    },
+    {
+      "name": "超弦理论的一个好的基本表叙（含纯旋量表叙的基础）",
+      "statement": "原文：NSR 表叙要对自旋结构求和后才有超对称性，难推广到高阶；Green–Schwarz 作用量只能在光锥规范中量子化；Berkovits 的纯旋量表叙想兼有两者之长，但它的基础还有待阐明。有没有一个好的基本表叙？",
+      "posed": "超弦理论现在还没有一个好的基本表叙。",
+      "status": "unsolved",
+      "progress": "各条路都有进展，没有一条被当作最终答案。超弦场论在 2015 年前后对全部超对称闭弦建成，但其中最清楚的一种仍看不出时空超对称，综述作者也说表述没有定型，非微扰定义仍未达到。纯旋量表叙：Berkovits 2024 年给出它与 NSR 表叙振幅等价的证明（2025 年发表），保留部分超对称的一类振幅（F 项）对任意圈成立，不保留的一类（D 项）到两圈成立，三圈以上要用新规则，其中的细节只说「希望」能照 NSR 的办法处理；他同时指出纯旋量表叙没有明显的几何表述。2022 年的白皮书把两种表叙的高圈障碍都列为有待解决的目标。"
+    }
+  ],
+  "frontier": "（1）有限性：微扰论每一阶有限已有基于超弦场论的论证（2015–2017 年），范围是非紧致时空维数大于 4；维数为 4 或更低时，仍有与普通量子场论相同的红外发散，那是无质量粒子造成的，不是弦论特有的毛病。每一阶有限不等于整个级数求和收敛，后者不是原文问的。（2）基本表叙：NSR 表叙推广到更高圈受超模空间复杂性所阻；纯旋量表叙受复合 b 鬼场的发散所阻；与 NSR 等价的证明 2025 年发表，三圈以上 D 项的处理仍待完成。（3）超弦场论可系统处理质量修正和真空移动，但明显的背景无关性、非微扰定义都还没有。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1703.06410",
+      "title": "de Lacroix, Erbin, Kashyap, Sen, Verma: Closed Superstring Field Theory and its Applications (Int. J. Mod. Phys. A 32, 1730021)",
+      "year": 2017,
+      "quote": "The S-matrix computed this way is free from all divergences when there are more than 4 non-compact space-time dimensions, but suffers from the usual infrared divergences when the number of non-compact space-time dimensions is 4 or less.",
+      "supports": "用超弦场论算出的散射矩阵在非紧致维数大于 4 时没有任何发散；4 维及以下只有通常的红外发散。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review (arXiv:2405.19421v2，《量子引力手册》综述的扩充版)",
+      "year": 2024,
+      "quote": "Finally, string field theory puts the claim of perturbative ultraviolet finiteness of string theory in a solid footing.",
+      "supports": "弦场论让「微扰紫外有限」的说法有了坚实依据。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review (arXiv:2405.19421v2，《量子引力手册》综述的扩充版)",
+      "year": 2024,
+      "quote": "field theory, in fact, provides the first complete definition of string perturbation theory.",
+      "supports": "弦场论给出了弦微扰论的第一个完整定义（原句主语为 String field theory）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.09099",
+      "title": "Berkovits, D'Hoker, Green, Johansson, Schlotterer: Snowmass White Paper: String Perturbation Theory (arXiv:2203.09099v2)",
+      "year": 2022,
+      "quote": "String theory unifies gravity and Yang-Mills theory in an ultraviolet finite quantum theory",
+      "supports": "弦振幅学者把紫外有限当作前提来写（没有给出证明，也没有指明依据）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.10510",
+      "title": "Berkovits, Mafra: Pure spinor formulation of the superstring and its applications (《量子引力手册》，2023)",
+      "year": 2022,
+      "quote": "scattering amplitudes of gravitons without ultraviolet",
+      "supports": "纯旋量一系的综述同样把微扰振幅没有紫外发散当作已知（原句说超弦理论是目前唯一能这样计算引力子散射的框架）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.09099",
+      "title": "Berkovits, D'Hoker, Green, Johansson, Schlotterer: Snowmass White Paper: String Perturbation Theory (arXiv:2203.09099v2)",
+      "year": 2022,
+      "quote": "However, space-time supersymmetry is not manifest in this formulation",
+      "supports": "目前最清楚的超弦场论（协变 NSR 形式）时空超对称仍不明显。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.19778",
+      "title": "Berkovits: Equivalence Proof of Pure Spinor and Ramond-Neveu-Schwarz Superstring Amplitudes (arXiv:2411.19778v2; JHEP 06 (2025) 188)",
+      "year": 2025,
+      "quote": "should not complicate the proof of perturbative finiteness of multiloop amplitudes",
+      "supports": "作者说新规则的细节问题不妨碍多圈振幅微扰有限性的证明；这句话把该证明当成纯旋量路线上还要做的事（读法见 notes）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.05387",
+      "title": "Sen: BV Master Action for Heterotic and Type II String Field Theories (JHEP 02 (2016) 087)",
+      "year": 2015,
+      "quote": "We construct the quantum BV master action for heterotic and type II string field theories.",
+      "supports": "一手来源：杂化弦和 II 型弦的量子弦场论作用量建成。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review (arXiv:2405.19421v2，《量子引力手册》综述的扩充版)",
+      "year": 2024,
+      "quote": "This is not to say these formulations are final",
+      "supports": "现有超弦场论的表述并未定型。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review (arXiv:2405.19421v2，《量子引力手册》综述的扩充版)",
+      "year": 2024,
+      "quote": "One of the explicit goals of string field theory was to provide a non-perturbative definition of string theory. While this goal still remains to be attained",
+      "supports": "弦论的非微扰定义仍未达到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.09099",
+      "title": "Berkovits, D'Hoker, Green, Johansson, Schlotterer: Snowmass White Paper: String Perturbation Theory (arXiv:2203.09099v2)",
+      "year": 2022,
+      "quote": "An immediate goal in the RNS formulation is to lift some of the obstacles to higher loop and higher multiplicity amplitudes imposed by the complexity of supermoduli space.",
+      "supports": "NSR 表叙推广到高圈的障碍仍在。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.09099",
+      "title": "Berkovits, D'Hoker, Green, Johansson, Schlotterer: Snowmass White Paper: String Perturbation Theory (arXiv:2203.09099v2)",
+      "year": 2022,
+      "quote": "in the pure-spinor formulation due to divergences associated with the composite b-ghost",
+      "supports": "纯旋量表叙在高圈受复合 b 鬼场的发散所阻。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.19778",
+      "title": "Berkovits: Equivalence Proof of Pure Spinor and Ramond-Neveu-Schwarz Superstring Amplitudes (arXiv:2411.19778v2; JHEP 06 (2025) 188)",
+      "year": 2025,
+      "quote": "there is no obvious geometric formulation of the worldsheet",
+      "supports": "纯旋量表叙没有明显的几何表述（原句接 theory，说的是世界面理论）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.19778",
+      "title": "Berkovits: Equivalence Proof of Pure Spinor and Ramond-Neveu-Schwarz Superstring Amplitudes (arXiv:2411.19778v2; JHEP 06 (2025) 188)",
+      "year": 2025,
+      "quote": "it is hoped that an approach similar to [6] in the RNS formalism will be possible for treating the subtleties",
+      "supports": "三圈以上的 D 项振幅仍有细节待处理，作者只说希望能照 NSR 的办法解决（前半句是 For D-terms at more than two loops）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: superstring perturbation theory finiteness；superstring field theory review；pure spinor formalism review；three-loop superstring amplitude；finiteness superstring；Berkovits superstring；Berkovits pure spinor untwisting",
+    "lit.py wiki: Superstring theory（只筛看了含 finite、perturb 的段落，没有找到关于各阶有限性现状的说明）",
+    "tinyfish（research_paper，2015 年起）: superstring perturbation theory ultraviolet finite to all orders proof status superstring field theory review",
+    "tinyfish（research_paper，2021 年起，查 2024–2026）: pure spinor superstring higher-genus amplitudes b ghost regulator open problem（只得 1 条无关论文）",
+    "tinyfish（2015 年起，专找反证）: perturbative finiteness of superstring theory \"has not been proven\" / \"no complete proof\"（只得教材和问答站，没有成书后专家综述仍称开放）",
+    "tinyfish（research_paper，2025 年起，专查近两年）: superstring multiloop amplitudes higher genus pure spinor RNS equivalence string field theory（1 条学位论文）",
+    "tinyfish（中文，2015 年起）: 超弦微扰论 各阶有限性 证明 纯旋量 超弦场论 进展 综述（只得上述英文论文的中文页和本科论文，没有新信息）",
+    "lit.py wiki --lang zh: 超弦理论（没有相关内容）",
+    "lit.py fetch: 2405.19421、2203.09099、2210.10510、1703.06410、1209.5461、1304.2832、2411.19778 的 PDF"
+  ],
+  "notes": "（这一段是初稿的判法：有限性记 solved、整篇部分解决；复核后已改，见末尾。）初稿里整篇的「部分解决」只靠有限性一条撑着：它是题名点名的两件事之一，原文用独立的一句话说「还没有完全证明和理解」，不是里程碑，也不是背景；原文说它与基本表叙「密切相关」，但两者各有自己的完成判据，后来的进展也正好是一件成了、另一件没成。判 solved 的依据是 Sen 及合作者在评审刊物上的论文和综述。留意之处：（一）论证细节都出自这一系，别的综述（2203.09099、2210.10510）只是把紫外有限当作前提，而这种说法成书前就有，不能算对新论证的独立确认；（二）Berkovits 2025 年的论文说，新规则的细节问题「不应妨碍多圈振幅微扰有限性的证明」，可见在纯旋量路线上他仍把这个证明当作要做的事，我把它读作只指纯旋量路线，这是推断；若读作「整个问题仍未证明」，这一条应改为 claimed，整篇随之变为 unsolved；（三）综述自己把这部分称作 arguments，要求严格数学证明的读者可以认为没有完成；（四）检索结果里有教材摘要和问答站说没有完整证明，但未见有近年专家综述这样说，所以信心记 medium。「基本表叙」的判据取自原文列的三个缺点：要明显超对称、能协变量子化并做高阶计算、基础清楚；现有各种表叙没有一种三条都满足。有人可能认为超弦场论已经算一个好的表叙，因为它完成了原文要表叙去做的事；但综述作者自己说未定型，所以记 unsolved。不单列的句子：「纯旋量表叙的基础还有待阐明」「这一表叙很难推广到更高阶的计算」「现在还只有在光锥规范中量子化」都是没有好表叙的具体表现，并在第二条里。Berkovits 的等价证明只在该条记作进展：它证的是与 NSR 等价，且三圈以上有保留。 复核（2026-12-25，主会话）：有限性一条改记 claimed，整篇随之为 unsolved。依据是规程对「只有作者一方主张的物理论证」的处理：盲包里说论证完整的来源全出自 Sen 一系；又用 tinyfish 检索 2018 年以后的文献找别家的确认（检索词 superstring perturbation theory finite to all orders proof established string field theory），前十条里说到这件事的仍只有 Sen 及合作者的论文，以及把紫外有限当前提的白皮书和讲义；回读 Berkovits 2025（arXiv:2411.19778）那句话的上下文，讲的是纯旋量表叙三圈以上 D 项的处理「不应妨碍多圈振幅微扰有限性的证明」，是把证明当作待完成的事。够得上 claimed 门槛的是 (a)：具名作者在评审刊物上断言并负责。Gemini 当天额度用完，这一篇还没有二审。"
+}

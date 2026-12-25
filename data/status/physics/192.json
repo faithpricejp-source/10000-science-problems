@@ -1,0 +1,141 @@
+{
+  "id": "physics-192",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍用量子纠缠连接各地节点的「量子因特网」，逐条列出它的关键技术：完全的贝尔态测量、能存住纠缠的量子中继、经卫星的地—空—地传输、不读取内容就能寻址的量子路由、异地节点之间的确定性受控门。原文没有说做到什么指标算建成，属于研究方向。成书后每一条都有了实验演示，最突出的是 2017 年的量子卫星和 2024 年两个离子模块之间的受控门；但可用的量子中继器还没有，综述仍把它列为量子因特网最关键的缺口。",
+  "subproblems": [
+    {
+      "name": "完全的贝尔态测量",
+      "statement": "原文：用隐形传态传递量子信息，关键技术是实现完全的 Bell 态测量（四种贝尔态都能分辨）。",
+      "posed": "关键技术是实现完全的 Bell 态测量。",
+      "status": "open_direction",
+      "progress": "德国小组在两个相距较远的原子比特上演示了完全且不破坏的贝尔态测量（Nature Photonics 2021 年）。原文没有说在什么系统、多大效率下算做到。"
+    },
+    {
+      "name": "量子中继，特别是纠缠存储",
+      "statement": "原文：纠缠随距离指数衰减，是远程量子通信的主要障碍；量子中继包括纠缠纯化、交换和存储，存储是核心问题。",
+      "posed": "量子中继的实现包括纠缠纯化、纠缠交换和纠缠存储三个关键过程，其中纠缠存储是核心的问题。",
+      "status": "open_direction",
+      "progress": "仍是最大的缺口。2019 年用一个金刚石自旋存储器，密钥率比同等损耗的直接传输高四倍；2026 年中国小组让 10 km 光纤两端的离子纠缠维持得比平均建立时间更久，自称是中继器的「关键构件」。2025 年中国科大小组让相距 14.5 km 的两个固态存储器纠缠起来，保真度 78.6%，这是中继器的一段基本链路。查到的都是构件，没有查到多段级联、跑赢直接传输的完整中继器。"
+    },
+    {
+      "name": "地—空—地的单光子传输",
+      "statement": "原文：建全球量子因特网必须借助人造飞行器中转，为此要解决大气和复杂环境下单光子有效传输等关键技术和工程问题。",
+      "posed": "为此必须解决在大气中和复杂环境下单光子的有效传输等关键技术和工程问题",
+      "status": "open_direction",
+      "progress": "进展最突出。2017 年中国的量子卫星把纠缠光子对分发到相距 1203 km 的两地，并实现地面到卫星最远 1400 km 的隐形传态。这证明了单光子能有效穿过大气层上下传输，但还没有形成持续运行、以纠缠连接的全球网络。"
+    },
+    {
+      "name": "量子路由",
+      "statement": "原文：不识别量子信息内容而能自动寻址。",
+      "posed": "因此实现量子因特网的另一个关键性问题便是量子路由，即无需识别量子信息而能实现自动寻址。",
+      "status": "open_direction",
+      "progress": "2015 年用线性光学做了原理演示：一个控制光子相干地决定信号光子的去向，同时保住信号光子带的量子态。这是单个路由器的演示，不是网络里的自动寻址。"
+    },
+    {
+      "name": "异地节点之间的确定性受控门",
+      "statement": "原文：分布量子计算的关键是如何在异地节点量子比特之间进行有效的确定性受控门操作。",
+      "posed": "分布量子计算实现的关键是如何在异地节点量子比特之间进行有效的确定性受控门的操作。",
+      "status": "open_direction",
+      "progress": "2024 年的预印本报告在两个相距约 2 米的离子阱模块之间，借助事先确认好的远程纠缠，确定性地传送受控门，保真度 86%，并跑了一个小型搜索算法。作者说此前没有满足「确定性、可重复」要求的演示。距离和保真度离实用的分布式计算仍远。"
+    }
+  ],
+  "frontier": "（1）卫星：2017 年 1203 km 纠缠分发、最远 1400 km 的地对星隐形传态。（2）中继与存储：2019 年单个存储器的密钥率超过同等损耗的直接传输；2026 年 10 km 光纤上的纠缠寿命超过平均建立时间；2026 年 11 月预印本报告 20 km 光纤上每秒 546 次原子—原子纠缠。（3）异地受控门：2024 年两个离子模块间 86%。（4）贝尔态测量和量子路由各有原理演示。（5）整体：2023 年综述仍说量子因特网成为现实之前有许多挑战，最关键的是做出量子中继器。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2212.10820",
+      "title": "Azuma 等：Quantum repeaters: From quantum networks to the quantum internet（综述，Rev. Mod. Phys. 95, 045006）",
+      "year": 2023,
+      "quote": "However, numerous challenges exist before the quantum internet can become a reality. Perhaps the most crucial of these is the realization of a quantum repeater, an essential component in the long-distance transmission of quantum information.",
+      "supports": "2023 年综述：量子因特网还不是现实，最关键的缺口是量子中继器。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-10177-4",
+      "title": "刘文钊等：Long-lived remote ion–ion entanglement for scalable quantum repeaters（Nature，2026）",
+      "year": 2026,
+      "quote": "a critical bottleneck remains, as remote memory–memory entanglement suffers from decoherence more rapidly than it can be established and purified over long distances.",
+      "supports": "此前的瓶颈：存储的纠缠消失得比建立得快。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-10177-4",
+      "title": "刘文钊等：Long-lived remote ion–ion entanglement for scalable quantum repeaters（Nature，2026）",
+      "year": 2026,
+      "quote": "Our work provides a critical building block for quantum repeaters and marks an important step towards scalable quantum networks.",
+      "supports": "作者自称的是中继器的「关键构件」，不是完整中继器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.08472",
+      "title": "同上工作的预印本：A building block of quantum repeaters for scalable quantum networks",
+      "year": 2026,
+      "quote": "This allows us to establish and maintain memory-memory entanglement over a 10 km fibre within the average entanglement establishment time for the same distance.",
+      "supports": "2026 年：10 km 光纤两端的离子纠缠能维持到平均建立时间那么久。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.30150",
+      "title": "石继轩等：500 Hz atom-atom entanglement distribution over metropolitan-scale fibers",
+      "year": 2026,
+      "quote": "Nevertheless, various aspects still require significant improvement to achieve practical realization.",
+      "supports": "2026 年 11 月：量子网络和中继离实用仍需多方面大幅改进。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.01323",
+      "title": "Bhaskar 等：Experimental demonstration of memory-enhanced quantum communication",
+      "year": 2019,
+      "quote": "This enables a four-fold increase in the secret key rate of measurement device independent (MDI)-QKD over the loss-equivalent direct-transmission method while operating megahertz clock rates.",
+      "supports": "2019 年：用一个固态量子存储器，密钥率比同等损耗的直接传输高四倍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.00934",
+      "title": "任继刚等：Ground-to-satellite quantum teleportation",
+      "year": 2017,
+      "quote": "Here, we report the first quantum teleportation of independent single-photon qubits from a ground observatory to a low Earth orbit satellite - through an up-link channel - with a distance up to 1400 km.",
+      "supports": "2017 年：地面到卫星的量子隐形传态，最远 1400 km。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.01339",
+      "title": "印娟等：Satellite-Based Entanglement Distribution Over 1200 kilometers（Science 356, 1140）",
+      "year": 2017,
+      "quote": "Here, we demonstrate satellite-based distribution of entangled photon pairs to two locations separated by 1203 km on the Earth",
+      "supports": "2017 年：卫星向相距 1203 km 的两地分发纠缠光子对。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.00835",
+      "title": "Main 等：Distributed Quantum Computing across an Optical Network Link",
+      "year": 2024,
+      "quote": "By using heralded remote entanglement between the network qubits, we deterministically teleport a controlled-Z gate between two circuit qubits in separate modules, achieving 86% fidelity.",
+      "supports": "两个相距约 2 米的离子模块之间，确定性地做成受控门，保真度 86%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.00871",
+      "title": "Welte 等：A nondestructive Bell-state measurement on two distant atomic qubits（Nat. Photon. 15, 504）",
+      "year": 2024,
+      "quote": "Here we demonstrate a complete and nondestructive measurement scheme that always projects any initial state of two spatially separated network nodes onto a maximally entangled state.",
+      "supports": "在两个分开的网络节点上做完全且不破坏的贝尔态测量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.17940",
+      "title": "朱天翔等：A Metropolitan-scale Multiplexed Quantum Repeater with Bell Nonlocality",
+      "year": 2025,
+      "quote": "This approach achieves heralded entanglement distribution between two solid-state quantum memories over a record 14.5~km separation, generating a Bell state with a fidelity of $78.6 \\pm 2.0\\%$.",
+      "supports": "中国科大小组：相距 14.5 km 的两个固态量子存储器之间建立纠缠，保真度 78.6%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.01587",
+      "title": "袁新星等：Experimental demonstration of a quantum router（Scientific Reports 5, 12452）",
+      "year": 2015,
+      "quote": "The polarization of the control photon routes in a coherent way the path of the signal photon while preserving the qubit state of the signal photon represented by its polarization.",
+      "supports": "2015 年：控制光子相干地决定信号光子走哪条路，且不破坏它带的量子态。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date：quantum router experiment superposition path；quantum repeater memory entanglement metropolitan；lit.py wiki：Quantum network（英文）、量子互联网（中文，没有专条）；这一批里 1707.00934 等撞上 arXiv 限流，改用摘要页补读",
+    "lit.py arxiv：Experimental demonstration of a quantum router；nondestructive Bell-state measurement distant atomic qubits",
+    "lit.py fetch（arXiv 摘要页）：1707.00934、1707.01339、2212.10820、1909.01323、2602.08472、2611.30150；2508.17940 摘要与 PDF；Nature 2026 年离子纠缠论文页",
+    "tinyfish（论文，2025 年起，专搜近年进展）：quantum internet review 2026 status open challenges quantum repeater …",
+    "tinyfish（2025 年 6 月起）：quantum repeater breakthrough 2026 remote entanglement lifetime exceeds generation time satellite …",
+    "tinyfish（论文，2012 年起）：quantum router experimental demonstration routing quantum information superposition address"
+  ],
+  "notes": "（1）为什么记方向：原文通篇是「关键技术是……」「核心的问题」「必须解决……」，没有一句说某件具体的事还没有人做到，也没有给距离、保真度或速率指标，定不出哪一天算做完。（2）最可能被判成已解决的两条：地—空—地单光子传输（2017 年卫星）和异地确定性受控门（2024 年，正式发表情况没有核实）。前者原文自己称为「关键技术和工程问题」，后者原文要求「有效的」而没有指标，所以都只当里程碑；若把其中任何一条当作「首次演示」型的未决问题而记 solved，整篇会变成 partially_solved。（3）成书时的基线：Nature 2026 年论文的文献表里列有 2007 年的单原子远程纠缠（Moehring 等）和 2008 年的中继节点演示（袁珍胜等），都在成书前；离子系统里完全的贝尔态测量在成书前可能已用于隐形传态，这一点凭记忆，没有查。（4）「没有查到完整中继器」限于上面列的检索，不是全集，所以 confidence 记 medium。（5）Nature Photonics 2026 年的城域多路复用量子中继器论文（s41566-026-01911-5）返回 503，改读题名相近的预印本 2508.17940；其题名用了「中继器」，正文做的是两个存储器之间的一段链路，与更多链路相连是以后的事。srep12452 也返回 503，改用其预印本 1508.01587。（6）贝尔态测量一条，期刊论文是 2021 年，读到的 arXiv 版本日期是 2024 年 9 月。（7）「安全性好、通信复杂度低」是动机，没有单列。"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "physics-268",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文说高能强子碰撞的「朝前区」（紧贴束流方向、带走大部分能量的区域）有三件事没做到：加速器没测过，理论算不了，也不知道那里的粒子产生是否服从 Feynman 标度不变性（产额只看粒子带走的动量份额、不随碰撞能量变）。成书后第一件做成了一大部分：LHC 上的 TOTEM、CMS-CASTOR 和 LHCf 都测到了数据，中性粒子一直测到零度方向；带电粒子只测到赝快度约 7。第三件有了进展：π⁰ 和光子在 15%–20% 或现有误差内符合标度不变性，但精度还分辨不出模型预言的微弱偏离，其他粒子没有定论。第二件没有突破，朝前区仍只能靠唯象模型。",
+  "subproblems": [
+    {
+      "name": "朝前区有没有加速器实验数据",
+      "statement": "成书时对撞机实验在赝快度更大的朝前区没有数据：质子—反质子对撞机（200–900 GeV）只测到 η≤5.5，900–1800 GeV 的只测到 η≤3.5。能不能测到更靠近束流方向的粒子？",
+      "posed": "因此，在 $\\eta$ 取更大值的朝前区，没有实验信息。",
+      "status": "partially_solved",
+      "progress": "原文列出的三个 LHC 实验都出了结果。TOTEM 在 7 TeV 测了 5.3<|η|<6.4 的带电粒子密度，在 8 TeV 挪动对撞点后测到 η≈−6.9；CMS 用 CASTOR 在 13 TeV 测了 −6.6<η<−5.2 的能量密度；LHCf 从 2010 年起测到零度方向（η>10.94）的光子，后来又有 π⁰、中子和 η 介子，最高 13 TeV。FASER 近年用中微子间接约束更朝前的带电 π、K 介子。缺口在于：η 大于 7 的带电强子没有查到直接测得的能谱，2025 年贴出、2026 年发表的综述仍说朝前区通常只有稀疏的探测器覆盖。"
+    },
+    {
+      "name": "高能下朝前区的粒子产生是否服从 Feynman 标度不变性",
+      "statement": "UA5 与 P238 两个实验在 540–630 GeV 的近朝前区测量差别很大，外推到朝前区时，标度不变性破坏和不破坏两种可能都容得下。到底服从不服从？",
+      "posed": "一个重要的存疑是:高能下朝前区的粒子产生是否服从 Feynman 标度不变性",
+      "status": "unsolved",
+      "progress": "测量倾向于「近似服从」，但没有闭合。LHCf 比较 2.76 与 7 TeV 的 π⁰，在 15%–20% 水平上成立；RHICf 用 510 GeV 的光子数据与 LHCf 的 7、13 TeV 比较，在误差范围内成立，但作者自己说精度不足以讨论一些模型预言的微弱依赖。CMS 在 0.9–13 TeV 的能量密度数据与相近的「极限碎裂」假设相容。Sibyll 模型作者 2017 年称领头粒子的标度不变性破坏到什么程度是「开放问题」，几个主流模型给出不同的破坏程度，当时的加速器数据分辨不了。中子、K 介子、带电 π 介子没有查到同样的检验。"
+    },
+    {
+      "name": "从 QCD 严格计算软强子作用（朝前区粒子产生）",
+      "statement": "朝前区的粒子来自小传递动量的软强子作用，微扰 QCD 不适用。有没有严格的理论描述，可以不靠唯象模型？",
+      "posed": "对软强子作用，由于pQCD不适用，还不存在严格的理论描述。",
+      "status": "unsolved",
+      "progress": "仍没有。2025 年贴出、2026 年发表的综述说，高能下大部分粒子产生过程仍无法从第一性原理算出，要把微扰 QCD、一般性的理论约束和唯象模型拼起来；各家模型在中心区彼此一致、与数据相符，到朝前区就分歧。LHC 的朝前区数据被用来重新调整模型（EPOS LHC-R、QGSJET-III、Sibyll 2.3d/e），但这些数据还没有被哪个模型很好地描述。"
+    }
+  ],
+  "frontier": "（1）测量：LHC 能量（最高 13 TeV）下，中性粒子测到零度方向，带电粒子测到 |η|≈6.9；2025 年 7 月 LHC 又做了首次质子—氧和氧—氧碰撞，直接模拟宇宙线打空气。（2）标度不变性：π⁰ 在 2.76–7 TeV 之间 15%–20% 内成立，光子在 510 GeV–13 TeV 之间在误差内成立；要分辨模型预言的微弱偏离，还要把误差降下来，并检验 π⁰（更宽能区）和中子。（3）理论：没有第一性原理计算。LHCf 在 13 TeV 测的前向中子谱，没有一个模型能全部符合。宇宙线簇射里 μ 子比模拟多的「μ 子之谜」仍未解决，说明对强子作用（包括朝前区）的认识还不完整。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1205.4105",
+      "title": "TOTEM 合作组: Measurement of the forward charged particle pseudorapidity density in pp collisions at √s = 7 TeV with the TOTEM experiment (EPL 98, 31002)",
+      "year": 2012,
+      "quote": "This extends the analogous measurement performed by the other LHC experiments to the previously unexplored forward eta region.",
+      "supports": "TOTEM 在 7 TeV、5.3<|η|<6.4 测带电粒子密度，进入此前没有探索过的区域。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1411.4963",
+      "title": "TOTEM 合作组: Measurement of the forward charged particle pseudorapidity density in pp collisions at √s = 8 TeV using a displaced interaction point",
+      "year": 2014,
+      "quote": "The pseudorapidity density of charged particles dN(ch)/deta is measured by the TOTEM experiment in pp collisions at sqrt(s) = 8 TeV within the range 3.9 < eta < 4.7 and -6.95 < eta < -6.9.",
+      "supports": "带电粒子测到 η≈−6.9。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1104.5294",
+      "title": "LHCf 合作组: Measurement of zero degree single photon energy spectra for √s = 7 TeV proton-proton collisions at LHC (Phys. Lett. B 703, 128)",
+      "year": 2011,
+      "quote": "the single photon spectra at sqrt(s)=7TeV and pseudo-rapidity (eta) ranges from 8.81 to 8.99 and from 10.94 to infinity were obtained for the first time and are reported in this paper.",
+      "supports": "LHCf 首次在 7 TeV 测到直到零度方向的光子能谱。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.21796",
+      "title": "Albrecht, Becker Tjus, Behling et al.: Global tuning of hadronic interaction models with accelerator-based and astroparticle data (arXiv:2508.21796; Nature Reviews Physics 2026)",
+      "year": 2025,
+      "quote": "there are experiments dedicated to covering the very forward rapidities, which are most relevant for EAS: TOTEM [78] measured the charged particle multiplicity [79], CMS-CASTOR has measured the energy flow [80], LHCf [81]",
+      "supports": "独立作者的综述把三个朝前区实验的测量当作既成事实（后文接 π⁰ 和中子截面，以及 FASER）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.21796",
+      "title": "Albrecht, Becker Tjus, Behling et al.: Global tuning of hadronic interaction models with accelerator-based and astroparticle data (arXiv:2508.21796; Nature Reviews Physics 2026)",
+      "year": 2025,
+      "quote": "into which most of the beam energy flows, is usually sparsely instrumented.",
+      "supports": "朝前区的探测器覆盖仍然稀疏，测量不完整。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.21796",
+      "title": "Albrecht, Becker Tjus, Behling et al.: Global tuning of hadronic interaction models with accelerator-based and astroparticle data (arXiv:2508.21796; Nature Reviews Physics 2026)",
+      "year": 2025,
+      "quote": "These data are not well described by the interaction models [83, 84, 85, 86] and provide important additional input for tuning of the models",
+      "supports": "现有唯象模型不能很好描述朝前区数据。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.21796",
+      "title": "Albrecht, Becker Tjus, Behling et al.: Global tuning of hadronic interaction models with accelerator-based and astroparticle data (arXiv:2508.21796; Nature Reviews Physics 2026)",
+      "year": 2025,
+      "quote": "it is still not possible to calculate from first principles the bulk of particle production processes at high energies. Only processes with large momentum transfer, also known as hard interactions, are accessible to the perturbative methods.",
+      "supports": "软强子作用仍没有第一性原理的计算。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.21796",
+      "title": "Albrecht, Becker Tjus, Behling et al.: Global tuning of hadronic interaction models with accelerator-based and astroparticle data (arXiv:2508.21796; Nature Reviews Physics 2026)",
+      "year": 2025,
+      "quote": "the first oxygen run was successfully delivered to experiments at the LHC during a pilot run in July 2025. This enabled the first study of p+O and O+O collisions",
+      "supports": "2025 年 7 月 LHC 首次氧束试运行，做了质子—氧和氧—氧碰撞。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.08764",
+      "title": "LHCf 合作组: Measurements of longitudinal and transverse momentum distributions for neutral pions in the forward-rapidity region with the LHCf detector (Phys. Rev. D 94, 032007)",
+      "year": 2015,
+      "quote": "Such differential cross sections in proton-proton collisions are compatible with the hypotheses of limiting fragmentation and Feynman scaling.",
+      "supports": "2.76 与 7 TeV 的前向 π⁰ 符合 Feynman 标度不变性（正文给出 15%–20% 水平）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1507.08764",
+      "title": "LHCf 合作组: Measurements of longitudinal and transverse momentum distributions for neutral pions…（正文）",
+      "year": 2015,
+      "quote": "The results of the UA7 experiment (open magenta squares)",
+      "supports": "成书前的基线：UA7 实验在 630 GeV 的质子—反质子对撞机上已有前向 π⁰ 数据，LHCf 拿它作对照。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2203.15416",
+      "title": "Adriani et al.（RHICf 合作组）: Measurement of forward photon production cross-section in pp collisions at √s = 510 GeV with RHICf detector (arXiv:2203.15416)",
+      "year": 2022,
+      "quote": "However, the precision is not sufficient to discuss the weak",
+      "supports": "RHICf：前向光子在 510 GeV–13 TeV 之间误差内符合标度律，但精度不足以讨论模型预言的微弱依赖（引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.15416",
+      "title": "Adriani et al.（RHICf 合作组）: Measurement of forward photon production cross-section in pp collisions at √s = 510 GeV with RHICf detector (arXiv:2203.15416)",
+      "year": 2022,
+      "quote": "Considering the uncertainties, the results were observed to be consistent with both the Feynman scaling law and the model predictions of EPOS-LHC, QGSJET-II-04, Sibyll 2.3d, and DPMjet-III 2019.1, although certain models exhibited weak collision energy dependencies.",
+      "supports": "数据同时容得下标度律和带微弱能量依赖的模型，两者分辨不开。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1709.07227",
+      "title": "Riehn, Dembinski, Engel, Fedynitch, Gaisser, Stanev: The hadronic interaction model Sibyll 2.3c and Feynman scaling (PoS ICRC2017, 301)",
+      "year": 2017,
+      "quote": "It is an open question to what extent Feynman scaling might be violated for leading particles at intermediate energies.",
+      "supports": "别的小组：领头粒子的标度不变性破坏到什么程度是开放问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1709.07227",
+      "title": "Riehn, Dembinski, Engel, Fedynitch, Gaisser, Stanev: The hadronic interaction model Sibyll 2.3c and Feynman scaling (PoS ICRC2017, 301)",
+      "year": 2017,
+      "quote": "With the current understanding and existing accelerator data of leading particle production it is not possible to distinguish between different scenarios.",
+      "supports": "2017 年时的加速器数据分辨不了不同的破坏程度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.04095",
+      "title": "CMS 合作组: Measurement of the energy density as a function of pseudorapidity in proton-proton collisions at √s = 13 TeV (Eur. Phys. J. C 79, 391)",
+      "year": 2018,
+      "quote": "A comparison with LHC proton-proton collision data at $\\sqrt{s} =$ 0.9 and 7 TeV confirms the compatibility of the data with the hypothesis of limiting fragmentation.",
+      "supports": "CMS（含 CASTOR，−6.6<η<−5.2）的能量密度数据与极限碎裂假设相容。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.02192",
+      "title": "LHCf 合作组: Measurement of energy flow, cross section and average inelasticity of forward neutrons produced in √s = 13 TeV proton-proton collisions with the LHCf Arm2 detector",
+      "year": 2020,
+      "quote": "none of these generators resulted to have a satisfactory agreement in all the phase space selected for the analysis.",
+      "supports": "13 TeV 前向中子的数据，没有一个模型全部符合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.23552",
+      "title": "FASER 合作组: Latest neutrino results from the FASER experiment and their implications for forward hadron production",
+      "year": 2025,
+      "quote": "This suggests that forward particle production in hadronic interactions is not fully understood.",
+      "supports": "μ 子之谜说明对朝前区粒子产生的认识还不完整；FASER 用中微子约束前向 π、K 介子。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: LHCf Feynman scaling；RHICf forward；TOTEM forward charged particle pseudorapidity density；limiting fragmentation energy density pseudorapidity 13 TeV；LHCf（2022 年起按日期）；very forward inclusive photon LHCf 13 TeV；Muon Puzzle air showers hadron production LHC；UA7 forward pi0（0 条）",
+    "lit.py arxiv --id: 2507.23552、1808.09877、2003.02192、1101.1852、1104.5294",
+    "lit.py fetch（ar5iv）: 1507.08764、2203.15416、1709.07227、1912.03300、2105.06148（μ 子之谜综述）、2508.21796（Nature Reviews Physics 综述）、1812.04095；CERN 学位论文 Piparo 2024",
+    "tinyfish（research_paper，2012 年起）: Feynman scaling very forward particle production LHCf photons neutrons pi0 7 TeV 13 TeV collision energy dependence limiting fragmentation test",
+    "tinyfish（research_paper，2021 年起）: review forward hadron production LHC cosmic ray air showers hadronic interaction models Feynman scaling violation 2024 2025 LHCf TOTEM CASTOR",
+    "tinyfish（research_paper，2016 年起）: Feynman scaling violated forward region LHC energies pions neutrons kaons fragmentation region air shower models comparison…",
+    "tinyfish（research_paper，2025 年起，专查最新）: LHCf 2025 2026 proton-oxygen collisions forward neutral particle production result; forward hadron production FASER neutrino constraints 2026"
+  ],
+  "notes": "整篇「部分解决」只靠第一条（朝前区有没有实验数据）撑着。它算原文自己提出的未决问题，依据是开头的「一个加速器实验尚未能测量、强相互作用理论尚未能处理的区域」和「在η取更大值的朝前区，没有实验信息」，原文把实验空白和理论空白并列。最容易被反对的一点：原文后面写了 TOTEM、CASTOR、LHCf 三个实验的计划，有人会把测量当作计划里的里程碑，或当作回答标度不变性问题的一步；按那种读法，第一条只进 frontier，其余两条都是 unsolved，整篇就是 unsolved。「没有实验信息」有两种读法。按原文给的范围读（η 大于 5.5 或 3.5 的地方有没有任何数据）：已经有了，这一条是 solved；按题名和开头那句读（整个朝前区的多粒子产生测过没有）：只做到一部分，中性粒子测到零度，η 大于 7 的带电强子没有查到直接测得的能谱（没有清点全部文献）。这里按后一种读法记 partially_solved；两种读法下整篇都是 partially_solved。成书时的基线：原文「没有实验信息」说得过满，UA7 实验成书前在 630 GeV 已测过前向 π⁰（见 LHCf 2015 年论文的引用与对照图），原文没有提到；LHC 能区的测量都在 2010 年以后。第二条没有记 solved 或 claimed：原文设想「如果新的测量证明标度不变性成立」就可以外推到 100 PeV，而 LHCf 与 RHICf 用的是同一套探测器、人员重叠（RHICf 论文写明探测器就是原来的 LHCf-Arm1），不算互相独立的重复，作者也说精度不够；CMS 检验的是相近的极限碎裂假设，不是 xF 分布本身。第三条原文限定了对象（软强子作用、朝前区粒子），所以记 unsolved 而不是 open_direction；若有人认为「严格的理论描述」没有完成标准而改记 open_direction，整篇状态不变。Nature Reviews Physics 那篇读的是 arXiv 版，evidence 的年份按 arXiv 编号写 2025。"
+}

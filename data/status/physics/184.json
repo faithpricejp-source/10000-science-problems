@@ -1,0 +1,160 @@
+{
+  "id": "physics-184",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文列了超导量子干涉器件（SQUID，极灵敏的磁传感器）的四个难处。高温超导 SQUID 的噪声比理论高一个量级：2019 年有一家小组把差距大部分消掉，还没有查到独立确认。高温超导的超导–绝缘–超导隧道结：2015 年有小组用聚焦氦离子束直接写出，2019 年另一小组做出同类结，有综述说可以实现，也有 2025 年的综述仍说夹层式的薄绝缘层做不出来；这一条记部分解决，整篇也因此记部分解决。器件与全超导控制读出电路同片集成：低温超导的早已做成，高温超导的没有查到成品。超导量子比特的相干时间：已从微秒提高到毫秒，但离实用量子计算仍不够，噪声的微观来源仍不清楚。",
+  "subproblems": [
+    {
+      "name": "高温超导 SQUID 的白噪声为什么比理论高一个量级",
+      "statement": "原文：传统 dc-SQUID 理论很好地描述低温 SQUID，但高温 SQUID 的实验结果与理论相差较大，白噪声高一个量级。怎样得到与实验相符的理论描述？",
+      "posed": "传统的关于 dc-SQUID 的理论可以很好地描述低温 SQUID，但是对于高温 SQUID 器件已有的理论预言与实验结果相差较大。例如，关于器件的白噪声，实验的结果较理论值高一个量级。",
+      "status": "unsolved",
+      "progress": "有一家给出了大部分答案。瑞典查尔姆斯理工大学小组 2019 年指出，YBCO 薄膜的动态电感随薄膜质量变化很大，把它测准以后，转换函数和磁通噪声的理论与实验差距「在很大程度上」可以避免；其 2020 年博士论文称两者符合得很好。没有查到别的小组用同一办法重复，也没有读到把这一差距当作已解决的综述，所以没有升档。"
+    },
+    {
+      "name": "能否制备出高温超导体的超导–绝缘–超导型隧道结",
+      "statement": "原文：高温超导体发现 20 多年来做了大量研究，仍不能制备超导–绝缘–超导构型的隧道结。能否做出来？",
+      "posed": "能否制备出高温超导体的超导-绝缘-超导型隧道结是一个非常严峻的挑战。高温超导体发现以来的 20 多年,在这方面已经进行了大量的研究,但都还没有成功。",
+      "status": "partially_solved",
+      "progress": "美国 Cybart 等 2014 年预印、2015 年在《自然·纳米技术》发表：用约 0.5 纳米的聚焦氦离子束在 YBCO 薄膜上写一条线，靠剂量把势垒从金属性调到绝缘性，称低剂量得到超导–正常–超导结，高剂量得到超导–绝缘–超导隧道结（隧道结的数据取自 6–22 K）。德国 Koelle 小组 2019 年独立做出同类结，说结果与这一转变「一致」，但没有详细做变温测量；2023 年 Lang 的百科综述说用这种办法可以实现超导–绝缘–超导结。另一方面，2025 年一篇高温超导器件综述仍称在两块超导体之间做相干长度以内的薄绝缘层是不可能的（同文也引了 Cybart 的工作，只当作写亚微米结的方法）；Cybart 小组 2026 年的论文也说他们新做的高特征电压结势垒处在金属–绝缘转变点上，有限温度下靠跳跃导电。还缺：别的小组以变温和隧穿谱确认，以及在液氮温度附近可重复使用；所以这一条记部分解决：评审发表的论文做出了这种结，独立小组做出同类结，有综述承认；还不记已解决，因为独立一方没有做完验证、综述说法不一。综述口径统一以后可改为 solved。"
+    },
+    {
+      "name": "SQUID 与全超导控制、读出电路同片集成（尤其是高温超导器件）",
+      "statement": "原文：在器件基片上同时集成基于超导线路的控制电路，可以提高工作频率和动态范围。能否最终实现，尤其是对高温超导器件？",
+      "posed": "能否最终实现，尤其是对高温超导体器件实现这样的全超导低温控制和读出电路还是一个未知的问题。",
+      "status": "unsolved",
+      "progress": "低温超导这一半今天已有通行答案，但主要工作在成书前：第一个带片上超导数字反馈的 SQUID 由 Fujimaki 等在 1988 年演示，1990 年代又有改进型。成书后，2010 年法德合作报告了基于单磁通量子逻辑的低温超导数字磁强计，动态范围 76 dB。原文特别点出的高温超导这一半仍未做成：2010 年的论文说几十个结的电路对不成熟的高温超导工艺已经困难；2022 年的一篇博士论文只做到高温超导的几种基本单磁通量子逻辑单元。没有查到完整的高温超导 SQUID 加片上全超导控制读出电路的演示。"
+    },
+    {
+      "name": "超导量子比特的相干时间：能否再提高，受什么因素影响",
+      "statement": "原文：SQUID 一类量子比特的相干时间只有微秒量级，距离实现量子计算还有较大差距。能否进一步提高？什么是影响相干时间的因素？",
+      "posed": "能否进一步提高相干时间？什么是影响器件相干时间的因素？这些是这一应用方向上急需解决的问题之一。",
+      "status": "open_direction",
+      "progress": "相干时间提高了约三个量级：改进的磁通量子比特 2016 年达到约 85 微秒；2025 年平面 transmon 量子比特的能量弛豫时间最长 1.68 毫秒，回波相干时间更长。文献点名的因素有：表面和衬底介质里的二能级缺陷、1/f 磁通噪声、谐振腔里的残余热光子等。但磁通噪声的微观来源仍未弄清：公认来自表面自旋，它们是什么、怎样相互作用不明。2026 年的路线图仍把延长弛豫和相干时间列为造通用量子计算机要做的事。"
+    }
+  ],
+  "frontier": "（1）高温 SQUID 噪声：查尔姆斯小组 2019 年通过准确计入动态电感，基本消除理论与实验的差距，该组单层磁强计的噪声为 44 fT/√Hz（不是纪录，Febvre 2010 年已引述低于 40 fT/√Hz 的高温器件）。（2）高温超导结：聚焦氦离子束写结从 2015 年起成为新路线，绝缘性势垒的结已有报告；2026 年路线图仍说主流器件依赖晶界结，达到低温超导结的性能和重复性仍是挑战。（3）片上全超导读出：低温超导有单磁通量子数字磁强计（2010 年，动态范围 76 dB），高温超导只到基本逻辑单元。（4）量子比特：磁通量子比特约 85 微秒（2016 年），平面 transmon 弛豫时间最长 1.68 毫秒（2025 年）；磁通噪声的微观来源未决。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1910.03991",
+      "title": "Ruffieux, Kalaboukhov, Xie, Chukharkin, Pfeiffer et al.: The role of kinetic inductance on the performance of YBCO SQUID magnetometers (Supercond. Sci. Technol. 33, 025007 (2020))",
+      "year": 2019,
+      "quote": "Thanks to the improved estimation of the kinetic inductance contribution, previously found discrepancies between theoretical estimates and measured values of",
+      "supports": "高温 SQUID 理论与实验的差距可通过准确估计动态电感来缩小（引文截在公式之前，后文为 could to a large extent be avoided）。"
+    },
+    {
+      "url": "https://research.chalmers.se/publication/518691/file/518691_Fulltext.pdf",
+      "title": "S. Ruffieux: High-temperature superconducting magnetometers for on-scalp MEG（查尔姆斯理工大学博士论文）",
+      "year": 2020,
+      "quote": "Determination of all SQUID parameters by combining measurements and inductance simulations led to excellent agreement between experimental results and theoretical predictions.",
+      "supports": "同一小组称理论与实验符合得很好；没有查到独立确认。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1409.4876",
+      "title": "Cybart, Cho, Wong, Wehlin, Ma, Huynh, Dynes: Nano Josephson Superconducting Tunnel Junctions in Y-Ba-Cu-O Direct-Patterned with a Focused Helium Ion Beam (Nat. Nanotechnol. 10, 598 (2015))",
+      "year": 2014,
+      "quote": "continuously transition, from SNS junctions, well-described by the resistively shunted junction model (RSJ)17,18, to SIS Josephson tunnel junctions.",
+      "supports": "声称以剂量控制，做出从超导–正常–超导到超导–绝缘–超导的高温超导结。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1409.4876",
+      "title": "Cybart, Cho, Wong, Wehlin, Ma, Huynh, Dynes: Nano Josephson Superconducting Tunnel Junctions in Y-Ba-Cu-O Direct-Patterned with a Focused Helium Ion Beam (Nat. Nanotechnol. 10, 598 (2015))",
+      "year": 2014,
+      "quote": "superconductor-insulator-superconductor (SIS) tunneling in an all-HTS junction is rare but has been observed in mechanical break junctions2, some grain boundary junctions3, and multi-layer c-axis sandwich junctions4-6.",
+      "supports": "基线：个别高温超导结里此前已见过这类隧穿，缺的是可控、可重复的制备方法。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1901.08039",
+      "title": "Müller, Karrer, Limberger, Becker, Koelle et al.: Josephson junctions and SQUIDs created by focused helium ion beam irradiation of YBa2Cu3O7 (Phys. Rev. Applied 11, 044082)",
+      "year": 2019,
+      "quote": "report on the transition from SNS-type to SIS-type JJs (I: insulator) upon increasing the irradiation dose. Our results are consistent with this observation; a more detailed analysis, however, requires transport measurements at variable temperature, which we have not performed so far in detail.",
+      "supports": "独立小组：结果与 Cybart 的转变一致，但未详细做变温验证。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.18232",
+      "title": "W. Lang: Nanostructured superconductors (Encyclopedia of Condensed Matter Physics, 2nd ed.; arXiv:2310.18232)",
+      "year": 2023,
+      "quote": "The properties of the barrier are controlled by varying the irradiation dose. With this technique, SIS junction can also be realized",
+      "supports": "作者以外的综述说这种办法可以做出超导–绝缘–超导结（引注标 Cybart 等 2014，见 notes）。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/adeea1",
+      "title": "Du, Gao, Zhang, Zhu: High-Tc superconducting quantum devices for cutting-edge terahertz technology (J. Phys. D: Appl. Phys. 58, 313001)",
+      "year": 2025,
+      "quote": "it is impossible to make a thin insulating layer within the coherence length between two superconductor pieces, as that in LTS superconductor–insulator–superconductor (SIS) junctions.",
+      "supports": "2025 年综述的相反说法：高温超导相干长度极短，不可能像低温超导的隧道结那样在两块超导体之间做薄绝缘层。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2611.19718",
+      "title": "Qu, Sreeja, Parachikunnumal, Cybart et al.: High Characteristic Voltage YBCO Josephson Junctions Written With a Focused Helium Ion Beam (IEEE Trans. Appl. Supercond.; arXiv:2611.19718)",
+      "year": 2026,
+      "quote": "We attribute this behavior to a barrier at the metal insulator transition, where hopping conduction through localized states is active at finite temperature and freezes out on cooling.",
+      "supports": "同一小组 2026 年：新做的结势垒处在金属–绝缘转变点上，有限温度下有跳跃导电。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.10076",
+      "title": "Dobrovolskiy, Suderow, Tafuri et al.: Roadmap on Nanoscale Superconductivity for Quantum Technologies (arXiv:2611.10076)",
+      "year": 2026,
+      "quote": "As a result, achieving the performance and reproducibility of low-Tc Josephson junctions remains challenging.",
+      "supports": "2026 年路线图：高温超导结的性能和重复性仍赶不上低温超导结。"
+    },
+    {
+      "url": "https://globals.ieice.org/en_transactions/electronics/10.1587/transele.E93.C.445/_pdf",
+      "title": "Febvre, Reich: Superconductive Digital Magnetometers with Single-Flux-Quantum Electronics (IEICE Trans. Electron. E93-C, 445)",
+      "year": 2010,
+      "quote": "Two years later, the first SQUID with on-chip superconducting digital feedback was demon- strated by N. Fujimaki [17].",
+      "supports": "基线：低温超导 SQUID 的片上超导数字反馈早在 1988 年（该文文献 [17]）已演示。"
+    },
+    {
+      "url": "https://search.ieice.org/bin/summary.php?id=e93-c_4_445",
+      "title": "Febvre, Reich: Superconductive Digital Magnetometers with Single-Flux-Quantum Electronics (IEICE Trans. Electron. E93-C, 445)",
+      "year": 2010,
+      "quote": "The concept and performances of a low-Tc digital magnetometer based on Single-Flux-Quantum (SFQ) logic, fabricated at the FLUXONICS Foundry located at IPHT Jena, Germany, are given",
+      "supports": "2010 年低温超导数字磁强计的实测（摘要后文给出动态范围 76 dB）。"
+    },
+    {
+      "url": "https://escholarship.org/content/qt05v0x2xw/qt05v0x2xw.pdf?v=lg",
+      "title": "H. Cai: High-Transition Temperature Superconducting Digital Electronics With Helium Ion Irradiated Josephson Junctions（加州大学河滨分校博士论文，2022 年 3 月）",
+      "year": 2022,
+      "quote": "we show the simulations and measurements of some basic RSFQ cells made by high Tc materials",
+      "supports": "高温超导的超导数字电路 2022 年只做到基本逻辑单元。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.06299",
+      "title": "Yan, Gustavsson, Kamal, Birenbaum, Sears et al.: The Flux Qubit Revisited to Enhance Coherence and Reproducibility (Nat. Commun. 7, 12964 (2016))",
+      "year": 2015,
+      "quote": "We furthermore demonstrate that qubit dephasing at the flux-insensitive point is dominated by residual thermal photons in the readout resonator.",
+      "supports": "磁通量子比特的退相干来源之一；同一摘要给出相干时间约 85 微秒。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14798",
+      "title": "Bland, Bahrami, Martinez, Prestegaard, Smitham et al.: 2D transmons with lifetimes and coherence times exceeding 1 millisecond (Nature 2025)",
+      "year": 2025,
+      "quote": "The losses in these devices are dominated by two-level systems (TLSs) with comparable contributions from both the surface and bulk dielectrics",
+      "supports": "平面 transmon 的主要损耗来源；题名与摘要给出弛豫和相干时间超过 1 毫秒（最长 1.68 毫秒）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.220602",
+      "title": "Rower, Ateshian, Li, Hays, Bluvstein et al.: Evolution of 1/f Flux Noise in Superconducting Qubits with Weak Magnetic Fields (Phys. Rev. Lett. 130, 220602)",
+      "year": 2023,
+      "quote": "Though a consensus has emerged attributing flux noise to surface spins, their identity and interaction mechanisms remain unclear, prompting further study.",
+      "supports": "磁通噪声归于表面自旋已有共识，但其身份和相互作用不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.10076",
+      "title": "Dobrovolskiy, Suderow, Tafuri et al.: Roadmap on Nanoscale Superconductivity for Quantum Technologies (arXiv:2611.10076)",
+      "year": 2026,
+      "quote": "extending relaxation and coherence times",
+      "supports": "2026 年路线图把延长弛豫和相干时间列入造通用量子处理器需要改进的事项。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，6 次）: SIS Josephson tunnel junction high-Tc cuprate YBCO helium ion beam review（2015 年起）；high-Tc SQUID noise theory versus experiment white noise（2010 年起）；digital SQUID on-chip RSFQ readout high-Tc（2009 年起）；Cybart Four Decades of Ion Irradiated Josephson Junctions；superconducting qubit coherence times review decoherence sources 2025（2024 年起）；HTS YBCO dc SQUID flux noise measured compared with theoretical model（2009 年起）",
+    "lit.py arxiv: helium ion beam YBCO Josephson tunnel junction；digital SQUID；high-Tc SQUID white noise model（0 条）；kinetic inductance YBCO SQUID magnetometers；flux noise superconducting qubits origin spins",
+    "lit.py wiki: SQUID（返回了鱿鱼条目，无用）；中文「超导量子干涉仪」（内容很短）",
+    "lit.py fetch 没读到正文的: 2026 年高温超导 SQUID 综合综述（Wiley 只有摘要，ResearchGate 403）；IEEE 上 Cybart 2026 年四十年综述、Labarias 2024、Hannam 2016（只有页框）；2025 年单磁通量子驱动电路论文（ScienceDirect 拦截）；hal.science（验证页，未引用，改读 IEICE 原文）"
+  ],
+  "notes": "二审后改判（2026-12-25）：隧道结一条由有解决声称改为部分解决，整篇由未解决改为部分解决，只靠这一条。Gemini 判这条部分解决，Kimi（联网）判已解决，两家同向；Kimi 指出 2025 年综述说做不出的是夹层式的超薄绝缘层，与离子束在薄膜内直写的平面势垒不矛盾。这条算原文自己提的未决问题：原文写「能否制备出高温超导体的超导-绝缘-超导型隧道结是一个非常严峻的挑战……都还没有成功」。没有采纳 Kimi 的已解决：独立小组自己说还缺变温测量，Lang 综述的引注对不严（见下），与 145、150 的处理一致。Kimi 另把「进一步提高相干时间」按字面判已解决，没有采纳（原文没有给数，是开放方向）。同一项工作在物理 172 里问的是可用的制备技术，172 仍记未解决。下面是改判前的备注。\n隧道结一条为什么记 claimed：按原文字面「能否制备出」判。关键论文正式发表、读过正文；没有升到 solved 的理由有四：独立小组（Müller 等 2019）只说结果一致，没有详细做变温测量；作者以外的 Lang 2023 综述虽然写「可以实现」，但引注标的是 Cybart 等 2014，在它的文献表里对应二维结阵列那篇论文，不是 2015 年的隧道结论文，引证对不严；2025 年 J. Phys. D 综述仍说做不出相干长度以内的薄绝缘层；2026 年路线图没有把隧道结写成已做成，Cybart 小组 2026 年自己也把新结的势垒定在金属–绝缘转变点上。中文《科学通报》2026 年综述写 Cybart 等分别制备出金属性势垒和绝缘性势垒的结。二审如果认定这两份综述算「当作既成事实」，这条应升为 solved，整篇会变成 partially_solved。基线：断裂结、晶界结、c 轴夹层结里此前已见过这类隧穿（据 Cybart 论文引言，年份未核），原文「都还没有成功」我理解为没有可控的制备办法（推断）。\n片上读出一条：低温超导一半的关键工作在 1988–1994 年，成书前已有；若按今天有没有公认答案判，低温超导这一半是 solved，但原文「尤其是对高温超导体器件」的一半仍开放，整条合并后仍不是 solved；若把低温超导一半单拆成子问题并按今天判，整篇会变成 partially_solved。高温超导一半「没有查到成品」只是检索范围内的结论。\n量子比特一条：原文没有给目标值，只说与实现量子计算差距较大，相干时间从微秒到毫秒按里程碑写进 frontier，不立 solved；「约三个量级」是我由原文的微秒量级与 1.68 毫秒推算的，且两类量子比特不同（磁通型与 transmon）。\n噪声一条：查尔姆斯小组的论文只说「在很大程度上」消除，博士论文与期刊论文同一作者；同一论文也记载此前多个小组报告过差距。\n「器件的性能和重复性、可靠性还远不能令人满意」没有完成判据，未单列，现状写在 frontier。心磁图应用是背景。"
+}

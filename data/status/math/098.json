@@ -1,0 +1,122 @@
+{
+  "id": "math-098",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "有些弯曲的空间可以用一块块平直的坐标图拼起来，相邻两块之间只差一个仿射变换（线性变换加平移），这叫仿射平坦流形。陈省身 1955 年前后猜想：封闭的这种流形，欧拉数（由点、线、面个数交错相加得到的拓扑数）一定是零。成书后最大的进展是 Klingler 2017 年在《数学年刊》证明了「特殊仿射流形」的情形，也就是坐标变换都保持体积的情形；一般情形仍未解决，几份声称的完整证明都没有被接受。原文还提到 Gromov 关于有界上同调的相关猜想，它现在通行的形式（闭仿射流形的单纯体积为零）也仍然开放。",
+  "subproblems": [
+    {
+      "name": "陈猜想",
+      "statement": "M 是紧致无边的仿射平坦流形，即切丛上有平坦且无挠的联络（不要求完备）。则 M 的欧拉数 χ(M) = 0。（奇数维由庞加莱对偶自动成立，内容在偶数维。）",
+      "posed": "由于这个猜想是对于任意的仿射平坦流形所做的, 现在还没有解决的情形已经很难去验证.",
+      "status": "partially_solved",
+      "progress": "成书后证出的有名字的情形是「特殊仿射流形的陈猜想」：M 另外带有平行体积形式（线性和乐落在行列式为 1 的矩阵群里）时成立，Klingler，《数学年刊》186 卷（2017）。还做成了几类对象：局部为双曲平面乘积的流形（Bucher、Gelander，2011）、复双曲曲面（Pieters，2016）、紧致 Hessian 流形（Liu，2025–2026 年预印本）。一般情形仍然开放，2025 年的论文称它 widely open。"
+    },
+    {
+      "name": "Gromov 关于仿射平坦流形有界上同调的猜想",
+      "statement": "原文的写法是「仿射平坦流形的有界上同调都是零」。文献里现在讨论的形式是：闭仿射流形的单纯体积（用实系数奇异链表示基本类所需的最小「重量」）为零；等价地，最高维上同调里没有非零的有界类。它比陈猜想强。",
+      "posed": "与陈猜想有关的是 Gromov $^{[6]}$ 对仿射平坦流形的有界上同调 (bounded cohomology) 的猜想: 仿射平坦流形的有界上同调都是零.",
+      "status": "unsolved",
+      "progress": "单纯体积的形式仍是猜想。已知的是完备情形的一部分：Bucher、Connell、Lafont（2018）证明非球面、和乐单射且含非平凡平移时单纯体积为零；Casali、Moraschini（2025 年预印本）证明基本群含无限顺从正规子群的完备闭仿射流形单纯体积为零。不完备的一般情形没有结果。原文的字面写法过强，见 notes。"
+    }
+  ],
+  "frontier": "（1）陈猜想：曲面、完备、和乐为顺从群类的情形成书前已知；成书后 Klingler 2017 年证明带平行体积形式的情形，这是最大的一步。若 Markus 猜想（带平行体积形式等价于完备）成立，这一情形就归入 1975 年的完备情形，所以真正缺的是没有平行体积形式的流形。（2）完整证明的声称：Ge 2020 年 2 月的预印本同年 7 月因证明末尾极限交换有关键错误而撤回；Cocos 的预印本从 2015 年挂到 2025 年 12 月的第 12 版，正文仍写着给出一般情形的证明，但十年来没有发表，后来的文献照旧称猜想开放，不当作声称计入。（3）Hessian 流形（度量局部是凸函数的二阶导数）的欧拉数为零，由 Liu 的预印本给出，用的是 Kostant–Sullivan 与 Fried 的旧定理。（4）Gromov 一侧：闭仿射流形的单纯体积是否为零，只有完备情形的部分答案。",
+  "evidence": [
+    {
+      "url": "https://annals.math.princeton.edu/2017/186-1/p02",
+      "title": "Klingler: Chern's conjecture for special affine manifolds, Ann. of Math. 186 (2017), 69–95",
+      "year": 2017,
+      "quote": "Around 1955 Chern conjectured that the Euler characteristic of any compact affine manifold has to vanish. In this paper we prove Chern’s conjecture in the case where $X$ moreover admits a parallel volume form.",
+      "supports": "一手来源：特殊仿射流形的情形已证并正式发表。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.06303",
+      "title": "Casali, Moraschini: Topological volumes of certain complete affine manifolds (arXiv:2502.06303)",
+      "year": 2025,
+      "quote": "This is known to be true for complete affine manifolds [KS75] and for special affine manifolds [Kli17]",
+      "supports": "作者以外的人把 Klingler 的结果当作既成定理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.06303",
+      "title": "Casali, Moraschini（同上）",
+      "year": 2025,
+      "quote": "there are several conjectures that are still widely open. For instance the celebrated Chern conjecture predicts that all closed affine manifolds have vanishing Euler characteristic.",
+      "supports": "一般情形到 2025 年仍开放。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chern%27s_conjecture_%28affine_geometry%29",
+      "title": "Wikipedia: Chern's conjecture (affine geometry)",
+      "year": 2026,
+      "quote": "As of 2025, it remains an unsolved mathematical problem.",
+      "supports": "条目写明仍未解决，并列出 2011、2015、2016 年的特殊情形。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chern%27s_conjecture_%28affine_geometry%29",
+      "title": "Wikipedia（同上）",
+      "year": 2026,
+      "quote": "this weaker proven case was known as Chern's conjecture for special affine manifolds",
+      "supports": "带平行体积形式的情形在文献里有自己的名字。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.06303",
+      "title": "Casali, Moraschini（同上）",
+      "year": 2025,
+      "quote": "formulate a stronger version of Chern conjecture: Conjecture 1.2. Let M be a closed affine manifold. Then the simplicial volume of M vanishes.",
+      "supports": "有界上同调一侧现在通行的形式仍是猜想，比陈猜想强。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.00832",
+      "title": "Bucher, Connell, Lafont: Vanishing simplicial volume for certain affine manifolds (Proc. Amer. Math. Soc. 146 (2018), 1287–1294; arXiv:1610.00832)",
+      "year": 2016,
+      "quote": "We show that closed aspherical manifolds supporting an affine structure, whose holonomy map is injective and contains a pure translation, must have vanishing simplicial volume.",
+      "supports": "单纯体积为零的部分结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.06303",
+      "title": "Casali, Moraschini（同上，摘要）",
+      "year": 2025,
+      "quote": "complete affine manifolds whose fundamental group contains an infinite amenable normal subgroup. As an application we show that all such manifolds have zero simplicial volume.",
+      "supports": "完备情形的进一步部分结果。"
+    },
+    {
+      "url": "https://arxiv.org/html/2306.16933v3",
+      "title": "Löh, Raptis: A roadmap to the (vanishing of the) Euler characteristic (arXiv:2306.16933)",
+      "year": 2023,
+      "quote": "This is known to hold for complete affine manifolds [25] and for special affine manifolds [24].",
+      "supports": "综述性文章只把陈猜想记为在完备与特殊仿射情形已知，一般情形列为猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.01176",
+      "title": "Liu: On Compact Hessian Manifolds (arXiv:2509.01176v8)",
+      "year": 2026,
+      "quote": "Theorem 2.5. The Euler characteristic of every compact Hessian manifold is zero.",
+      "supports": "紧致 Hessian 流形的情形（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.03105",
+      "title": "Ge: Proof of Chern's conjecture on affine manifolds（arXiv:2002.03105v2，已撤回）",
+      "year": 2020,
+      "quote": "maked the author carefully revise the whole paper and find there a key error in the commutation of the limits at the end of the proof.",
+      "supports": "这份完整证明的声称已由作者撤回。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1504.04852",
+      "title": "Cocos: On Polarized Pfaffians and the Euler Characteristic of Flat Affine Manifolds (arXiv:1504.04852v12)",
+      "year": 2025,
+      "quote": "In this paper, we give the proof of the general case of the conjecture.",
+      "supports": "另一份声称；摘要在最后一版改为「探索一条途径」，未发表、未被后来的文献采纳。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Chern's conjecture (affine geometry)",
+    "lit.py arxiv（按日期排序）: Chern conjecture affine manifolds Euler characteristic；bounded cohomology affine manifolds；simplicial volume affine manifolds；按编号取 1504.04852、2509.01176、2610.32342",
+    "lit.py fetch: Annals 文章页，arXiv 1504.04852、1610.00832、1808.07307、2306.16933、2502.06303、2509.01176、2610.32342 全文，2002.03105 摘要页",
+    "tinyfish（2024-01-01 之后）: Chern conjecture Euler characteristic closed affine manifold vanishes proof OR counterexample 2024 2025 2026",
+    "tinyfish（research_paper，2010 年起）: Gromov question simplicial volume aspherical closed affine flat manifold bounded cohomology conjecture open",
+    "tinyfish: Gromov Asymptotic invariants of infinite groups affine flat manifolds bounded cohomology conjecture",
+    "tinyfish（research_paper）: affine manifold Gromov conjecture bounded cohomology vanish simplicial volume counterexample",
+    "OpenAI math 仓库的 CONTENTS 全文：按 affine manifold、affinely flat、flat manifold、Chern、Euler characteristic、simplicial volume、bounded cohomology 查，没有这两条猜想的稿件（第 335 族讲的是数量曲率与单纯体积，不是仿射流形）"
+  ],
+  "notes": "整篇「部分解决」只靠陈猜想这一条撑着：它是原文的主题，记 partially_solved 的依据是「特殊仿射流形的陈猜想」这个有自己名字的情形在成书后成了定理（《数学年刊》论文的标题就是它）。原文未点名这一情形，所以不单列成 solved 子问题，只写在 progress 和 frontier 里；若认为原文未点名的情形不该影响档位，这一条和整篇都应记 unsolved；另一个支持降档的理由是，Markus 猜想若成立，这一情形不比 1975 年 Kostant–Sullivan 的完备情形多出任何流形（但 Markus 猜想没有证明，所以现在它是新定理）。Cocos 的稿件没有记 claimed：第 12 版把关键一步（第 3 页式 (15)，逐点定义的联络 ∇t 在 p 点的曲率等于局部度量 h^{t,p} 的曲率）写成一句断言。原文的「仿射平坦流形」没有写闭流形，按文献都指闭流形（不闭时欧氏空间本身欧拉数是 1，不成立）。Gromov 一条按文献通行的形式（闭仿射流形的单纯体积为零）判，仍开放，记 unsolved。Gromov 1993 年原文没有读到（IHES 存档页返回 403，Choi 2003 年论文的 Springer 页面返回 503），因此不知道他的原话是怎么写的；Casali 与 Moraschini 把单纯体积的形式归于 Lück 2002 年和 Bucher–Connell–Lafont，没有归于 Gromov。Bucher–Gelander、Pieters 两项的依据是维基百科条目和 Casali–Moraschini 的引言，没有读原论文。Bucher、Francaviglia、Rago 2026 年 10 月的预印本证明的是另一条 Gromov 猜想（单纯体积为零推出欧拉数为零）的凸射影情形，与本条不同。"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "math-173",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "弦理论的时空有十维，要得到我们看到的四维世界，得把多出的六维卷成很小的空间。如果这六维里还穿着类似磁场的「通量」，卷曲空间就不再是熟悉的 Calabi-Yau 流形，要用 Hitchin 等人的「广义复几何」描述。原文介绍这个方向，并说难点在于为这类带通量的空间建立「镜像对称」（两个看上去不同的空间给出同一套物理）和模空间的对偶。原文没有给出可判定的命题，是研究方向。成书后有了特殊情形下的镜像构造、带通量背景模空间的计算方法、含 R-R 通量的世界片微扰方案，但 2024 年该领域工作组的报告仍把推广到广义复结构的镜像对称列为重大开放问题。",
+  "subproblems": [
+    {
+      "name": "带通量弦真空的镜像对称与模空间对偶",
+      "statement": "把镜像对称从 Calabi-Yau 流形推广到带通量的（广义复、广义 Kähler、杂弦）弦真空，并构造包含全部 R-R 态和 NS-NS 态的弦真空模空间之间的对偶。原文没有限定对象范围，也没有给出完成判据。",
+      "posed": "如何建立起扩充弦真空流形上的镜像对称, 并构造出包括所有 R-R 态和 NS-NS 态的弦真空的模空间的对偶是个富有挑战性的问题.",
+      "status": "open_direction",
+      "progress": "有特殊情形的构造，没有一般理论。Lau、曾立生、丘成桐在带 R-R 通量的六维 II 型超对称系统上，用 Fourier–Mukai 变换给出半平坦情形的镜像映射；杂弦一侧，Álvarez-Cónsul 等在齐性 Hopf 曲面上给出紧非 Kähler 流形的首批 (0,2) 镜像例子。2024 年的领域报告说，广义复结构上的同调镜像对称还要先弄清该用什么范畴。"
+    }
+  ],
+  "frontier": "（1）镜像对称：Cavalcanti 与 Gualtieri 用 Courant 代数胚的同构说明广义复几何与 T 对偶相容；Lau–Tseng–Yau 给出带 R-R 通量、半平坦情形的非 Kähler 镜像映射，2026 年仍有人在可解流形上继续构造例子；杂弦一侧有齐性 Hopf 曲面的 (0,2) 镜像对，并由 Hull–Strominger 系统的解造出 N=2 超共形顶点代数的表示。（2）模空间：Smith、Tennyson、Waldram 2024 年用广义几何计算一般 SU(3) 结构通量背景的精确模，通量不必很小。（3）世界片：Cho 与 Kim 2023 年用弦场论给出系统处理 R-R 通量紧化的框架，并算了一个例子到二阶。（4）真空稳定性：McAllister 等 2024 年给出在领头阶上模全部稳定的 de Sitter 候选真空，作者自己说，加上其他修正后仍稳定的真空尚待找到。（5）仍缺：广义复结构上镜像对称的一般表述；杂弦方程解的一般存在性（丘成桐的猜想）仍以猜想形式出现在 2024 年的综述里。",
+  "evidence": [
+    {
+      "url": "https://www.birs.ca/files/workshops/IMAG/2024/24w5222/report24w5222.pdf",
+      "title": "Cortés, Garcia-Fernandez, Graña, Gualtieri 等: Generalized Geometry meets String Theory（BIRS–IMAG 工作组报告，2024 年 5 月）",
+      "year": 2024,
+      "quote": "It is expected that the conjecture should have a more general version valid in the context of generalized complex structures, which would naturally include the extended deformation spaces. Further research is necessary to identify the relevant categories and their properties.",
+      "supports": "领域学者的报告：同调镜像对称推广到广义复结构仍待研究，连用什么范畴都未定。上文称它与一个 major open problem 有关。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.2765",
+      "title": "Lau, Tseng, Yau: Non-Kaehler SYZ mirror symmetry (Commun. Math. Phys. 340, 2015)",
+      "year": 2014,
+      "quote": "We show that Fourier-Mukai transform provides the mirror map between these Type IIA and Type IIB supersymmetric systems in the semi-flat setting.",
+      "supports": "带 R-R 通量的 II 型超对称系统在半平坦情形的镜像映射。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.01851",
+      "title": "Álvarez-Cónsul, De Arriba de La Hera, Garcia-Fernandez: (0,2) Mirror Symmetry on homogeneous Hopf surfaces",
+      "year": 2020,
+      "quote": "In this work we find the first examples of (0,2) mirror symmetry on compact non-Kähler complex manifolds.",
+      "supports": "杂弦一侧的首批紧非 Kähler 镜像例子。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.06836",
+      "title": "Álvarez-Cónsul, De Arriba de La Hera, Garcia-Fernandez: Vertex algebras from the Hull–Strominger system (arXiv:2305.06836v2)",
+      "year": 2024,
+      "quote": "Our constructions are also motivated by a conjectural extension of mirror symmetry to complex",
+      "supports": "非 Kähler 镜像对称在 2024 年仍是猜想性的推广；论文给出 N=2 超共形顶点代数的表示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1106.1747",
+      "title": "Cavalcanti, Gualtieri: Generalized complex geometry and T-duality",
+      "year": 2011,
+      "quote": "We describe how generalized complex geometry, which interpolates between complex and symplectic geometry, is compatible with T-duality",
+      "supports": "广义复几何与 T 对偶相容。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.19303",
+      "title": "Cavenaghi, Grama, Katzarkov, Muniz Martins: The Cohomology of Solvmanifold SYZ Mirrors",
+      "year": 2026,
+      "quote": "This paper investigates the geometric and cohomological properties of non-Kähler SYZ mirror symmetry for dual torus fibrations over solvmanifolds in the sense of Lau, Tseng and Yau.",
+      "supports": "2026 年仍在特殊流形上构造和研究非 Kähler 镜像对。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.03847",
+      "title": "Smith, Tennyson, Waldram: All-orders moduli for type II flux backgrounds",
+      "year": 2024,
+      "quote": "We investigate the old problem of determining the exact bulk moduli of generic $\\mathrm{SU}(3)$-structure flux backgrounds of type II string theory. Using techniques from generalised geometry, we show that the infinitesimal deformations are counted by a spectral sequence",
+      "supports": "带通量背景模空间的广义几何算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.04959",
+      "title": "Cho, Kim: A Worldsheet Description of Flux Compactifications (JHEP 05 (2024) 247)",
+      "year": 2023,
+      "quote": "We demonstrate how recent developments in string field theory provide a framework to systematically study type II flux compactifications with non-trivial Ramond-Ramond profiles.",
+      "supports": "含 R-R 通量的紧化有了系统的世界片（弦场论）处理框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.00149",
+      "title": "Schachner: Brief overview of Candidate de Sitter Vacua",
+      "year": 2025,
+      "quote": "A key open challenge is the identification of vacua that remain stable when including additional corrections",
+      "supports": "模全部稳定的候选 de Sitter 真空只在领头阶成立，加入修正后是否稳定仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.17770",
+      "title": "Picard: The Strominger system and flows by the Ricci tensor",
+      "year": 2024,
+      "quote": "the main conjecture for the existence of solutions is as follows: Conjecture 3.4. (Yau’s conjecture for balanced classes [132])",
+      "supports": "2024 年综述：杂弦通量方程（Strominger 系统）解的一般存在性仍是猜想。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: Hull-Strominger system；generalized Kahler mirror symmetry；flux vacua generalized geometry moduli；non-Kahler mirror symmetry；string compactifications flux vacua review；generalized Kahler Gualtieri",
+    "lit.py arxiv: Mirror symmetry non-Kahler Lau Tseng Yau SYZ；0, 2 mirror symmetry homogeneous Hopf surfaces；worldsheet description of flux compactifications string field theory",
+    "tinyfish（research_paper，2022 年起）: mirror symmetry for non-Kähler / generalized Calabi-Yau flux backgrounds Hull-Strominger system review open problems",
+    "tinyfish（research_paper，2023 年起，查 2024–2026 年进展）: flux compactifications moduli stabilization review … RR flux worldsheet de Sitter",
+    "tinyfish（research_paper，2020 年起）: worldsheet conformal perturbation theory Ramond-Ramond flux compactification string field theory",
+    "lit.py fetch: BIRS 报告、2604.19303、2409.03847、2505.00149、2305.06836、2402.17770"
+  ],
+  "notes": "原文只有一句把事情说成还没做到（「如何建立起扩充弦真空流形上的镜像对称……是个富有挑战性的问题」），没有限定对象，也没有完成判据，所以记 direction / open_direction。另有两处带目标意味的话没有单列：「带通量的紧化在物理上的初始目标是解决所谓的弦真空稳定性问题」是背景，原文没说它做没做到；「这些对偶的研究是十分有意义的」是展望。若把「交换两个广义复结构给出镜像」当成一个具体猜想，原文只说「可能就是」，没有给出精确命题，也没有查到一般证明。基线：T 对偶与广义复几何相容的思想在成书前已有，这里引的 Cavalcanti–Gualtieri 文章是 2011 年 6 月贴上 arXiv 的（发表于 2010 年文集），不当作成书后才有的突破。Cho–Kim 一文的二阶计算见其摘要。"
+}

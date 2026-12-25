@@ -1,0 +1,126 @@
+{
+  "id": "physics-148",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "posed": "虽然目前为止这些实验还没有观察到原子电偶极矩",
+  "summary": "原子如果有固有的电偶极矩，就直接说明物理定律在时间倒流下不对称，也可能指向标准模型以外的新物理。原文说当时的实验都没有看到。到 2026 年仍没有看到：汞 199 原子的上限在 2016 年压到 7.4×10⁻³⁰ e·cm（原文是 3×10⁻²⁹），电子电偶极矩的结果在 2022–2023 年仍与零相符，原文期待的镭 225 和极性分子两条新路线都已经做出测量，也都是零结果。",
+  "frontier": "（1）汞 199：上限从 2009 年的约 3×10⁻²⁹ 压到 7.4×10⁻³⁰ e·cm（2016 年），缩小约 4 倍。（2）镭 225：原文说「正在探索」方法，2015 年美国阿贡国家实验室的小组用激光冷却、光阱囚禁的原子做出首次测量，上限 5.0×10⁻²²；2016 年改进 36 倍到 1.4×10⁻²³ e·cm，还受统计误差限制，离汞的绝对精度差得远。（3）镱 171：用光阱中的冷原子测量，2022 年上限 1.5×10⁻²⁶，2026 年 10 月的预印本称压到 7.5×10⁻²⁸ e·cm，改进 20 倍，方法可搬到镭 225 上。（4）极性分子：原文看好的这条路已成为测电子电偶极矩最灵敏的办法。2022 年（2023 年发表）美国天体物理联合实验室用囚禁的分子离子，相干演化长达 3 秒，结果与零相符，电子电偶极矩上限压到 4.1×10⁻³⁰ e·cm，比此前最好的上限低约 2.4 倍（原文引的铊原子结果是 1.6×10⁻²⁷）；一氧化钍分子束实验的第三代装置目标是 10⁻³¹ e·cm 量级，2026 年 6 月仍在排查系统误差，没有公布结果。（5）这些上限继续压缩超对称等新物理模型的参数空间。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1601.04339",
+      "title": "Graner, Chen, Lindahl, Heckel: Reduced Limit on the Permanent Electric Dipole Moment of 199Hg (Phys. Rev. Lett. 116, 161601)",
+      "year": 2016,
+      "quote": "We use this result to place a new upper limit on the $^{199}$Hg EDM $|d_{Hg}| < 7.4\\times 10^{-30} e\\cdot \\text{cm}$ (95\\% C.L.), improving our previous limit by a factor of 4.",
+      "supports": "汞 199 上限压低 4 倍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.04339",
+      "title": "Graner et al.（同上）",
+      "year": 2016,
+      "quote": "Our results for this frequency shift are consistent with zero",
+      "supports": "汞的结果与零相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1504.07477",
+      "title": "Parker et al.: First Measurement of the Atomic Electric Dipole Moment of 225Ra (Phys. Rev. Lett.)",
+      "year": 2015,
+      "quote": "demonstrated the principle of this method by completing the first measurement of its atomic EDM, reaching an upper limit of $|$$d$($^{225}$Ra)$|$ $<$ $5.0\\!\\times\\!10^{-22}$ $e \\cdot$cm (95$\\%$ confidence).",
+      "supports": "镭 225 的首次测量。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1504.07477",
+      "title": "Parker et al.（同上，PDF）",
+      "year": 2015,
+      "quote": "Physics Division, Argonne National Laboratory, Argonne, Illinois 60439, USA",
+      "supports": "镭 225 首次测量由阿贡国家实验室的小组做出。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.23531",
+      "title": "Pospelov, Ritz: Electric Dipole Moments and New Physics（综述，PDF）",
+      "year": 2026,
+      "quote": "most recently the JILA group using the HfF+ ion [16], the sensitivity to CP-odd level splittings has advanced dramatically in recent years.",
+      "supports": "综述：极性分子路线（YbF、ThO、HfF+）近年灵敏度大幅提高，最新的是 JILA 小组。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.04931",
+      "title": "Bishof et al.: Improved limit on the 225Ra electric dipole moment (Phys. Rev. C)",
+      "year": 2016,
+      "quote": "We have measured the $^{225}$Ra atomic EDM to be less than $1.4\\times10^{-23}$ $e$ cm (95% confidence upper limit), which is a factor of 36 improvement over our previous result. Conclusions: Our evaluation of systematic effects shows that this measurement is completely limited by statistical uncertainty.",
+      "supports": "镭 225 上限改进 36 倍，受统计误差限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.08140",
+      "title": "Zheng et al.: Measurement of the Electric Dipole Moment of 171Yb Atoms in an Optical Dipole Trap (Phys. Rev. Lett.)",
+      "year": 2022,
+      "quote": "leading to an upper limit of $|d({\\rm^{171}Yb})|<{\\color{black}1.5\\times10^{-26}\\ e\\ \\rm cm}$ ($95\\%$ C.L.).",
+      "supports": "镱 171 的 2022 年上限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.22739",
+      "title": "Wang et al.: An improved limit on 171Yb electric dipole moment (arXiv:2610.22739)",
+      "year": 2026,
+      "quote": "we achieve a limit of $|d(^{171}\\mathrm{Yb})| < 7.5 \\times 10^{-28}\\ e\\cdot\\text{cm}$ (95\\% C.L.), which represents a 20-fold improvement over the previous work.",
+      "supports": "2026 年 10 月最新的原子电偶极矩结果，仍是上限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.11841",
+      "title": "Roussy et al.: A new bound on the electron's electric dipole moment (Science 381, 46)",
+      "year": 2022,
+      "quote": "To date, no eEDM has been detected, but increasingly precise measurements probe new physics with higher masses and weaker couplings.",
+      "supports": "至今没有测到电子电偶极矩。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.11841",
+      "title": "Roussy et al.（同上）",
+      "year": 2022,
+      "quote": "Our result is consistent with zero and improves on the previous best upper bound by a factor $\\sim2.4$.",
+      "supports": "分子离子实验结果与零相符，上限再压低约 2.4 倍。"
+    },
+    {
+      "url": "https://meetings-archive.aps.org/damop/2026/r10/6",
+      "title": "ACME III: Progress Towards an Improved Electron EDM Measurement（美国物理学会 DAMOP 2026 会议摘要）",
+      "year": 2026,
+      "quote": "We present on the progress towards identifying and suppressing all systematic errors below our target sensitivity, and provide an update on the final stages of the ACME III experiment.",
+      "supports": "一氧化钍第三代实验 2026 年仍未公布结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.23531",
+      "title": "Pospelov, Ritz: Electric Dipole Moments and New Physics（综述，2026 年 3 月第 2 版）",
+      "year": 2026,
+      "quote": "Searches for intrinsic electric dipole moments (EDMs) of nucleons, atoms and molecules are precision flavor-diagonal probes of new $CP$-odd physics, as motivated by the need to explain the matter-antimatter asymmetry in the universe.",
+      "supports": "综述仍把这件事写成「搜寻」，讨论的是上限的含义。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.01443",
+      "title": "de Vries: The theory of electric dipole moments: the view from below（综述，arXiv:2607.01443）",
+      "year": 2026,
+      "quote": "Therefore, any EDM observed in the foreseeable future would be unambiguous evidence for new sources of CP violation.",
+      "supports": "2026 年综述：观测到电偶极矩仍是将来的事。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.01443",
+      "title": "de Vries（同上）",
+      "year": 2026,
+      "quote": "comes from precision spectroscopy of the polar molecule HfF+ (Roussy et al.",
+      "supports": "现行最好的电子电偶极矩上限来自极性分子离子 HfF+（同一句前半给出 4.1×10⁻³⁰ e·cm，因上标抽取有误，引文截在数值之后）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.08090",
+      "title": "Nakai, Reece: Electric Dipole Moments in Natural Supersymmetry",
+      "year": 2016,
+      "quote": "Recent experimental results have significantly tightened constraints on the EDMs of electrons and of mercury",
+      "supports": "上限对超对称模型的约束收紧。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Electron electric dipole moment（第一次给出的是一般的 Electric dipole moment 条目，没用）",
+    "lit.py arxiv（按日期）: electron electric dipole moment new limit；radium-225 electric dipole moment；electric dipole moment 171Yb；ACME III electron；HfF+ electron electric dipole moment improved bound；129Xe electric dipole moment",
+    "lit.py arxiv --id 1601.04339、2212.11841、1606.04931、1504.07477、2207.08140",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 年进展）: permanent electric dipole moment atoms molecules experimental review 2025 2026",
+    "tinyfish（2025 年 6 月以后）: electron electric dipole moment new measurement 2026 ACME III result limit",
+    "tinyfish（research_paper，2023 年起）: review of searches for electric dipole moments and CP violation atoms molecules nuclei"
+  ],
+  "notes": "判法：原文自己说没做到的只有「还没有观察到原子电偶极矩」一件事，所以不拆子问题。成书后全是零结果，上限压低按规程不算解决。镭 225 和极性分子在原文里是「正在探索」的计划，后来做成了，是里程碑，写进进展，不立子问题，否则会把整篇抬成部分解决。基线：原文引的汞结果是 2009 年 Griffith 等的论文；原文作者卢征天与进展中的论文有关：镭 225 首次测量论文的作者 Z.-T. Lu 署名单位与本文相同（阿贡国家实验室物理部、芝加哥大学费米研究所），镱 171 论文的 Z.-T. Lu 应是同一人（推断），不影响判定，因为都是零结果。2026 年 10 月的镱结果只有预印本。原文「通过测量所给出的上限已经给新的理论发展起到了引导作用」是已有成绩；宇宙中物质多于反物质的来源是动机，不单列。氙 129 等其他原子的结果没有查到可引的摘要，未写。"
+}

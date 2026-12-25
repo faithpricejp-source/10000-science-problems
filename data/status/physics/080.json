@@ -1,0 +1,108 @@
+{
+  "id": "physics-080",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文说的两件没做到的事，一件做成了，一件还没有。做成的是间接电泵浦：2023 年英国圣安德鲁斯大学的团队把一只极亮的有机发光管和一个聚合物激光器集成在一起，用前者的光泵浦后者，第一次得到全由有机材料构成、通电就出激光的器件。没做成的是直接电泵浦，即电流直接注入有机发光层就产生激光：日本九州大学安达千波矢团队 2019 年报告了迹象，但别的小组难以重复，2026 年的论文仍称这是重大难题。",
+  "subproblems": [
+    {
+      "name": "直接电泵浦（电流注入）固态有机半导体激光",
+      "statement": "原文：1967 年就实现了光泵浦的固态有机激光，人们梦想实现电泵浦，几十年努力未能成功；2000 年《科学》上贝尔实验室的报道被指造假而撤稿。难点是有机半导体迁移率低，大电流下极化子吸收光、淬灭激子，电极又离发光区太近。",
+      "posed": "从那时起，人们就梦想实现固态有机半导体电泵浦激光，但事与愿违，经过几十年的努力，至今未能取得成功。",
+      "status": "unsolved",
+      "progress": "最接近的是九州大学安达千波矢团队 2019 年的报告：在有机发光二极管里加入分布反馈光栅，材料为 BSBCz，电流密度约 650 A/cm² 以上时出现谱线变窄；作者自己只称为电流注入产生激光的「迹象」。英国杜伦大学的论文说别的小组难以重复，并称电泵浦有机激光的演示仍然难以实现；他们自己的聚合物微型发光管做到室温 1.5 kA/cm²，仍没有达到激光阈值。2026 年 1 月中国科学院化学研究所的论文仍称实现它是重大难题。安达千波矢参与署名的 2026 年论文也仍说「如果能够实现」电泵浦激光。"
+    },
+    {
+      "name": "全有机半导体间接电泵浦激光器（有机发光管泵浦有机激光器）",
+      "statement": "原文：以 InGaN 激光器泵浦的有机激光器已实现，但用有机半导体发光管泵浦的有机激光器（全有机半导体间接电泵浦激光器）尚未实现。",
+      "posed": "但以有机半导体发光管泵浦的有机激光器(全有机半导体间接电泵浦激光器)尚未实现，是正在研究中的问题。",
+      "status": "solved",
+      "progress": "2023 年由 Yoshida、Turnbull、Samuel 等人在《自然》发表。做法是把电荷注入和产生激光的区域在空间上分开：一只蓝光有机发光管（发光材料 TSBF，脉冲工作，峰值电流密度达 5.5 kA/cm²）紧贴一个带分布反馈光栅的聚合物激光器（增益材料 BBEHP-PPV）。电流密度超过 2.8 kA/cm² 时出现窄谱线，并测到输出光随电流变化的阈值和成束的光。杜伦大学的论文把它当作已实现的结果引用，同时指出它不是电流直接注入的激光。"
+    }
+  ],
+  "frontier": "（1）间接电泵浦：2023 年做成第一只全有机集成器件，在纳秒级脉冲下工作，阈值电流密度约 2.8 kA/cm²。（2）直接电泵浦：2019 年 BSBCz 器件的「迹象」没有得到稳定重复；杜伦大学的器件做到室温 1.5 kA/cm² 仍未到阈值，并指出三重态激子对光的吸收与单重态-三重态湮灭同样重要。（3）2026 年的工作转向抑制激子-极化子湮灭的新材料。还缺：可被不同小组重复、公认为激光的直接电流注入器件。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533406/",
+      "title": "Yoshida, Gong, Kanibolotsky, Skabara, Turnbull, Samuel: Electrically driven organic laser using integrated OLED pumping (Nature 621, 746–752)",
+      "year": 2023,
+      "quote": "here we achieve a fully integrated all-organic device.",
+      "supports": "间接电泵浦的全有机激光器件做成。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533406/",
+      "title": "Yoshida, Gong, Kanibolotsky, Skabara, Turnbull, Samuel: Electrically driven organic laser using integrated OLED pumping (Nature 621, 746–752)",
+      "year": 2023,
+      "quote": "These observations confirm lasing. Our results provide an organic electronic device that has not been previously demonstrated, and show that indirect electrical pumping by an OLED is a very effective way of realizing an electrically driven organic semiconductor laser.",
+      "supports": "作者说明这是此前没有演示过的器件，属间接电泵浦。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202500189",
+      "title": "Bickerdike 等: Unravelling the Spatiotemporal Exciton Dynamics in Electrically Pumped Organic Laser Diodes (Laser & Photonics Reviews)",
+      "year": 2025,
+      "quote": "Yoshida et al. implemented a novel “two stack” design where an OLED driven at high current density was used to optically pump an organic laser DFB cavity",
+      "supports": "别的小组把间接电泵浦当作已实现的结果引用。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202500189",
+      "title": "Bickerdike 等: Unravelling the Spatiotemporal Exciton Dynamics in Electrically Pumped Organic Laser Diodes (Laser & Photonics Reviews)",
+      "year": 2025,
+      "quote": "Although electrically driven this was not a demonstration of direct current injection lasing.",
+      "supports": "2023 年的结果不算直接电流注入激光。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202500189",
+      "title": "Bickerdike 等: Unravelling the Spatiotemporal Exciton Dynamics in Electrically Pumped Organic Laser Diodes (Laser & Photonics Reviews)",
+      "year": 2025,
+      "quote": "the demonstration of an electrically pumped organic laser remains illusive.",
+      "supports": "直接电泵浦仍未实现。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202500189",
+      "title": "Bickerdike 等: Unravelling the Spatiotemporal Exciton Dynamics in Electrically Pumped Organic Laser Diodes (Laser & Photonics Reviews)",
+      "year": 2025,
+      "quote": "However, others have had difficulty in repeating these results",
+      "supports": "2019 年九州大学的结果难以被别的小组重复。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.7567/1882-0786/ab1b90/meta",
+      "title": "Sandanayaka 等: Indication of current-injection lasing from an organic semiconductor (Appl. Phys. Express 12, 061010)",
+      "year": 2019,
+      "quote": "The results provide an indication of lasing by direct injection of current into an organic thin film",
+      "supports": "作者自己只称为「迹象」。"
+    },
+    {
+      "url": "https://www.cell.com/chem/fulltext/S2451-9294(21)00520-9",
+      "title": "Wang, Zhao: Pursuing electrically pumped lasing with organic semiconductors (Chem，综述)",
+      "year": 2021,
+      "quote": "Electrically pumped organic lasers have been eagerly sought for several decades, although they have not been fully demonstrated yet.",
+      "supports": "2021 年综述：直接电泵浦有机激光尚未完全演示。"
+    },
+    {
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.202519708",
+      "title": "Dong 等: Suppressing Exciton-Polaron Annihilation in a D-π-A Organic Semiconductor Toward Electrically Pumped Lasing (Advanced Materials 38, e19708)",
+      "year": 2026,
+      "quote": "their realization remains a grand challenge due to detrimental exciton-polaron annihilation",
+      "supports": "2026 年仍称电泵浦有机激光是重大难题。"
+    },
+    {
+      "url": "https://doi.org/10.1002/adom.202501796",
+      "title": "Bickerdike, Nouri Rezaie, Hatakeyama, Groves, Adachi 等: Reverse Intersystem Crossing and Exciton Harvesting（Advanced Optical Materials）",
+      "year": 2026,
+      "quote": "If electrically pumped lasing in organic semiconductors could be achieved, it would have a wide‐ranging impact on many fields",
+      "supports": "安达千波矢参与署名的 2026 年论文仍用「如果能够实现」来说电泵浦有机激光。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: electrically pumped organic semiconductor laser diode demonstrated lasing current injection review",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: organic laser diode electrically pumped 2025 2026 independent reproduction BSBCz Adachi",
+    "tinyfish（research_paper，2023 年起）: electrically driven organic laser integrated OLED pumping",
+    "tinyfish（research_paper，2024 年起）: OLED-pumped organic laser follow-up（0 条）",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: organic semiconductor laser direct electrical pumping remains challenge OSLD review",
+    "tinyfish（research_paper，2024 年起）: indirect electrical pumping OLED organic laser Yoshida Samuel Turnbull",
+    "lit.py arxiv: organic laser diode electrically pumped；electrically driven organic laser OLED；lit.py wiki: Organic laser",
+    "lit.py search（2024 年起、2023 年起）: organic semiconductor laser review electrically driven OLED pumped；Chakaroun Fischer OLED-pumped organic laser（得 2026 年 Advanced Optical Materials 一文）"
+  ],
+  "notes": "整篇的部分解决只靠「全有机间接电泵浦」一条撑着。它算原文自己提出的未决问题，理由是：原文单用一段讲间接电泵浦方案，并在末尾明说这种器件「尚未实现，是正在研究中的问题」；它有自己的完成判据（用有机发光管泵浦、通电出激光），不是直接电泵浦的一步，而是绕开其困难的另一条路，原文也说它「从总体来说是电泵浦激光」。记 solved 用的是六档定义的头一句：达到原文给的指标，并已在同行评审刊物（《自然》）正式发表；杜伦大学的论文把它当作已实现的结果引用，没有看到同行称它为「候选」或「有待确认」。弱处是：没有查到别的小组独立做出同类器件，也没有找到把它当既成事实的综述（引用它的是研究论文），所以把握记 medium。直接电泵浦一条：安达团队只称「迹象」，按规程不记 claimed。InGaN 激光器泵浦的无机-有机杂化器件在成书前已实现，不算成书后的进展；2000 年贝尔实验室的撤稿是背景。困难的几条机理（迁移率、极化子吸收、电极淬灭）是同一问题为什么难的解释，不单列。维基条目提到香豆素染料掺杂的串联有机发光器件曾报告相干发射，没有据此改判。《自然》论文里有两只器件，阈值分别是 2.8 和 5.2 kA/cm²，这里写的是前一只。"
+}

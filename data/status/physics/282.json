@@ -1,0 +1,164 @@
+{
+  "id": "physics-282",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文说色禁闭不能从 QCD 第一性原理严格推导出来，非微扰区域的计算方法也没有根本解决。到 2026 年 12 月，禁闭仍没有推导出来。2026 年 10–11 月，OpenAI 的模型以及 Sussman 与 Alpöge（借助 Claude）先后给出四维纯 Yang–Mills 理论的严格构造，但都没有解决含质量隙的完整问题，也没有声称推导出禁闭；格罗斯领衔的委员会写明，禁闭与质量隙仍是重要的开放难题。计算方法一侧，格点 QCD 对若干强子量已达到百分之一精度，散射、实时过程等仍受限制。",
+  "subproblems": [
+    {
+      "name": "从 QCD 第一性原理严格推导出色禁闭",
+      "statement": "原文：QCD 与量子电动力学的根本不同在于渐近自由和色禁闭；色禁闭是一个不能从 QCD 第一性原理严格推导出来的假设。",
+      "posed": "色禁闭是一个不能够从 QCD 的第一性原理出发严格推导出的假设。",
+      "status": "unsolved",
+      "progress": "仍没有推导。最近的进展在前提一步，即理论本身是否存在：2026 年 10 月 OpenAI 宣布其模型证明了四维量子 Yang–Mills 理论（以及 QCD）的存在性，纯 Yang–Mills 部分有 Lean 形式化，格罗斯领衔的委员会说它通过了委员会自拟的更强检验；11 月 Sussman 与 Alpöge 借助 Claude 发布了另一份构造。报道说两份都没有解决完整的千禧年问题，OpenAI 那份在质量隙上没有进展，长距离上理论是否唯一也未定，而禁闭正是长距离性质。2026 年 12 月另有一份预印本给出有条件的质量隙定理，所需的一致估计尚未建立。格点数值计算对禁闭给出了强证据，不是推导。"
+    },
+    {
+      "name": "非微扰区域的理论计算方法",
+      "statement": "原文：因子化和各种有效理论只是把强子过程中微扰可算的部分分离出来，没有从根本上解决理论的非微扰性质，也没有解决非微扰区域的计算方法问题。",
+      "posed": "但是这些进展只是把强子过程的某些微扰可算部分有效分离出来(因子化)，并没有从根本上解决理论的非微扰性质，也没有解决非微扰区域的理论计算方法问题。",
+      "status": "open_direction",
+      "progress": "没有可判定的完成点。成书前（2008 年）已有从头计算的轻强子质量谱；粒子数据组 2024 年的综述说，若干量已达到百分之一精度，再提高须计入电磁和上下夸克质量差，FLAG 定期汇编各组结果。仍困难的有：散射和共振态须从欧氏量间接推出，有限密度和实时演化受限，中子电偶极矩所需的 θ 项矩阵元到 2022 年还没有统计显著的结果。"
+    }
+  ],
+  "frontier": "（1）存在性：OpenAI 的构造（2026 年 10 月宣布，11 月公开 Lean 代码和稿件）给出四维 Yang–Mills 理论；委员会认可它通过了更强的形式检验，同时说明公开其余材料不等于背书。其余材料都标为未评估，QCD 部分据第三方索引也在其中。Sussman–Alpöge 的 1400 页构造也附 Lean 版本。这些结果都不到三个月，没有正式发表。（2）质量隙与禁闭：委员会说仍是开放难题；媒体报道说 OpenAI 的证明在质量隙上没有进展。条件性质量隙定理（2026 年 12 月，预印本）把缺口列成了若干待证估计。（3）格点 QCD：轻强子质量与衰变常数等达到百分之一精度，FLAG 2024 版汇编了 π、K、D、B 介子与核子的结果。（4）格点的限制：散射振幅要从欧氏动量解析延拓到闵氏动量，现有办法只对两粒子弹性区的共振态成熟。",
+  "evidence": [
+    {
+      "url": "https://kitp.ucsb.edu/sites/default/files/YM_working_group.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: Proof by OpenAI of the Existence of Quantum Yang-Mills theory — Statement by the shepherding committee（2026 年 10 月）",
+      "year": 2026,
+      "quote": "But confinement and the mass gap remain very important open challenges.",
+      "supports": "2026 年 10 月，专家委员会：禁闭和质量隙仍是开放难题。"
+    },
+    {
+      "url": "https://kitp.ucsb.edu/sites/default/files/YM_working_group.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: Proof by OpenAI of the Existence of Quantum Yang-Mills theory — Statement by the shepherding committee（2026 年 10 月）",
+      "year": 2026,
+      "quote": "We were delighted to learn of the recent proof by OpenAI of the existence of quantum Yang-Mills theory, including coupling to fermions.",
+      "supports": "OpenAI 声称的结果是存在性，含与费米子耦合的情形。"
+    },
+    {
+      "url": "https://kitp.ucsb.edu/sites/default/files/YM_working_group.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: Proof by OpenAI of the Existence of Quantum Yang-Mills theory — Statement by the shepherding committee（2026 年 10 月）",
+      "year": 2026,
+      "quote": "their work has provided strong evidence for the existence of the continuum limit of the quantum Yang-Mills theory, for confinement and the mass gap, as well as accurate calculations of hadronic masses",
+      "supports": "格点计算对禁闭给出的是强证据，并能精确算强子质量。"
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: 4th Statement by the Shepherding Committee（2026-11-25）",
+      "year": 2026,
+      "quote": "was initially a bit too weak to establish that the theory constructed is Yang–Mills theory, and we had to formulate stronger tests of our own, which the submission passed",
+      "supports": "委员会对第一份提交的检验结论。"
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: 4th Statement by the Shepherding Committee（2026-11-25）",
+      "year": 2026,
+      "quote": "This release is not an endorsement of this material. Each item is marked as unassessed",
+      "supports": "11 月 25 日公开的其余材料未经评估。"
+    },
+    {
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "title": "OpenAI: Working with academic communities to build scientific understanding（2026-10-26）",
+      "year": 2026,
+      "quote": "a mathematically rigorous existence proof of certain interacting quantum field theories containing gauge fields and fermions in four dimensions, including Quantum Chromodynamics (QCD)",
+      "supports": "OpenAI 公告：声称的是存在性证明，没有声称证明禁闭。"
+    },
+    {
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "title": "Quanta Magazine: AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem（2026-12-09）",
+      "year": 2026,
+      "quote": "Neither construction solves the full problem",
+      "supports": "两份构造都没有解决完整的千禧年问题。"
+    },
+    {
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "title": "Quanta Magazine: AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem（2026-12-09）",
+      "year": 2026,
+      "quote": "The proof made no progress on the mass gap.",
+      "supports": "OpenAI 的证明在质量隙上没有进展。"
+    },
+    {
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "title": "Quanta Magazine: AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem（2026-12-09）",
+      "year": 2026,
+      "quote": "their proof constructs a unique Yang-Mills field over short distances but does not show whether it is unique over long distances",
+      "supports": "Sussman–Alpöge 的构造在长距离上是否唯一未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.30552",
+      "title": "Shabir, Gunara, Faizal: Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory（预印本）",
+      "year": 2026,
+      "quote": "Establishing the uniform Wilson estimates and constructing and identifying the renormalized local fields remain open.",
+      "supports": "质量隙定理是有条件的，所需条件尚未证明。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Color_confinement",
+      "title": "Wikipedia: Color confinement",
+      "year": 2026,
+      "quote": "There is not yet an analytic proof of color confinement in any non-abelian gauge theory.",
+      "supports": "条目写明色禁闭还没有解析证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0906.3599",
+      "title": "Dürr et al.: Ab-initio Determination of Light Hadron Masses (Science 322, 1224, 2008)",
+      "year": 2009,
+      "quote": "We present a full ab-initio calculation of the masses of protons, neutrons and other light hadrons, using lattice quantum chromodynamics.",
+      "supports": "轻强子质量谱的从头计算 2008 年 11 月已发表，属成书时基线。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "This level of accuracy has in fact been obtained for various quantities, e.g., light hadron masses and decay constants",
+      "supports": "百分之一精度已在若干量上达到（前句说的是 percent-level accuracy）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "This requires analytically continuing from Euclidean to Minkowski momenta.",
+      "supports": "格点计算散射和共振态的困难来源。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.04268",
+      "title": "FLAG Review 2024",
+      "year": 2024,
+      "quote": "We review lattice results related to pion, kaon, $D$-meson, $B$-meson, and nucleon physics",
+      "supports": "格点结果的定期汇编。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2207.07641",
+      "title": "USQCD: Lattice QCD and Particle Physics（Snowmass 2021 白皮书）",
+      "year": 2022,
+      "quote": "A statistically significant calculation of the required nucleon matrix element directly from (lattice) QCD is not yet available",
+      "supports": "仍做不到的例子：中子电偶极矩所需的 θ 项矩阵元。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.04288",
+      "title": "Koch, Vovchenko: Exploring the QCD phase diagram through correlations and fluctuations (Eur. Phys. J. Spec. Top.)",
+      "year": 2025,
+      "quote": "lattice QCD calculations are not feasible at high baryon chemical potential",
+      "supports": "格点计算在有限密度受限。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.19393",
+      "title": "Heinz, Schenke: Hydrodynamic Description of the Quark-Gluon Plasma（综述）",
+      "year": 2024,
+      "quote": "is challenging if not impossible, as very distinct Minkowski functions can arise from nearly identical Euclidean continuations",
+      "supports": "从欧氏关联函数重建实时量的困难。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起）: Yang-Mills existence and mass gap four dimensions 2026 status proof confinement remains open review",
+    "tinyfish（2026 年起）: Yang-Mills mass gap Millennium problem solved 2026 Clay Mathematics Institute AI proof",
+    "tinyfish（research_paper，2022 年起）: nonperturbative QCD review confinement hadron mass emergence; lattice QCD precision FLAG",
+    "tinyfish（2026-10 起）: OpenAI Lean proof QCD existence quarks confinement lattice area law 2026 assessment physicists",
+    "tinyfish（2026-10 起）: OpenAI 350 mathematical results October 6 2026 list lattice gauge theory confinement area law",
+    "tinyfish（research_paper，2020 年起）: mechanism of quark confinement still not understood review center vortices monopoles lattice",
+    "lit.py arxiv: confinement Yang-Mills mass gap proof；Yang-Mills mass gap rigorous；quark confinement area law lattice；--id 2612.30552, 0906.3599, 2411.04268",
+    "lit.py fetch: 两份 KITP 委员会声明、OpenAI 公告、Quanta 报道、克雷研究所 2026-12 更新、nLab 状态页、维基两条、粒子数据组 2024 年 QCD 与格点 QCD 综述、2207.07641"
+  ],
+  "notes": "利益关系：两份 Yang–Mills 构造之一由 Sussman 与 Alpöge（Anthropic）借助 Claude 完成，核查者也是 Claude，这一处的判断请以别家模型二审和一手来源为准。判法：原文这句说的是禁闭推不出来，不是理论是否存在；存在性构造没有涉及禁闭，又是最近几周的结果，所以只写进 frontier，不单列子问题，也不把整篇抬成部分解决。若有人把「存在性」当作文献里有名字的弱形式单列，它也只到 claimed（未正式发表，专家尚在消化），整篇仍是 unsolved。媒体标题说「部分解决」指的是千禧年问题，不是本篇的问题。检索到多份个人预印本自称证明了质量隙（researchgate、physics.gen-ph 等），没有找到专家采纳的，未逐篇读。「QCD 材料也在未评估之列」出自 ai.qft.org 的整理页，未核一手。委员会 11 月 10 日的评估报告在 GitHub 上只抓到页面外壳，没读到正文；nLab 状态页转述说该报告认为构造对质量隙没有正反证据，这一句未核一手，没有写进 frontier。轻强子谱从头计算 2008 年发表，早于成书；若干量何时达到百分之一精度没有查到，不写成成书后的进展。FLAG 汇编首版在 2010 年。第二条若看成有完成判据而记 unsolved，整篇不变。原文把哥白尼日心说写成 14 世纪，是原书内容。"
+}

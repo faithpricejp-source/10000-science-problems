@@ -1,0 +1,142 @@
+{
+  "id": "physics-038",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问宇宙各层次天体的磁场是怎样产生、怎样演化的。至 2026 年仍是公开问题：星系磁场主流看法是发电机理论（星系自转和湍流把微弱的种子场放大），但理论的饱和问题没有解决；种子场是宇宙早期留下的还是天体后来产生的，仍在争论。成书后最大的进展在观测：2021 年起首次统计性地探测到星系团之间宇宙网纤维里的磁场，强度约几十纳高斯，但数值依赖模型，磁场结构仍不清楚。",
+  "subproblems": [
+    {
+      "name": "宇宙磁场的起源和演化",
+      "statement": "原文：宇宙中的磁场如何产生、如何演化，一直是重大难题；是发电机放大弱种子场，还是星系形成前就有的原初磁场？",
+      "posed": "宇宙中的磁场是如何产生的、如何演化的，一直是物理上和天体物理上的重大难题",
+      "status": "unsolved",
+      "progress": "2025 年和 2026 年的论文仍直接写「起源是公开问题」。支持原初成分的证据变多：低频射电旋率和纤维同步辐射叠加两种探针倾向以原初场为主、不支持只有天体来源；但第三种探针（星系群外围的旋率分布）没有定论，也有人提出星系偶极场扩散进空洞就能解释空洞磁场，不必有原初场。"
+    },
+    {
+      "name": "用发电机理论解释星系尺度磁场的困难",
+      "statement": "原文：发电机理论可在数学上证明能放大弱磁场，但用来解释星系尺度磁场还要克服很多具体困难。这些困难克服了没有？",
+      "posed": "但目前要将此理论应用于解释星系尺度磁场还需要克服很多具体的困难",
+      "status": "unsolved",
+      "progress": "发电机理论仍是主导理论，2026 年的综述认为星系普遍的轴对称场支持发电机而不支持由原初场缠绕而成。但 2023 年《天文学与天体物理学年评》综述指出，理想化直接数值模拟里平均场的饱和能量随磁雷诺数增大而下降，仍是未解决的问题；小尺度发电机在星际介质条件下的饱和水平也是公开问题，径向分布和湍流场与平均场之比还不能可靠预言。"
+    },
+    {
+      "name": "星系团之间磁场的强度和结构",
+      "statement": "原文：能断定更大尺度磁场存在，但星系团际的磁场强度和结构目前还难以测量。",
+      "posed": "但星系团际的磁场强度和结构目前还难以测量",
+      "status": "unsolved",
+      "progress": "强度有了首批估计：2021 年把大量星系团对的射电和 X 射线图叠加，得到纤维平均场 30–60 nG；2022 年用低频阵（LOFAR）旋率得到每条纤维 32±3 nG，2024 年换用银河系污染更小的样本后改为 11–15 nG；2025 年的综合分析在不依赖磁场来源模型时只能说在 10–60 nG 之间。都是统计平均、依赖假设的推算，不同分析相差数倍，磁场结构只有「规则程度约 5%–15%」「有序成分占主导」一类间接推断，所以不算测清楚。"
+    },
+    {
+      "name": "星系（含银河系）磁场的性质和特征",
+      "statement": "原文：星系磁场极其微弱，测量困难，人类对包括银河系在内的星系磁场的性质和特征了解很少。这是测绘性的工作，没有明确的完成判据。",
+      "posed": "问题的关键是，星系磁场极其微弱，测量相当困难，这使人类对星系磁场包括银河系磁场的性质和特征了解得很少。",
+      "status": "open_direction",
+      "progress": "2024 年的银河系相干磁场模型用全天河外源旋率和偏振同步辐射图拟合，测得本地磁场螺距角 11±1 度，南北晕场强度相差在 10% 以内；是否存在宏图旋涡式的相干场仍无定论，作者只能用八个模型来表示现有的不确定性。"
+    }
+  ],
+  "frontier": "（1）纤维磁场：2021 年首次由叠加得到 30–60 nG，2022 年 LOFAR 旋率 32±3 nG，2024 年修订为 11–15 nG（误差 4 nG），2025 年给出与模型无关的范围 10–60 nG。（2）起源：射电探针倾向原初成分为主，空洞磁场能否由星系场扩散产生仍有争论。（3）发电机理论：主导，但大磁雷诺数下的饱和问题未解决。（4）银河系：2024 年给出八个相干磁场模型，盘内大尺度旋涡场的证据仍不确定。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2612.17327",
+      "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction (arXiv:2612.17327)",
+      "year": 2026,
+      "quote": "The origin of large scale cosmic and galactic magnetic fields remains a major open question.",
+      "supports": "2026 年 12 月仍称宇宙和星系大尺度磁场起源为重大公开问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2503.09599",
+      "title": "Hints of Primordial Magnetic Fields at Recombination and Implications for the Hubble Tension (Nature Astronomy)",
+      "year": 2025,
+      "quote": "The origin of magnetic fields in galaxies, clusters, voids, and ridges remains an open question.",
+      "supports": "星系、星系团、空洞磁场起源是公开问题。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/11/5/164",
+      "title": "Carretti, Vazza: Radio Observations as a Probe of Cosmic Web Magnetism (Universe 11, 164)",
+      "year": 2025,
+      "quote": "The first two probes favor the presence of a dominant primordial magnetic field component and disfavor a sole astrophysical scenario, while the third probe does not yet give an unambiguous outcome.",
+      "supports": "射电探针倾向原初成分，但第三种探针没有定论。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/11/5/164",
+      "title": "Carretti, Vazza: Radio Observations as a Probe of Cosmic Web Magnetism (Universe 11, 164)",
+      "year": 2025,
+      "quote": "Independently of the scenario and the shape of the astrophysical component RM, it is in the range 10–60 nG",
+      "supports": "不依赖模型时，纤维磁场强度只能限定在 10–60 nG。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.14774",
+      "title": "Lark, Durrer, Schober: Are magnetic fields in cosmic voids primordial? (arXiv:2505.14774v4)",
+      "year": 2026,
+      "quote": "they could account for the void fields without requiring primordial fields",
+      "supports": "空洞磁场也可能来自星系偶极场，不必是原初场。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.03476",
+      "title": "Brandenburg, Ntormousi: Galactic Dynamos (Annu. Rev. Astron. Astrophys. 61, 561)",
+      "year": 2022,
+      "quote": "Idealized direct numerical simulations produce mean magnetic fields, whose saturation energy density tends to decline with increasing magnetic Reynolds number. This is still an unsolved problem.",
+      "supports": "发电机理论的饱和问题未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.09156",
+      "title": "Schober: Origin and evolution of galactic magnetic fields (arXiv:2612.09156)",
+      "year": 2026,
+      "quote": "The main open question is the saturation level at the",
+      "supports": "小尺度发电机的饱和水平是主要公开问题（双栏 PDF，引文截到行末）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.09156",
+      "title": "Schober: Origin and evolution of galactic magnetic fields (arXiv:2612.09156)",
+      "year": 2026,
+      "quote": "cannot yet be reliably predicted",
+      "supports": "径向分布、湍流场与平均场之比还不能可靠预言；同段认为轴对称场占优支持发电机理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.09331",
+      "title": "Vernstrom et al.: Discovery of Magnetic Fields Along Stacked Cosmic Filaments as Revealed by Radio and X-Ray Emission",
+      "year": 2021,
+      "quote": "derived from both equipartition and Inverse Compton arguments, implying a 5 to 15$\\,$per cent degree of field regularity when compared with Faraday rotation measure estimates",
+      "supports": "叠加法首次测到纤维磁场，30–60 nG，由能量均分和逆康普顿论证推得。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.04607",
+      "title": "Carretti et al.: Magnetic field strength in cosmic web filaments (MNRAS 512, 945)",
+      "year": 2022,
+      "quote": "If we attribute the entire signal to filaments, we infer a mean rest frame RRM per filament of",
+      "supports": "LOFAR 旋率推得每条纤维 32±3 nG，前提是全部信号来自纤维（引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.13499",
+      "title": "Carretti et al.: On the nature of LOFAR RMs and new constraints on magnetic fields in cosmic filaments (A&A 693, A208)",
+      "year": 2024,
+      "quote": "Our analysis finds an average strength at $z=0$ of $B_{f,0} =11$--15~nG, with an error of 4 nG",
+      "supports": "换样本后强度修订为 11–15 nG。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12120",
+      "title": "Unger, Farrar: The Coherent Magnetic Field of the Milky Way (ApJ 970, 95)",
+      "year": 2024,
+      "quote": "explore the evidence for a grand-design spiral coherent magnetic field (inconclusive)",
+      "supports": "银河系相干磁场模型：旋涡结构证据仍不确定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.12120",
+      "title": "Unger, Farrar: The Coherent Magnetic Field of the Milky Way (ApJ 970, 95)",
+      "year": 2024,
+      "quote": "A set of eight models is identified to help quantify the present uncertainties in the coherent GMF",
+      "supports": "用八个模型表示银河系磁场的现有不确定性。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: origin of cosmic magnetic fields review；intergalactic magnetic field cosmic filaments detection；galactic dynamo problem review",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 年进展）: origin of cosmic magnetic fields remains open question primordial versus astrophysical review galactic dynamo",
+    "tinyfish（research_paper，2021 年起）: magnetic field strength in cosmic web filaments LOFAR rotation measure stacking nG detection 2025",
+    "tinyfish: Carretti magnetic field in cosmic web filaments nature of LOFAR RRM primordial stochastic model 2025",
+    "tinyfish（2024 年 6 月起）: origin of cosmic magnetic fields still unknown / open question primordial magnetic fields voids 2025 2026",
+    "lit.py fetch: 2612.09156（PDF）、2505.14774、2311.12120、2612.17327、2503.09599、MDPI Universe 11, 164；lit.py arxiv: Unger Farrar（arXiv 限流 429，改用 abs 页）",
+    "lit.py wiki: Galactic magnetic field（命中「Galaxy」条目）；--lang zh 银河系磁场（命中「银河系」条目）；都没有现状说明，没有用"
+  ],
+  "notes": "拿不准的一处：星系团际磁场的「强度」已有统计探测和估计，也可以看成部分做成；但原文问的是强度和结构，各分析从 11 到 60 nG 不一，也找不到一个有名字、已成立的命题，按「拿不准记 unsolved」处理。未单列的句子：（1）「人类只能测量地球和太阳表面和外围的磁场……永远无法探测」是行星和恒星磁场的背景；（2）「没有办法测量磁场的方向和极性」说的是当时邻近星系偏振成像的局限，是星系磁场了解不足的一个原因，并入第四条；（3）塞曼分裂、星光偏振的局限是方法介绍。原文「没有人企图用这种方法」同属方法介绍。"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "math-090",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "给一张曲面任意规定一种光滑的「量长度的办法」（黎曼度量），能不能把它光滑地放进四维欧氏空间，允许自己穿过自己，但曲面上每条曲线的长度都不变？原文问的就是这件事对每个曲面是否都成立，并点名两个例子：双曲平面和曲率为正常数的实投影平面。到 2026 年底没有查到证明或反例：Ghomi 2019 年修订的公开问题表仍列着总问题，Bryant 在 2016 年和 2022 年写明这两个例子还不知道。局部上（一点附近）早就知道可以。",
+  "subproblems": [
+    {
+      "name": "任意曲面到四维欧氏空间的光滑等距浸入",
+      "statement": "是否每个带 C^∞ 黎曼度量的二维流形都有到四维欧氏空间 R^4 的 C^∞ 等距浸入？（紧致曲面的情形同样未知。）",
+      "posed": "对于紧致的曲面, 这个难题现在也没有答案",
+      "status": "unsolved",
+      "progress": "没有查到证明或反例。成书前已知：每个曲面局部可以等距嵌入 R^4（Poznyak）；环面配任何度量都可以（原文归于丘成桐）。Gromov 2015 年底的综述稿记载，紧曲面到 R^4 光滑等距浸入的存在性是陈省身约 1950 年提出的猜想，并另问紧曲面是否都有到 R^4 的「椭圆」等距浸入。"
+    },
+    {
+      "name": "双曲平面到四维欧氏空间",
+      "statement": "完备、高斯曲率恒为 −1 的双曲平面是否有到 R^4 的 C^∞ 等距浸入？（到 R^3 没有，到 R^5 有。）",
+      "posed": "人们自然要问，双曲平面可以等距浸入到四维欧氏空间中吗？",
+      "status": "unsolved",
+      "progress": "Bryant 2016 年写明，据他所知仍不清楚；2025 至 2026 年的检索没有找到证明或否定的声称。"
+    },
+    {
+      "name": "常正曲率实投影平面到四维欧氏空间",
+      "statement": "高斯曲率为正常数的实投影平面是否有到 R^4 的 C^∞ 等距浸入？（Gromov–Rokhlin：不能等距嵌入 R^4。）",
+      "posed": "常正 Gauss 曲率的实投影平面可以等距浸入到四维欧氏空间中吗?",
+      "status": "unsolved",
+      "progress": "Bryant 2022 年写明，连「实投影平面能否光滑浸入 R^4 使诱导度量的高斯曲率处处为正」都还是公开问题，更不用说常曲率。没有查到之后的解决。"
+    }
+  ],
+  "frontier": "三条都没有闭合。已知的边界：光滑等距浸入在一点附近总能做到；常正曲率的实投影平面不能嵌入 R^4，但能嵌入 R^5；双曲平面能放进 R^5，不能放进 R^3。Gromov 说过，曲面到四维黎曼流形的光滑等距浸入没有任何已知的障碍。成书后 Gromov（2015 年稿，2017 年发表）和 Ghomi（2019 年修订的问题表）继续把它列为公开问题。近年 2023 至 2026 年查到的预印本处理的是负曲率曲面到三维空间的低正则性或有限弯曲能等距浸入，不涉及四维的光滑问题。",
+  "evidence": [
+    {
+      "url": "https://ghomi.math.gatech.edu/Papers/op.pdf",
+      "title": "Ghomi: 曲线与曲面几何的公开问题表（2019-09-02 修订）",
+      "year": 2019,
+      "quote": "Can every C ∞ 2-dimensional Riemannian manifold be isometrically embedded in R4 ? It is well-known that locally the answer to the above question is yes",
+      "supports": "领域学者维护的问题表，把整体问题列为公开（表中写的是嵌入）；局部已知。"
+    },
+    {
+      "url": "https://mathoverflow.net/questions/414582/intuition-for-no-isometric-embedding-of-round-projective-plane-into-mathbbr",
+      "title": "Bryant 在 MathOverflow 的回答（2022-01-28）",
+      "year": 2022,
+      "quote": "As far as I know, it is still an open problem whether $\\mathbb{RP}^2$ can be smoothly immersed into $\\mathbb{R}^4$ so that the induced metric has positive Gauss curvature (let alone constant positive Gauss curvature).",
+      "supports": "实投影平面的情形到 2022 年仍开放。"
+    },
+    {
+      "url": "https://mathoverflow.net/questions/231495/examples-of-two-dimensional-riemannian-manifolds-that-can-be-isometrically-embed",
+      "title": "Bryant 在 MathOverflow 的回答（2016-02-18）",
+      "year": 2016,
+      "quote": "it was still unknown whether the hyperbolic plane (with Gauss curvature $-1$) could be isometrically immersed in $\\mathbb{R^4}$.",
+      "supports": "双曲平面的情形到 2016 年仍开放（作者注明是他上次查看时的情况）。"
+    },
+    {
+      "url": "https://mathoverflow.net/questions/231495/examples-of-two-dimensional-riemannian-manifolds-that-can-be-isometrically-embed",
+      "title": "Bryant（同上），转述 Gromov《Partial Differential Relations》",
+      "year": 2016,
+      "quote": "There is no single known obstruction for isometric $C^\\infty$-immersions of surfaces into Riemannian $4$-manifolds",
+      "supports": "没有已知的障碍，也没有一般的存在性证明。"
+    },
+    {
+      "url": "https://cims.nyu.edu/~gromov/probability%202022-23/NY2023/nash-Dec-2015.pdf",
+      "title": "Gromov: Geometric, algebraic and analytic descendants of Nash isometric embedding theorems（作者主页 2015 年 12 月稿；正式版 Bull. AMS 54, 2017）",
+      "year": 2015,
+      "quote": "The existence of smooth isometric immersions of (compact?) surfaces to R4 was proposed as a conjecture by Chern around 1950.",
+      "supports": "问题的来历；综述仍把它当猜想。"
+    },
+    {
+      "url": "https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/SpacesandQuestions.pdf",
+      "title": "Gromov: Spaces and questions（1999）",
+      "year": 1999,
+      "quote": "It is unknown if every surface with a C ∞ -smooth Riemannian metric can be isometrically C ∞ -immersed into R4 .",
+      "supports": "成书前的基线：总问题未知。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s0219199704001562",
+      "title": "Tang: Some existence and nonexistence results of isometric immersions of Riemannian manifolds (Commun. Contemp. Math. 2004)",
+      "year": 2004,
+      "quote": "It discovers the lowest dimension of the Euclidean space into which the projective plane FP2 is isometrically immersed, by the computation of the normal Euler class.",
+      "supports": "原文作者自己成书前的相关结果（只读到摘要）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: isometric immersion hyperbolic plane；isometric immersion surface R^4 projective plane；isometric immersions surfaces R^4；flat Klein bottle isometric R^4；projective plane positive curvature immersion 等十余种写法",
+    "tinyfish（research_paper，2024 年起）: smooth isometric immersion of the hyperbolic plane into Euclidean 4-space open problem solved",
+    "tinyfish: round real projective plane isometric immersion into R^4 smooth Gromov question",
+    "tinyfish: Gromov descendants of Nash isometric embedding theorems surfaces into R^4 unknown",
+    "tinyfish（2025-01-01 之后）: hyperbolic plane C^infinity isometric immersion in Euclidean 4-space proved 2025 2026",
+    "tinyfish（research_paper，2010 年起与 2015 年起各一次）: Tang Yan positive Gauss curvature projective plane R^4；Chern conjecture surfaces R^4（都是 0 条）",
+    "lit.py fetch: Florit–Hanke《Scalar positive immersions》(1910.06290)，查 RP^2，没有回答本题",
+    "tinyfish: Peng Tang On surfaces immersed in Euclidean space R4 2010（这是本篇第 7 次 tinyfish 检索，超出每篇 6 次的上限一次）",
+    "OpenAI math 仓库的 CONTENTS.md（2026-12-25 重新抓取）按 isometric immersion / hyperbolic plane / projective plane / contact structure / overtwisted / Legendrian 查，没有针对本篇问题的稿件"
+  ],
+  "notes": "可信度记中：没有查到 2023 年以后明确写「仍然开放」的专家来源，2024–2026 年的结论靠多路检索没有找到解决声称；双曲平面一条最晚的一手说法是 2016 年。mathdb.com 上有一条 2026 年 8 月的「双曲平面等距浸入 R^4」问题页，检索摘录把它当待答问题陈述，但页面拦截抓取，没有读到，只当线索。原文作者唐梓洲 2004 年的论文摘要说，用法丛欧拉类确定了射影平面 FP² 能等距浸入的最低维欧氏空间；只读到摘要，没有核对其中是否包含实射影平面、是否要求常曲率度量。如果包含标准度量的实射影平面，且结论是不能浸入 R^4，第三条就成了「成书前已有答案」，但作者自己 2009 年仍把它写成未决，Bryant 2022 年也说开放，所以按未决处理。另查到彭家贵与唐梓洲 2010 年 1 月的《On surfaces immersed in Euclidean space R^4》（中国科学 A 辑）题录，按关键词读了其中几段：第 2 节限定为闭的可定向曲面，讨论正高斯曲率时两个高斯映射的度数，没有看到对本篇问题的回答；没有通读全文。问题表中 Ghomi 写的是「嵌入」：照字面，嵌入的说法对非定向曲面不成立（常正曲率实投影平面就是反例，成书前已知）；本篇问的是浸入，仍开放。等距浸入要求 C^∞；若只要 C^1，Nash–Kuiper 定理早已给出肯定答案，不是这里问的。ams.org 的正式版抓取被拒（403），Gromov 综述改用作者主页稿。arXiv 接口中途限流，后来恢复。"
+}

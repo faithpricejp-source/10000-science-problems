@@ -1,0 +1,82 @@
+{
+  "id": "physics-034",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：中子星内部究竟由什么粒子组成，超高密物质的状态方程是什么，并介绍怎样用 X 射线等高能观测去约束。这个问题仍然开放。成书后，双中子星并合的引力波和 NICER 望远镜的 X 射线脉冲轮廓测量给出了误差约 0.4 到 2 千米的半径，排除了一部分状态方程；但核心里有没有超子或解禁夸克、解禁发生在什么密度，2026 年的综述仍说不知道。",
+  "posed": "根据目前的核物理和粒子物理学知识人们还不能确定中子星内部究竟是由什么样的基本粒子组成的、它们的状态方程如何。",
+  "frontier": "（1）引力波：2017 年 8 月 17 日首次探测到双中子星并合 GW170817，单用 LIGO 和 Virgo 数据推得两颗星的半径约为 10.8（+2.0/−1.7）和 10.7（+2.1/−1.5）千米（2018 年）。（2）X 射线：NICER 望远镜对毫秒脉冲星做脉冲轮廓建模，这正是原文所说「直接观测来自中子星表面的辐射」的一路。PSR J0030+0451 的 2026 年更新值是 12.68（+1.31/−1.04）千米。对 PSR J0437-4715，两个小组的结果宽窄不同：一组 2025 年给出 11.8–15.1 千米（68%），另一组 2026 年 10 月的预印本给出 11.35（+0.40/−0.39）千米，并称可排除所有预言半径大于 12.0 千米的状态方程（68% 水平）。（3）质量：综述称大质量中子星已可靠地测到约 2 倍太阳质量。（4）没闭合的：2026 年综述说，低温下夸克在什么密度解禁、是哪一种相变仍不知道；超子出现的种类、次序和丰度强烈依赖所选的耦合方案；没有夸克星存在的确凿证据，也不能排除。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars (arXiv:2607.17006，综述)",
+      "year": 2026,
+      "quote": "Unfortunately, the density at which quarks are deconfined at low T is still unknown, as well as what kind of phase transition it corresponds to.",
+      "supports": "2026 年综述：中子星条件下夸克解禁的密度和相变类型仍未知。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars (arXiv:2607.17006，综述)",
+      "year": 2026,
+      "quote": "which hyperons appear, the order at which they appear, their onset densities, and their abundances all depend strongly on the adopted coupling scheme",
+      "supports": "内部粒子组成（超子）仍取决于模型。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars (arXiv:2607.17006，综述)",
+      "year": 2026,
+      "quote": "Although there is currently no definitive evidence for quark stars, their existence remains a possibility.",
+      "supports": "夸克星既无确凿证据，也未排除。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars (arXiv:2607.17006，综述)",
+      "year": 2026,
+      "quote": "massive neutron-star, which have been confidently measure to reach ∼ 2 MSun",
+      "supports": "大质量中子星已可靠测到约 2 倍太阳质量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.11581",
+      "title": "LIGO/Virgo: GW170817: Measurements of Neutron Star Radii and Equation of State (arXiv:1805.11581v2)",
+      "year": 2018,
+      "quote": "From the LIGO and Virgo data alone and the first method, we measure the two neutron star radii as $R_1=10.8^{+2.0}_{-1.7}$ km for the heavier star and $R_2= 10.7^{+2.1}_{-1.5}$ km for the lighter",
+      "supports": "引力波给出的中子星半径。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.23743",
+      "title": "Kini et al.: A NICER View of PSR J0030+0451: Updated Constraints from Six Years of NICER Observations (arXiv:2602.23743)",
+      "year": 2026,
+      "quote": "The inferred mass and radius are $M = 1.43^{+0.20}_{-0.17}\\,M_\\odot$ and $R_{\\rm eq} = 12.68^{+1.31}_{-1.04}$ km (68% credible intervals), reducing the tension with the results from other sources.",
+      "supports": "J0030+0451 的最新质量和半径。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.08790",
+      "title": "Miller et al.: The Radius of PSR J0437-4715 from NICER Data (ApJL 1000, L48)",
+      "year": 2025,
+      "quote": "Using this model, the symmetric 68% credible range in the radius is 11.8 km to 15.1 km",
+      "supports": "J0437-4715 的一组半径结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.41846",
+      "title": "Stammler et al.: A multi-wavelength view of PSR J0437-4715 with NICER and other missions (arXiv:2610.41846)",
+      "year": 2026,
+      "quote": "an equatorial radius Req = 11.35(-0.39)(+0.40) km, one of the narrowest measurements of Req from NICER observations of millisecond pulsars",
+      "supports": "J0437-4715 的另一组、误差更小的半径结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.41846",
+      "title": "Stammler et al.: A multi-wavelength view of PSR J0437-4715 with NICER and other missions (arXiv:2610.41846)",
+      "year": 2026,
+      "quote": "further reduce the allowed range of the dense matter equation of state, excluding those that predict radii above 12.0 km (at the 68% level) for all NS masses",
+      "supports": "观测只是缩小状态方程的允许范围，没有定出状态方程。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，专查近年进展）: neutron star equation of state review 2025 2026 NICER GW170817 constraints dense matter composition core remains unknown",
+    "lit.py wiki: Neutron star",
+    "lit.py arxiv: neutron star equation of state review（按日期）；NICER PSR J0437-4715 radius",
+    "lit.py fetch: 2607.17006（2026 年综述，PDF）、1805.11581；Annual Review 2026 年 Miller 的 NICER 综述被拦（403），没读到"
+  ],
+  "notes": "题名是观测方法，但原文说得很明确的未知是中子星内部组成和状态方程，文中「解决中子星超高密核心区物态这个悬而未决的问题」是同一件事，所以只记一个问题，不拆子问题。原文「X 射线光度的差异可能与中子星质量和内部加热机制有关」是举例，没有单列。各项观测是界的改进，没有闭合问题，按规程记 unsolved。J0437-4715 两组结果的半径区间基本不重叠，这一比较是我据两篇摘要做的，不是文献原话。半径结果仍受热斑和非热辐射建模方式影响，是我据 J0030+0451 与 J0437-4715 几篇摘要作的概括；其中 J0030+0451 的 2026 年更新称不同热斑模型之间的差异已明显缩小。"
+}

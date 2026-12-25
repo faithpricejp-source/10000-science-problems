@@ -1,0 +1,128 @@
+{
+  "id": "math-083",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "雅可比猜想说：一个由 n 个 n 元多项式组成的映射，如果处处局部可逆（雅可比行列式是非零常数），那么它整体也可逆，而且逆映射还是多项式。原文写作时，变量个数 n ≥ 2 的情形全部没有解决，作者还说多数人相信 n ≥ 3 时猜想不成立。2026 年 7 月，数学家 Levent Alpöge 公布了一个三个变量的明确反例，他说是用 AI 模型 Claude Fable 5 找到的；猜想因此在 n ≥ 3 的所有维数被否定。反例可以直接验算，已有 Isabelle 形式化验证，也已被别人的期刊论文当作既成事实引用。两个变量的情形（平面雅可比猜想）仍然没有解决。",
+  "subproblems": [
+    {
+      "name": "n ≥ 3 的情形",
+      "statement": "设 K 为特征 0 的域，n ≥ 3。若 f_1,…,f_n ∈ K[x_1,…,x_n] 的雅可比行列式 det J(f_1,…,f_n) 是非零常数，是否必有 K[f_1,…,f_n]=K[x_1,…,x_n]？",
+      "posed": "对 $n \\geqslant 2$ 的情形, 雅可比猜想迄今仍未解决",
+      "status": "solved",
+      "progress": "否定解决。2026 年 7 月 19 日（一些来源记作 20 日）Alpöge 公布从 C^3 到 C^3 的多项式映射 F(x,y,z)=((1+xy)^3 z+y^2(1+xy)(4+3xy), y+3x(1+xy)^2 z+3xy^2(4+3xy), 2x−3x^2 y−x^3 z)：雅可比行列式恒等于 −2，却把三个不同的点送到同一点，所以没有逆。添上恒等坐标就得到每个 n ≥ 4 的反例。确认情况：Isabelle 形式化证明档案（AFP）收录了对行列式、三点同像和高维推广的机器验证；陶哲轩 7 月 21 日撰文解释并称猜想在三维及以上为假；加拿大数学会《Notes》2026 年 9 月号写明猜想在三维及更高维不成立；Adamus 与 Hajto 2026 年 11 月发表于 Revista Matemática Complutense 的论文把它当作已成立的结果引用。反例本身没有单独的期刊论文。"
+    },
+    {
+      "name": "n = 2 的情形（平面雅可比猜想）",
+      "statement": "设 K 为特征 0 的域。若 f_1,f_2 ∈ K[x_1,x_2] 的雅可比行列式是非零常数，是否必有 K[f_1,f_2]=K[x_1,x_2]？",
+      "posed": "对 $n \\geqslant 2$ 的情形, 雅可比猜想迄今仍未解决",
+      "status": "unsolved",
+      "progress": "仍然开放，没有查到完整证明或反例的声称。成书时已知两个多项式次数都不超过 100 时成立（莫宗坚 1983）。成书后：Nguyen 2025 年发表的论文把界提高到 104；Guccione、Guccione、Horruitiner、Valqui 2022 年的预印本称，次数最大值小于 125 的可能反例只剩次数对 (72,108)，即界可提高到 108。2026 年 12 月 13 日有一份预印本称排除了一般点有 6、7、8 个原像的平面反例，刚贴出不久。"
+    }
+  ],
+  "frontier": "（1）三维及以上：2026 年 7 月被显式反例否定，任何人都能直接验算。之后 Gao 的预印本说明了反例背后的几何机制，并在每个大于 2 的维数造出原像个数任意大的反例；Wang 与 Yan 2026 年 10 月的预印本从反方向证明，三个变量、总次数不超过 4 时猜想仍成立（反例的总次数是 7）。（2）二维：仍开放。已发表的次数界从 100 提高到 104；预印本称可到 108，并且次数小于 125 时只剩一对可能的次数。（3）还缺什么：反例本身没有经评审的专门论文，它的地位靠形式化验证、专家核对和别人期刊论文的引用支撑；怎样找到反例的过程没有论文说明。",
+  "evidence": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s13163-026-00611-6",
+      "title": "Adamus, Hajto: On the Jung-van der Kulk decomposition into Pascal finite factors, Rev. Mat. Complut.（2026-11-12 出版）",
+      "year": 2026,
+      "quote": "which is not injective was announced by L. Alpöge, the example having been found with the language model Claude Fable 5",
+      "supports": "经评审期刊上、作者以外的人把三维反例当既成事实引用。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s13163-026-00611-6",
+      "title": "Adamus, Hajto（同上）",
+      "year": 2026,
+      "quote": "Taking products with the identity, one obtains counterexamples in every dimension",
+      "supports": "紧接上句：每个 n≥3 都有反例。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s13163-026-00611-6",
+      "title": "Adamus, Hajto（同上）",
+      "year": 2026,
+      "quote": "The Jacobian Conjecture in dimension 2 remains open.",
+      "supports": "n=2 仍开放。"
+    },
+    {
+      "url": "https://isa-afp.org/entries/Jacobian_Counterexample.html",
+      "title": "Ramos, Hulak, de Queiroz: Formal Verification of an Explicit Counterexample to the Jacobian Conjecture（Archive of Formal Proofs，2026-07-20）",
+      "year": 2026,
+      "quote": "It verifies that three distinct rational points have the same image.",
+      "supports": "独立的 Isabelle/HOL 验证；同段还证明行列式恒等于 −2。"
+    },
+    {
+      "url": "https://isa-afp.org/entries/Jacobian_Counterexample.html",
+      "title": "Ramos, Hulak, de Queiroz（同上）",
+      "year": 2026,
+      "quote": "thereby obtains counterexamples in every finite dimension at least three. The development makes no claim about the two-dimensional conjecture.",
+      "supports": "形式化覆盖全部 n≥3，不涉及 n=2。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+      "title": "Terence Tao: A digestion of the Jacobian conjecture counterexample（2026-07-21）",
+      "year": 2026,
+      "quote": "the conjecture is false in three dimensions (and thus in higher dimensions as well)",
+      "supports": "陶哲轩撰文写明猜想在三维及以上为假，并给出解释。"
+    },
+    {
+      "url": "https://notes.math.ca/wp-content/uploads/2026/09/September-2026-Notes.pdf",
+      "title": "CMS Notes（加拿大数学会），2026 年 9 月号",
+      "year": 2026,
+      "quote": "The conjecture is therefore false in dimension three and, by adjoining identity coordinates, in every dimension above it; the plane case remains open.",
+      "supports": "学会刊物的说法：三维及以上不成立，平面情形开放。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jacobian_conjecture",
+      "title": "Wikipedia: Jacobian conjecture",
+      "year": 2026,
+      "quote": "However, it is unknown how the counterexample was found, no paper having been published alongside its reveal.",
+      "supports": "反例没有随附论文，找到的过程不明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.00222",
+      "title": "Gao: Counterexamples to the Jacobian conjecture in dimensions greater than two (arXiv:2608.00222)",
+      "year": 2026,
+      "quote": "It was refuted in dimension three by Alpöge on July 19, 2026, with an infinite family by Gallagher (July 20) and a geometric explanation by Speyer (July 23)",
+      "supports": "后续预印本把反例当作已成立；摘要后文称在每个大于 2 的维数都造出几何次数任意大的反例。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.36495",
+      "title": "Wang, Yan: Quartic Keller Maps and Tameness in Three Variables (arXiv:2610.36495)",
+      "year": 2026,
+      "quote": "every Keller map in this degree range is a polynomial automorphism",
+      "supports": "三个变量、总次数不超过 4 时猜想成立（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.05923",
+      "title": "Nguyen: Some classes satisfying the 2-dimensional Jacobian conjecture and a proof of the complex conjecture until degree 104 (Quaest. Math. 48(2), 2025; arXiv:1902.05923)",
+      "year": 2019,
+      "quote": "we prove that the complex conjecture is true until degree 104, improving Moh boundary (degree 100) since 1983.",
+      "supports": "二维情形的次数界从 100 提高到 104。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.14178",
+      "title": "Guccione, Guccione, Horruitiner, Valqui: Increasing the degree of a possible counterexample to the Jacobian Conjecture from 100 to 108 (arXiv:2204.14178)",
+      "year": 2022,
+      "quote": "thus we confirm the lower bound of 100 obtained by Moh and raise it up to 108.",
+      "supports": "二维情形次数界的进一步提高（预印本）。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.01596v1",
+      "title": "Jaswal: Plane Keller maps of geometric degree six, seven and eight (hexagon:2612.01596v1，2026-12-13)",
+      "year": 2026,
+      "quote": "We prove that no plane Keller map has geometric degree six, seven or eight.",
+      "supports": "二维情形的最新部分进展（预印本，刚贴出）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Jacobian conjecture",
+    "lit.py arxiv: Jacobian conjecture；Jacobian conjecture counterexample；plane Jacobian conjecture；two-dimensional Jacobian conjecture；planar Keller maps；Jacobian conjecture two variables；Jacobian conjecture degree 108（均按日期排序）；--id 2608.00222、2204.14178",
+    "tinyfish（web）: Jacobian conjecture counterexample 2026 dimension 3 verified",
+    "tinyfish（research_paper，2026 年起）: Jacobian conjecture disproved dimension three Alpöge counterexample journal published survey plane case remains open",
+    "tinyfish（2026-09-01 之后）: two-dimensional Jacobian conjecture proof claim November December 2026",
+    "tinyfish（限定 hexagonmath.org）: planar Jacobian conjecture two variables proof（只有部分结果，没有完整证明）",
+    "lit.py fetch: Rev. Mat. Complut. 论文、Tao 博客、AFP 条目、CMS Notes 2026 年 9 月号、hexagonmath.org 2612.01596v1、openai/math 的 CONTENTS.md（按 Jacobian、Dixmier 查，没有相关稿件）"
+  ],
+  "notes": "主会话回收时补记（2026-12-25）：主会话另用 sympy 独立验算了本记录 progress 里写的那个映射，行列式恒等于 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)；所以「这个映射是三维反例」是确定性核算的结果，不依赖任何一方的说法。它与 Alpöge 公布的是不是同一个公式，依据的是维基百科条目和 AFP 摘要，没有对原帖。\n利益关系：Alpöge 是 Anthropic 员工，反例归于 Anthropic 的模型 Claude Fable 5，核查者自己也是 Claude。这条的判定应以别家模型的二审和一手来源为准，所以 confidence 只记 medium。\n整篇的「部分解决」只靠 n≥3 一条撑着。它算原文自己提出的未决问题：原文写「对 n≥2 的情形，雅可比猜想迄今仍未解决」，并单独说「多数人相信雅可比猜想在 n≥3 时应该是不成立的」，n≥3 是点名的情形，后来被反例证实为不成立。两种读法：把猜想看成对所有 n 的一个全称命题，它已被否定，整篇可记已解决；按维数看，n=2 的情形仍开放，整篇记部分解决。这里取后一种，因为原文自己按 n 分情形叙述，近年文献也把平面情形当作仍存的猜想。\n记 solved 的依据：反例本身没有经评审的论文，走的是规程里「作者以外的人在同行评审刊物上当作已成立的结果引用」这一条（Adamus–Hajto，2026-10-29 接受，11-12 出版），另有 Isabelle 形式化、陶哲轩和加拿大数学会刊物的说法。最容易被反对的一点就是没有原始论文；但反例是显式多项式，我用 sympy 按维基百科条目给出的公式验算过：行列式恒为 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)。Alpöge 在 X 上的原帖没有去抓，公式取自维基百科条目；AFP 摘要确认了行列式 −2 和三点同像。\n推断：反例的系数是整数，所以对特征 0 的任何域都有效，这一句是我的推断，不是引自来源。\n署名争议：维基百科条目记载，Borisov、Gabber、Vasiu 称他们 2025 年 1 月的草稿已有相近的框架，Alpöge 后来表示三人的基础工作应得到承认；这不影响反例成立与否。\n原文给出的解法按次数、有理情形、伽罗瓦情形和约化都是成书前的结果；特征 p 的「可分雅可比猜想」是另一个问题，没有列入。原文把问题约化到三次齐次情形，那是约化，不是未决问题的单列情形。"
+}

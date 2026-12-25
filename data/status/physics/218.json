@@ -1,0 +1,84 @@
+{
+  "id": "physics-218",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文把激光器的光谱设想成由大量「波列」拼成，问单个波列的线宽有多大、长度和强度如何分布、频率分布是分离的还是连续的。查到的后续回答只来自原文作者自己的小组（2010–2011 年），依据主要还是成书前 2007 年的那组实验；没有找到别的小组测过单个波列，也没有找到采用这套模型的综述。近年的激光线宽综述用自发辐射引起的相位噪声、频率噪声来描述光谱，不谈波列。三个问题都没有得到公认的答案。",
+  "subproblems": [
+    {
+      "name": "波列的线宽是多少、由什么决定",
+      "statement": "原文问：波列的线宽是有限的还是无限的，具体是多少，是否与谐振腔特性、注入条件和材料有关。原文自己的实验只给出上限：小于 1 mHz。",
+      "posed": "对于波列线宽测试分析仍然受到现有测试仪器精度的限制，目前还不能通过测试确定波列的线宽。",
+      "status": "unsolved",
+      "progress": "没有测出具体数值，仍只有上限。作者小组 2011 年的章节重述：拍频信号与纯电信号源的 10 dB 线宽都约 1.1 mHz，看不出差别，因而推断波列线宽小于 1 mHz；这个数受仪器限制，而且来自 2007 年的实验。什么因素决定波列线宽没有查到结果。"
+    },
+    {
+      "name": "波列的长度和强度分布",
+      "statement": "原文问：波列长度怎样定义；波列是否各不相同、强度分布不是简单形式、上升比下降快，这些推论能否用实验证明。",
+      "posed": "但是目前还难以通过实验加以证明。这些结论和推论是否合理，还需要进一步研究。",
+      "status": "unsolved",
+      "progress": "作者小组 2011 年的章节提出：波列既不相同，形式也不简单，长度可变；依据是干涉仪里拍频信号随光纤长度差出现的起伏，属于间接推断。没有查到别的小组重复，也没有查到直接测出单个波列波形的实验。"
+    },
+    {
+      "name": "波列的频率分布是分离的还是连续的",
+      "statement": "原文问：波列能否出现在任何频率点，相邻波列的频率间隔有没有确定的数值或范围。",
+      "posed": "能带理论很难对此给出合理的预测，通过实验也不能得出波列间的频率间隔或频率间隔差的准确值或范围。",
+      "status": "unsolved",
+      "progress": "作者小组 2011 年的章节写的是「同时发出的波列频率间隔随机」，这是模型里的说法，没有给出间隔的测量值，也没有查到独立的检验。"
+    }
+  ],
+  "frontier": "（1）原文作者小组把想法整理成一个模型（2011 年）：光谱由大量波列组成，波列不是单色的、线宽小于 1 mHz，波列各不相同、长度可变，频率间隔随机。2010 年他们又用它解释延迟自外差拍频谱里很窄的尖峰。（2）同一现象在通行的线宽理论里不需要波列：2024 年的综述写明，延迟时间接近相干时间时拍频谱中心会出现 δ 函数尖峰，光纤加长后逐渐消失。（3）测量手段在进步，但测的是激光器整体的线宽和频率噪声，不是单个波列：2025 年的综述按自发辐射（量子噪声）与环境扰动两类噪声解释线宽，用相位噪声、频率噪声谱来刻画。",
+  "evidence": [
+    {
+      "url": "https://cdn.intechopen.com/pdfs/15261/InTech-Optical_spectral_structure_and_frequency_coherence.pdf",
+      "title": "Li, Liu, Zhu et al.: Optical Spectral Structure and Frequency Coherence (InTech 专著章节, Optoelectronic Devices and Properties)",
+      "year": 2011,
+      "quote": "Wave train is not monochromatic and its spectral linewidth is extremely narrow (less than 1 mHz); 2) wave trains are neither identical nor of simple form, and they have variable lengths; 3) wave trains emitting simultaneously will have random frequency spacings",
+      "supports": "原文作者小组 2011 年对三个问题的提法：线宽小于 1 mHz、各不相同且长度可变、频率间隔随机。"
+    },
+    {
+      "url": "https://cdn.intechopen.com/pdfs/15261/InTech-Optical_spectral_structure_and_frequency_coherence.pdf",
+      "title": "Li, Liu, Zhu et al.: Optical Spectral Structure and Frequency Coherence (InTech 专著章节, Optoelectronic Devices and Properties)",
+      "year": 2011,
+      "quote": "Hence, the linewidth of the wave train should be less than 1 mHz.",
+      "supports": "线宽只是由仪器限制推出的上限，不是测出的数值。"
+    },
+    {
+      "url": "https://cdn.intechopen.com/pdfs/15261/InTech-Optical_spectral_structure_and_frequency_coherence.pdf",
+      "title": "Li, Liu, Zhu et al.: Optical Spectral Structure and Frequency Coherence (InTech 专著章节, Optoelectronic Devices and Properties)",
+      "year": 2011,
+      "quote": "Although wave trains are supposed not to be strictly monochromatic, experimental demonstration is extremely difficult and has not been reported to date",
+      "supports": "作者小组承认直接的实验证明极难。"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/5401127",
+      "title": "Zhu et al.: Lineshape Analysis of the Beat Signal Between Optical Carrier and Delayed Sidebands (IEEE J. Quantum Electron. 46(3))",
+      "year": 2010,
+      "quote": "Theoretical explanation for the appearance of this peak has been given based on optical spectral structure constructed by a large number of optical wave trains.",
+      "supports": "作者小组 2010 年用波列模型解释拍频谱中的窄峰。"
+    },
+    {
+      "url": "https://www.mdpi.com/1424-8220/24/11/3656",
+      "title": "Linewidth Measurement of a Narrow-Linewidth Laser: Principles, Methods, and Systems (Sensors 24, 3656)",
+      "year": 2024,
+      "quote": "The beat frequency power spectrum is no longer a standard Lorentz line shape, and a delta function spike appears at the center frequency.",
+      "supports": "通行的线宽测量理论：延迟不够长时出现 δ 函数尖峰，不用波列概念。"
+    },
+    {
+      "url": "https://www.mdpi.com/2072-666X/16/9/990",
+      "title": "Liu et al.: Advances in Laser Linewidth Measurement Techniques: A Comprehensive Review (Micromachines 16, 990)",
+      "year": 2025,
+      "quote": "The operational dynamics of laser systems are inherently influenced by dual noise mechanisms: quantum noise stemming from spontaneous emission",
+      "supports": "2025 年综述用噪声机制解释激光线宽，全文没有出现波列（wave train）一词。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper）: Zhu Ning Hua wave train linewidth semiconductor laser spectral structure model experimental self-heterodyne wave trains",
+    "tinyfish（research_paper，2012 年起）: wave trains laser light finite linewidth of individual wave train coherence length experiment frequency coherence discrete or continuous spectrum（只有教科书式的提法，没有测量）",
+    "tinyfish（research_paper，2021 年起）: semiconductor laser intrinsic linewidth record sub-hertz 2024 2025 self-injection locking lineshape theory review",
+    "lit.py search: wave trains laser spectral linewidth optical spectral structure（OpenAlex 限流，退到 Crossref，无相关结果）",
+    "lit.py fetch: InTech 章节 15261 全文；IEEE JQE 2010（5401127）摘要；Sensors 2024、Micromachines 2025 两篇线宽综述；IEEE JQE 2009（4815933）被站点拦截，没读到"
+  ],
+  "notes": "判法：三个编号的问题各有具体对象，记 unsolved 而不是方向。没有记 claimed 的理由：作者小组 2011 年的三条说法多来自 2007 年的实验（原文文献 [6]），原文作者写这篇时已经知道这些结果，仍说问题没有解决；线宽只有上限，频率间隔没有测量值，算不上「完整的解决」。基线：原文里「波列线宽小于 1 mHz」就是 2007 年的结果；同组 2009 年还有一篇 IEEE JQE 论文（Study on frequency coherence properties of light beams），具体月份没查到，只见到检索摘录。推断（没有来源直接这样说）：那个小于 1 mHz 的窄峰，很可能就是同一束光与自己相干拍频时必然出现的 δ 函数尖峰，未必说明存在线宽极窄的「波列」；若如此，这三个问题的提法本身就依赖一个主流理论并不采用的图像，这也是后来没有人接着做的可能原因。信心记 medium，因为「没有别的小组做过」只是几次检索没有找到，不能排除漏掉。原文提到「一些重要的问题还未得到解决」是三个问题的引言，不单列。"
+}

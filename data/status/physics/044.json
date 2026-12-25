@@ -1,0 +1,162 @@
+{
+  "id": "physics-044",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问星系何时、怎样形成，又怎样演化成今天的样子。观测推进得很大：成书时最远的星系红移接近 7（大爆炸后约 8 亿年），韦布空间望远镜已经用光谱确认到红移 14.44（按标准宇宙学不到 3 亿年）。但「怎样形成」没有答完：极早期的亮星系比预想的多得多，有好几种都说得通的解释；恒星诞生时的质量分布和星系造星的快慢，仍不能从基本物理完整推出来；早期超大质量黑洞怎样长得那么快也还在争论。",
+  "subproblems": [
+    {
+      "name": "星系何时形成、如何形成、如何演化",
+      "statement": "原文：在约 140 亿年的宇宙历史中，星系何时形成，如何形成，形成后如何演化，又怎样决定它们的形态、光度、化学成分等观测特征？",
+      "posed": "星系何时形成，如何形成？形成以后又如何演化？",
+      "status": "unsolved",
+      "progress": "「何时」的下限大幅提前：光谱确认的最远星系从红移接近 7 推到 14.44，更早的候选（红移 15 以上）至今没有一个得到确认，第一批星系出现的时间仍不知道。「如何」没有定论：大爆炸后 5 亿年内的星系比预期更多或更亮，2026 年的讲义说现在有多种说得通的解释并存（造星时断时续、恒星反馈较弱、大质量恒星偏多等）；星系大小由什么物理决定也仍然知之甚少。"
+    },
+    {
+      "name": "恒星初始质量函数和恒星形成史由什么物理条件决定",
+      "statement": "原文：恒星形成时按质量的分布（初始质量函数）和气体变成恒星的速率随时间的变化，究竟由什么物理条件决定，怎样从理论上导出，仍是迫切问题。",
+      "posed": "但它们究竟由什么物理条件决定，即如何从理论上导出它们，仍是星系演化研究的迫切问题之一。",
+      "status": "unsolved",
+      "progress": "初始质量函数：2024 年的《天文学与天体物理学年评》综述认为，大质量一端的幂律很可能由引力和湍流决定，峰值可能来自尘埃不透明度和氢分子物理，但明说峰值的来源仍有争论，数值收敛也是难题。恒星形成速率：2024 年一篇预印本用 FIRE-2 模拟做「关掉反馈」的实验，认为造星快慢基本由恒星反馈调节，而几种湍流理论把关掉反馈后的增幅至少低估了三倍。"
+    },
+    {
+      "name": "早期大星系和超大质量黑洞对标准模型的挑战",
+      "statement": "原文：标准的冷暗物质模型预言大型星系较晚形成，而红移 2 左右已有一批大型星系、红移大于 6 已有十亿至百亿太阳质量的黑洞，对标准模型提出严峻挑战。",
+      "posed": "这些观测事实又为上述 “标准” 宇宙学模型提出了严峻的挑战。",
+      "status": "unsolved",
+      "progress": "宇宙学框架这一层压力减轻，天体物理这一层没有解决。2026 年的讲义结论是，已有的高红移星系观测与标准宇宙学之间没有根本矛盾；要改的是造星和反馈的模型。但挑战本身推到了更早：红移 3 以上已停止造星的大质量星系，数量比两套主流模拟的预言多出最多约两个数量级；黑洞「来不及长大」的问题不但没有解决，还被韦布望远镜推到更早的时期。"
+    },
+    {
+      "name": "把数值模拟的分辨率做到星系尺度",
+      "statement": "原文：N 体模拟用到星系尺度还需要进一步提高分辨率，气体冷却、恒星形成和反馈等过程要靠半解析模型补充。",
+      "posed": "但应用到星系尺度上还需要进一步提高分辨率。",
+      "status": "open_direction",
+      "progress": "没有给出多高才算够，按方向处理。进展很大：现在的宇宙学模拟同时计算气体、恒星形成和反馈，2025 年公布的 COLIBRE 用到 1360 亿个粒子，粒子质量最细约 10 万太阳质量，不设压力下限直接模拟多相星际介质。但单个恒星的形成和反馈仍要用「次网格」的经验配方，参数靠与今天的星系比对来校准。"
+    }
+  ],
+  "frontier": "（1）观测：韦布空间望远镜 2022 年开始科学观测，最远的光谱确认星系在红移 14.44；红移 9 以上星系的光度函数已有大量巡天支撑。原文计划的「把观测推进到红移 10–20」因此实现了前一段，红移 15 以上还没有确认的星系。（2）理论：早期星系过多过亮的解释分两类，一类让同样的造星量显得更亮，一类让造星效率更高；2026 年的讲义认为其中许多机制本来就会同时起作用。（3）恒星初始质量函数的高质量端有了较一致的物理图像，峰值的来源仍在争论。（4）模拟：从只算暗物质到显式计算多相气体，但恒星和黑洞反馈仍靠经验参数。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2610.12121",
+      "title": "Fontana, Atek, Bromm, Bunker, Castellano et al.: Too many or too bright? Status and perspectives in the study of the UV Luminosity Function at z>10",
+      "year": 2026,
+      "quote": "up to z=14.44, the redshift of the most distant galaxy currently known.",
+      "supports": "到 2026 年 10 月，已确认的最远星系在红移 14.44。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.12121",
+      "title": "Fontana, Atek, Bromm, Bunker, Castellano et al.: Too many or too bright? Status and perspectives in the study of the UV Luminosity Function at z>10",
+      "year": 2026,
+      "quote": "These results contrast with the failure, despite ongoing efforts, to confirm any galaxy candidate beyond this redshift.",
+      "supports": "更高红移的候选都没有确认。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.12121",
+      "title": "Fontana, Atek, Bromm, Bunker, Castellano et al.: Too many or too bright? Status and perspectives in the study of the UV Luminosity Function at z>10",
+      "year": 2026,
+      "quote": "The finding that galaxies in the first 500Myr were much more numerous and/or brighter than expected is often cited as one of the main discoveries of the James Webb Space Telescope in its first four years of operation.",
+      "supports": "最早 5 亿年的星系比预期更多或更亮。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.16948",
+      "title": "Ellis: Galaxies and Black Holes in the First Billion Years（第 54 届 Saas-Fee 讲义）",
+      "year": 2025,
+      "quote": "since science operations began in July 2022.",
+      "supports": "韦布空间望远镜 2022 年 7 月开始科学观测。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2604.01445",
+      "title": "Somerville: Galaxy formation in the first billion years（第 54 届 Saas-Fee 讲义）",
+      "year": 2026,
+      "quote": "Our current situation is that we have multiple plausible solutions to the puzzles and tensions between theory and JWST observations that I have outlined, and this is in some ways unsatisfying.",
+      "supports": "对早期星系之谜有多种说得通的解释并存，没有定论。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2604.01445",
+      "title": "Somerville: Galaxy formation in the first billion years（第 54 届 Saas-Fee 讲义）",
+      "year": 2026,
+      "quote": "The physics that shapes galaxy sizes is still poorly understood.",
+      "supports": "星系大小由什么物理决定仍知之甚少。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2604.01445",
+      "title": "Somerville: Galaxy formation in the first billion years（第 54 届 Saas-Fee 讲义）",
+      "year": 2026,
+      "quote": "a simple empirical approach to connect halo mass to UV luminosity, there is no fundamental tension between vanilla",
+      "supports": "讲义小结：标准宇宙学与已有高红移星系观测之间没有根本矛盾（引文截在公式之前，原句接着是 ΛCDM and any existing observations of high redshift galaxies）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.07301",
+      "title": "Hennebelle, Grudić: The Physical Origin of the Stellar Initial Mass Function (Annu. Rev. Astron. Astrophys. 2024)",
+      "year": 2024,
+      "quote": "However the origin of the peak of the IMF itself remains debated.",
+      "supports": "初始质量函数峰值的来源仍有争论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.07301",
+      "title": "Hennebelle, Grudić: The Physical Origin of the Stellar Initial Mass Function (Annu. Rev. Astron. Astrophys. 2024)",
+      "year": 2024,
+      "quote": "Gravity and turbulence most likely determine the power-law, high-mass part of the IMF.",
+      "supports": "高质量端的物理图像。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.07301",
+      "title": "Hennebelle, Grudić: The Physical Origin of the Stellar Initial Mass Function (Annu. Rev. Astron. Astrophys. 2024)",
+      "year": 2024,
+      "quote": "The peak of the IMF may be a consequence of dust opacity and molecular hydrogen physics at the origin of the first hydrostatic core.",
+      "supports": "峰值来源的一种解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.18526",
+      "title": "Khullar, Matzner, Murray, Grudić, Guszejnov: Playing with FIRE: A Galactic Feedback-Halting Experiment Challenges Star Formation Rate Theories",
+      "year": 2024,
+      "quote": "Computing the cloud-integrated SFR using several theories of turbulence regulation, we show that these theories underpredict the surge in SFR by at least a factor of three.",
+      "supports": "现有的恒星形成速率理论与模拟实验对不上。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.02664",
+      "title": "Weller, Pacucci, Ni, Hernquist, Park: Discrepancies Between JWST Observations and Simulations of Quenched Massive Galaxies at z > 3 (ApJ 979)",
+      "year": 2024,
+      "quote": "find that both simulations significantly underestimate the comoving number density of quenched massive galaxies",
+      "supports": "模拟大大低估了早期停止造星的大质量星系的数量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.04599",
+      "title": "Volonteri: Theoretical Modelling of Early Massive Black Holes（第 54 届 Saas-Fee 讲义）",
+      "year": 2025,
+      "quote": "they imply widespread and efficient MBH growth to reach such masses at such early times (the same “timing” problem as for bright",
+      "supports": "早期黑洞「来不及长大」的问题仍在，并推到更早（引文截在公式之前）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2507.08925",
+      "title": "Feldmann, Bieri: Cosmological simulations of galaxies",
+      "year": 2025,
+      "quote": "Gaining a deeper understanding of these processes represents a major theoretical challenge for future cosmological galaxy simulations.",
+      "supports": "星际介质和反馈的物理仍是模拟的主要理论难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.21126",
+      "title": "Schaye et al.: The COLIBRE project: cosmological hydrodynamical simulations of galaxy formation and evolution (MNRAS 2026)",
+      "year": 2025,
+      "quote": "The multiphase interstellar medium is explicitly modelled without a pressure floor.",
+      "supports": "新一代模拟直接计算多相星际介质。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.21126",
+      "title": "Schaye et al.: The COLIBRE project: cosmological hydrodynamical simulations of galaxy formation and evolution (MNRAS 2026)",
+      "year": 2025,
+      "quote": "The subgrid feedback model is calibrated to match the observed $z \\approx 0$ galaxy stellar mass function, galaxy sizes, and black hole masses in massive galaxies.",
+      "supports": "反馈仍靠次网格模型和校准。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期，查 2024–2026 年进展）: origin of the stellar initial mass function review；initial mass function star formation theory；star formation rate efficiency molecular clouds theory review；JWST high-redshift galaxies tension galaxy formation；spectroscopic confirmation most distant galaxy redshift 14；supermassive black hole seeds origin early quasars review；massive quiescent galaxies early universe JWST number density simulations；galaxy formation simulations review open questions；too many too massive galaxies LCDM JWST resolved（0 条）",
+    "lit.py arxiv --id: 2610.12121、2406.02664、2601.04314、2406.18526、2510.04599、2604.01445；physical origin stellar initial mass function Hennebelle；COLIBRE project",
+    "tinyfish（research_paper，2023 年起）: origin of the stellar initial mass function open question review universality what sets IMF theory 2024 2025",
+    "tinyfish（research_paper，2024 年起）: JWST early galaxies review galaxy formation first billion years open questions overabundance bright galaxies z>10 challenge LCDM 2025 2026（只返回 2 条，无用）",
+    "tinyfish（research_paper，2023 年起）: review cosmological simulations galaxy formation uncertainties stellar feedback star formation still not understood first principles unsolved 2024 2025",
+    "lit.py fetch: 2604.01445、2508.16948、2510.04599、2507.08925 的 ar5iv 全文，2404.07301 的 PDF"
+  ],
+  "notes": "判法：题目问「如何形成、如何演化」，属于解释性问题，近年综述和讲义都说几种解释并存，记 unsolved。「严峻挑战」一条：2026 年讲义说与标准宇宙学没有根本矛盾，但这是一位作者的讲义结论，红移 3 以上停止造星的大星系和早期黑洞仍与模型不合，所以没有记部分解决。那篇比较的是红移 3 以上，不是原文说的红移 2；红移 2 的那批星系本身现在是否已能解释，在 Somerville、Ellis、Feldmann–Bieri 三份 2025–2026 年的综述或讲义里没有找到明确说法，未下结论。「不到 3 亿年」是我按标准宇宙学参数估算的，来源没有直接写。6.5 米空间望远镜、30–100 米地面望远镜、500 米射电望远镜是原文的计划，只把韦布的结果写进 frontier。未单列的句子：各种旧模型「难以解释」「无法解释」是历史叙述；早期密度涨落的起源、暗物质与暗能量的影响是背景大问题。"
+}

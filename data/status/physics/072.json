@@ -1,0 +1,125 @@
+{
+  "id": "physics-072",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：暗物质究竟是什么粒子，带什么量子数，是费米子还是玻色子，和普通物质怎样相互作用？到 2026 年底这些仍然不知道。成书后的对撞机、地下和空间实验把许多可能性排除或压小了，却没有得到一个公认的暗物质信号。2026 年 9 月 LZ 实验报告的一个反常事件引起很大关注，但显著性只有 2.6σ，合作组没有声称发现。",
+  "posed": "暗物质究竟是什么样的粒子,带什么量子数,是费米子还是玻色子,它和普通物质如何相互作用等,我们对此一无所知。",
+  "frontier": "（1）总体：2026 年版粒子数据组综述写明，绝大部分暗物质由什么构成仍然未知。能确定的是一些界限：若是费米子，质量大于约 70 eV；暗物质粒子之间的自相互作用截面与质量之比小于约 0.47 cm²/g；质量 1 GeV 时电荷不超过电子电荷的约 10⁻⁷ 量级。（2）与普通物质的相互作用：LZ 把与核子的自旋无关截面上限压到 2.2×10⁻⁴⁸ cm²（质量 40 GeV 处），没有看到超出。（3）DAMA/LIBRA 长期报告的年度调制信号没有被证实：用同样材料碘化钠的 ANAIS 与它在 4σ 水平上不相容，COSINE-100 也不支持暗物质解释。（4）对撞机：LHC 第一、二轮运行没有看到任何新现象。（5）空间与中微子实验：高能正电子超出已确立，但可用邻近脉冲星解释；IceCube 没有看到湮没信号（见 physics-071）。（6）新线索：LZ 2026 年在扩展的高能窗口里看到一个约 248 keV 的核反冲事件，整体显著性 2.6σ，还有三倍以上的数据待分析。（7）候选范围反而变宽：轴子、惰性中微子、暗扇区粒子之外，原初黑洞也没有被完全排除，而它不是基本粒子。",
+  "evidence": [
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The fundamental makeup of the large majority of the DM is, as of yet, unknown.",
+      "supports": "绝大部分暗物质的构成仍然未知。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712x/9/4/95",
+      "title": "Felizardo: A Universe Built on Shadows: Evidence, Candidates, and Detection Strategies for Dark Matter (Particles 9(4), 95)",
+      "year": 2026,
+      "quote": "Despite strong astrophysical and cosmological evidence supporting its existence, its microscopic nature remains unknown.",
+      "supports": "另一篇 2026 年综述：暗物质存在的证据很强，微观本性仍未知。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712x/9/4/95",
+      "title": "Felizardo: A Universe Built on Shadows: Evidence, Candidates, and Detection Strategies for Dark Matter (Particles 9(4), 95)",
+      "year": 2026,
+      "quote": "The absence of a confirmed signal in any experimental channel has substantially constrained traditional WIMP models and stimulated growing interest in alternative dark matter candidates",
+      "supports": "所有实验渠道都没有得到确认的信号，其他候选者受到更多关注。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.17036",
+      "title": "LZ Collaboration: Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment (Phys. Rev. Lett. 135, 011802)",
+      "year": 2024,
+      "quote": "The strongest SI exclusion set is $2.2\\times10^{-48}$ cm$^{2}$ at the 90% confidence level",
+      "supports": "与核子的自旋无关截面上限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "finds mF > 70 eV",
+      "supports": "若是费米子，由矮星系得到的质量下限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "constrain the level of DM-DM self interactions",
+      "supports": "星系团并合等观测限制了自相互作用；同段给出截面与质量之比小于 0.47 cm²/g。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "the DM be completely decoupled from the baryon-photon plasma at recombination",
+      "supports": "对暗物质电荷最严的限制来自这一要求；同段给出上限约为电子电荷的 10⁻⁷ 量级（质量 1 GeV 处）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "A new analysis disfavors the DAMA/LIBRA signal as originating from WIMP interactions, fully excluding the 3 σ allowed regions",
+      "supports": "COSINE-100 的新分析不支持 DAMA/LIBRA 信号来自暗物质；同一段还说 ANAIS 与它在 4σ 水平不相容。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment) (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The absence of any observation of new phenomena at the first run of the LHC",
+      "supports": "LHC 第一轮（原句接着说第二轮）运行没有看到任何新现象。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "An excess of high-energy positrons over the standard secondary production from inelastic cosmic-ray interactions has been firmly established by several experiments",
+      "supports": "AMS-02 等确立了正电子超出；同一段说明可用脉冲星解释。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/zh6b-1771",
+      "title": "LZ Collaboration: Search for Dark Matter Particle Interactions in an Extended Nuclear Recoil Energy Window with the LUX-ZEPLIN (LZ) Experiment (Phys. Rev. Lett. 137, 261002)",
+      "year": 2026,
+      "quote": "We observe one event with characteristics consistent with a nuclear recoil",
+      "supports": "LZ 在扩展能窗里看到一个与核反冲相符的事件（约 248 keV）。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/zh6b-1771",
+      "title": "LZ Collaboration: Search for Dark Matter Particle Interactions in an Extended Nuclear Recoil Energy Window with the LUX-ZEPLIN (LZ) Experiment (Phys. Rev. Lett. 137, 261002)",
+      "year": 2026,
+      "quote": "A profile likelihood ratio test finds tension with the background-only hypothesis at a global significance of 2.6σ when accounting for look-elsewhere effects",
+      "supports": "整体显著性 2.6σ，不到发现标准。"
+    },
+    {
+      "url": "https://www.llnl.gov/article/54886/lz-experiment-sees-surprising-result-search-dark-matter",
+      "title": "Lawrence Livermore National Laboratory: LZ experiment sees surprising result in search for dark matter",
+      "year": 2026,
+      "quote": "We are not claiming to have seen dark matter.",
+      "supports": "LZ 合作组发言人明说没有声称看到暗物质。"
+    },
+    {
+      "url": "https://cerncourier.com/lz-records-an-intriguing-event/",
+      "title": "CERN Courier: LZ records an intriguing event (13 November 2026)",
+      "year": 2026,
+      "quote": "with a single event, a dark-matter interpretation is only one possibility",
+      "supports": "单个事件，暗物质只是可能的解释之一；同文说还有三倍以上的数据可分析。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "but not conclusively excluded, motivating ongoing efforts across multiple observational frontiers",
+      "supports": "原初黑洞作为暗物质主要成分受到很紧的限制，但没有被完全排除。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起，专查近两年）: nature of dark matter still unknown 2026 review particle candidates mass spin interactions constraints WIMP axion primordial black holes status",
+    "tinyfish（2026 年 9 月 15 日起，查有没有发现声称）: dark matter particle detection discovery claim December 2026 LZ XENONnT PandaX new result axion",
+    "lit.py arxiv --sort date: WIMP direct detection results LZ；dark matter review candidates（与 physics-070 同批检索）",
+    "lit.py fetch: 粒子数据组 2026 年版 Dark Matter 与 Supersymmetry Part II 综述、MDPI Particles 2026 年综述、LZ 2026 年 PRL 论文页、CERN Courier 与 LLNL 的报道",
+    "lit.py wiki --lang zh: 暗物质（没有近年现状）；lit.py wiki: Weakly interacting massive particle（写明截至 2026 年各类搜寻都未成功）；lit.py wiki: Dark matter（接口重试后仍失败，没有读到）"
+  ],
+  "notes": "原文的未决句子只有一处：「暗物质究竟是什么样的粒子……我们对此一无所知」，前一句「暗物质粒子的性质却依然不为人们所了解」是同一件事。它列的几问（什么粒子、什么量子数、费米子还是玻色子、怎样相互作用）是同一个未知的不同侧面，没有一项得到回答，不拆开。「大型对撞机 LHC 很有可能发现 TeV 能区的新物理并直接产生暗物质」「有可能很快得到突破性的进展」是预言，后来没有实现，写进 frontier，不立子问题。DAMA/LIBRA 的信号在成书前就已报告，原文没有提；它被使用同种材料的独立实验否定，规程没有写「声称被独立实验否定」该怎么记，这里不记 claimed，只写进 frontier。LZ 事件合作组明说没有声称发现，也不记 claimed。原文说构成暗物质的「必然是超出标准模型的新粒子」；原初黑洞至今没有被完全排除，所以这个前提不是定论，这是据综述作的推断。LZ 2026 年论文只读到期刊摘要页，没有读全文。"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "physics-121",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍质子交换膜燃料电池里水怎样传输：膜要保持湿润，阴极又不能被水淹；水有气态、液态和溶解水三种形态，由电渗、浓差扩散、压差、温差共同驱动，各层材料又不同。原文没有提出可以判定「做成没有」的具体问题，只指出难在哪里（各层很薄、含水分布难测，溶解水与自由水的转化远离平衡），并给出研究路线，所以按研究方向记。十几年来主要进展在「看得见」：X 射线断层成像已能在电池运行时观察各层里的液态水。模型方面仍有缺口：2024 年的综述说膜吸水过程的文献不完整，电渗、平衡含水量、毛细压力等关键参数多半还靠 20 世纪 90 年代初的实验数据。",
+  "frontier": "（1）测量：原文说膜电极连同扩散层不到 1 mm 厚，含水分布极难测，并寄望于高分辨率中子成像。现在 X 射线断层成像已用于在电池运行条件下观察流道和膜电极各层里的水（2025 年综述）；快速同步辐射断层成像还用来研究冷启动时的过冷水。（2）膜与自由水之间的转化：建模已有用有限吸附速率（膜含水量偏离平衡值就有净水流）代替瞬时平衡的通行写法，但 2024 年的综述说吸附过程的现有文献仍不完整；同样活度下膜从液态水比从饱和蒸汽吸水更多（Schroeder 佯谬）只得到部分解释，汽液共存时怎么建模仍是理论难题。（3）参数：2024 年的综述指出，电渗系数、平衡含水量、毛细压力、质子电导率的公式大多出自 20 世纪 90 年代初的老膜数据，需要用现代膜重测。（4）模型：2025 年的综述认为两相流模型仍受参数估计、实验可见度有限和计算量大的限制；2026 年仍有新的膜内水传输阻抗模型发表。",
+  "evidence": [
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acsaem.5c01284",
+      "title": "Wijaya, Orfino, Kjeang: X-ray Computed Tomography Visualization of Liquid Water in Proton Exchange Membrane Fuel Cells: A State-of-the-Art Review (ACS Appl. Energy Mater. 8, 12997)",
+      "year": 2025,
+      "quote": "Advances in visualization techniques, such as X-ray computed tomography (XCT), have enabled observations of water transport and distribution inside proton exchange membrane fuel cells (PEMFCs) under *in situ*/*operando* conditions.",
+      "supports": "X 射线断层成像已能在电池运行条件下观察电池内部水的传输和分布（只读到摘要）。"
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-6019201/v1",
+      "title": "Yoshimune et al.: Water management strategies during cold starts in polymer electrolyte fuel cells: insights from operando synchrotron X-ray imaging（预印本；正式版 Scientific Reports 2025, s41598-025-08939-7）",
+      "year": 2025,
+      "quote": "Recent studies using fast operando synchrotron X-ray computed tomography (CT) have revealed that the presence of supercooled water has a significant impact on cold start capability during cold starts",
+      "supports": "快速同步辐射断层成像已用于研究冷启动时的过冷水。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13323",
+      "title": "Gass, Li, Outbib, Jemei, Hissel: A critical review of proton exchange membrane fuel cells matter transports and voltage polarisation for modelling (J. Electrochem. Soc. 2024; arXiv:2410.13323)",
+      "year": 2024,
+      "quote": "However, the sorption process is complex, and the existing literature appears incomplete.",
+      "supports": "膜与催化层之间水的吸附/脱附过程，现有文献仍不完整。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13323",
+      "title": "Gass et al. 2024 (arXiv:2410.13323)",
+      "year": 2024,
+      "quote": "While partially explained, this paradox continues to pose theoretical challenges for modeling, specifically when vapour and liquid water coexist",
+      "supports": "Schroeder 佯谬只得到部分解释，汽液共存时的建模仍有理论困难。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13323",
+      "title": "Gass et al. 2024 (arXiv:2410.13323)",
+      "year": 2024,
+      "quote": "Consequently, as long as λ deviates from λeq , a water flow persists between the membrane and the catalyst layer, endeavoring to achieve equilibrium.",
+      "supports": "现行模型用有限速率的吸附来描述膜与自由水之间的非平衡转化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13323",
+      "title": "Gass et al. 2024 (arXiv:2410.13323)",
+      "year": 2024,
+      "quote": "Thus, a strong well documented study with few limitations over a large brand of fuel cells must be conducted to update the electro-osmotic drag, equilibrium water content, capillary pressure, and protonic conductivity expressions.",
+      "supports": "电渗、平衡含水量、毛细压力等关键参数的公式需要重新测定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13323",
+      "title": "Gass et al. 2024 (arXiv:2410.13323)",
+      "year": 2024,
+      "quote": "The data were mainly extracted from experiments at the beginning of the 1990s.",
+      "supports": "模型参数辨识所用的实验数据大多出自 20 世纪 90 年代初。"
+    },
+    {
+      "url": "https://www.mdpi.com/2673-3293/6/4/38",
+      "title": "Saeed, El-Hameed, Al-Hajri, Kabbani: Water Management Strategies for Proton Exchange Membrane Fuel Cells: A Comprehensive Review (Electrochem 6, 38)",
+      "year": 2025,
+      "quote": "However, there are still challenges, including parameter estimation, limited visibility into experiments, and high computational cost.",
+      "supports": "两相流建模仍受参数估计、实验可见度和计算量限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.09915",
+      "title": "Kulikovsky, Reshetenko: A model for water transport in the membrane and an impedance spectroscopy study of the effect of relative humidity on PEM fuel cell parameters (arXiv:2601.09915)",
+      "year": 2026,
+      "quote": "We have developed an impedance model for liquid water transport through the membrane and coupled it with the two-phase model for cathode side impedance.",
+      "supports": "2026 年仍有新的膜内液态水传输模型发表，说明建模还在推进。"
+    }
+  ],
+  "searches": [
+    "lit.py search: water transport polymer electrolyte membrane fuel cell review water management（2023 年起；OpenAlex 限流，退到 Crossref）",
+    "lit.py arxiv（按日期）: polymer electrolyte fuel cell water transport；fuel cell liquid water tomography；PEM fuel cell water management（查 2024–2026 年）",
+    "tinyfish（research_paper，2024 年起）: review water transport and management in PEM fuel cells remaining challenges: membrane water sorption kinetics, liquid water in gas diffusion layer, two-phase modeling",
+    "tinyfish（research_paper，2022 年起）: operando neutron imaging synchrotron X-ray tomography liquid water distribution polymer electrolyte fuel cell high resolution review 2024 2025",
+    "lit.py fetch: arXiv 2410.13323、MDPI Electrochem 6(4) 38、ACS acsaem.5c01284（摘要）、Research Square rs-6019201",
+    "lit.py wiki: Proton exchange membrane fuel cell；中文条目「質子交換膜燃料電池」（只有构造介绍，没有现状信息）"
+  ],
+  "notes": "判法：全文没有「尚未做到、至今不知道」一类可以逐条判定的句子。「测量含水率等参数的分布极为困难」「增加了研究的难度」讲的是困难，「当前，深入研究的方法是……」讲的是路线，所以整篇记研究方向，不立子问题。「大多数模型都基于平衡态假设，但最近的研究表明这一转化是远离平衡状态的」是原文自己已给出答案的陈述，后续情况写进 frontier。有限吸附速率的「通行写法」依据的是 2024 年综述对文献公式的介绍，没有另作统计。没读到的：Science Advances 2024 催化层离聚物水合的 X 射线纳米断层成像（adp3346，站点拦截）、Advanced Functional Materials 2026 中子与 X 射线联合断层成像（站点拦截）、Scientific Reports 2025 正式版（nature.com 返回 503，改用其 Research Square 预印本），前两篇没有写进 frontier。中文名只查了维基条目，没有另查中文论文。"
+}

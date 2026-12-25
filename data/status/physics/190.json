@@ -1,0 +1,115 @@
+{
+  "id": "physics-190",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲用「原子加光学或微波腔」做量子计算，提出三件没做到的事：三个以上比特的逻辑门、同时压住原子自发辐射和腔漏光的确定性逻辑门、把多个腔连成分布式量子计算机。到 2026 年，腔内两个原子之间的门已经做成（2018、2024 年），两个相距 60 米的腔之间也做了门（2021 年）；但没有查到在原子—腔系统里实现并测定过三比特以上的门，确定性的两比特门保真度只有 52.5% 左右，离可用还很远。",
+  "subproblems": [
+    {
+      "name": "在原子—腔系统中实现多比特量子逻辑门",
+      "statement": "原文：Haroche 小组已在腔 QED 系统实现两比特相位门，但多比特（三个或更多）的逻辑门尚未见报道。",
+      "posed": "但是在这个系统中实现多比特的量子逻辑门尚未见报道。",
+      "status": "unsolved",
+      "progress": "没有查到实现并测定三比特以上门的实验。2018 年德国小组做出腔内两个原子之间的门，称可以扩展到「原子—原子—光子」的三比特托佛利门；他们制备初态时用到过相当于托佛利门的一次光子反射，但没有把它当作三比特门测定。2024 年哈佛一方的实验仍把多比特门写成加入更多比特之后的事。2023 年有确定性多比特门的理论方案。2026 年已有把最多 5 个原子耦合进同一微腔的装置（预印本），还没有做门。"
+    },
+    {
+      "name": "同时克服原子自发辐射和腔衰减的确定性逻辑门",
+      "statement": "原文：已有方案或者只克服腔衰减，或者靠探测泄漏光子、成功概率小于 1；怎样同时有效克服两种损耗，做出确定性的逻辑门？",
+      "posed": "如何在腔QED系统中同时有效克服原子的自发辐射及腔的衰减，以实现确定性的量子逻辑门是目前亟需解决的问题。",
+      "status": "unsolved",
+      "progress": "只有初步演示。2024 年的实验不做筛选、确定性地跑腔传递的门，纠缠保真度为 52.5%，仅略高于 50% 的门槛；剔除检出的错误后升到 76%，但那就不再是每次都成功。理论上误差仍按「比特数除以协同度的平方根」变化（协同度衡量原子—腔耦合相对两种损耗的强弱），也就是两种损耗还是靠造更好的腔来压低。"
+    },
+    {
+      "name": "把多个腔连成分布式量子计算机",
+      "statement": "原文：一个腔里能操纵的原子有限，如何把多个腔 QED 系统有机结合，构造分布式量子计算机，是重要课题。",
+      "posed": "因此如何把多个腔 QED 系统有机地结合在一起以构造分布式量子计算机 $^{[6]}$ 也是一个重要课题。",
+      "status": "open_direction",
+      "progress": "2021 年在相距 60 米的两个腔内原子之间实现了逻辑门，靠探测到光子来确认成功，并用它产生了全部四种贝尔态。这是两个节点、每节点一个比特的演示，离分布式计算机还远；作者自己把扩展到更多比特和模块列为以后的事。"
+    }
+  ],
+  "frontier": "（1）同一腔内两个原子的门：2018 年贝尔态保真度 76%；2024 年确定性 52.5%、错误检测后 76%。（2）远程门：2021 年 60 米。（3）更多原子进腔：2026 年预印本把 12 个光镊位点装进光纤微腔，最多 5 个原子与腔耦合。（4）三比特以上的门在原子—腔系统里只有理论方案；在超导电路加微波谐振腔（所谓电路 QED）里 2011 年就做出了三比特托佛利门。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1801.05980",
+      "title": "Welte 等：Photon-Mediated Quantum Gate between Two Trapped Neutral Atoms in an Optical Cavity（Phys. Rev. X 8, 011018）",
+      "year": 2018,
+      "quote": "Here we demonstrate that the long-range interaction mediated by a flying photon performs a gate between two stationary atoms inside an optical cavity from which the photon is reflected.",
+      "supports": "2018 年：腔内两个原子之间由光子传递的两比特门。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1801.05980",
+      "title": "Welte 等：Photon-Mediated Quantum Gate between Two Trapped Neutral Atoms in an Optical Cavity（Phys. Rev. X 8, 011018）",
+      "year": 2018,
+      "quote": "The gate can be readily extended to implement hy- brid atom-atom-photon gates such as the Toffoli",
+      "supports": "三比特的托佛利门在这篇里是「可以扩展到」的下一步，不是已测定的结果。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1801.05980",
+      "title": "Welte 等：Photon-Mediated Quantum Gate between Two Trapped Neutral Atoms in an Optical Cavity（Phys. Rev. X 8, 011018）",
+      "year": 2018,
+      "quote": "The photon reflection with an antidiagonal (|Ai) polarization realizes a Toffoli gate with an inversion of the photonic qubit.",
+      "supports": "同一篇在制备初态的步骤里用到相当于托佛利门的一次光子反射，但没有把它当作三比特门来测定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.10787",
+      "title": "Grinkemeyer 等：Error-Detected Quantum Operations with Neutral Atoms Mediated by an Optical Cavity",
+      "year": 2024,
+      "quote": "Second, we perform a cavity-mediated gate with a deterministic entanglement fidelity of 52.5(18)$\\%$, increased to 76(2)$\\%$ with error detection.",
+      "supports": "2024 年：腔传递的两比特门，确定性地做保真度只有 52.5%，剔除检出错误后 76%。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2410.10787",
+      "title": "Grinkemeyer 等：Error-Detected Quantum Operations with Neutral Atoms Mediated by an Optical Cavity",
+      "year": 2024,
+      "quote": "Moreover, incorporating more qubits would allow for the execution of multi-qubit gates",
+      "supports": "展望一段：多比特门在 2024 年仍是加入更多比特之后的事。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.13127",
+      "title": "Jandura 等：Non-Local Multi-Qubit Quantum Gates via a Driven Cavity（Phys. Rev. A 110, 062610）",
+      "year": 2023,
+      "quote": "We present two protocols for implementing deterministic non-local multi-qubit quantum gates on qubits coupled to a common cavity mode.",
+      "supports": "确定性多比特门的理论方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.13127",
+      "title": "Jandura 等：Non-Local Multi-Qubit Quantum Gates via a Driven Cavity（Phys. Rev. A 110, 062610）",
+      "year": 2023,
+      "quote": "we provide analytic solutions for the error rates, which scale as $\\sim N/\\sqrt{C}$, with $C$ the cooperativity and $N$ the qubit number.",
+      "supports": "原子自发辐射和腔衰减造成的误差仍随腔的品质（协同度 C）受限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.13095",
+      "title": "Daiss 等：A Quantum-Logic Gate between Distant Quantum-Network Modules",
+      "year": 2021,
+      "quote": "Here we experimentally realize such a gate over a distance of 60m.",
+      "supports": "2021 年：两个相距 60 米的腔内原子之间做了量子逻辑门。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.20291",
+      "title": "Roschinski 等：Programmable cavity QED with a fiber-integrated atomic array",
+      "year": 2026,
+      "quote": "These results establish a scalable architecture for cavity-mediated entanglement generation and many-body cavity QED with single-atom control",
+      "supports": "2026 年：12 个光镊位点装进光纤微腔，最多 5 个原子与腔耦合；做的是耦合与读出，还不是门。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1108.3966",
+      "title": "Fedorov 等：Implementation of a Toffoli Gate with Superconducting Circuits（Nature 481, 170）",
+      "year": 2011,
+      "quote": "Here we demonstrate the realization of a Toffoli gate with three superconducting transmon qubits coupled to a microwave resonator.",
+      "supports": "超导电路版的腔 QED 已在 2011 年做出三比特门，但不是原文说的原子—腔系统。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date：multi-qubit gate atoms optical cavity；Toffoli gate atoms cavity experiment；deterministic gate atoms cavity photon-mediated；distributed quantum computing cavity atoms remote gate；optical cavity atoms gate Bell state fidelity；cavity atom array entanglement GHZ",
+    "tinyfish（论文，2018 年起）：experimental multi-qubit gate (three or more atoms) mediated by optical cavity, Toffoli …",
+    "tinyfish（论文，2024 年起，专搜近年进展）：cavity QED neutral atoms quantum computing 2025 2026 cavity-mediated entangling gate …",
+    "tinyfish（论文，2010 年起）：first experimental realization three-qubit controlled-phase gate … atoms in cavity",
+    "tinyfish（论文，2026 年）：demonstration cavity-mediated gate between atoms in optical cavity Bell state fidelity … GHZ",
+    "lit.py arxiv --id 与 PDF：1801.05980、2410.10787、2608.20291、2103.13095、2303.13127、1108.3966",
+    "lit.py wiki：Cavity quantum electrodynamics（英文）；腔量子电动力学（中文）",
+    "tinyfish（论文，2024 年起）：Grinkemeyer 学位论文 Photonic Interfaces for Neutral Atom Quantum Computers（只有摘要摘录）"
+  ],
+  "notes": "（1）第一条的完成判据是「首次报道」（原文说「尚未见报道」），所以只要有一次实现并测定的三比特以上的门就该改成 solved，整篇会变成 partially_solved。「没有查到」限于上面列的检索，不是全集，这是 confidence 只记 medium 的原因。（2）「这个系统」按原文的定义理解为原子（存信息）加腔（光子传信息）；若把超导电路加微波谐振腔也算作腔 QED，2011 年的三比特托佛利门就满足第一条，整篇应改为 partially_solved。（3）Welte 等 2018 年那次光子反射，入射光子固定在一种偏振，论文没有给出三比特门的真值表或保真度，所以没有算作实现；这一点是我的判断。没有读到的线索：该哈佛实验第一作者 2025 年的学位论文 Photonic Interfaces for Neutral Atom Quantum Computers（ProQuest），检索摘录有一句「With more atoms, we can implement multi-qubit entangling …」，看不出是展望还是结果；若其中有测定过的三原子以上的门，第一条要重判。（4）第二条没有给保真度门槛，也可以看成方向而记 open_direction；我记 unsolved，因为原文点明了具体对象（腔 QED 中同时克服两种损耗的确定性逻辑门）；两种记法整篇都是 unsolved。（5）原文作者之一郑仕标是用非共振腔做门这一方案的提出人，本篇没有拿他自己小组的结果当解决依据。（6）中性原子不用腔、改用里德伯态的多比特门不属于原文说的系统，没有列入。（7）「量子计算的最大障碍是消相干」是背景，并入第二条。（8）PDF 引文中的断词（hy- brid）和 |Ai 是抽取文字的原样，|Ai 即 |A⟩。各预印本读的是所列版本；2608.20291 是否已发表没有核实。"
+}

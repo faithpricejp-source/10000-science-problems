@@ -1,0 +1,171 @@
+{
+  "id": "physics-207",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文主张用芯片上的回音壁式光学微腔（光沿圆环边缘打转的小腔）做量子信息处理器，说下一步最重要的是做出两比特门并用实验证明能扩展，另列了四个技术难题：全同的腔阵列和调谐、选什么量子体系、怎样把它与腔耦合并控制强度、造不可区分的可控单光子源。成书后各项都有进展，但没有查到有人在回音壁微腔上做成处理器所需的两比特门并证明可扩展：2017 年只有一个小组演示了光子与原子之间的交换门；把单个原子稳定地囚禁在平面集成微环旁边，2026 年才有两篇预印本报告做到。",
+  "subproblems": [
+    {
+      "name": "在固态回音壁微腔上实现两比特门并证明可扩展",
+      "statement": "原文：基于固态回音壁模式的量子信息处理器还处于起步阶段，接下去最重要的工作是实现两比特门操作，并用实验证明其可扩展性。两样都做到才算完成。",
+      "posed": "接下去最重要的工作是实现两比特门操作并实验证明其可扩展性。",
+      "status": "unsolved",
+      "progress": "回音壁腔上最接近的结果：Dayan 小组 2017 年报告了单个光子与单个铷原子之间的交换（SWAP）门，用的是高品质因子微腔。它是一个光子比特和一个原子比特之间的操作，只查到这一个小组，也没有扩展到多个腔。两个原子或两个固态量子体系之间、由回音壁腔促成的两比特门没有查到。单个原子与微环的强耦合 2023 年做到（协同度约 8，原子由光引导到微环附近，没有囚禁）；2026 年两篇预印本才报告把单个原子囚禁在集成微环旁边。2026 年的回音壁谐振腔综述说，用单光子开关做受控非门一类的量子逻辑门「尚未实现」；对回音壁腔与原子、色心、量子点的耦合，也只说「可能」通向逻辑门。其他形状的微腔走得更远，但不是原文说的回音壁腔：2021 年两个原子在光子晶体腔旁产生纠缠，2025 年发表的实验用纳米腔里的硅空位色心在两个节点之间做了通用门组。"
+    },
+    {
+      "name": "难题①：全同的固态光学腔阵列与调谐",
+      "statement": "原文：如何在一个硅芯片上制备出全同的固态光学腔阵列，并有高效的调谐方案。没有给出腔数、频率偏差等指标。",
+      "posed": "如何在一个硅芯片上制备出全同的固态光学腔阵列及高效的光学腔模式调谐方案",
+      "status": "open_direction",
+      "progress": "没有查到专门回答这一条的综述。2026 年的回音壁谐振腔综述仍把「稳定地控制多个相互耦合的谐振腔模式」列为通往可扩展量子光子技术的主要难点之一。"
+    },
+    {
+      "name": "难题②：选择何种单量子体系",
+      "statement": "原文：选哪种单量子体系与光学腔耦合，它要有适合作量子比特的二能级和较长的退相干时间。这是选型问题，没有唯一答案。",
+      "posed": "选择何种单量子体系与光学腔耦合,该单量子体系必须拥有适合量子比特的二能级和较长的退相干时间",
+      "status": "open_direction",
+      "progress": "没有收拢到一种。中性原子（铷、铯等）和金刚石中的硅空位色心都做出了有代表性的实验；后者还能借用邻近的核自旋把纠缠保存到秒的量级。"
+    },
+    {
+      "name": "难题③：单量子体系与单个腔的耦合和耦合强度操控",
+      "statement": "原文：如何将单量子体系与单个腔耦合，并操控它们之间的耦合强度。没有给出指标。",
+      "posed": "如何将单量子体系与单个腔耦合,并操控之间的耦合强度",
+      "status": "open_direction",
+      "progress": "2018 年两个硅空位色心在同一个金刚石纳米腔里实现了由腔促成的相干相互作用，并能用自旋控制它的开关。2026 年两篇预印本报告把单个原子装载到集成微环旁，协同度大于 1，其中一篇把单原子转移成功率做到 82%。"
+    },
+    {
+      "name": "难题④：不可区分的可控单光子源",
+      "statement": "原文：研制出不可区分的可控单光子光源。没有给出不可区分度、效率等指标。",
+      "posed": "研制出不可区分的可控单光子光源等",
+      "status": "open_direction",
+      "progress": "首次演示在成书前已有：2009 年 3 月的预印本已报告两个独立半导体器件发出的光子不可区分。成书后是指标的提高：2021 年两个分开的量子点之间的干涉可见度达到 93%；2023 年的预印本报告单个量子点源同时做到纯度 0.98、不可区分度 0.986、系统效率 0.712，首次越过光量子计算容许损耗的门槛。2026 年的综述仍说从单个最佳器件走到成批光源时，器件差异和长期漂移是主要困难。"
+    }
+  ],
+  "frontier": "（1）回音壁腔上的门：2017 年演示光子与原子之间的交换门；没有查到两个物质比特之间的门，也没有可扩展性的演示。（2）原子与集成微环：2023 年单原子协同度约 8；2026 年有预印本报告在离芯片 150–200 纳米处囚禁单个原子，最长约 1 秒；另一组用光学传送带把单原子转移到微环上，成功率 82%。（3）其他微腔（不是原文说的回音壁腔）：2018 年两个硅空位色心经金刚石纳米腔相互作用；2021 年光子晶体腔旁两个原子产生纠缠；2023 年预印本报告两个纳米腔节点经 35 公里城区光纤纠缠；2024 年预印本在两节点上做了通用量子门组。（4）单光子源：不可区分度 0.986、系统效率 0.712（2023 年预印本）；两个独立量子点的干涉可见度 93%（2021 年）。",
+  "evidence": [
+    {
+      "url": "https://opg.optica.org/abstract.cfm?uri=qim-2017-QT2A.7",
+      "title": "Borne et al.: Demonstration of Deterministic and Passive Photon-Atom SWAP Quantum Gate (Quantum Information and Measurement 2017, QT2A.7)",
+      "year": 2017,
+      "quote": "we demonstrate a deterministic and passive SWAP gate and quantum memory between the states of a single photon and a single 87Rb atom coupled to high-Q microresonator.",
+      "supports": "高品质因子微腔上光子与原子之间的交换门（会议摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.20826",
+      "title": "Strekalov et al.: Nonlinear and Quantum Optics with Whispering Gallery Resonators Revisited (arXiv:2607.20826)",
+      "year": 2026,
+      "quote": "An ultimate all-optical switch operated by a single photon can realize quantum logic gates, such as a controlled-not or a Fredkin gate. These are highly desirable but not yet achieved elements of an optical quantum computer.",
+      "supports": "2026 年回音壁谐振腔综述：单光子开关构成的量子逻辑门尚未实现。"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.20826",
+      "title": "Strekalov et al.: Nonlinear and Quantum Optics with Whispering Gallery Resonators Revisited (arXiv:2607.20826)",
+      "year": 2026,
+      "quote": "Coupling the resonator light to non-optical quantum system such as atoms, ions, NV centers, quantum dots, and others, potentially leads to quantum sensors and logic gates.",
+      "supports": "2026 年综述把回音壁腔与原子、色心、量子点耦合做逻辑门仍说成「可能」。"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.20826",
+      "title": "Strekalov et al.: Nonlinear and Quantum Optics with Whispering Gallery Resonators Revisited (arXiv:2607.20826)",
+      "year": 2026,
+      "quote": "Key challenges on this path include reducing optical losses and parasitic nonlinear interactions, improving photon-extraction and off-chip collection efficiencies, and achieving stable control of coupled resonator modes.",
+      "supports": "走向可扩展量子光子技术的主要难点，包括稳定控制相互耦合的谐振腔模式。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.103601",
+      "title": "Zhou, Tamura, Chang, Hung: Coupling single atoms to a nanophotonic whispering-gallery-mode resonator via optical guiding (Phys. Rev. Lett. 130, 103601)",
+      "year": 2023,
+      "quote": "realize large atom-photon coupling to a whispering-gallery mode in a microring resonator with a single-atom cooperativity C≳8.",
+      "supports": "单原子与微环回音壁模式的强耦合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.09532",
+      "title": "Margalit et al.: Single-atom trapping in the evanescent field of an integrated photonic resonator (arXiv:2605.09532)",
+      "year": 2026,
+      "quote": "trapping of a single atom on a planar photonic integrated resonator at the subwavelength distances required for strong coupling to the guided modes has remained an outstanding challenge.",
+      "supports": "2026 年才报告在集成微环旁囚禁单个原子，此前一直是难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.09532",
+      "title": "Margalit et al.: Single-atom trapping in the evanescent field of an integrated photonic resonator (arXiv:2605.09532)",
+      "year": 2026,
+      "quote": "at distances of 150-200 nm from the chip surface.",
+      "supports": "囚禁位置离芯片表面 150–200 纳米。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.07800",
+      "title": "Zhou et al.: Near-deterministic single-atom loading on a photonic integrated circuit (arXiv:2606.07800)",
+      "year": 2026,
+      "quote": "we deterministically transfer the delivered atoms into a stationary trap on the microring, achieving 82% (18%) probability of single-(two-)atom transfer.",
+      "supports": "单原子转移到微环上的成功率 82%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.04265",
+      "title": "Evans et al.: Photon-mediated interactions between quantum emitters in a diamond nanocavity (arXiv:1807.04265)",
+      "year": 2018,
+      "quote": "the coupling to the common cavity mode results in a coherent interaction between them, leading to spectrally-resolved superradiant and subradiant states. We use the electronic spin degrees of freedom of the SiV centers to control these optically-mediated interactions.",
+      "supports": "两个硅空位色心经同一纳米腔相互作用，并可用自旋控制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.06485",
+      "title": "Đorđević et al.: Entanglement transport and a nanophotonic interface for atoms in optical tweezers (Science 373, 1511)",
+      "year": 2021,
+      "quote": "Using two atoms in individually-controlled optical tweezers coupled to a nanofabricated photonic crystal cavity, we demonstrate entanglement generation",
+      "supports": "光子晶体腔旁两个原子的纠缠（不是回音壁腔）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.01316",
+      "title": "Knaut et al.: Entanglement of Nanophotonic Quantum Memory Nodes in a Telecom Network (Nature 629, 573)",
+      "year": 2023,
+      "quote": "Long-lived nuclear spin qubits are used to provide second-long entanglement storage and integrated error detection.",
+      "supports": "硅空位色心节点借核自旋把纠缠保存到秒量级；同一摘要报告了 35 公里城区光纤上的纠缠。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.03020",
+      "title": "Wei et al.: Universal distributed blind quantum computing with solid-state qubits (Science 388, 509)",
+      "year": 2024,
+      "quote": "we experimentally demonstrate a universal quantum gate set consisting of single- and two-qubit blind gates over a distributed two-node network.",
+      "supports": "纳米腔色心两节点上的通用门组（不是回音壁腔）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.1849",
+      "title": "Sanaka et al.: Indistinguishable photons from independent semiconductor single-photon devices (arXiv:0903.1849)",
+      "year": 2009,
+      "quote": "indistinguishability of single photons from two independent devices is confirmed via a Hong-Ou-Mandel dip.",
+      "supports": "成书时的基线：2009 年 3 月已演示独立器件的不可区分光子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.03871",
+      "title": "Zhai et al.: Quantum Interference of Identical Photons from Remote GaAs Quantum Dots (arXiv:2106.03871)",
+      "year": 2021,
+      "quote": "using photons from two completely separate GaAs quantum dots.",
+      "supports": "两个分开的量子点之间的双光子干涉，可见度 93%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08347",
+      "title": "Ding et al.: High-efficiency single-photon source above the loss-tolerant threshold for efficient linear optical quantum computing (arXiv:2311.08347)",
+      "year": 2023,
+      "quote": "photon indistinguishability of 0.9856(13), and an overall system efficiency of 0.712(18), simultaneously. This source for the first time reaches the efficiency threshold for scalable photonic quantum computing.",
+      "supports": "高效率、高不可区分度的单光子源。"
+    },
+    {
+      "url": "https://arxiv.org/html/2605.05721",
+      "title": "Patel et al.: Electronic and Photonic Integration of Single Quantum Emitters in 2D Materials (arXiv:2605.05721)",
+      "year": 2026,
+      "quote": "This need becomes even more crucial when moving from a single optimized device to arrays of sources, where device-to-device variability, packaging overhead, and long-term drift can dominate system complexity.",
+      "supports": "2026 年综述：从单个器件到成批光源仍有困难。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: whispering-gallery microresonator atom photon quantum gate；two-qubit gate cavity-mediated nanophotonic solid-state emitters；microring resonator single atoms trapped strong coupling（按日期）；cavity-mediated entangling gate atoms nanophotonic cavity（按日期）；passive photon-atom qubit swap operation（0 条）；whispering-gallery bottle microresonator single atom photon gate（0 条）",
+    "lit.py arxiv: microring resonator array resonance alignment trimming（0 条）；identical photonic crystal cavities tuning array quantum emitters scalable（0 条）；Indistinguishable photons from a single-photon device；按编号取 1807.04265、2105.06485、2310.01316、2311.08347、2412.03020",
+    "tinyfish（research_paper，2022 年起）: two-qubit gate between solid-state emitters mediated by nanophotonic microcavity demonstrated",
+    "tinyfish（research_paper，2021 年起）: whispering gallery mode microresonator cavity QED single atom quantum gate review challenges 2024 2025 2026",
+    "tinyfish（research_paper，2013 年起）: single atom coupled to whispering-gallery-mode microresonator photon-atom SWAP gate",
+    "tinyfish（research_paper，2025 年起）: deterministic two-qubit gate two spins coupled via optical nanocavity on chip experiment 2026",
+    "lit.py fetch: 2607.20826（回音壁谐振腔 2026 年综述）、2605.05721、quantum-journal q-2026-04-21-2075",
+    "lit.py wiki: Optical microcavity；Whispering-gallery wave；--lang zh: 光学微腔（三条都只讲原理，没有说到量子信息处理器的现状）"
+  ],
+  "notes": "判法：「接下去最重要的工作是实现两比特门操作并实验证明其可扩展性」点了具体对象和两个动作，单列一条，记 unsolved；四个「亟需解决的技术和实验难题」都是「如何」「选择何种」「研制」，没有指标，记 open_direction。没有把两比特门记成部分解决：光子与原子之间的交换门只有一个小组的结果，而且它是光子比特和原子比特之间的操作，不是处理器里两个存储比特之间的门；可扩展性没有演示。读法风险：若把「固态光学微腔」放宽到纳米光子晶体腔，2021 年以后的两原子纠缠和 2025 年的两节点门组更接近答案，但可扩展性仍未证明，整篇还是 unsolved。综述里「尚未实现」一句说的是光子开关构成的光学量子逻辑门，不是专指原子与腔的方案，这里只作旁证。单光子源一条：不可区分的单光子在成书前已有演示（2009 年 3 月的预印本；据我记忆 2002 年已有量子点微柱的结果，未核），所以原文要的只能是更实用的光源，而原文没有给指标，不记 solved。没查到的：交换门的期刊论文（只读到会议摘要，页面上部是登录提示，但摘要文字完整）；腔阵列与调谐一条用两组关键词在 arXiv 上返回 0 条，没有再深查，所以那一条的进展写得少。预印本和论文除综述外都只读摘要。"
+}

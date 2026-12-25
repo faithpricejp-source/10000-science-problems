@@ -1,0 +1,148 @@
+{
+  "id": "physics-260",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "奇异滴是设想中由大量上、下、奇夸克组成的小团块，荷质比极低。原文问宇宙线里有没有它，以及最高能量的宇宙线会不会就是它。至今没有找到：PAMELA 卫星在 2006–2009 年的数据里一个也没看到，原文寄予希望的航天飞机 AMS 可疑事例，后来被综述认为多半是本底。但这些只是把流量上限压低，不能证明它不存在，所以问题仍开放。最高能宇宙线的成分目前被解释为普通原子核，没有需要奇异滴的迹象，也没有专门排除它。",
+  "subproblems": [
+    {
+      "name": "宇宙线中有没有奇异滴",
+      "statement": "原文的题目。奇异夸克物质若是强作用体系的基态，奇异滴就可能稳定存在并进入宇宙线；原文认为空间 AMS 实验发现的荷质比约 0.1 的粒子等不明事件很可能与它有关。",
+      "posed": "人们又开始热烈讨论一种由成百上千甚至更多的夸克组成的“粒子”——奇异滴(strangelet)——的可能性，特别是奇异滴在宇宙线中的存在。",
+      "status": "unsolved",
+      "progress": "仍未发现，上限越压越低。PAMELA 2015 年报告：在刚度 1 到约 1000 GV 范围内没有找到这类粒子，对电荷 1–8、质量数 4 到 1.2×10⁵ 的奇异滴给出流量上限。2024 年的综述说，早先航天飞机上 AMS 的两个可疑事例多半是本底，因为后来时间长得多的 AMS-02 没有发现这类事例；这是综述的转述，引用的 AMS-02 数据只涉及电荷为 2 的粒子。更重的奇异物质团方面，ANTARES 中微子望远镜 2022 年用九年数据给出上限，也没有发现。空间站上专门的探测器 SQM-ISS 还在设计。零结果不能证明不存在。"
+    },
+    {
+      "name": "极高能宇宙线是不是奇异滴",
+      "statement": "原文说质子能量过高会与微波背景作用而损失能量，应当出现 GZK 截断，而实验并未明确看到；因此能量高于约 10¹⁹ eV 的宇宙线可能是不受此限制的奇异滴。",
+      "posed": "然而实验观测中并未明确发现这一截断。粒子总能量高于约 $10^{19}\\mathrm{eV}$ 的宇宙线称为极高能宇宙线。它们可能是奇异滴，因为奇异滴原则上不受GZK截断限制",
+      "status": "unsolved",
+      "progress": "提出这一设想的理由在成书前后已经消失：HiRes 和 Auger 两个实验在 2008 年就分别发表了高能端流量骤降的观测，这部分今天已有通行答案，但主要工作在成书前。成书后，Auger 2020 年用 21.5 万个事例测得约 5×10¹⁹ eV 以上能谱急剧变陡。2024 年的综述说，用「河外源发射完全电离的原子核」的模型近十年来能重现包括骤降在内的能谱，平均原子质量随能量增大；但加速这些原子核的源仍未确认，2018 年的综述也说骤降是传播损失还是源的能量上限造成的还不清楚。没有找到针对「最高能宇宙线是奇异滴」的直接检验，所以不能说已被否定。"
+    },
+    {
+      "name": "奇异滴与地球大气、地磁层的作用及地震效应",
+      "statement": "原文说为研究探测效应，有必要弄清奇异滴怎样穿过大气、被地磁层俘获、穿过地球时怎样影响地震。没有完成判据。",
+      "posed": "弄清奇异滴跟地球大气的作用，被地球磁层的俘获",
+      "status": "open_direction",
+      "progress": "对象没有找到，只能按模型做模拟和给上限。ANTARES 的分析模拟了奇异物质团穿过介质的过程；空间站上的 Mini-EUSO 望远镜用 42 小时的观测数据估算了从大气发光径迹能得到的流量上限。PAMELA 论文指出，空间直接搜寻的好处正是不必假定奇异滴与大气怎样作用。"
+    }
+  ],
+  "frontier": "（1）空间直接搜寻：PAMELA 2015 年给出电荷 1–8 的流量上限，没有候选事例；综述称 AMS-02 也没有发现。（2）间接搜寻：2009 年的月壤质谱搜寻没有发现；ANTARES 2022 年给出重奇异物质团的上限，约 5×10⁻¹⁷ cm⁻² s⁻¹ sr⁻¹。（3）极高能宇宙线：能谱骤降已确立，主流解释是普通原子核。（4）原文开头提到的多夸克态有了实验进展：LHCb 2015 年报告了与五夸克态相符的 J/ψp 共振，但这种含粲夸克的短寿命强子不是奇异滴。（5）下一步是空间站上的 SQM-ISS 探测器。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.115.111101",
+      "title": "PAMELA Collaboration: New Upper Limit on Strange Quark Matter Abundance in Cosmic Rays with the PAMELA Space Experiment (Phys. Rev. Lett. 115, 111101)",
+      "year": 2015,
+      "quote": "no such particles were found in the data collected by PAMELA between 2006 and 2009. An upper limit on the strangelet flux in cosmic rays was therefore set for particles with charge 1≤Z≤8 and mass 4≤A≤1.2×105.",
+      "supports": "PAMELA 没有发现奇异滴并给出流量上限（质量数上限 1.2×10⁵，缓存把上标读平）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.115.111101",
+      "title": "PAMELA Collaboration: New Upper Limit on Strange Quark Matter Abundance in Cosmic Rays with the PAMELA Space Experiment (Phys. Rev. Lett. 115, 111101)",
+      "year": 2015,
+      "quote": "without any assumption on their interaction model with Earth’s atmosphere and the long-term stability in terrestrial and lunar rocks",
+      "supports": "空间直接搜寻不依赖奇异滴与大气作用的模型。"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.12094v1",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "probably due to background, since the following, much longer, AMS-02 mission has found no events",
+      "supports": "综述：AMS-01 的两个可疑事例多半是本底，AMS-02 没有发现。"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.12094v1",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "future experiments could be designed more effectively to search for these elusive particles",
+      "supports": "2024 年的综述仍把奇异滴当作有待寻找的粒子。"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.12094v1",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "SQM-ISS, aiming for direct detection of SQM, is being designed to be placed on the ISS in the next years",
+      "supports": "下一代空间直接探测器仍在设计。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.11689",
+      "title": "ANTARES Collaboration: Limits on the nuclearite flux using the ANTARES neutrino telescope",
+      "year": 2022,
+      "quote": "Upper limits on the nuclearite flux for masses up to $10^{17}$ GeV/c$^{2}$ at the level of $\\sim 5 \\times 10^{-17}$ cm$^{-2}$ s$^{-1}$ sr$^{-1}$ are obtained.",
+      "supports": "重奇异物质团也没有发现，只有上限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.01114",
+      "title": "Piotrowski et al.: Towards observations of nuclearites in Mini-EUSO",
+      "year": 2022,
+      "quote": "we show potential limits on the flux of nuclearites after collecting 42 hours of observations data",
+      "supports": "从大气发光径迹搜寻奇异物质团的方法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.5055",
+      "title": "Han et al.: Search for stable Strange Quark Matter in lunar soil (Phys. Rev. Lett. 103, 092302)",
+      "year": 2009,
+      "quote": "No strangelets were found in the experiment.",
+      "supports": "月壤搜寻的零结果（2009 年 3 月预印本，与成书同时）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/astro-ph/0703099",
+      "title": "HiRes Collaboration: First Observation of the Greisen-Zatsepin-Kuzmin Suppression (Phys. Rev. Lett. 100, 101101)",
+      "year": 2007,
+      "quote": "has observed the Greisen-Zatsepin-Kuzmin suppression (called the GZK cutoff) with a statistical significance of five standard deviations",
+      "supports": "成书前 HiRes 已观测到高能端骤降（2008 年发表）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0806.4302",
+      "title": "Pierre Auger Collaboration: Observation of the suppression of the flux of cosmic rays above 4×10¹⁹ eV (Phys. Rev. Lett. 101, 061101)",
+      "year": 2008,
+      "quote": "consistent with the prediction by Greisen and by Zatsepin and Kuz'min",
+      "supports": "成书前 Auger 独立看到同样的骤降。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2008.06488",
+      "title": "Pierre Auger Collaboration: Features of the energy spectrum of cosmic rays above 2.5×10¹⁸ eV (Phys. Rev. Lett. 125, 121106)",
+      "year": 2020,
+      "quote": "evolving to $5.1\\pm0.3\\textrm{ (stat.)} \\pm 0.1\\textrm{ (sys.)}$ beyond $5{\\times} 10^{19}$ eV",
+      "supports": "约 5×10¹⁹ eV 以上能谱急剧变陡。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13077",
+      "title": "Biteau: What do we know about cosmic rays with energies above 5 EeV?",
+      "year": 2024,
+      "quote": "Synthetic models of extragalactic source populations emitting fully ionized atoms have allowed us to reproduce the cosmic-ray flux beyond the ankle for almost a decade.",
+      "supports": "主流模型用普通原子核解释极高能宇宙线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.13077",
+      "title": "Biteau: What do we know about cosmic rays with energies above 5 EeV?",
+      "year": 2024,
+      "quote": "The population of astrophysical sources responsible for accelerating these nuclei remains unidentified",
+      "supports": "源仍未确认。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.00343",
+      "title": "Gora: The Pierre Auger Observatory: review of latest results and perspectives",
+      "year": 2018,
+      "quote": "it is still unclear if this suppression is caused by the propagation of cosmic rays or rather by energy limitation of their sources",
+      "supports": "骤降的成因（传播损失还是源的能量上限）尚不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.03414",
+      "title": "LHCb: Observation of J/ψp resonances consistent with pentaquark states in Λb→J/ψK⁻p decays (Phys. Rev. Lett. 115, 072001)",
+      "year": 2015,
+      "quote": "Observations of exotic structures in the $J/ψp$ channel, that we refer to as pentaquark-charmonium states",
+      "supports": "多夸克态的实验进展，属原文引言部分。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: strangelet search cosmic rays upper limit flux AMS-02 PAMELA results no strangelets",
+    "tinyfish（research_paper，2024 年起，专查近年进展）: strangelets in cosmic rays search strange quark matter 2024 2025 2026 AMS-02 heavy low charge-to-mass candidate review（返回 0 条）",
+    "tinyfish（网页）: Search for strangelets AMS-02 International Space Station strange quark matter flux limit preliminary results charge-to-mass",
+    "lit.py arxiv（2009 年起按日期）: strangelet search cosmic rays；strangelets AMS-02；strange quark matter dark matter early universe nugget；nuclearites search；strangelets terrestrial atmosphere propagation；Auger energy spectrum suppression mass composition ultra-high energy",
+    "lit.py arxiv: GZK strangelets ultra-high energy（arXiv 接口限流 429，没有结果）",
+    "lit.py fetch: PRL 115, 111101 摘要页、2404.12094（HTML 与 PDF）、1801.10310（PAMELA 十年综述）、2412.13077；academic.oup.com 上的 MNRAS 正式版被拦（403），改读 arXiv 版"
+  ],
+  "notes": "零结果只能压低上限，不能证明没有，所以第一条记 unsolved。AMS-02 合作组自己发表的奇异滴搜寻论文没有找到，「AMS-02 没有发现」出自综述（作者之一 Casolino 是 PAMELA 搜寻论文的通信作者），所引 AMS-02 数据只画出电荷为 2 的上限。GZK 截断：原文说「实验观测中并未明确发现这一截断」，而 HiRes（2007 年 3 月预印本，2008 年发表）和 Auger（2008 年）的观测都早于成书；这句话是引出「可能是奇异滴」的理由，并入第二条，没有单列。若把「有没有高能端骤降」单列并按今天有没有公认答案判，它是 solved，整篇会变成 partially_solved。开头的「可否存在多夸克态」是引出奇异滴的引言，没有单列；若单列，LHCb 2015 年以来的发现会使它成为 solved、整篇变成 partially_solved，但那与题目问的奇异滴是两回事，本次也没有专门查多夸克态的综述。「大块奇异夸克物质是强作用基态」的猜想（Witten 1984）是背景，至今未定，原文没有把它列为本篇的问题。第二条中「没有找到直接检验」是检索所见：专门的一次 arXiv 检索因限流没有完成，不能当作不存在。2009 年 3 月的月壤搜寻（同年发表）与成书同时，按基线处理。2025 年有两篇预印本（arXiv:2507.12817、2511.19799）讨论用伽马射线望远镜从致密星 HESS J1731-347 寻找奇异滴，属设想，没有写进 frontier。"
+}

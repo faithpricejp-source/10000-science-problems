@@ -1,0 +1,245 @@
+{
+  "id": "physics-196",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文讨论用固态系统做量子态操纵和传输的几个难点。一件已经做成：在实验上让 GHz 的纳米（微）机械振子与人工原子相干耦合，2010 年首次实现，之后多个小组用不同结构重复，已成为一个领域。没有做成的有三件：常温下用固态系统长距离传递量子信息；让自旋链完美传输摆脱格点数目的限制（理想模型里有绕开的办法，实际仍受误差和噪声限制）；弄清 1/f 低频噪声的机制。其余是没有完成判据的研究方向。",
+  "subproblems": [
+    {
+      "name": "GHz 纳米机械共振器件与人工原子的相干耦合",
+      "statement": "在实验上实现 GHz 频率的机械共振器件与人工原子（超导量子比特）的相干耦合。",
+      "posed": "最终在实验上实现 GHz 纳米机械共振器件与各种人工原子的相干耦合对于物理学是重大挑战。",
+      "status": "solved",
+      "progress": "2010 年 O'Connell 等把约 6 GHz 的薄膜体声波振子与超导量子比特强耦合，把机械模式冷却到量子基态并可控地产生单个声子。2018–2019 年别的小组用表面声波、体声波和纳米机械振子各自实现了与超导量子比特的耦合和声子态操控。2020 年的综述称 2010 年的结果开出了量子声学这一领域。"
+    },
+    {
+      "name": "常温固态系统中的长距离量子信息传递",
+      "statement": "怎样在常温下用实际的固态系统实现长距离的量子信息传递。",
+      "posed": "怎样在常温下用实际的固态系统实现长距离的信息传递是一个没有彻底解决的问题。",
+      "status": "unsolved",
+      "progress": "没有做成。2010 年有理论方案：经室温下的无极化自旋链耦合相距微米的金刚石色心；2012 年的误差分析认为可预见的系统离量子计算所需保真度可能差得很远。实验上，2012 年在室温下实现了两个色心自旋的纠缠，距离 25 nm。2022 年的室温固态量子中继仍是理论方案。"
+    },
+    {
+      "name": "能谱有共度的完美传输方案怎样摆脱格点数目的限制",
+      "statement": "靠逐点设计耦合实现完美传输时，格点一多，中间的耦合就要很强；怎样克服。",
+      "posed": "然而，这种方案要求的格点数目不能太多，否则中间格点的耦合强度就会变得太大。怎样克服这个困难尚需进一步研究。",
+      "status": "unsolved",
+      "progress": "理想模型里已有绕开的办法：中间耦合保持均匀，只调两端各两个耦合，任意长的一维链保真度可超过 0.99（2012 年）；另一小组也得出只调边界可与逐点设计相当。但链越长对耦合误差越敏感，长度仍受限制；2025–2026 年在超导处理器上的实验只有几个到二十个左右的格点，并受噪声限制。"
+    },
+    {
+      "name": "1/f 低频噪声的根本机制",
+      "statement": "固态或机械器件中 1/f 低频噪声的微观起源是什么。",
+      "posed": "其中的关键是要考虑固态或机械器件噪音结构的独特性质,如 1/f 的低频噪音(其根本机制现在人们还极不清楚)。",
+      "status": "unsolved",
+      "progress": "没有弄清。通行的模型是大量双态涨落子叠加出 1/f 谱；磁通噪声的共识到「来自器件表面的自旋」为止。2016 年有实验把吸附的氧分子认作主要来源，处理表面后噪声功率降到原来的五分之一以下；2026 年的第一性原理模拟与实验趋势一致。但 2023 年的论文仍说这些自旋是什么、怎样相互作用不清楚，2024 年的综述说研究了 50 年仍不清楚，2026 年 9 月的论文说微观理解仍不完整。"
+    },
+    {
+      "name": "克服量子临界环境造成的退相干",
+      "statement": "量子比特与处在量子临界点的自旋链耦合时退相干增强；原文说还没有系统的理论方法克服它。",
+      "status": "open_direction",
+      "progress": "图像有修正：2017 年的理论工作指出，环境接近量子相变对加速退相干既不充分也不必要，关键在有没有与比特耦合的传播准粒子。2024 年发表的实验显示自旋回波能滤掉经典低频噪声，滤不掉量子临界涨落。没有查到系统的克服办法。"
+    },
+    {
+      "name": "人工制备、操控量子态和处理量子信息的尺度、精度与原理极限",
+      "statement": "原文的总问：能在多大的时空和能量尺度上制备、操纵量子态；控制的精度是多少，有没有原理性极限；用具体系统做逻辑门、存储、传输时是否也有原理极限。没有限定对象、尺度和精度，定不出完成的日子。",
+      "status": "open_direction",
+      "progress": "量子速度极限的理论已经系统化，给出任何量子系统演化快慢的原理性界限。规模化方面，2024 年超导量子处理器用 101 个比特做成低于阈值的表面码存储，逻辑比特寿命是最好物理比特的 2.4 倍。"
+    },
+    {
+      "name": "量子纠缠与量子关联的关系（能隙、有限关联长度与长距离传输的矛盾）",
+      "statement": "数据总线要有能隙才稳定，但能隙使关联长度有限，看来与长距离传输矛盾；原文说纠缠与关联的关系是需要深入探讨的关键问题，没有给出具体命题。",
+      "status": "open_direction",
+      "progress": "有了成书后的定理：2012 年证明一维态的关联若按指数衰减，纠缠熵就服从面积律（有能隙的一维基态是成书前已证的特例）。这说明了关联长度对纠缠的限制，但没有、也谈不上把「两者的关系」整体做完。"
+    },
+    {
+      "name": "超导人工原子的理论问题（平面超导电势分布的量子化及向经典过渡、半经典效应对纠缠的影响）",
+      "statement": "原文说有诸多理论问题有待进一步探讨，以这两项为例，没有给出可判定的命题。",
+      "status": "open_direction",
+      "progress": "这两项没有查到直接对应的综述结论。超导电路与各种玻色子模式的耦合本身已发展成成熟的混合量子系统领域（2020 年综述）。"
+    }
+  ],
+  "frontier": "（1）机械振子与人工原子：2010 年首次在约 6 GHz 振子上做到强耦合和单声子控制；2018 年用表面声波和体声波振子做出声子叠加态和多声子数态，2019 年分辨出单个声子的能级。（2）室温固态传输：实验上的室温纠缠距离是 25 nm，微米级自旋链和室温中继都还是理论方案。（3）自旋链传输：理论上任意长的链可用均匀耦合加端点优化达到 0.99 以上；硬件实验在 20 个格点左右以内，4 个比特的完美传输成功率约 0.725。（4）1/f 噪声：共识到「来自表面自旋」，微观机制没有定论。（5）量子临界环境：动力学去耦对经典噪声有效，对量子临界涨落无效。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20237473/",
+      "title": "O'Connell et al.: Quantum ground state and single-phonon control of a mechanical resonator (Nature 464, 697)",
+      "year": 2010,
+      "quote": "we show that we can cool a mechanical mode to its quantum ground state by using a microwave-frequency mechanical oscillator-a 'quantum drum'-coupled to a quantum bit, which is used to measure the quantum state of the resonator. We further show that we can controllably create single quantum excitations (phonons) in the resonator",
+      "supports": "首次把微波频率的机械振子与超导量子比特相干耦合，并可控地产生单个声子。"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10231749",
+      "title": "Clerk, Lehnert, Bertet, Petta, Nakamura: Hybrid quantum systems with circuit quantum electrodynamics（综述，Nature Physics 16, 257）",
+      "year": 2020,
+      "quote": "strong, resonant piezoelectric coupling to a tunable superconduct- ing qubit26. This seminal result spawned a new field of quantum",
+      "supports": "别的小组的综述把 6 GHz 振子与超导量子比特的强共振耦合当作既成事实，称它开出了量子声学这一领域（引文跨行处的连字符是 PDF 断行）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.07308",
+      "title": "Satzinger et al.: Quantum control of surface acoustic wave phonons (Nature 2018)",
+      "year": 2018,
+      "quote": "We strongly couple a surface acoustic wave resonator to a superconducting qubit, using the qubit to control and measure quantum states in the mechanical resonator.",
+      "supports": "表面声波振子与超导量子比特强耦合，并做出声子叠加态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.07426",
+      "title": "Chu et al.: Creation and control of multi-phonon Fock states in a bulk acoustic wave resonator (Nature 2018)",
+      "year": 2018,
+      "quote": "we demonstrate the controlled generation of multi-phonon Fock states in a macroscopic bulk-acoustic wave resonator",
+      "supports": "耶鲁小组独立实现：用超导量子比特在体声波振子里产生多声子数态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.04681",
+      "title": "Arrangoiz-Arriola et al.: Resolving the energy levels of a nanomechanical oscillator",
+      "year": 2019,
+      "quote": "we build a hybrid platform that integrates nanomechanical piezoelectric resonators with a microwave superconducting qubit on the same chip",
+      "supports": "纳米机械振子与超导量子比特同芯片集成，分辨出单个声子的能级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.2762",
+      "title": "Yao et al.: Robust Quantum State Transfer in Random Unpolarized Spin Chains (Phys. Rev. Lett. 106, 040505)",
+      "year": 2010,
+      "quote": "As an example, we demonstrate that it can be used to attain strong coherent coupling between Nitrogen-Vacancy centers separated by micrometer distances at room temperature.",
+      "supports": "理论方案：经无极化自旋链，室温下可耦合相距微米的金刚石色心。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1210.6886",
+      "title": "Ping, Lovett, Benjamin, Gauger: Practicality of spin chain 'wiring' in diamond quantum technologies (Phys. Rev. Lett. 110, 100503)",
+      "year": 2012,
+      "quote": "foreseeable systems may fall far short of the fidelities required for QC",
+      "supports": "对上述室温自旋链方案的误差分析：可预见的系统离量子计算要求的保真度可能差得很远。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.2804",
+      "title": "Dolde et al.: Room temperature entanglement between distant single spins in diamond",
+      "year": 2012,
+      "quote": "demonstrating nuclear spin entanglement over a length scale of 25 nm",
+      "supports": "室温固态实验：两个色心自旋纠缠（保真度 0.67），核自旋纠缠距离 25 nm。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.06611",
+      "title": "Ji et al.: Proposal for room-temperature quantum repeaters with nitrogen-vacancy centers and optomechanics (Quantum 6, 669)",
+      "year": 2022,
+      "quote": "Our work shows that long-distance quantum networks made of solid-state components that operate at room temperature are within reach of current technological capabilities.",
+      "supports": "2022 年：室温固态器件组成的长距离量子网络仍是理论方案，作者只说「技术上可及」。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1203.5516",
+      "title": "Apollaro et al.: 99%-fidelity ballistic quantum-state transfer through long uniform channels (Phys. Rev. A 85, 052319)",
+      "year": 2012,
+      "quote": "Quantum-state transfer with fidelity higher than 0.99 can be achieved in the ballistic regime of an arbitrarily long one-dimensional chain with uniform nearest-neighbor interaction, except for the two pairs of mirror symmetric extremal bonds",
+      "supports": "理想模型：中间耦合保持均匀，只调两端各两个耦合，任意长的链保真度可超过 0.99。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1111.2238",
+      "title": "Zwick, Álvarez, Stolze, Osenda: Spin chains for robust state transfer (Phys. Rev. A 85, 012318)",
+      "year": 2011,
+      "quote": "transfer efficiency comparable or better than that of the most robust engineered systems can also be reached in boundary-controlled chains without the demanding engineering of a large number of couplings",
+      "supports": "另一小组：只调边界耦合的链，效果可与逐个调耦合的链相当。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1111.2238",
+      "title": "Zwick, Álvarez, Stolze, Osenda: Spin chains for robust state transfer (Phys. Rev. A 85, 012318)",
+      "year": 2011,
+      "quote": "the transfer fidelity becomes more sensitive to the perturbations",
+      "supports": "链越长，传输保真度对耦合误差越敏感，长度仍受限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.18626",
+      "title": "Ge, Wu, Wang: Enhanced Algorithmic Perfect State Transfer on IBM Quantum Computers",
+      "year": 2025,
+      "quote": "the corresponding experiment on IBM quantum computers demonstrates low transmission success probability (SP) due to noises",
+      "supports": "2025 年在超导量子计算机上做完美态传输，受噪声限制成功率低（4 个比特约 0.725）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.20855",
+      "title": "Awuah, Guo: Perfect and peak state transfer on IBM quantum hardware",
+      "year": 2026,
+      "quote": "for $n$ up to $20$",
+      "supports": "2026 年在 IBM 处理器上做到 n 至 20 的加权路径，链长仍是二十上下。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2401.11989",
+      "title": "Falci, Hakonen, Paladino: 1/f noise in quantum nanoscience（综述）",
+      "year": 2024,
+      "quote": "In spite of 50 years of investigations, the origin of flux noise in SQUIDs is still poorly understood.",
+      "supports": "2024 年综述：研究了 50 年，磁通噪声的起源仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.07804",
+      "title": "Rower et al.: Evolution of 1/f Flux Noise in Superconducting Qubits with Weak Magnetic Fields (Phys. Rev. Lett. 130, 220602)",
+      "year": 2023,
+      "quote": "Though a consensus has emerged attributing flux noise to surface spins, their identity and interaction mechanisms remain unclear, prompting further study.",
+      "supports": "共识只到「磁通噪声来自表面自旋」，自旋是什么、怎样相互作用仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.03059",
+      "title": "Kruti, Riwar: Flux noise without flux tunability in superconducting qubits",
+      "year": 2026,
+      "quote": "However, our microscopic understanding remains incomplete, and basic effects like Faraday's law of induction have only very recently come into focus.",
+      "supports": "2026 年 9 月：磁通噪声的微观理解仍不完整。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.00877",
+      "title": "Kumar et al.: Origin and Suppression of 1/f Magnetic Flux Noise (Phys. Rev. Applied 6, 041001)",
+      "year": 2016,
+      "quote": "We observe a suppression of static spin susceptibility by more than an order of magnitude and a suppression of $1/f$ magnetic flux noise power spectral density by more than a factor of 5.",
+      "supports": "把吸附氧分子认作主要来源，处理表面后磁通噪声功率谱降到原来的五分之一以下。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.09471",
+      "title": "Ray et al.: Field-Dependent Qubit Flux Noise Simulated from Materials-Specific Disordered Exchange Interactions",
+      "year": 2026,
+      "quote": "Calculated trends agree with experiment, demonstrating that a surface harboring paramagnetic adsorbates arranged with materials-specific disorder and interactions captures the various properties of magnetic flux noise observed in superconducting circuits.",
+      "supports": "2026 年从第一性原理出发的氧分子吸附层模拟，趋势与实验一致，支持吸附自旋的解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.09417",
+      "title": "Jafari, Johannesson: Decoherence from spin environments: Loschmidt echo and quasiparticle excitations (Phys. Rev. B 96, 224302)",
+      "year": 2017,
+      "quote": "the closeness of an environment to a quantum phase transition is neither a sufficient nor a necessary condition for an accelerated decoherence rate of a qubit",
+      "supports": "修正了原文的图像：环境接近量子相变，对退相干加速既不充分也不必要。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.13244",
+      "title": "Nian et al.: Spin-echo and quantum versus classical critical fluctuations in TmVO4 (Phys. Rev. Lett. 132, 216502)",
+      "year": 2023,
+      "quote": "while dynamical decoupling schemes can be quite effective in eliminating classical noise in a qubit, a quantum critical environment may lead to rapid entanglement and decoherence",
+      "supports": "实验：自旋回波能滤掉经典低频噪声，滤不掉量子临界涨落。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.08023",
+      "title": "Deffner, Campbell: Quantum speed limits: from Heisenberg's uncertainty principle to optimal quantum control（综述，J. Phys. A 50, 453001）",
+      "year": 2017,
+      "quote": "In its modern formulation, the uncertainty relation is understood as setting a fundamental bound on how fast any quantum system can evolve.",
+      "supports": "量子速度极限给出演化快慢的原理性界限，是「控制有没有原理极限」的一部分答案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.13687",
+      "title": "Google Quantum AI: Quantum error correction below the surface code threshold (Nature 638, 920)",
+      "year": 2024,
+      "quote": "culminating in a 101-qubit distance-7 code with 0.143% $\\pm$ 0.003% error per cycle of error correction. This logical memory is also beyond break-even, exceeding its best physical qubit's lifetime by a factor of 2.4 $\\pm$ 0.3.",
+      "supports": "超导量子比特集成后，纠错使逻辑比特的寿命超过最好的物理比特。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.2947",
+      "title": "Brandão, Horodecki: Exponential Decay of Correlations Implies Area Law (Commun. Math. Phys. 333, 761)",
+      "year": 2012,
+      "quote": "We prove that a finite correlation length, i.e. exponential decay of correlations, implies an area law for the entanglement entropy of quantum states defined on a line.",
+      "supports": "一维情形：关联长度有限就推出纠缠熵的面积律，是纠缠与关联关系上的一条定理。"
+    }
+  ],
+  "searches": [
+    "lit.py fetch: nature.com/articles/nature08967（503）；改读 PubMed 20237473；par.nsf.gov 上 Clerk 等 2020 年综述全文",
+    "lit.py arxiv: nanomechanical / quantum ground state single-phonon control mechanical resonator / circuit quantum acoustodynamics review / --id 1804.07426、1804.07308、1902.04681、1703.00342",
+    "lit.py arxiv: quantum state transfer spin chain long uniform channel fidelity / state transfer spin chain optimized boundary couplings / quantum state transfer spin chain review / perfect state transfer superconducting qubits experiment",
+    "lit.py arxiv: room temperature solid-state quantum spin chain state transfer nitrogen-vacancy / room temperature entanglement solid-state spins nitrogen-vacancy distance；读 2605.30005、2510.15630 两篇综述（未引用）",
+    "lit.py arxiv: decoherence critical environment spin dynamical decoupling / microscopic origin 1/f flux noise（按日期排序）",
+    "tinyfish（research_paper，2022 年起）: room temperature solid-state quantum information transfer spin chain coherent coupling distant NV centers review challenge",
+    "tinyfish（research_paper，2018 年起）: review quantum acoustics mechanical resonators coupled to superconducting qubits first demonstration O'Connell 2010 strong coupling",
+    "tinyfish（research_paper，2010 年起）: suppressing decoherence of a qubit coupled to a spin chain near quantum critical point, Loschmidt echo, dynamical decoupling control",
+    "tinyfish（research_paper，2023 年起，查 2024–2026 进展）: perfect state transfer engineered couplings scaling with chain length limitation alternative weak boundary coupling superconducting qubits experiment 2024 2025（无直接结果）"
+  ],
+  "notes": "整篇的「部分解决」只靠机械振子一条撑着。它算原文自己的未决问题，因为原文写的是「最终在实验上实现……是重大挑战」：点名了对象（GHz 机械共振器件）、动作（与人工原子相干耦合），有自己的完成判据。按「首次做到、并被别的小组重复」判，依据是「最终在实验上实现」；不是按「可作实用数据总线」判。原文的人工原子指超导量子比特，已做成的正是这一类；「各种人工原子」若要求包括量子点等，没有核查。基线：原文说 GHz 振子「恰好可以」与量子比特耦合，是说可行；LaHaye 等 2009 年 6 月的 Nature 459, 960（O'Connell 论文的文献表列有此条）用超导量子比特测了纳米机械运动，与成书几乎同时，频率在 MHz 量级（频率和月份凭记忆），不是 GHz；所以 2010 年的结果算成书后。O'Connell 等的器件是薄膜体声波振子，尺寸是微米级，原文写「纳米机械」，这里按同一问题处理；2019 年 Arrangoiz-Arriola 等的器件是纳米机械振子，也做到了。格点数目一条：端点弱耦合的办法成书前就有（缓存的 Zwick 等论文引了更早的弱耦合结果，代价是传输慢），快速、高保真的版本在 2010–2012 年；若只按理想模型判，这一条可记 solved，整篇仍是 partially_solved；记 unsolved 是因为长度在有误差的实际系统里仍受限制，这是我的判断。量子临界退相干一条原文说「没有系统的理论方法」，定不出完成的日子，记方向；若改记 unsolved，整篇不变。1/f 噪声与 physics-195 是同一问题，判定一致。原文第一段的四处发问列成一条方向性子问题。多比特集成后相干性更脆弱一句是背景，没有单列。Clerk 等综述的引文取自双栏 PDF，跨行连字符照缓存原样。nature.com 的固定页面抓不到，用 PubMed 编号页。"
+}

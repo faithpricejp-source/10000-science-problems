@@ -1,0 +1,150 @@
+{
+  "id": "physics-197",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问的是有噪声的量子信道到底能传多少信息，落到两件具体的事。第一件：用彼此纠缠的信号去传经典信息，会不会比不用纠缠传得更多（即 Holevo 量是否可加）？今天有公认答案：会，可加性猜想是错的。但这个答案由 Hastings 在 2008 年 9 月给出、2009 年 4 月发表，与成书同时，按本项目现行做法不算成书后的进展，暂记未解决（怎么记正待拍板）。第二件：信道传输量子态的能力（量子容量）怎样才能真正算出来？这件事至今没有一般办法，近年的结果反而显示它很可能算不出来，目前只有几类特殊信道有简单公式；2026 年 12 月有预印本称噪声很小时也有，尚未经同行评审。",
+  "frontier": "（1）可加性的基线：Hastings 用随机构造证明可加性不成立，2008 年 9 月贴出预印本，发表在 Nature Physics 2009 年第 4 期。（2）成书后的核实和简化：Fukuda、King、Moser 2009 年 5 月贴出逐步展开的证明，2010 年发表；Aubrun、Szarek、Werner 2010 年用凸几何里的 Dvoretzky 定理重新推出，2011 年发表。Holevo 2020 年的综述把它当既成事实。（3）构造仍以随机为主：2026 年有预印本给出确定性算法的构造，另有预印本把反例推广到所有正的 Rényi 阶数。（4）量子容量的难处：Cubitt 等 2015 年证明，对任意 n 都有这样的信道，用 n 次时相干信息为零而容量不为零，所以没有固定的次数够用。Bhattacharyya、Mehta、Zhao 的论文（2026 年 FOCS 会议）证明一般信道的量子容量至少是 QMA 难的，并说「不可计算」有大量迹象但还没有正式证明。（5）最新的局部结果：Bhalerao 等 2026 年 12 月 14 日贴出预印本，称噪声足够小时量子容量恰好等于只用一次信道的相干信息，对最常用的量子比特退极化信道，总错误概率不超过 0.0444 即成立；同一篇又称在容量消失的门槛附近，任何固定的使用次数都不够。次日 Khodaiemehr 和 Feng 贴出的另一篇预印本仍说退极化信道的容量在 0 到 1/4 之间没有一处已知，只对稳定子码证明了类似的结论。这两篇才贴出十来天，没有查到同行回应。",
+  "subproblems": [
+    {
+      "name": "经典容量的可加性（Holevo 量是否可加）",
+      "statement": "信号态之间的纠缠能否提升量子信道的经典信息容量，即 Holevo 量对信道张量积是否总取等号；它与形成纠缠、最小输出熵的可加性等价。",
+      "posed": "然而现在人们关心的是能否把其中的大于号“>”去掉",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：Hastings 2008 年 9 月贴出、2009 年 4 月发表随机构造的反例，证明可加性不成立，纠缠的信号确实可以提高容量。成书后 2010—2011 年有两组人给出展开或更简短的证明，2020 年的综述把它当既成事实。"
+    },
+    {
+      "name": "量子容量的有效计算",
+      "statement": "量子信道的量子容量等于信道使用次数趋于无穷时的相干信息，能否找到不必取这个极限的公式或有效的计算方法。",
+      "posed": "但是如何有效的计算这一相干信息量是一个非常困难的问题",
+      "status": "unsolved",
+      "progress": "一般信道仍没有可用的公式或算法。2015 年证明任何固定的使用次数都不够，2026 年证明一般情形是 QMA 难的，是否不可计算还没有证明。可降解信道等特殊类别的公式可以简化；2026 年 12 月的预印本称低噪声时容量就是单次使用的相干信息，还未经评审。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0809.3972",
+      "title": "Hastings: Superadditivity of communication capacity using entangled inputs（Nature Physics 5, 255, 2009；读的是 arXiv 摘要）",
+      "year": 2009,
+      "quote": "While additivity is widely believed to be true, there is no proof. Here we show that additivity is false, by constructing a random counter-example.",
+      "supports": "可加性被否证；与成书同时的基线。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.15210",
+      "title": "Leung, Lovitz, Nechita, Wu: Counterexamples to additivity of minimum output p-Rényi entropy（文献表）",
+      "year": 2026,
+      "quote": "Superadditivity of communication capacity using entangled inputs,” Nature Physics, vol. 5, no. 4, pp. 255–257, 2009.",
+      "supports": "Hastings 论文发表于 2009 年第 4 期，早于成书（2009 年 5 月）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0905.3697",
+      "title": "Fukuda, King, Moser: Comments on Hastings' Additivity Counterexamples（arXiv 摘要）",
+      "year": 2009,
+      "quote": "In this paper we present an expanded version of Hastings' proof.",
+      "supports": "作者以外的人把证明逐步展开。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1003.4925",
+      "title": "Aubrun, Szarek, Werner: Hastings' additivity counterexample via Dvoretzky's theorem（arXiv 摘要）",
+      "year": 2010,
+      "quote": "The goal of this note is to show that Hastings' counterexample to the additivity of minimal output von Neumann entropy can be readily deduced from a sharp version of Dvoretzky's theorem on almost spherical sections of convex bodies.",
+      "supports": "独立的更简短证明。"
+    },
+    {
+      "url": "https://quantum-electronics.ru/wp-content/uploads/2020/en/5/17285.pdf",
+      "title": "Holevo: Quantum channel capacities（Quantum Electronics 50, 2020，综述）",
+      "year": 2020,
+      "quote": "This question remained open until 2008, when Hastings [10],",
+      "supports": "综述写明这个问题到 2008 年为止才不再开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.15210",
+      "title": "Leung, Lovitz, Nechita, Wu: Counterexamples to additivity of minimum output p-Rényi entropy（引言）",
+      "year": 2026,
+      "quote": "Hastings then disproved additivity at p = 1 through a random finite-dimensional construction [7].",
+      "supports": "2026 年的论文把否证当既成事实；p=1 就是与经典容量等价的那一种熵。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.15210",
+      "title": "Leung, Lovitz, Nechita, Wu: Counterexamples to additivity of minimum output p-Rényi entropy（arXiv 摘要）",
+      "year": 2026,
+      "quote": "In this work, we prove that for every $p>0$ there exist finite-dimensional quantum channels whose minimum output $p$-Rényi entropies violate additivity.",
+      "supports": "反例推广到所有正的 Rényi 阶数（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.31081",
+      "title": "Zhen, Zhu, Chen, Wang: Deterministic Minimum-Output-Entropy Nonadditivity（arXiv 摘要）",
+      "year": 2026,
+      "quote": "We give a deterministic realization of the finite-dimensional quadratic certificate underlying Collins's mixed-unitary proof of minimum-output-entropy nonadditivity.",
+      "supports": "2026 年的确定性构造（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1408.5115",
+      "title": "Cubitt, Elkouss, Matthews, Ozols, Perez-Garcia: Unbounded number of channel uses are required to see quantum capacity（Nat. Commun. 6, 7739, 2015；arXiv 摘要）",
+      "year": 2014,
+      "quote": "for any n, there are channels for which the coherent information is zero for n uses, but which nonetheless have capacity. This may be a first indication that the quantum capacity is uncomputable.",
+      "supports": "固定次数的相干信息不足以判断量子容量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.22471",
+      "title": "Bhattacharyya, Mehta, Zhao: On the undecidability of quantum channel capacities（FOCS 2026；arXiv 摘要 v3）",
+      "year": 2026,
+      "quote": "While there is overwhelming evidence suggesting that quantum channel capacities may be uncomputable, a formal proof of any such statement is elusive.",
+      "supports": "能否计算仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.22471",
+      "title": "Bhattacharyya, Mehta, Zhao: On the undecidability of quantum channel capacities（FOCS 2026；arXiv 摘要 v3）",
+      "year": 2026,
+      "quote": "We show that, for a general quantum channel, it is QMA-hard to compute its quantum capacity",
+      "supports": "一般量子容量是 QMA 难的。"
+    },
+    {
+      "url": "https://quantum-electronics.ru/wp-content/uploads/2020/en/5/17285.pdf",
+      "title": "Holevo: Quantum channel capacities（Quantum Electronics 50, 2020，综述）",
+      "year": 2020,
+      "quote": "for the so-called degradable channels [24] it is simplified",
+      "supports": "特殊类别（可降解信道）的量子容量公式可以简化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22841",
+      "title": "Bhalerao, Lami, Leditzky, Leung, Mele, Smith, Tomamichel: Single-letter quantum capacity of low-noise channels（arXiv 摘要）",
+      "year": 2026,
+      "quote": "The calculation of the quantum capacity of arbitrary quantum channels is a notoriously intractable problem, as it involves evaluating the coherent information over an unbounded number of channel uses. We prove that such a regularisation is unnecessary in the low-noise regime",
+      "supports": "一般情形仍难解；低噪声情形有单次公式（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22841",
+      "title": "Bhalerao, Lami, Leditzky, Leung, Mele, Smith, Tomamichel: Single-letter quantum capacity of low-noise channels（arXiv 摘要）",
+      "year": 2026,
+      "quote": "this single-letter collapse happens whenever the total Pauli error probability is at most $0.0444$. In contrast, near the zero-capacity threshold of the depolarising channel, we prove the opposite behaviour: for every finite $N$, there are channels with positive quantum capacity whose coherent information vanishes on up to $N$ uses.",
+      "supports": "退极化信道的适用范围，以及门槛附近的相反行为（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27233",
+      "title": "Khodaiemehr, Feng: On the Low-Noise Quantum Capacity of the Depolarizing Channel（arXiv 摘要）",
+      "year": 2026,
+      "quote": "Its quantum capacity vanishes when the total error probability $q$ is at least $1/4$, but it is not known at any $q\\in(0,1/4)$.",
+      "supports": "另一篇同期预印本仍称退极化信道的量子容量未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0810.4931",
+      "title": "Leung, Smith: Continuity of quantum channel capacities（Comm. Math. Phys. 292, 201, 2009；arXiv 摘要）",
+      "year": 2009,
+      "quote": "We first show that the classical capacity, quantum capacity, and private classical capacity are continuous",
+      "supports": "量子容量的连续性，与成书同时已证明。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id：0809.3972、0810.4931、0807.4935、1408.5115",
+    "lit.py wiki: Quantum capacity",
+    "tinyfish（research_paper，2024 年起）: quantum capacity of a quantum channel no single-letter formula regularization remains open uncomputable",
+    "tinyfish（research_paper，2020 年起）: classical capacity of quantum channel superadditivity Holevo information Hastings counterexample review open problem 2025",
+    "tinyfish（research_paper，2019 年起）: review quantum channel capacities Hastings showed additivity false, regularized formula, quantum capacity still not known depolarizing channel",
+    "lit.py arxiv（按日期排）: additivity violation Holevo capacity",
+    "lit.py fetch：2612.22841、2612.27233、2607.15210（全文）、2601.22471、2510.07547、2608.31081、1003.4925、0905.3697（摘要页）、Holevo 2020 年综述 PDF；nature.com/articles/nphys1224 返回 503，没读到",
+    "lit.py wiki --lang zh: 量子信道（没有对应条目，返回的是量子密钥分发，未采用）"
+  ],
+  "notes": "待拍板的一条：可加性的关键工作是 Hastings（2008 年 9 月预印本，Nature Physics 2009 年第 4 期，即 2009 年 4 月），与成书同时，按现行做法记 unsolved；若按今天有没有公认答案判，这条是 solved（否证），整篇会变成 partially_solved。成书后的 Fukuda–King–Moser（2010 年发表）和 Aubrun–Szarek–Werner（2011 年发表）是核实和简化，决定性的反例在成书前，所以没有套「成书后才被普遍接受」的例外。形成纠缠、最小输出熵的可加性原文自己说与它等价，并在同一条。没有单列的句子：「对噪声量子信道编码定理的研究一直是个悬而未决的问题」是量子容量问题的总说法，原文后文又说量子容量在极限下已证明等于相干信息，剩下的就是怎么算，所以并进第二条；「对量子信道容量是否连续……回答也绝非显然」是用来说明问题难的表现，不单列，且连续性已由 Leung 和 Smith 在 2008 年 10 月的预印本里证明（2009 年发表于 Comm. Math. Phys.），即使单列也属成书时的基线。Smith 和 Yard 2008 年的零容量信道合用可传量子信息，同样是基线。第二条不记 partially_solved：低噪声公式是贴出十来天的预印本；成书后的其他可算例子是「又对几类信道成立」。2612.22841 与 2612.27233 对退极化信道说法不一致（一个说低噪声段已知，一个说处处未知），后者晚一天提交，我推断是彼此没来得及看到，不是互相否定。Hastings 发表时间取自 2607.15210 的文献表和 arXiv 的期刊信息，原刊页面没读到。"
+}

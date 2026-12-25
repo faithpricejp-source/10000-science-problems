@@ -1,0 +1,92 @@
+{
+  "id": "physics-222",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲重原子核的自发裂变（不受外界激发、靠量子隧穿自己分裂）。它说两件事还很难：完全从量子力学出发、不靠经验公式算出自发裂变寿命；用实验把裂变后的现象完整测下来。前一件点了具体的量，到 2026 年没有做到，记未解决；后一件没有限定测哪些量，记为研究方向。成书后，以核子为基本单元的计算已能覆盖已知的一百多个自发裂变寿命，但偏差仍有几个数量级（一项覆盖全部已测寿命的计算自报在四个数量级以内，另一项对两个核约两个数量级），隧穿这一步多数还用半经典近似；2026 年一个去掉半经典近似的新方法，算出的寿命比实验短得多。",
+  "subproblems": [
+    {
+      "name": "完全从量子力学出发微观计算自发裂变寿命",
+      "statement": "原文：自发裂变的机制是量子隧穿，但碎片的质量、电荷、能量以及裂变位垒的高度和形状都不确定，完全从量子力学出发微观计算寿命仍是难题。",
+      "posed": "但迄今为止，完全从量子力学出发微观计算自发裂变寿命仍然是一个难题。",
+      "status": "unsolved",
+      "progress": "有实质进展，没有闭合。布鲁塞尔小组 2025 年用一套由核子间有效作用给出的能量泛函，算了有实验数据的全部 136 个自发裂变寿命（含裂变同质异能态），自称是这类模型里与实验符合得最好的之一，偏差在不到四个数量级；它仍用半经典的隧穿公式。2026 年另一项工作改进了集体惯性的算法，两个 Rf 同位素的寿命与实验相差约两个数量级以内。同年还有一个小组提出不用半经典近似的方法，但算出的寿命比实验短得多。2019 年的综述把「完全微观的裂变理论」称为尚未达到的目标。"
+    },
+    {
+      "name": "从实验上完整测定裂变后的现象",
+      "statement": "原文：要从实验上对裂变后的现象做一个完全的测定，在当时的技术条件下非常困难。",
+      "posed": "要从实验上对裂变后的现象做一个完全的测定，在现在的技术条件下也是非常困难的。",
+      "status": "open_direction",
+      "progress": "可以同时测的量变多了。例如 2023 年的锎 252 实验把碎片的质量和动能与中子、伽马射线的发射逐事件对应起来，并由此研究碎片的转动。没有查到称已经「完全测定」的说法；原文也没有说要测全哪些量。"
+    }
+  ],
+  "frontier": "（1）大规模寿命计算：2025 年 BSkG 能量泛函模型与全部 136 个已测寿命（107 个基态、29 个同质异能态）比较，偏差在不到四个数量级；2026 年 11 月的预印本把同一方法推到约 3300 个核，隧穿仍用半经典的 WKB 近似。（2）集体惯性（原子核变形时的等效质量）：2020 年的综述指出，同一条裂变路径上换一种惯性算法，寿命就会差好几个数量级；2026 年用更自洽的惯性算 254Rf、256Rf，与实验相差约两个数量级以内。（3）去掉半经典近似：2026 年 8 月的预印本用严格形式的含时生成坐标方法直接求寿命，但结果比实验值短得多，作者认为理论和实现都要继续改进。（4）总的看法：2019 年底的一篇综述称完全微观的裂变理论是「尚未达到的目标」。（5）实验：2023 年锎 252 自发裂变实验用电离室加闪烁体，把碎片质量、动能与中子和伽马射线关联测量。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.16240",
+      "title": "Sánchez-Fernández, Bara, Ryssens, Goriely: Accurate spontaneous fission half-lives from a microscopic large-scale nuclear structure model（Physics Letters B，预印本 arXiv:2508.16240）",
+      "year": 2025,
+      "quote": "compare our predictions with all available experimental data - 136 values - from both ground states and fission isomers.",
+      "supports": "微观能量泛函模型与全部 136 个已测自发裂变寿命比较。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2508.16240",
+      "title": "Sánchez-Fernández, Bara, Ryssens, Goriely: Accurate spontaneous fission half-lives from a microscopic large-scale nuclear structure model（Physics Letters B，预印本 arXiv:2508.16240）",
+      "year": 2025,
+      "quote": "we attained one of the closest agreements with experiment reported by an EDF model so far—within less than four orders of magnitude.",
+      "supports": "这类模型目前与实验的符合程度：不到四个数量级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.34413",
+      "title": "Sánchez-Fernández, Ryssens, Goriely: Large-scale fission properties with BSkG3 I（预印本）",
+      "year": 2026,
+      "quote": "calculate spontaneous fission (SF) half-lives within the semiclassical WKB approximation.",
+      "supports": "约 3300 个核的大规模计算仍用半经典隧穿近似。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.02761",
+      "title": "Zhao: Precise description of spontaneous fission half-lives of Rutherfordium isotopes within the relativistic Hartree-Bogoliubov theory",
+      "year": 2026,
+      "quote": "both within approximately two orders of magnitude of the corresponding experimental values.",
+      "supports": "改进集体惯性后，两个 Rf 同位素的寿命与实验相差约两个数量级以内。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2608.02220",
+      "title": "Lau, Scamps, Tan, Bernard: An exact time-dependent generator coordinate method with projection for spontaneous fission reactions（预印本）",
+      "year": 2026,
+      "quote": "The theoretical spontaneous fission lifetimes calculated in the present work are much shorter than the experimentally observed values.",
+      "supports": "不用半经典近似的新方法，结果离实验还很远。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.567171/full",
+      "title": "Sadhukhan: Microscopic theory for spontaneous fission (Frontiers in Physics)",
+      "year": 2020,
+      "quote": "The SF half-life changes by orders of magnitude depending on the choice of collective inertia, even for the same fission trajectory",
+      "supports": "寿命对集体惯性的取法极敏感。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.00287",
+      "title": "Bulgac, Jin, Stetcu: Nuclear Fission Dynamics: Past, Present, Needs, and Future (Front. Phys. 8, 63)",
+      "year": 2019,
+      "quote": "significant progress on a goal not achieved yet in nuclear theory: a fully microscopic theory of nuclear fission.",
+      "supports": "综述：完全微观的裂变理论尚未达到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.14397",
+      "title": "Marin et al.: Measurement of fragment-correlated γ-ray emission from 252Cf(sf) (Phys. Rev. C 109, 054617)",
+      "year": 2023,
+      "quote": "allows us to determine the properties of neutrons and $γ$ rays in coincidence with the fragments.",
+      "supports": "锎 252 自发裂变：碎片与中子、伽马射线的关联测量。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2015 年起）: microscopic calculation of spontaneous fission half-lives review challenge density functional theory collective inertia",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026）: spontaneous fission lifetimes microscopic theory 2024 2025 2026 pairing dynamics instanton half-life superheavy（0 条）",
+    "tinyfish（research_paper，2024 年起）: spontaneous fission half-life microscopic calculation beyond WKB fully quantum many-body tunneling",
+    "tinyfish（research_paper，2019 年起）: spontaneous fission complete measurement fragments neutrons gamma rays correlations 252Cf fragment spins experiment review",
+    "lit.py arxiv: spontaneous fission half-lives microscopic（按日期）；Future of Nuclear Fission Theory（读了 2005.10216 的 ar5iv 版，只作背景）；--id 2611.34413、2311.14397",
+    "lit.py fetch: 2508.16240、2608.02220、2610.35424 的 ar5iv 版，Sadhukhan 2020（Frontiers），Schunck 与 Robledo 2016 年综述的摘要页"
+  ],
+  "notes": "二审后改判（2026-12-25）：第一条由开放方向改为未解决，整篇随之由开放方向改为未解决。Gemini 盲审把两条都判未解决；原文「完全从量子力学出发微观计算自发裂变寿命仍然是一个难题」点了具体的量，按同卷 269（量子引力）、290 的口径是具名难题，记未解决。第二条「完全的测定」没有限定测哪些量，仍记开放方向，这一条没有采纳 Gemini。下面是改判前的备注，其中「按现行从严的分法记 open_direction」一句对第一条已不适用。\n归类有两可之处，因此置信度记中等：原文「完全从量子力学出发微观计算自发裂变寿命仍然是一个难题」点了具体的量，也可以读成具名难题而记 unsolved；但它没有限定哪些核、哪一种出发点（裸核力还是有效作用）、算到多准，定不出哪一天算做完，按现行从严的分法记 open_direction。两档都表示没有解决。布鲁塞尔小组的论文题名叫 Accurate，但不当作解决：它用拟合得到的能量泛函和半经典隧穿公式，作者自报的偏差仍有几个数量级，查到的又只有这一个小组的结果。基线：用平均场加半经典隧穿算自发裂变寿命的路线，成书前就有（这一句凭记忆，未逐篇核年份），所以「能算」本身不算成书后的进展，进展在覆盖面、惯性和精度。第二条是原文顺带一句，与题目直接有关，所以也列出。原文「一定能在裂变机制和裂变现象的研究中取得更大的进展」是展望，不列。来源问题：期刊页 sciencedirect.com/science/article/pii/S0370269326001413 被站点拦截（bot_blocked），改用 arXiv 稿；ar5iv 版与 arXiv 检索给出的 v1 摘要文字不同，引文取自 ar5iv 上的版本，arXiv 摘要页只列出 2025 年 8 月 22 日的 v1，年份写 2025。2608.02220、2611.34413 是未见正式发表的预印本。"
+}

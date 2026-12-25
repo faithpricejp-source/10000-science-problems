@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these records, please cite this repository. This is a request, not a condition of the licence."
+title: "Where the problems of 10000 Selected Problems in Sciences stand today (《10000 个科学难题》现状核查)"
+type: dataset
+authors:
+  - name: "The 10000-science-problems contributors"
+repository-code: "https://github.com/faithpricejp-source/10000-science-problems"
+url: "https://github.com/faithpricejp-source/10000-science-problems"
+license: CC0-1.0
+date-released: "2026-12-26"
+abstract: "For each open problem written up in the Chinese series 10000 Selected Problems in Sciences (Science Press, from 2009): has it been solved since, and if not, how far has it got? Each record carries sources and verbatim quotes. Records are drafted by an AI and have not been checked one by one by specialists."

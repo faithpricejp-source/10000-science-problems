@@ -1,0 +1,147 @@
+{
+  "id": "physics-216",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "posed": "美国进行了类似的实验，至今也有20多年，准确度达到了 $4\\times10^{-8}$ ，尚不能满足建立质量自然基准的要求(要建立质量自然基准，实验的准确度至少应该达到 $2\\times10^{-8}$ )。",
+  "summary": "原文问：能不能用「瓦特天平」（用电磁力平衡砝码重力，把质量和量子电学标准联系起来的装置）建立量子质量基准，取代巴黎的铂铱合金千克原器。成书时最好的结果准确度约 4×10⁻⁸，原文说至少要到 2×10⁻⁸，并估计需要技术上的新突破。这个指标已经达到：2017 年加拿大和美国的瓦特天平（现名基布尔天平）测普朗克常量的不确定度分别小于 1×10⁻⁸ 和等于 1.3×10⁻⁸。2018 年国际计量大会通过决议，从 2019 年 5 月 20 日起用固定的普朗克常量定义千克，千克原器的定义废止。还没走完的一步是各国独立复现的结果要足够一致，目前全世界仍用一个协调出来的「共识值」传递质量。",
+  "solution": {
+    "result": "瓦特天平测普朗克常量的相对标准不确定度达到并低于原文要求的 2×10⁻⁸；国际单位制改用普朗克常量定义千克，瓦特天平成为公认的复现千克的方法之一。",
+    "authors": "加拿大国家研究院 Wood、Sanchez、Green、Liard 等；美国国家标准与技术研究院 Haddad、Seifert、Chao、Possolo、Newell 等；第 26 届国际计量大会采纳",
+    "year": 2017,
+    "method": "仍是原文讲的两步法：先让线圈的电磁力平衡砝码重力，再让线圈在磁场里运动并测感应电动势，两式相除消去难测的线圈几何。加拿大小组汇总 2013 和 2016 年共七次测定，改进干涉仪降噪、砝码升降机构和磁化修正；美国小组用新建的第四代天平做了一万多次称量，用最重 2 千克的砝码查清电流对磁体的影响。国际数据委员会把这些结果与硅球法的结果一起做专门平差，定出普朗克常量的固定值。"
+  },
+  "frontier": "（1）达标：加拿大小组不确定度小于 10⁻⁸，美国小组 1.3×10⁻⁸，都优于原文的 2×10⁻⁸。（2）采用：国际质量咨询委员会事先定的条件是至少三个独立实验优于 5×10⁻⁸、其中至少一个不超过 2×10⁻⁸，后一个数与原文的要求相同；综述说条件已满足，2019 年 5 月起新定义生效。（3）遗留：2017 年各实验的结果彼此不完全相符，最大相差 7.1×10⁻⁸，所以各国暂不能只靠自己的天平传递千克，而要用多家比对得出的共识值，其标准不确定度为 20 微克（即 2×10⁻⁸）。（4）最新：2026 年 2 月发布第三次共识值，有十家机构参加的第三次比对通过了一致性检验，不确定度最小的两家之间的差距从 50 微克降到 28 微克；委员会提交 2026 年大会的报告说，这支持今后转为各国独立复现，但标准仍在起草，2028 年底前还要做第四次比对。（5）别的途径：硅球法（数硅晶体里的原子）与瓦特天平并列为公认方法；中国计量科学研究院用的是同一原理变形的焦耳天平；清华等小组在做桌面型天平。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1681-7575/aa70bf",
+      "title": "Wood 等: A summary of the Planck constant determinations using the NRC Kibble balance（Metrologia 54, 399，全文）",
+      "year": 2017,
+      "quote": "These fractional uncertainties of less than 10−8 are the smallest published to date.",
+      "supports": "加拿大小组的不确定度低于 1×10⁻⁸。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.02473",
+      "title": "Haddad 等: Measurement of the Planck constant at the National Institute of Standards and Technology from 2015 to 2017（Metrologia 54, 633，arXiv 摘要）",
+      "year": 2017,
+      "quote": "(relative standard uncertainty $13\\times 10^{-9}$). The result is based on over 10$\\,$000 weighings",
+      "supports": "美国小组的不确定度 1.3×10⁻⁸。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1681-7575/ab0013",
+      "title": "Stock 等: The revision of the SI—the result of three decades of progress in metrology（Metrologia 56, 022001，综述全文）",
+      "year": 2019,
+      "quote": "‘at least one of these results should have a relative standard uncertainty not larger than 2 parts in 108’",
+      "supports": "计量委员会的条件里也有 2×10⁻⁸ 这个数（网页抽字丢了负指数）。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1681-7575/ab0013",
+      "title": "Stock 等: The revision of the SI—the result of three decades of progress in metrology（Metrologia 56, 022001，综述全文）",
+      "year": 2019,
+      "quote": "The data set with the expanded uncertainties still fulfills the CCM requirements R1 and R2.",
+      "supports": "综述写明不确定度条件已满足。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1681-7575/ab0013",
+      "title": "Stock 等: The revision of the SI—the result of three decades of progress in metrology（Metrologia 56, 022001，综述全文）",
+      "year": 2019,
+      "quote": "The relative difference between the results NIST KB 2017 and IAC Si28 2017 is 7.1 × 10−8.",
+      "supports": "2017 年各实验结果之间仍有明显差异。"
+    },
+    {
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1",
+      "title": "第 26 届国际计量大会决议 1（2018）",
+      "year": 2018,
+      "quote": "The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.626 070 15 × 10–34 when expressed in the unit J s",
+      "supports": "千克改用普朗克常量定义。"
+    },
+    {
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1",
+      "title": "第 26 届国际计量大会决议 1（2018）",
+      "year": 2018,
+      "quote": "based upon the mass of the international prototype of the kilogram is abrogated",
+      "supports": "千克原器的定义废止。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/48150799/CCM.M-K8.2024.pdf/8ab5186c-cfe2-71c5-a389-6d04426d3531",
+      "title": "BIPM: CCM.M-K8.2024 第三次千克实现关键比对报告",
+      "year": 2026,
+      "quote": "the NIM used a joule balance",
+      "supports": "中国计量科学研究院用焦耳天平参加比对。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/48150799/CCM.M-K8.2024.pdf/8ab5186c-cfe2-71c5-a389-6d04426d3531",
+      "title": "BIPM: CCM.M-K8.2024 第三次千克实现关键比对报告",
+      "year": 2026,
+      "quote": "two independent primary methods that are capable of realizing the kilogram with relative uncertainties of a few parts in 108",
+      "supports": "瓦特天平和硅球法是公认的两种复现方法。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/48150799/CCM.M-K8.2024.pdf/8ab5186c-cfe2-71c5-a389-6d04426d3531",
+      "title": "BIPM: CCM.M-K8.2024 第三次千克实现关键比对报告",
+      "year": 2026,
+      "quote": "The chi-squared test for consistency using the 95 % cut-off criterion is passed.",
+      "supports": "第三次比对通过一致性检验。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/48150799/CCM.M-K8.2024.pdf/8ab5186c-cfe2-71c5-a389-6d04426d3531",
+      "title": "BIPM: CCM.M-K8.2024 第三次千克实现关键比对报告",
+      "year": 2026,
+      "quote": "In CCM.M-K8.2021 the difference was 0.050 mg with a combined uncertainty of 0.018 mg. In the present comparison the difference is 0.028 mg",
+      "supports": "加拿大与德国结果的差距缩小。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/48150799/CCM.M-K8.2024.pdf/8ab5186c-cfe2-71c5-a389-6d04426d3531",
+      "title": "BIPM: CCM.M-K8.2024 第三次千克实现关键比对报告",
+      "year": 2026,
+      "quote": "Its use will continue until the CCM decides that satisfactory agreement between realization experiments has been achieved.",
+      "supports": "共识值要用到各实验一致为止。"
+    },
+    {
+      "url": "https://bipm.org/en/-/2025-02-24-third-consensus-value-of-the-kilogram-to-be-implemented-1",
+      "title": "BIPM: Third Consensus Value of the Kilogram to be Implemented from 1 March 2026",
+      "year": 2026,
+      "quote": "The standard uncertainty of the Consensus Value remains unchanged at 20 µg.",
+      "supports": "共识值的不确定度为 2×10⁻⁸。"
+    },
+    {
+      "url": "https://bipm.org/documents/d/guest/cgpm-2026-ccm-report",
+      "title": "质量及相关量咨询委员会（CCM）主席提交第 28 届国际计量大会的报告",
+      "year": 2026,
+      "quote": "This progress supports the transition from Phase 2 of the dissemination process, using a coordinated international kilogram, to Phase 3 using independent national realizations.",
+      "supports": "正准备转为各国独立复现，尚未转。"
+    },
+    {
+      "url": "https://bipm.org/documents/d/guest/cgpm-2026-ccm-report",
+      "title": "质量及相关量咨询委员会（CCM）主席提交第 28 届国际计量大会的报告",
+      "year": 2026,
+      "quote": "By the end of 2028 we expect to complete the fourth key comparison of realizations of the kilogram",
+      "supports": "后续比对计划。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1501.06796",
+      "title": "Schlamminger 等: A summary of the Planck constant measurements using a watt balance with a superconducting solenoid at NIST（Metrologia 2015，全文）",
+      "year": 2015,
+      "quote": "have published two results for the Planck constant",
+      "supports": "成书前的基线：美国第三代天平 2007 年发表过一个结果（同段给出相对不确定度 36×10⁻⁹），即原文说的 4×10⁻⁸。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.23116",
+      "title": "Li 等: Status of the Tsinghua Tabletop Kibble Balance（arXiv 摘要）",
+      "year": 2026,
+      "quote": "aiming to deliver a mass calibration instrument for kilogram realizations in accordance with the new International System of Units (SI)",
+      "supports": "桌面型天平的进展。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Kibble balance",
+    "lit.py arxiv: Planck constant Kibble balance NIST-4；Kibble balance（按日期，看 2026 年）；CODATA 2017 values h e k NA revision SI；watt balance Planck constant NIST-3",
+    "lit.py search（被限流，退到 Crossref）: Steiner Williams Liu Newell uncertainty improvements NIST electronic kilogram 2007",
+    "tinyfish（research_paper，2014 年起）: NRC Kibble balance Planck constant 2017 Metrologia relative uncertainty 9.1 parts in 10^9 watt balance",
+    "tinyfish（2023 年以后，含 2025–2026）: CCM.M-K8 key comparison of kilogram realizations 2023 2025 consensus value Kibble balance XRCD results",
+    "lit.py fetch: Metrologia aa70bf、ab0013 全文；BIPM 的 CGPM 2018 决议 1、CCM.M-K8.2024 报告、第三次共识值公告、CCM 提交第 28 届大会的报告；arXiv 1501.06796（PDF 与 ar5iv）",
+    "lit.py wiki --lang zh: 基布尔秤（条目写明达到精度标准后，2018 年大会通过新定义）"
+  ],
+  "notes": "为什么记 solved：按指标类目标判。原文明说「要建立质量自然基准，实验的准确度至少应该达到 2×10⁻⁸」，当时只有 4×10⁻⁸，并说「估计需在技术上有了新的突破，方能达到预期的要求」，是自己提出的、当时做不到的科学目标；后来由两家国家计量院的瓦特天平分别达到，经评审发表，又被国际计量大会采用。原文前文另说「稳定性至少应该优于 2×10⁻⁸」，这里把原文的「准确度」对应到文献里普朗克常量的相对标准不确定度，是核查者的对应。保留意见：各装置自己报的不确定度达标，不等于各国结果彼此一致到 2×10⁻⁸。原文说的「数据的分散性较大」到 2017 年仍在（最大差 7.1×10⁻⁸，国际数据委员会为此把所有数据的不确定度乘了 1.7，乘过以后仍有两个结果不超过 2×10⁻⁸；这两个是哪两家综述的摘句没有写，美国的 1.3×10⁻⁸ 乘后约为 2.2×10⁻⁸，应不在内，这是推断）。加拿大与美国 2017 年的两个普朗克常量值相差约 3.0×10⁻⁸，约为合并不确定度的 1.9 倍，也大于 2×10⁻⁸（核查者用两篇论文的数值算出）。所以记 solved 靠的是「计量机构判定条件满足并采用」，不是「两家重复到了同一水平」。若有人把「量子质量基准」理解为各国能各自独立传递千克、不再靠共识值，这一步到 2026 年还没有完成，整篇会降为部分解决；没有这样判，因为原文给的完成标准是准确度，不是各国一致性。成书时的基线：原文的 4×10⁻⁸ 应是美国第三代天平 2007 年发表的结果（3.6×10⁻⁸，见 arXiv 1501.06796 引言）；美国第三代装置后来的两次结果相差约 7×10⁻⁸，原因没有查清，合并值的不确定度反而大于 4×10⁻⁸，达标的是新建的第四代装置。原文没有单列的话：玻尔兹曼常量、阿伏伽德罗常量重新定义开尔文和摩尔是背景，2019 年也一并改了。BIPM 第三次共识值公告的网址里写 2025，页面标题写 2026-02-24，以页面为准。加拿大论文的卷页号凭记忆。"
+}

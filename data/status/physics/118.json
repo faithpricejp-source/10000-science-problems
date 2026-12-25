@@ -1,0 +1,93 @@
+{
+  "id": "physics-118",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "summary": "原文问：外力拉到约 65 pN 时双链 DNA 突然伸长到 1.7 倍，是两条链被拉开了，还是变成了碱基仍配对的 S 型双螺旋。答案是两种都会发生，看条件：2013 年两个小组用荧光显微镜和单分子量热分别证明，链端剥离、内部熔解泡和 S-DNA 三种结构都存在，由 DNA 有没有断口或自由端、序列、盐浓度和温度决定谁占上风。2019 年和 2024 年别的小组写的综述已把它当既成事实。",
+  "posed": "当然要完全解决这一问题，还需要许多的理论和实验的工作。",
+  "solution": {
+    "result": "超拉伸有三种机制并存、互相竞争：从断口或自由端开始的单链剥离，内部碱基对断开形成的熔解泡，以及保持碱基配对的 B 型到 S 型转变。有自由端时出现剥离和 B→S，端部封闭时出现熔解泡和 B→S；盐浓度高、GC 含量高有利于 S-DNA，温度升高有利于熔解泡。原文列出的两种看法各自在一定条件下成立。",
+    "authors": "G. A. King、P. Gross、U. Bockelmann、M. Modesti、G. J. L. Wuite、E. J. G. Peterman；X. Zhang、H. Chen、S. Le、I. Rouzina、P. S. Doyle、J. Yan（两篇同期发表）",
+    "year": 2013,
+    "method": "King 等把光镊拉伸与荧光显微镜结合：用荧光标记的单链结合蛋白标出剥离和熔解泡，用嵌入染料标出剩余的 B 型 DNA，两者都不结合的区段归为 S-DNA。Zhang 等在不同温度下拉伸开口与封口的 DNA，由转变力随温度的变化求出熵变和焓变：剥离和熔解有滞后、熵变大，B→S 无滞后、熵变小。"
+  },
+  "frontier": "机制之争已经收束，余下的是细节。2019 年的偏振荧光实验发现嵌入染料在 S-DNA 上相对螺旋轴倾斜，说明其碱基对明显倾斜；2024 年底发表的一项光镊实验测得 B→S 转变很快（每秒约 1–10 次）、明显快于内部熔解，并说 S-DNA 的结构、能量学和生物作用仍不清楚；没有查到 S-DNA 的原子分辨率实验结构。理论上仍有工作只用熔解来解释：Theodorakopoulos 2019 年的论文说超拉伸「目前被理解为力致熔解」，算出无约束和有约束两种情形的阈值为 64 pN 和 111 pN；粗粒化模拟 oxDNA 在 2012 年只得到剥离、得不到 S-DNA，作者自己说这与已有的实验证据不符。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3593895/",
+      "title": "King, Gross, Bockelmann, Modesti, Wuite, Peterman: Revealing the competition between peeled ssDNA, melting bubbles, and S-DNA during DNA overstretching using fluorescence microscopy (PNAS 110, 3859)",
+      "year": 2013,
+      "quote": "We have shown that overstretching can proceed via three fundamentally different mechanisms: (i) strand unpeeling from discontinuities in the DNA backbone; (ii) formation of internal melting bubbles; and (iii) creation of S-DNA, involving strand unwinding but retention of base pairing. As discussed below, the balance between the three mechanisms can be determined by DNA topology, DNA sequence, and ionic strength.",
+      "supports": "关键论文一（读到全文）：三种机制都存在，由拓扑、序列、离子强度决定。"
+    },
+    {
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.1213740110",
+      "title": "Zhang, Chen, Le, Rouzina, Doyle, Yan: Revealing the competition between peeled ssDNA, melting bubbles, and S-DNA during DNA overstretching by single-molecule calorimetry (PNAS 110, 3865)",
+      "year": 2013,
+      "quote": "We report that all three structural transitions exist depending on experimental conditions. For the end-opened DNA, the peeling transition and the B-to-S transition were observed; for the end-closed DNA, the inside-strand separation and the B-to-S transition were observed.",
+      "supports": "关键论文二（另一小组、另一方法，读到摘要）：三种转变都存在。"
+    },
+    {
+      "url": "https://static1.squarespace.com/static/63a8a30fd7e6060cd6eacf48/t/66d8d91bf2f048056e603f5a/1725487388354/annurev-biophys-030822-032904.pdf",
+      "title": "Chua, Liu: When Force Met Fluorescence: Single-Molecule Manipulation and Visualization of Protein–DNA Interactions (Annual Review of Biophysics 2024)，作者实验室网站上的 PDF",
+      "year": 2024,
+      "quote": "These three structures (peeled ssDNA, melting bubbles, and S-DNA) can coexist in overstretched DNA",
+      "supports": "作者以外的综述把三种结构并存当作既成事实。"
+    },
+    {
+      "url": "https://static1.squarespace.com/static/63a8a30fd7e6060cd6eacf48/t/66d8d91bf2f048056e603f5a/1725487388354/annurev-biophys-030822-032904.pdf",
+      "title": "Chua, Liu: When Force Met Fluorescence: Single-Molecule Manipulation and Visualization of Protein–DNA Interactions (Annual Review of Biophysics 2024)，作者实验室网站上的 PDF",
+      "year": 2024,
+      "quote": "They found that the intercalating dyes adopt a tilted orientation relative to the DNA axis, indicating that S-DNA harbors substantially inclined base pairs.",
+      "supports": "S-DNA 结构的后续进展（Backer 等 2019）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879785/",
+      "title": "Wasserman, Liu: A tour de force on the double helix: exploiting DNA mechanics to study DNA-based molecular machines (Biochemistry)",
+      "year": 2019,
+      "quote": "Recent studies showed that both mechanisms can be simultaneously at work: force-induced denaturation is favored when AT content in the DNA is high; while for GC-rich sequences, the DNA undergoes a reversible overstretching transition into an elongated, underwound, yet base-paired form, supporting the existence of S-DNA",
+      "supports": "作者以外的展望文章：原文的两种机制都起作用，由序列决定。"
+    },
+    {
+      "url": "https://academic.oup.com/nar/article/53/1/gkae1183/7919514",
+      "title": "Sundar Rajan, Levin, McCauley et al.: Force-induced melting and S-DNA pathways for DNA overstretching exhibit distinct kinetics (Nucleic Acids Research 53, gkae1183)",
+      "year": 2024,
+      "quote": "Under increasing tension B-DNA, the most stable double-stranded (ds) form of DNA, undergoes cooperative elongation into a mixture of S-DNA and single stranded DNA (ssDNA). Despite significant effort, the structure, energetics, kinetics and the biological role of S-DNA remains obscure.",
+      "supports": "后续实验工作把两种产物并存当作既成事实来陈述，同时说明 S-DNA 的结构、能量学和生物作用仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2006.00822",
+      "title": "Aggarwal et al.: What do we know about DNA mechanics so far? (Current Opinion in Structural Biology 64, 42)",
+      "year": 2020,
+      "quote": "It was concluded that the S-DNA has substantially inclined base pairs relative to those of the canonical B-DNA conformation.",
+      "supports": "另一家综述也采用 S-DNA 存在并有倾斜碱基对的结论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.05780",
+      "title": "Theodorakopoulos: Thermodynamics of force-induced B-DNA melting: single-strand discreteness matters (Phys. Rev. E 99, 032404)",
+      "year": 2019,
+      "quote": "Overstretching of B-DNA is currently understood as force-induced melting. Depending on the geometry of the stretching experiment, the force threshold for the overstretching transition is around 65 or 110 pN.",
+      "supports": "不同说法：仍有理论论文只按熔解来描述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1209.5892",
+      "title": "Romano et al.: Coarse-grained simulations of DNA overstretching (J. Chem. Phys. 138, 085101)",
+      "year": 2012,
+      "quote": "That we never see S-DNA (overstretched duplex DNA), even though there is clear experimental evidence for this mode of overstretching under certain conditions",
+      "supports": "粗粒化模型只得到剥离，作者承认与 S-DNA 的实验证据不一致。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: DNA overstretching transition；overstretching S-DNA（按日期排）",
+    "tinyfish（research_paper，2012 年起）: DNA overstretching transition S-DNA versus strand unpeeling melting resolved debate review single-molecule",
+    "tinyfish（research_paper，2022 年起，看 2024–2026 年）: S-DNA structure overstretched DNA 2024 2025 mechanism overstretching base pairing retained",
+    "tinyfish（research_paper，2019 年起）: S-DNA existence controversial force-induced melting overstretching review（检索式过长，0 条，不能当作查无反证）",
+    "tinyfish: Chua Liu When Force Met Fluorescence S-DNA inclined base pairs",
+    "tinyfish（research_paper，2020 年起，重查有无反对说法）: DNA overstretching S-DNA review（10 条，未见称机制仍在争论的综述）",
+    "lit.py search: DNA overstretching mechanism --from-year 2020 --sort date；S-DNA overstretched DNA inclined base pairs（后者退到 Crossref，无用）",
+    "lit.py fetch: PMC3593895 全文、PNAS 1213740110 摘要、PMC6879785、Chua & Liu 2024 PDF",
+    "lit.py fetch: Nucleic Acids Research gkae1183 全文；arXiv 2006.00822 综述全文"
+  ],
+  "notes": "为什么算原文的问题：全篇只问一件事，超拉伸是双链分离还是 B→S，所以不拆子问题。原文作者倾向 B→S；答案是两者都对、随条件而定，按「解释性问题近年综述写明公认解释」记 solved。confidence 记 medium 的理由：2019 年仍有理论论文只称力致熔解，它是模型论文的背景句、不是综述，故不当作综述说法不一；但把三种结构并存写成既成事实的两篇综述来自同一个实验室（Shixin Liu 组）；第三家（Aggarwal 等 2020）采用 S-DNA 存在的结论，开头却把熔解形式与 S-DNA 并列为两种描述，没有裁断。成书时的基线：van Mameren 等 2009 年 10 月在 PNAS 用荧光成像看到剥离，Fu 等 2010 年在 Nucleic Acids Research 报告两种不同的超拉伸态，与成书大致同时；把三种机制分清的是 2013 年的两篇（Bosaeus 等 2012 年、Zhang 等 2012 年是先行工作）。Chua & Liu 的期刊固定网址（annualreviews.org/content/journals/10.1146/annurev-biophys-030822-032904）拦截自动读取，改引作者实验室网站的 PDF。「没有查到 S-DNA 原子分辨率实验结构」只是本次检索范围内的结果。"
+}

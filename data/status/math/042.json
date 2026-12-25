@@ -1,0 +1,142 @@
+{
+  "id": "math-042",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问：典范基只在量子群的正部分或负部分上有定义，能不能不依赖三角分解、用几何方法在整个量子群 U 上实现它；第一步是先把整个量子群实现出来。第一步在成书后做成了：Bridgeland 用箭图表示的 2 周期复形的 Hall 代数实现了对称 Kac-Moody 型的整个量子群（Annals of Mathematics 2013），2026 年的综述明说这个问题由他最终解决。第二步对 ADE 型做成了：覃帆用循环箭图簇上的反常层实现整个量子群，得到结构常数为正的整体（对偶）典范基（Compositio 2016）；2026 年又证明它与 Berenstein–Greenstein 用代数方法造的双重典范基是同一组基。一般 Kac-Moody 型只有代数构造，几何实现仍被列为待做的事，所以整篇是部分解决。",
+  "subproblems": [
+    {
+      "name": "第一步：用 Hall 代数整体地实现整个量子群",
+      "statement": "Ringel–Green–Lusztig 的 Hall 代数只给出量子群的正部分 U⁺。问题是从箭图表示的导出范畴、2 周期复形一类的范畴出发，不经三角分解拼接，一次得到整个 U = U⁻⊗U⁰⊗U⁺。成书时有 Peng–Xiao 的李代数实现、Toën 与 Xiao–Xu 的导出 Hall 代数，但都没有给出整个量子群。",
+      "posed": "解决问题的第一步是如何整体地实现无限维李代数和量子群的结构.",
+      "status": "solved",
+      "progress": "Bridgeland 证明（预印本 2011，Annals of Mathematics 177 (2013) 739–759）：对任何无定向圈的有限箭图，用有限域上投射表示的 2 周期复形作 Hall 代数，把无圈复形对应的元素取逆再约化，就得到一个包含整个量子群 U 的代数；底图是 ADE 型 Dynkin 图时恰好等于 U。2026 年陆明与潘晓龙的综述写明，用 Hall 代数实现整个量子群的尝试很多，「最终由 Bridgeland 解决」。Bridgeland 的定理写的是对称 Cartan 矩阵；推广随后跟上：Yanagida 2012 年证明这个 Hall 代数就是普通 Hall 双代数的 Drinfeld 偶，陆明与彭联刚 2016 年对任意遗传阿贝尔范畴定义半导出 Ringel–Hall 代数并证明它同构于 Drinfeld 偶。留下的一点是：这些构造用的是复形的范畴，不是导出范畴（根范畴）本身，因为 K 对应的无圈复形在导出范畴里变成零对象。直接从根范畴内蕴地定义，目前做成的是 1 维 Calabi–Yau 情形（Gorsky 与 Haiden 2024 年的预印本）。"
+    },
+    {
+      "name": "第二步：在整个量子群上几何地实现典范基",
+      "statement": "典范基（Lusztig）和晶体基（Kashiwara）只定义在 U⁺ 或 U⁻ 上。能否在整个 U 上不依赖三角分解、用几何构造给出典范基？",
+      "posed": "现在的问题是: 如何在量子群 $U = U^{-} \\otimes U^{0} \\otimes U^{+}$ 上整体地 (不依赖三角分解) 和内蕴地 (几何构造) 实现典范基.",
+      "status": "partially_solved",
+      "progress": "ADE 型已经做成：覃帆（Compositio Math. 152 (2016) 299–326）把任何 ADE 型单李代数的整个量子群实现为循环箭图簇的 Grothendieck 环的商，自然基经重标度后包含一半量子群的对偶典范基；这篇自称是 Bridgeland 工作的几何对应。陆明与潘晓龙 2026 年的预印本证明，这组整体的对偶典范基与 Berenstein–Greenstein 的双重典范基重合，由此得到后者的正性和辫子群不变性等猜想；陈佳怡等人 2026 年的预印本把后一结论的代数版本做到任意有限型。原文作者肖杰与方杰鹏、兰亦心 2023 年的预印本把 Lusztig 的层论构造推广到 Dynkin 型的 Bridgeland Hall 代数，得到局部化代数的一组整基，但作者说明这组基没有正性，bar 不变性也还不能讨论。没有闭合的是一般 Kac-Moody 型：Berenstein–Greenstein 的双重典范基对可对称化 Kac-Moody 代数也有定义，但那是代数构造；几何实现推广到 Kac-Moody 型，2026 年的论文仍说是「有意思而重要」的待做之事。非单链型（non-simply-laced）的几何实现也列在综述的未解决问题里。"
+    }
+  ],
+  "frontier": "（1）整个量子群的实现：成书时只有李代数层面（Peng–Xiao）和不含整个量子群的导出 Hall 代数；Bridgeland 2013 年用 2 周期投射复形解决，之后推广为半导出 Hall 代数、对称对（ı 量子群）的 Hall 代数。（2）整个量子群上的基：Berenstein–Greenstein 2017 年用代数方法给出双重典范基（对半单和 Kac-Moody 型都有定义）；覃帆 2016 年用循环箭图簇给出 ADE 型的几何构造；2026 年证明两者相同，并得到正性与辫子群不变性。（3）还差：Kac-Moody 型的几何实现（包括仿射型）、非单链型的几何实现，以及直接从导出范畴（根范畴）本身、而不是从复形范畴出发的一般构造；最后一条只在 1 维 Calabi–Yau 情形有结果。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1111.0745",
+      "title": "Bridgeland: Quantum groups via Hall algebras of complexes（arXiv:1111.0745v1；Annals of Mathematics 177 (2013) 739–759）",
+      "year": 2011,
+      "quote": "The map R is an isomorphism precisely when the underlying graph of Q is a simply-laced Dynkin diagram.",
+      "supports": "定理 1.1：整个量子群嵌入 2 周期复形的约化 Hall 代数，底图为 ADE 型 Dynkin 图时是同构。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1111.0745",
+      "title": "Bridgeland: Quantum groups via Hall algebras of complexes（arXiv:1111.0745v1）",
+      "year": 2011,
+      "quote": "We describe quantum enveloping algebras of symmetric Kac-Moody Lie algebras via a finite field Hall algebra construction involving Z2 -graded complexes of quiver representations.",
+      "supports": "结果的范围：对称 Kac-Moody 型的整个量子包络代数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.13578",
+      "title": "Lu, Pan: Quiver varieties and dual canonical bases（综述，arXiv:2605.13578）",
+      "year": 2026,
+      "quote": "It is a natural question to realize the entire quantum groups U by using Hall algebras. There are many attempts to solve this problem; see e.g. [Kap97, PX97, To06, XX08]. It was eventually solved by Bridgeland [Br13] who constructed a kind of Hall algebras by considering 2-periodic complexes of quiver representations",
+      "supports": "2026 年的专家综述：整个量子群的 Hall 代数实现问题最终由 Bridgeland 解决（引文里的 [PX97]、[To06]、[XX08] 与原文引的工作同源）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.1101",
+      "title": "Qin: Quantum groups via cyclic quiver varieties I（arXiv:1312.1101；Compositio Math. 152 (2016) 299–326）",
+      "year": 2013,
+      "quote": "We construct the quantized enveloping algebra of any simple Lie algebra of type ADE as the quotient of a Grothendieck ring arising from certain cyclic quiver varieties. In particular, the dual canonical basis of a one-half quantum group with respect to Lusztig's bilinear form is contained in the natural basis of the Grothendieck ring up to rescaling.",
+      "supports": "ADE 型：整个量子群的几何实现，自然基包含一半量子群的对偶典范基。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.03381",
+      "title": "Lu, Pan: Dual and double canonical bases of quantum groups（arXiv:2603.03381）",
+      "year": 2026,
+      "quote": "Qin established the geometric realization of entire quantum groups via perverse sheaves, which further give rise to dual canonical bases with integral and positive structure constants for quantum groups of type ADE. In this paper, we prove that the dual canonical bases of (Drinfeld double) quantum groups coincide with Berenstein--Greenstein's double canonical bases",
+      "supports": "作者以外的人确认：ADE 型整个量子群已有反常层的几何实现和整体对偶典范基；并证明它与双重典范基重合。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.01350",
+      "title": "Lu, Pan: Dual canonical bases of quantum groups and ıquantum groups II: geometry（arXiv:2603.01350）",
+      "year": 2026,
+      "quote": "Unlike Lusztig’s canonical basis for U+ , the dual canonical basis is defined for the entire U",
+      "supports": "这组基定义在整个量子群上，正是原文说典范基做不到的地方。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.01350",
+      "title": "Lu, Pan: Dual canonical bases of quantum groups and ıquantum groups II: geometry（arXiv:2603.01350）",
+      "year": 2026,
+      "quote": "It is interesting and important to extend the geometric realization given in [LW21b] to Kac-Moody type",
+      "supports": "2026 年：几何实现推广到 Kac-Moody 型仍是待做的事。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.13578",
+      "title": "Lu, Pan: Quiver varieties and dual canonical bases（综述，arXiv:2605.13578）",
+      "year": 2026,
+      "quote": "Develop the construction of NKS quiver varieties further to realize",
+      "supports": "综述第 7 节未解决问题 7.5：把箭图簇的构造推进到非单链型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.00524",
+      "title": "Chen, Lu, Pan, Ruan, Wang: iQuantum groups and iHopf algebras II: dual canonical bases（arXiv:2601.00524）",
+      "year": 2026,
+      "quote": "Moreover, we identify the dual canonical basis for the Drinfeld double quantum group of arbitrary finite type, which is realized via iHopf algebra on the double Borel, with Berenstein-Greenstein's double canonical basis, settling several of their conjectures.",
+      "supports": "任意有限型（含非单链型）的代数构造，与双重典范基重合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1411.1391",
+      "title": "Berenstein, Greenstein: Double canonical bases（arXiv:1411.1391；Adv. Math. 316 (2017) 381–468）",
+      "year": 2014,
+      "quote": "We introduce a new class of bases for quantized universal enveloping algebras $U_q(\\mathfrak g)$ and other doubles attached to semisimple and Kac-Moody Lie algebras. These bases contain dual canonical bases of upper and lower halves of $U_q(\\mathfrak g)$",
+      "supports": "对半单和 Kac-Moody 型都有定义的整体基（代数构造），包含上下两半的对偶典范基。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.04993",
+      "title": "Fang, Lan, Xiao: Sheaf realization of Bridgeland's Hall algebra of Dynkin type（arXiv:2303.04993）",
+      "year": 2023,
+      "quote": "In the present paper, we generalize Lusztig's categorical construction for the nilpotent part $\\mathbf{U}_v^+$ to Bridgeland's Hall algebra of Dynkin type.",
+      "supports": "原文作者肖杰参与的后续工作：Dynkin 型 Bridgeland Hall 代数的层论实现。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.04993",
+      "title": "Fang, Lan, Xiao: Sheaf realization of Bridgeland's Hall algebra of Dynkin type（arXiv:2303.04993v3，2025 年 12 月版）",
+      "year": 2025,
+      "quote": "do not have positivity, because the formula (12) involve subtraction.",
+      "supports": "沿 Bridgeland Hall 代数这条路得到的整个量子群的基还没有正性，离原文期待的典范基有距离。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.03106",
+      "title": "Lu, Peng: Semi-derived Ringel-Hall algebras and Drinfeld double（arXiv:1608.03106）",
+      "year": 2016,
+      "quote": "Let $\\mathcal{A}$ be an arbitrary hereditary abelian category that may not have enough projective objects.",
+      "supports": "把 Bridgeland 的构造推广到任意遗传阿贝尔范畴。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.0905",
+      "title": "Yanagida: A note on Bridgeland's Hall algebra of two-periodic complexes（arXiv:1207.0905）",
+      "year": 2012,
+      "quote": "coincides with the Drinfeld double of the ordinary Hall bialgebra.",
+      "supports": "Bridgeland 的 Hall 代数等于普通 Hall 双代数的 Drinfeld 偶，即整个量子群一侧的结构。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.10154",
+      "title": "Gorsky, Haiden: Counting in Calabi–Yau categories, with applications to Hall algebras and knot polynomials（arXiv:2409.10154）",
+      "year": 2024,
+      "quote": "For a category equivalent to the root category of a 1CY abelian category $\\mathcal A$, the algebra is shown to be isomorphic to the Drinfeld double of the twisted Ringel--Hall algebra of $\\mathcal A$, thus resolving in the Calabi--Yau case the long-standing problem of realizing the latter as a Hall algebra intrinsically defined for such a triangulated category.",
+      "supports": "直接从三角范畴（根范畴）内蕴定义 Hall 代数得到整个 Drinfeld 偶，目前做成的是 1 维 Calabi–Yau 情形。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Canonical basis（只讲正部分，没有整个量子群的现状）",
+    "lit.py arxiv（按日期）: derived Hall algebra canonical basis quantum group；Bridgeland Hall algebra；dual canonical bases quantum groups；Lusztig sheaves；root category Hall algebra；integrable highest weight modules Lusztig sheaves",
+    "lit.py fetch: arXiv 2605.13578（2026 年综述，含未解决问题一节）、2603.01350、1111.0745、2303.04993、1411.1391 的 PDF",
+    "tinyfish（research_paper，2015 年起）: dual canonical basis of entire quantum group geometric realization derived category two-periodic complexes",
+    "tinyfish（research_paper，2022 年起）: canonical basis of whole quantum group Kac-Moody type categorification perverse sheaves open question infinite type",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: global canonical basis of quantum group beyond finite type geometric construction Kac-Moody cyclic quiver varieties Drinfeld double",
+    "openai/math 仓库 CONTENTS.md：没有关于典范基、Hall 代数或量子群实现的条目"
+  ],
+  "notes": "判法：原文用「现在的问题是」和「第一步是」提出两件还没做到的事，拆成两个子问题。第一步判已解决，依据是 Annals 正式发表加 2026 年综述的明确措辞；Bridgeland 的定理只写对称 Cartan 矩阵，原文写的是可对称化；这个差别我用 Drinfeld 偶的结果加上成书前 Green 对任意量子群正部分的实现来补，这一步是推断，没有找到一句现成的话。若要求必须直接从导出范畴（而不是 2 周期复形）内蕴地做出来，第一步应降为部分解决，整篇状态不变。第二步判部分解决：「ADE 型」是文献里的固定情形名，成了正式发表的定理。文献里做成的是「对偶」典范基（与典范基互为对偶），我把它当作对原文问题的回答，这是推断；Lusztig 在成书前还为修改型量子群（U 的一个变体）造过典范基，那不是原文问的 U（这一句凭常识写，没有另查来源）。「Kac-Moody 型几何实现待做」一句出自讨论 ı 量子群的段落，同一批作者把量子群看作对角型的 ı 量子群，所以我用它说明量子群的情形，也是推断。陆明、潘晓龙等人的三篇 2026 年文章都是预印本，只用来说明现状，不作为判「已解决」的唯一依据。"
+}

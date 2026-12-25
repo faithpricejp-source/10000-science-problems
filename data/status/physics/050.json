@@ -1,0 +1,106 @@
+{
+  "id": "physics-050",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问时空为什么是四维的，并在超弦理论里把它归结为：十维中的六维为什么稳定地蜷缩着（模稳定问题），KKLT 机制能不能在非微扰的超弦理论里站住脚。两件事都没有闭合。KKLT 方案在 2021 年和 2024 年有了明确的构造实例，但只在领头阶近似下成立，作者自称「候选」；从非微扰的矩阵模型直接生出「3+1」维时空的数值模拟有进展，要靠对模型作变形才看得到。没有公认的解释说明为什么恰好是四维。",
+  "subproblems": [
+    {
+      "name": "KKLT 机制能否在超弦理论的非微扰形式中成立",
+      "statement": "原文：KKLT 模稳定机制是在 IIB 型超弦的低能超引力近似下建立的，忽略了弦的尺度效应；它在完整的非微扰理论里是否仍然成立？",
+      "posed": "KKLT机制能否最终在超弦理论的非微扰程式中存活下来仍是有待研究的课题。",
+      "status": "unsolved",
+      "progress": "成书后第一次有了明确实例，但都在可控近似之内。2021 年 Demirtas、Kim、McAllister、Moritz、Rios-Tascon 在对若干系数（Pfaffian）数值作温和假设的前提下，构造出所有模都稳定的超对称反德西特真空；2024 年 McAllister、Moritz、Nally、Schachner 构造出五个 KKLT 型的「候选」德西特真空，精确到 α′ 和弦耦合展开的领头阶，并写明「在次领头修正下仍能存活的真空」是重要的未解问题，2025 年的综述重复了这一点。反面的工作同样在继续：2018 年有综述主张弦理论可能根本没有德西特真空；2026 年 12 月 Lüst 的数值解给出反 D3 膜数目的上限，称它严重限制 KKLT 型德西特真空。"
+    },
+    {
+      "name": "为什么观测到的宇宙是四维时空",
+      "statement": "原文：给「为什么我们目前观测到的宇宙是四维时空」一个正确的理论解释。",
+      "posed": "要给“为什么我们目前观测到的宇宙是四维时空”提供一个正确的理论解释还需要弦论物理学家们的不懈努力。",
+      "status": "unsolved",
+      "progress": "没有公认解释。查到的主要思路有三条：（一）紧化加模稳定，只说明六维可以稳定地很小，见上一条；（二）弦气体宇宙学：缠绕弦只在三个空间维里才普遍相交湮灭，因此只有三维能长大，2023 年的综述称它是极少数具体方案之一，数值检验结果好坏参半；（三）IIB 矩阵模型：2011 年的蒙特卡罗模拟看到九个空间方向中有三个开始膨胀，后来用复朗之万方法处理符号问题后重做，2026 年的论文说原模型得不到洛伦兹号差的时空，加入质量项等变形后才出现光滑的「3+1」维膨胀时空，更接近原模型的模拟仍在进行。"
+    }
+  ],
+  "frontier": "（1）KKLT：从成书时的一般性方案，推进到 2021 年的明确反德西特真空和 2024 年的五个候选德西特真空，后者只到领头阶，能否经受更高阶修正未知，反 D3 膜一步仍有争议。（2）矩阵模型：2011 年首次看到「3+1」维膨胀，2026 年在 N 最大 128 的复朗之万模拟中，变形后的模型里出现光滑的「3+1」维时空，但变形项与超对称变形并不相同。2024 年 Brandenberger 与 Pasiecznik 为矩阵模型里恰好三维变大提出了一个动力学论证。（3）弦气体宇宙学对三维空间的解释仍是方案，数值检验结果不一。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2406.13751",
+      "title": "McAllister, Moritz, Nally, Schachner: Candidate de Sitter Vacua (arXiv:2406.13751v2)",
+      "year": 2024,
+      "quote": "Finding vacua that demonstrably survive subleading corrections, and in which the quantization conditions are completely understood, is an important open problem for which this work has prepared the foundations.",
+      "supports": "KKLT 型德西特真空能否经受次领头修正仍是未解问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.00149",
+      "title": "Schachner: Brief overview of Candidate de Sitter Vacua (CORFU2024 proceedings, arXiv:2505.00149)",
+      "year": 2025,
+      "quote": "Ultimately, following [3], we isolated five compactifications exhibiting local minima of the moduli potential with positive vacuum energy. They constitute candidate de Sitter vacua of string theory, insofar as the effective theory in which our analysis was performed uses certain approximations",
+      "supports": "五个候选真空，受所用近似限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.09064",
+      "title": "Demirtas et al.: Small Cosmological Constants in String Theory (arXiv:2107.09064v3)",
+      "year": 2022,
+      "quote": "Given very mild assumptions on the numerical values of the Pfaffians, these compactifications admit vacua in which all moduli are stabilized at weak string coupling.",
+      "supports": "所有模都稳定的超对称反德西特真空的明确构造。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.01120",
+      "title": "Danielsson, Van Riet: What if string theory has no de Sitter vacua? (arXiv:1804.01120v2)",
+      "year": 2018,
+      "quote": "We present a brief overview of attempts to construct de Sitter vacua in string theory and explain how the results of this 20-year endeavor could point to the fact that string theory harbors no de Sitter vacua at all.",
+      "supports": "反面意见：弦理论可能没有德西特真空。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25294",
+      "title": "Lüst: How Many Anti-Branes Fit in a Klebanov-Strassler Throat? (arXiv:2612.25294)",
+      "year": 2026,
+      "quote": "This bound severely constrains KKLT-like de Sitter vacua in type IIB orientifold compactifications.",
+      "supports": "2026 年 12 月的预印本对 KKLT 型德西特真空给出更严的限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1108.1540",
+      "title": "Kim, Nishimura, Tsuchiya: Expanding (3+1)-dimensional universe from a Lorentzian matrix model for superstring theory in (9+1)-dimensions (Phys. Rev. Lett. 108, 011601)",
+      "year": 2012,
+      "quote": "Moreover, we find that three out of nine spatial directions start to expand at some \"critical time\", after which the space has SO(3) symmetry instead of SO(9).",
+      "supports": "矩阵模型中三个空间方向膨胀的早期数值结果。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.19836",
+      "title": "Anagnostopoulos et al.: The emergence of (3+1)-dimensional expanding spacetime from complex Langevin simulations of the Lorentzian type IIB matrix model with deformations (arXiv:2604.19836)",
+      "year": 2026,
+      "quote": "Consequently, one cannot obtain spacetime with Lorentzian signature from the original model, which motivated us to introduce a Lorentz-invariant mass term (2.12) in the action with γ > 0.",
+      "supports": "原模型得不到洛伦兹号差时空，须加质量项。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.19836",
+      "title": "Anagnostopoulos et al.: The emergence of (3+1)-dimensional expanding spacetime from complex Langevin simulations of the Lorentzian type IIB matrix model with deformations (arXiv:2604.19836)",
+      "year": 2026,
+      "quote": "We find that the deformed model exhibits a phase in which (3+1)-dimensional expanding spacetime emerges with both space and time being smooth and real.",
+      "supports": "变形后的矩阵模型出现「3+1」维膨胀时空。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.00254",
+      "title": "Brandenberger, Pasiecznik: On the Origin of the SO(9)→SO(3)×SO(6) Symmetry Breaking in the IKKT Matrix Model (arXiv:2409.00254)",
+      "year": 2024,
+      "quote": "In the absence of forces, this requires the string world sheets to intersect, a process which is highly suppressed if more than three dimensions of space are large.",
+      "supports": "矩阵模型中三维空间变大的动力学论证。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.04819",
+      "title": "Cicoli et al.: String Cosmology: from the Early Universe to Today (arXiv:2303.04819v2)",
+      "year": 2023,
+      "quote": "This proposal is one of the very few concrete proposals to explain one of the most clear experimental properties of our observed universe, namely that it has three large dimensions and that the other ones, if they exist, are somehow hidden to us.",
+      "supports": "综述：弦气体方案是解释三个大空间维的极少数具体方案之一；下一句说数值研究结果好坏参半。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: KKLT de Sitter vacua（按日期，查到 2026 年 12 月）；de Sitter vacua string theory review（按日期）",
+    "lit.py arxiv: type IIB matrix model emergence (3+1)-dimensional spacetime（按日期，查到 2026 年）；why three spatial dimensions（按日期）",
+    "lit.py fetch: arXiv 2406.13751、2505.00149、2107.09064、2310.20559、2303.04819、1804.01120、1108.1540、2210.17537、2604.19836、2604.25564、2612.25294、2409.00254",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026）: KKLT de Sitter vacua status controversy review（无结果）",
+    "tinyfish（research_paper，2018 年起）: why is spacetime four-dimensional explanation three large spatial dimensions string theory review",
+    "tinyfish（research_paper，2019 年起）: string gas cosmology why three spatial dimensions become large"
+  ],
+  "notes": "原文「这就是弦理论中长期悬而未决的Moduli稳定问题」没有单列：原文紧接着说 2003 年 KKLT 已取得突破，剩下的疑问就是 KKLT 能否成立，已并入第一个子问题。「一个实验上尚未揭示的6维空间」和宇宙学常数为何这么小、人择原理复活，是背景或引申，不单列；「物理学家们猜测所需的6维紧化空间很可能是一个Calabi-Yau紧流形」是介绍模型时的工作假设，用来引出模稳定问题，不是原文要解答的问题，也不单列。额外维的实验限制见 physics-003 的记录。2026 年矩阵模型与 Lüst 的论文都是预印本，只当进展引用。「没有公认解释」是由综述把各方案都称为提案、最新论文仍自称未完成推出的，没有找到一句话直接这样说。"
+}

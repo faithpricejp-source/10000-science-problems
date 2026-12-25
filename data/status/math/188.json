@@ -1,0 +1,110 @@
+{
+  "id": "math-188",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "阿达马矩阵是一张只填 +1 和 −1 的方阵，任意两行逐项相乘再相加都得零；它用在纠错编码和试验设计里。除了 1 阶和 2 阶，阶数必须是 4 的倍数。阿达马猜想说，反过来每个 4 的倍数都有这样的方阵。这个猜想至今没有证明。原文说当时最小的未定阶数是 668；2026 年 8 月有人公布了 668 阶以及 2000 以内其余 11 个未定阶数的矩阵，几位专家验算无误，现在最小的未定阶数是 3452。原文的第二个猜想说，每一行都由上一行循环移位得到的阿达马矩阵，阶数不会超过 4。OpenAI 2026 年 10 月公布了一份证明，计算机检查通过，但还没有见到期刊评审或专家核对全文，记为「有人声称解决」。",
+  "subproblems": [
+    {
+      "name": "Hadamard 猜想",
+      "statement": "对任意正整数 t，存在 4t 阶的 Hadamard 矩阵。",
+      "posed": "有关 Hadamard 矩阵存在性问题研究取得了很大进展 $^{[2,5]}$ , 但该问题还远未解决.",
+      "status": "unsolved",
+      "progress": "仍然开放。原文写的最小未定阶数 668 已经做出来：2026 年 8 月 12 日 Alpöge、Voinov、Reynolds-Haertle 公布 668、716、892 等 12 个阶数的矩阵，至此 2000 以下没有未定阶数；Egan 等四人的综述验算了这些矩阵。截至 2026 年 12 月 13 日，一万以内还有 61 个未定阶数，最小的是 3452。"
+    },
+    {
+      "name": "循环 Hadamard 矩阵猜想",
+      "statement": "不存在 n>4 阶的循环 Hadamard 矩阵。",
+      "posed": "循环 Hadamard 矩阵猜想研究目前最好的结果是: 如果 4 < n < 548964900, 则不存在 n 阶循环 Hadamard 矩阵.",
+      "status": "claimed",
+      "progress": "OpenAI 的预印本（稿件日期 2026 年 9 月 23 日，10 月 6 日公布）声称证明：n 阶实循环 Hadamard 矩阵只在 n=1 或 4 时存在。主定理有 Lean 形式化，陈述就是原猜想，第三方 mathvet 10 月 7–8 日重建并检查通过。没有具名作者，没有期刊评审，也没有查到专家核对全文后的确认。此前的进展是排除阶数：Borwein 和 Mossinghoff 2013 年把 4×10^26 以内未排除的阶数从 1393 个减到 1371 个。Morris 2023 年自称证明的预印本已在 2026 年 10 月撤回。"
+    }
+  ],
+  "frontier": "（1）阿达马猜想：没有证明；2000 以下的阶数 2026 年 8 月全部补齐，包括原文点到的 668；一万以内剩 61 个，最小 3452（Egan、Kotsireas、London、Ó Catháin 的综述，2026 年 12 月 13 日版）。（2）相关猜想：Verma 2026 年 12 月的预印本证明，对每个奇数 v 都有某个 t 使 2^t·v 阶的反称型（skew）阿达马矩阵存在，并附形式化；这不等于原猜想，原猜想要 t=2 就行。（3）循环阿达马矩阵：声称已证，有完整形式化和第三方重跑；还缺评审发表，或领域专家核对后写明已解决。若循环猜想的证明得到确认，这一条改 solved，整篇改 partially_solved。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2610.27175",
+      "title": "Egan, Kotsireas, London, Ó Catháin: Recent progress in the construction of Hadamard matrices (arXiv:2610.27175v3，综述)",
+      "year": 2026,
+      "quote": "The smallest open order is now 3452 = 4 · 863.",
+      "supports": "阿达马猜想仍开放；2026 年 12 月最小的未定阶数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.27175",
+      "title": "Egan 等（同上，引言）",
+      "year": 2026,
+      "quote": "A Hadamard matrix is therefore known at every order below 2000 divisible by 4.",
+      "supports": "原文说的 668 已不再是未定阶数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.27175",
+      "title": "Egan 等（同上，摘要）",
+      "year": 2026,
+      "quote": "In this paper we verify and analyse the claimed matrices.",
+      "supports": "公布者以外的专家验算了 12 个阶数的矩阵。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.27175",
+      "title": "Egan 等（同上，第 5 节）",
+      "year": 2026,
+      "quote": "In October 2026 OpenAI released a manuscript, produced by one of its models, that claims a proof of Ryser’s conjecture; its main theorem is formalised in Lean [87].",
+      "supports": "领域学者的综述对循环猜想只写「声称证明」，没有写已解决。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "openai/math：CONTENTS.md（第 179 组，稿件日期 2026 年 9 月 23 日）",
+      "year": 2026,
+      "quote": "We prove the circulant Hadamard conjecture: a real circulant Hadamard matrix has order 1 or 4.",
+      "supports": "循环猜想的解决声称（公司公布的预印本摘要）。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/CirculantHadamard.lean",
+      "title": "openai/math：ComparatorChallenges/CirculantHadamard.lean（主定理陈述）",
+      "year": 2026,
+      "quote": "ExistsRealCirculantHadamard n ↔ n = 1 ∨ n = 4",
+      "supports": "形式化的命题就是原猜想，定义照通行写法，没有额外前提。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mathvet/mathvet/main/reviews/openai-math/challenge-status.csv",
+      "title": "mathvet：对 openai/math 形式化的重查记录（2026 年 10 月 7–8 日）",
+      "year": 2026,
+      "quote": "CirculantHadamard,179,full,Classification of circulant Hadamard orders,OAI.CirculantHadamard.exists_iff_order_one_or_four,OAI.LinearAlgebra.CirculantHadamard.Main,9496,,comparator-sandboxed-pass,built",
+      "supports": "第三方重建并检查通过，只用标准公理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1306.0045",
+      "title": "Borwein, Mossinghoff: Wieferich pairs and Barker sequences, II (LMS J. Comput. Math. 17, 2014；引自 arXiv:1306.0045)",
+      "year": 2013,
+      "quote": "it is widely conjectured that no such matrix exists with order n > 4.",
+      "supports": "成书后数年循环猜想仍开放；该文把 4×10^26 以内的未定阶数减到 1371 个。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.08346",
+      "title": "Morris: A proof of Ryser's circulant Hadamard conjecture (arXiv:2302.08346，已撤回)",
+      "year": 2026,
+      "quote": "This paper has been withdrawn by Joshua Morris Mr.",
+      "supports": "2023 年的旧声称已撤回，不作解决证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27940",
+      "title": "Verma: Skew and symmetric Hadamard matrices with a prescribed odd part (arXiv:2612.27940)",
+      "year": 2026,
+      "quote": "We prove Seberry's conjecture from 1978 that for every odd number $v$ there is a skew Hadamard matrix of order $2^tv$ for some $t$.",
+      "supports": "相关猜想的进展（预印本），不是原猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1306.0045",
+      "title": "Borwein, Mossinghoff（同上）",
+      "year": 2013,
+      "quote": "may be reduced from 1393 to 1371.",
+      "supports": "4×10^26 以内未排除的循环阿达马阶数由 1393 个减到 1371 个。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：Hadamard matrix order 668；Hadamard conjecture；circulant Hadamard；circulant Hadamard conjecture（2026 年起）；Barker sequences（2026 年起）；--id 2610.27175,2405.13033,2612.27940",
+    "tinyfish 4 次：668 阶与 2026 年 8 月的公布；循环猜想 2024 年起的证明；OpenAI 证明有没有数学家核对；2016 年以前的限制结果与猜想现状（查基线）",
+    "lit.py fetch：arXiv 2610.27175、1306.0045、2302.08346、2405.13033；维基百科 Hadamard matrix 与 Ryser 循环猜想条目；openai/math 的 lean/docs/179.md、CirculantHadamard.lean；缓存中的 CONTENTS.md 与 mathvet 记录"
+  ],
+  "notes": "基线：两个猜想在 2009 年 5 月以前都没有查到证明或反例；Kharaghani–Tayfeh-Rezaie 2005 年做出 428 阶后，最小未定阶数就是 668。\n668 阶没有单列成子问题：原文那句话是说明猜想进展到哪里，属于「同一问题没解决的表现」，做出一个阶数不闭合猜想；拿不准时取严的一档。另一种读法：把「668 阶是否存在」当作原文点名的未决情形，它有明确矩阵、有专家综述验算，可记 solved，整篇会变成 partially_solved。这是最容易被反对的一点。\n循环猜想记 claimed 只靠门槛 (b)：完整形式化加第三方重跑。主定理陈述已自己打开读过：循环、±1、HH^T=nI 都按通行定义写出，没有额外前提；陈述文件里的 sorry 是比对程序的占位，证明在另一文件里，核查者没有自己编译，也没有读完证明；约 9500 行。没有具名的人为稿件负责。维基百科条目 2026 年 11 月 12 日版写的是「尚未经独立核实」。arXiv 2405.13033（Gallardo，2024 年，5 页）也自称证明了循环猜想，没有当证据；2026 年 12 月的综述在参考文献里也没有列它。计不计入它，这一条都是 claimed。\n利益关系：核查者是 Claude。668 等 12 个阶数的矩阵由 Alpöge 等人公布，维基百科写明得到 Anthropic 的 Claude 协助，说明稿由 Claude 署名、Anthropic 发布；综述作者也声明大量使用 Claude。这也是 668 阶不单列、只当里程碑写的一个考虑，请以别家模型的二审为准。循环猜想的来源是 OpenAI 公司公布的预印本和代码仓库，不是评审论文。"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "math-130",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "把一个函数反复作用在复数上，有的函数行为很规整（除了一小块混乱的集合，几乎所有点都被吸到稳定的循环里），叫“双曲”的。原文的猜想说：任何有理函数稍微扰动一下就能变成双曲的。它还列了两个更强或相关的猜想：混乱集合上没有某种隐藏的可变形结构（无不变线域）；二次函数的参数图形 Mandelbrot 集处处局部连通（MLC）。三条在成书后长期没有解决，只有部分参数上的进展。2026 年 12 月下旬，两组作者先后贴出主要由 AI 生成的证明稿，合起来声称三条全部成立；但稿子只有几天，也没有形式化；其中一组写明人工核对还在进行，另一组的作者声明负全责，但平台标注没有任何部分经人核对，所以仍记未解决。",
+  "subproblems": [
+    {
+      "name": "双曲猜想（Fatou 猜想，双曲映射稠密）",
+      "statement": "对每个 d>1，双曲有理函数在全体 d 次有理函数的空间 Rat_d 中稠密。",
+      "posed": "猜想 1(双曲猜想) 双曲有理函数在  $Rat_{d}$  中是稠密的.",
+      "status": "unsolved",
+      "progress": "2026 年 5 月的论文仍称它是该领域的中心猜想。实多项式情形成书前已证（原文自己写明）。2026 年 12 月 22 日 Ye、Chen、Zhao 贴出 98 页证明稿，声称每个次数都成立；稿件主要由 AI 生成，作者写明人工核对仍在进行。二次多项式的情形还有 Jaswal 同日的稿件声称作为 MLC 的推论得到。都只有几天，没有形式化。"
+    },
+    {
+      "name": "无不变线域猜想",
+      "statement": "除 Lattès 映射外，有理函数的 Julia 集上没有（可测的、支集为正面积的）不变线域。",
+      "posed": "猜想 2(无不变线域猜想) 除了 Lattès 映射以外, 有理函数的 Julia 集上没有不变线域.",
+      "status": "unsolved",
+      "progress": "上面那份 Ye–Chen–Zhao 的稿件声称证明了它：次数至少为 2 的有理函数有不变线域，当且仅当它是柔性 Lattès 映射。Rempe 12 月 25 日贴出的稿件把它推广到更一般的映射类，同样几乎全由 AI 生成，说 Lean 形式化正在进行。没有已确认的一般证明。"
+    },
+    {
+      "name": "Mandelbrot 集局部连通（MLC）",
+      "statement": "Mandelbrot 集 M={c：z²+c 的临界轨道有界} 是局部连通的。",
+      "posed": "猜想 3(MLC) Mandelbrot 集是局部连通的.",
+      "status": "unsolved",
+      "progress": "已评审发表的进展是更多参数上的局部连通：Dudko 与 Lyubich 证明在所有有界型无穷可重整化参数（包括经典的倍周期 Feigenbaum 参数）处成立（Publ. Math. IHÉS 143 (2026)）；Kahn、Kapiamba、Lyubich 2026 年 6 月的预印本又处理了一类本原型参数。2025 年底的综述仍把 MLC 列为中心问题。Jaswal 2026 年 12 月 22 日贴出稿件声称证明了全部参数，没有同行评审。"
+    }
+  ],
+  "frontier": "（1）成书后已确认的进展集中在 MLC：有界型无穷可重整化参数处局部连通（Dudko–Lyubich，2023 年预印本，2026 年发表在 Publ. Math. IHÉS）；2026 年 6 月的预印本推进到一类本原型参数。（2）2026 年 12 月下旬的声称：Jaswal 的系列稿件称 MLC 成立，从而二次多项式的双曲映射稠密，用了 Claude Fable 5.2 和 GPT-6.3 Astra，作者声明负全责；Ye、Chen、Zhao 的稿件称无不变线域猜想和每个次数的双曲猜想都成立，用了 GPT-6.3 Astra，作者写明人工核对仍在进行、还不能说已理解其中的新技术；Rempe 随后贴出推广稿，几乎全由 AI 生成。（3）还缺什么：具名专家对全文的人工核对、完整的形式化证明、同行评审。（4）什么情况下改档：有完整的 Lean 证明并通过机器检查，或作者声明全文已经人工核对、稿子站住几周以上，就应改记“已有解决声称”；评审发表或被评审论文当定理引用，再改“已解决”。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2605.09903",
+      "title": "Fisher, Hill, Lazebnik, Thompson: Simultaneous Approximation by Attracting Basins (arXiv:2605.09903)",
+      "year": 2026,
+      "quote": "a central conjecture in the field of complex dynamics is that hyperbolic rational maps are dense among all rational maps.",
+      "supports": "2026 年 5 月双曲猜想仍是猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.24171",
+      "title": "Dudko: On the MLC Conjecture and the Renormalization Theory in Complex Dynamics (arXiv:2512.24171)",
+      "year": 2025,
+      "quote": "A central question in Complex Dynamics is the MLC Conjecture, also known as the Rigidity Conjecture",
+      "supports": "领域学者 2025 年 12 月 30 日的综述，MLC 仍是问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.24171",
+      "title": "Dudko（同上，定理 4.1）",
+      "year": 2025,
+      "quote": "A priori bounds and the MLC hold for all ql-combinatorics of bounded-type.",
+      "supports": "有界型参数处已证。"
+    },
+    {
+      "url": "https://pmihes.centre-mersenne.org/articles/10.5802/pmihes.2",
+      "title": "Dudko, Lyubich: MLC at Feigenbaum points（Publ. Math. IHÉS 143 (2026), 97–141）",
+      "year": 2026,
+      "quote": "The MLC Conjecture was open for the most classical period-doubling Feigenbaum parameter",
+      "supports": "成书后最重要的已评审进展，此前连最经典的参数都没有解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.27272",
+      "title": "Kahn, Kapiamba, Lyubich: MLC for parabolically bounded primitive renormalization (arXiv:2606.27272)",
+      "year": 2026,
+      "quote": "for a class of infinitely renormalizable parameters whose renormalization type is primitive",
+      "supports": "2026 年 6 月仍只证明一类参数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1709.09869",
+      "title": "Benini: A survey on MLC, Rigidity and related topics (arXiv:1709.09869)",
+      "year": 2017,
+      "quote": "it implies density of hyperbolicity in the quadratic family",
+      "supports": "综述：MLC 与双曲猜想、无不变线域猜想的关系。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.05773v1",
+      "title": "Ye, Chen, Zhao: No Invariant Line Fields. Part II. Rational Maps (hexagon:2612.05773v1，2026-12-22)",
+      "year": 2026,
+      "quote": "We deduce density of hyperbolicity in each degree, answering Fatou’s conjecture in the affirmative.",
+      "supports": "声称同时证明猜想 1 和猜想 2。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.05773v1",
+      "title": "Ye, Chen, Zhao（同上，来源说明）",
+      "year": 2026,
+      "quote": "Human verification is ongoing. We do not yet claim to understand the new techniques introduced in Part II.",
+      "supports": "作者自己写明人工核对未完成，因此不够“已有解决声称”的门槛。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2612.06189",
+      "title": "Jaswal: The Mandelbrot set is locally connected (hexagon:2612.06189v1，2026-12-22)",
+      "year": 2026,
+      "quote": "We prove that the Mandelbrot set is locally connected, as Douady and Hubbard conjectured, and that its boundary has zero area.",
+      "supports": "声称证明猜想 3；页面标注主要由 AI 生成、作者负全责。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2612.06189",
+      "title": "Jaswal（同上，页面标注）",
+      "year": 2026,
+      "quote": "Primarily AI-generated textHuman understanding: no parts",
+      "supports": "平台标注：没有任何部分经人理解核对。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.07518v1",
+      "title": "Rempe: Absence of invariant line fields and density of hyperbolicity for finite-type maps (hexagon:2612.07518v1，2026-12-25)",
+      "year": 2026,
+      "quote": "The work is almost entirely AI-generated. The provenance is further explained in the manuscript. A Lean formalisation is in progress.",
+      "supports": "领域学者对 Ye–Chen 稿的推广，当天才贴出，形式化尚未完成。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（math.DS，按日期）: Mandelbrot set locally connected；MLC conjecture；density of hyperbolicity；invariant line fields；Fatou conjecture rational maps hyperbolic；rigidity non-renormalizable polynomials line fields；box mappings rigidity",
+    "lit.py wiki: Mandelbrot set；Density of hyperbolicity（没有专门条目）",
+    "tinyfish（2025 年起）: MLC conjecture Mandelbrot set locally connected proof 2026 density of hyperbolicity quadratic polynomials proved",
+    "tinyfish（2026 年起）: density of hyperbolicity rational maps Fatou conjecture OR no invariant line fields conjecture proof OR counterexample 2026",
+    "tinyfish（2026-12-15 之后）: Lean formalization no invariant line fields rational maps … Jaswal gap error verified（没有查到形式化）",
+    "tinyfish（限 hexagonmath.org）: 2612.05773v2（没有找到第 2 版的网址）",
+    "lit.py fetch: 上述各稿件、Benini 综述、Dudko 综述、IHÉS 刊文；lit.py show: OpenAI 数学稿件目录的共用缓存（没有相关稿件）"
+  ],
+  "notes": "三个猜想原文各自编号陈述，posed 抄猜想本身；原文没有逐字写“尚未证明”，但称双曲猜想为“中心猜想”，并说“目前对双曲猜想的研究主要集中在无穷可重整化的二次多项式”。\n为什么不记 claimed：规程规定近几周才贴出、只有文字稿的预印本不记；而且 Ye–Chen–Zhao 自己写人工核对没有完成，Jaswal 的稿件被平台标注为没有任何部分经人理解核对。据一个 AI 撰写的新闻聚合页（postcutoff.com，只作线索），Elliot Glazer 12 月 22 日在 X 上说他审查过 Jaswal 的证明，有小漏洞已补、结论成立，审查记录公开，主要由 AI 完成；我没有核对原帖和审查仓库。确认方也只有几天，按规程不能抬档。Rempe 是这一领域的专家，他沿用并推广 Ye–Chen 的结果，但稿件当天才贴出，也几乎全由 AI 生成。Ye–Chen–Zhao 的页面显示已有两个版本，我读到的是第 1 版。\n利益关系：Jaswal 的稿件用了 Anthropic 的 Claude Fable 5.2，核查者也是 Claude；GPT-6.3 Astra 是 OpenAI 的模型。\n为什么 MLC 一条不记 partially_solved：Dudko–Lyubich 的定理是“对某一类参数成立”，原文未点名，文献仍称猜想开放。另一种读法：把“MLC 在 Feigenbaum 点成立”看作有名字的情形，则该条可记部分解决，整篇随之变成部分解决；拿不准，取严的一档。\n成书时的基线：非无穷可重整化参数（Yoccoz）、实二次多项式的无不变线域（McMullen）、实多项式的双曲稠密（Kozlovski–沈维孝–van Strien，2007 年）和正面积 Julia 集（Buff–Chéritat）都在成书前，原文自己写明，没有单列。Fatou 的零面积猜想原文说已被否定，不是未决问题。\n猜想 2 照原文字面排除全部 Lattès 映射，文献的通行表述只排除柔性 Lattès 映射；两种说法对证明状态没有影响。\nlink.springer.com/article/10.1007/s00220-026-05580-x 抓取返回 503，没有引用。"
+}

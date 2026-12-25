@@ -1,0 +1,140 @@
+{
+  "id": "physics-259",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "宇宙诞生约十万分之一秒时，夸克胶子等离子体变成强子。原文问这一转变是几级相变、潜热多大，以及若有不均匀，会怎样影响后来的轻元素合成。在通常的宇宙学条件（重子数和轻子数不对称都极小）下，今天已有通行答案：它不是真正的相变，而是平滑过渡，没有潜热；但决定性的格点计算 2006 年就发表了，早于成书。仍开放的是：若早期宇宙的轻子数不对称很大，它是否可能成为一级相变，近年文献说法不一。",
+  "subproblems": [
+    {
+      "name": "宇宙早期 QCD 相变是几级（以及若是一级，潜热多大）",
+      "statement": "原文说起初以为是一级相变，最近的研究表明可能不是，但阶数还不能从理论上明确给出；即使是一级，潜热也很难确定。",
+      "posed": "最近的研究表明，宇宙早期 QCD 相变可能并非一级相变，而其相变阶数尚不能从理论上明确给出。即使对于一级相变，理论上也很难确定其相变潜热。",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：2006 年 Aoki 等人在物理夸克质量下做格点计算并外推到连续极限，得出早期宇宙的 QCD 转变不是真正的相变，而是解析的平滑过渡（crossover），因此没有潜热。成书后的工作是独立确认：2014 年第一次用手征费米子、在物理夸克质量下的格点计算同样排除了一级相变，给出转变温度约 155 MeV。这个答案针对极小的重子数和轻子数不对称。若轻子（味）不对称很大，2021 年有计算称可能出现一级相变，2025 年有计算称可经一级相变进入 π 介子凝聚相；而 2025 年另一项用格点状态方程的工作认为，总轻子不对称很小时，单靠味不对称到不了一级相变区，宇宙应走标准的平滑过渡。"
+    },
+    {
+      "name": "强子泡成长阶段的温度和重子数不均匀怎样影响轻元素丰度",
+      "statement": "原文把它列为「值得研究的问题」：如果相变是一级的，强子泡长大时造成的不均匀会怎样改变大爆炸核合成。没有说做到什么程度算完成。",
+      "posed": "一个值得研究的问题是:在强子泡成长阶段非均匀温度和重子数密度是如何影响核合成产生的轻元素丰度的？",
+      "status": "open_direction",
+      "progress": "前提（一级相变产生强子泡）在标准条件下已不成立。相关计算仍在做，但多半是反过来用轻元素丰度限制新物理。粒子数据组 2024 年版综述说，重子-光子比不均匀的核合成模型会产生过多的锂-7，并说夸克-强子转变迄今没有可辨认的遗迹。2025 年的计算显示，精密的核合成数据对低于约 1 TeV 时产生的大尺度重子数不均匀限制很强；2026 年的预印本把这种限制用到核化温度 0.01–100 GeV 的一级相变上，发现氘丰度不利于潜热大、持续时间长的情形。"
+    }
+  ],
+  "frontier": "（1）相变阶数：标准条件下为平滑过渡，2006 年的格点结果在 2014 年得到另一种费米子方案的确认。（2）大轻子不对称下是否一级：2021 年与 2025 年的计算结论不同，未定。（3）夸克集团残留：2024 年的综述说，格点结果出来后，用奇异夸克物质团解释暗物质的想法一度失宠；作者提出了不靠一级相变的形成机制，仍是设想，没有观测证据。原文作者徐仁新等人 2022 年也在平滑过渡的前提下计算了「奇子」团块的形成。（4）引力波：一级相变才会有强子泡碰撞产生的引力波；近年有人把脉冲星计时阵列的信号同这类设想联系起来，没有定论，也不能证明 QCD 相变是一级的。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/hep-lat/0611014",
+      "title": "Aoki, Endrodi, Fodor, Katz, Szabo: The order of the quantum chromodynamics transition predicted by the standard model of particle physics (Nature 443, 675)",
+      "year": 2006,
+      "quote": "the finite-temperature QCD transition in the hot early Universe was not a real phase transition, but an analytic crossover",
+      "supports": "成书前的关键结果：早期宇宙的 QCD 转变是平滑过渡。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-ph/0602002",
+      "title": "Boyanovsky, de Vega, Schwarz: Phase transitions in the early and the present Universe (Ann. Rev. Nucl. Part. Sci. 56, 441)",
+      "year": 2006,
+      "quote": "The consensus that seems to be emerging is that for the physical masses of two light (up and down) and one heavier (strange) quark there is a sharp crossover",
+      "supports": "成书时的基线：原文自己引用的综述 [1] 已说平滑过渡的共识正在形成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1402.5175",
+      "title": "Bhattacharya et al. (HotQCD): The QCD phase transition with physical-mass, chiral quarks (Phys. Rev. Lett. 113, 082001)",
+      "year": 2014,
+      "quote": "Each result is strong evidence that the QCD ``phase transition'' is not first order but a continuous cross-over for $m_π=135$ MeV. The peak location determines a pseudo-critical temperature $T_c = 155(1)(8)$ MeV.",
+      "supports": "成书后用手征费米子独立确认不是一级相变，转变温度约 155 MeV。"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.12094v1",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "it has been found that it corresponds to a smooth crossover (Aoki et al., 2006). Recently it has been shown that, if large leptonic asymmetries are taken into account (which is not excluded by cosmology), the transition can indeed be first order (Gao & Oldengott, 2022).",
+      "supports": "2024 年的综述把平滑过渡当既成事实，同时指出大轻子不对称下可能是一级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.11991",
+      "title": "Gao, Oldengott: Cosmology meets functional QCD: First-order cosmic QCD transition induced by large lepton asymmetries",
+      "year": 2021,
+      "quote": "our work reveals for the first time the possibility of a first-order cosmic QCD transition",
+      "supports": "大轻子味不对称下可能出现一级相变的计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.06518",
+      "title": "Ferreira, Fraga, Hippert, Schaffner-Bielich: Chiral symmetry breaking and pion condensation in the early universe",
+      "year": 2025,
+      "quote": "the universe may have entered the pion condensation phase through a first-order phase transition, followed by a second-order phase transition when exiting it",
+      "supports": "2025 年：足够大的轻子不对称下可能经一级相变进入 π 凝聚相。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.11995",
+      "title": "Di Clemente, Drago, Formaggio, Ratti, Vovchenko: Upper Bound on the Cosmic Baryon Chemical Potential from Lepton-Flavor Asymmetry",
+      "year": 2025,
+      "quote": "we constrain the QCD-era relic to the standard scenario of a chiral crossover transition",
+      "supports": "2025 年相反方向的结论：单靠轻子味不对称到不了一级相变区。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf",
+      "title": "Big Bang Nucleosynthesis (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "Nucleosynthesis models in which the baryon-to-photon ratio is inhomogeneous can alter abundances for a given ηBBN",
+      "supports": "不均匀核合成模型能改变丰度（原句接着说会产生过多的锂-7，中间隔着页脚，另引一条）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf",
+      "title": "Big Bang Nucleosynthesis (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "overproduce 7 Li [107]",
+      "supports": "接上一条：这类模型会产生过多的锂-7。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf",
+      "title": "Big Bang Nucleosynthesis (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "so far no observable relics of these epochs have been identified, either theoretically or observationally",
+      "supports": "夸克-强子转变等时期迄今没有可辨认的可观测遗迹。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.15904",
+      "title": "Bagherian, Ekhterachian, Stelzl: The Bearable Inhomogeneity of the Baryon Asymmetry",
+      "year": 2025,
+      "quote": "precision Big Bang Nucleosynthesis (BBN) places strong constraints on any mechanism that produces large-scale inhomogeneities at temperatures around or below the TeV scale",
+      "supports": "轻元素丰度对重子数不均匀的限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.28348",
+      "title": "Tanaka: Big Bang Nucleosynthesis as a Probe of First-Order Phase Transitions",
+      "year": 2026,
+      "quote": "the precise measurement of deuterium abundances disfavors parameter regions with a sizable latent heat and a long transition duration",
+      "supports": "2026 年：氘丰度对一级相变参数的限制（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.12094",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "it dropped out of fashion once lattice QCD calculations indicated that the confinement/deconfinement transition, at small baryonic chemical potential, is not first order",
+      "supports": "夸克团作暗物质的想法因平滑过渡的结果而一度失宠。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03466",
+      "title": "Wu, He, Luo, Shao, Xu: Cosmic QCD transition-from quark to strangeon and nucleon",
+      "year": 2022,
+      "quote": "A crossover QCD phase transition in the early Universe, involving a formation scenario of stable strangeon nuggets is studied.",
+      "supports": "原文作者等人后来以平滑过渡为前提研究团块形成。"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.12094v1",
+      "title": "Di Clemente, Casolino, Drago, Lattanzi, Ratti: Strange quark matter as dark matter: 40 years later, a reappraisal (MNRAS 537, 1056)",
+      "year": 2024,
+      "quote": "an important consequence of a first order phase transition in the Early Universe is the production of gravitational waves (Witten, 1984) which could contribute to the signal recently detected by the NANOGrav collaboration",
+      "supports": "把一级相变引力波与脉冲星计时阵列信号相联系只是可能性。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，专查近年进展）: QCD transition in the early universe review crossover first-order cosmological implications nucleosynthesis gravitational waves",
+    "tinyfish（research_paper，2010 年起）: inhomogeneous big bang nucleosynthesis QCD phase transition crossover excluded baryon inhomogeneities review light element abundances",
+    "lit.py arxiv（2021 年起按日期）: cosmic QCD transition crossover early universe；first-order QCD phase transition early universe lepton asymmetry；baryon inhomogeneity big bang nucleosynthesis",
+    "lit.py arxiv --id hep-lat/0611014, 1402.5175, hep-ph/0602002, 0906.3434, 2106.11991, 2010.15503",
+    "lit.py fetch: 粒子数据组 2024 年版核合成综述、hep-ph/0602002、2404.12094、2511.11995、2401.04388；link.springer.com 上 Gonin 等 2025 年综述返回 503，只读到 arXiv:2505.05463 的摘要"
+  ],
+  "notes": "相变阶数一条的关键工作是 Aoki 等人 2006 年的 Nature 论文，早于 2009 年 5 月的成书；若按今天有没有公认答案判，这条（限于标准的极小不对称条件）是 solved，整篇会变成 partially_solved（核合成一条是方向）。现行做法记 unsolved。没有套用「成书后才有决定性证据」的例外，因为原文自己引用的 2006 年综述已说共识正在形成，2014 年的手征费米子计算是确认而不是首次给出答案。大轻子不对称可能导致一级相变的想法，Schwarz 和 Stuke 在 2009 年 6 月的预印本（arXiv:0906.3434）就提出了，与成书同时，按基线处理；2021–2025 年的计算说法不一，而且各文假定的条件不同（2511.11995 只排除总轻子不对称很小的情形），不是直接互相否定。潜热一句只在一级相变时有意义，并入第一条，没有单列。夸克集团残留和强子泡碰撞的引力波，原文写的是「可能」「或许」，属设想，只写进 frontier。核合成一条原文说「值得研究」，没有完成判据，记 open_direction；若看成一个具体的机制问题而记 unsolved，整篇状态不变。"
+}

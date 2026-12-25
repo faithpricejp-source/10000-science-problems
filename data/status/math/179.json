@@ -1,0 +1,83 @@
+{
+  "id": "math-179",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "杨-巴克斯特方程是一组矩阵方程，它的每个解（R 矩阵）都对应一个可以精确求解的物理模型，所以人们想把解全部找出来并分类。原文说，最小的情形（自旋 1/2，4×4 矩阵）里的八顶角型等解已经分好类，但高自旋、高亏格的解，解的标准型和应用，以及带动力学变量的方程，“仍有很多的问题需要研究”。这是一个研究方向，没有说做到哪一步算完，按方向记。成书后最大的进展是 4×4 情形的分类做完了；下一档（9×9 矩阵，自旋 1）及更高维仍没有完整分类。",
+  "frontier": "（1）低维分类做完：原文列出的只有八顶角型和三角形的解。de Leeuw 等人用“升压算子”办法系统地找解，Corcoran 与 de Leeuw 2023 年完成全部正则 4×4 解的分类，新增 4 个非差型模型；de Leeuw 与 Posch 2024 年补上非正则解，称 4×4 情形的分类完成（2026 年发表于 SciPost Physics）。（2）高自旋：局部空间三维及以上只有加了对称性假设的部分分类，例如 2020 年对带 su(2)⊕su(2) 对称的 16×16 解的分类，其中包括一维 Hubbard 模型。2023 年的论文说，把分类做到三维及以上是自然的下一步，主要障碍是未知函数太多。（3）高亏格：手征 Potts 模型的参数落在亏格大于 1 的曲线上，是成书前就有的例子；2026 年有预印本从它的星-三角关系造出一种依赖三个谱参数的新型方程，把几类已知 R 矩阵联系起来。没有查到高亏格解的分类。（4）酉解：Galindo 与 Rowell 2026 年 8 月提出酉解分类的猜想，尚未证明。（5）带动力学变量的方程：Etingof 与 Varchenko 1997 年已有系统理论（成书前），成书后仍在用新办法重新推导，如 2026 年 12 月从四维陈-西蒙斯理论得到椭圆动力学 r 矩阵的预印本。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2411.18685",
+      "title": "de Leeuw, Posch: All 4 x 4 solutions of the quantum Yang-Baxter equation (arXiv:2411.18685v6；SciPost Phys. 21, 060 (2026))",
+      "year": 2026,
+      "quote": "Regular solutions were recently classified and in this paper we find the remaining non-regular solutions.",
+      "supports": "4×4 情形的分类完成。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.18685",
+      "title": "de Leeuw, Posch（同上，正文结论）",
+      "year": 2026,
+      "quote": "extending our results to higher dimensions is another possible avenue of research.",
+      "supports": "更高维仍待研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.10423",
+      "title": "Corcoran, de Leeuw: All regular 4×4 solutions of the Yang-Baxter equation (arXiv:2306.10423v3)",
+      "year": 2024,
+      "quote": "Apart from previously known models, we find four new models of non-difference form.",
+      "supports": "正则 4×4 解的完整分类。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.10423",
+      "title": "Corcoran, de Leeuw（同上，正文结论）",
+      "year": 2024,
+      "quote": "A natural next step would be to attempt to complete the classification of solutions for n = 3 and\nhigher. The main technical obstruction for our current approach is the sheer number of free functions in a\ngeneral Hamiltonian density",
+      "supports": "局部空间三维（自旋 1）及以上还没有完整分类，以及障碍所在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.11231",
+      "title": "de Leeuw, Paletta, Pribytok, Retore, Ryan: Yang-Baxter and the Boost: splitting the difference (arXiv:2010.11231v2；SciPost Phys. 11, 069)",
+      "year": 2020,
+      "quote": "symmetry, which include the one-dimensional Hubbard model and the",
+      "supports": "加对称性假设的高维部分分类。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.11146",
+      "title": "Zhang: The Yang-Baxter Equation for the Chiral Potts Model and Integrable Parafermions (arXiv:2606.11146v2)",
+      "year": 2026,
+      "quote": "is constructed from the star-triangle relation for the chiral Potts model.",
+      "supports": "高亏格例子（手征 Potts 模型）上的新进展；同一摘要说明其权依赖亏格大于 1 的曲线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.16865",
+      "title": "Galindo, Rowell: Unitary Yang–Baxter Operators: Towards a Classification (arXiv:2608.16865v2)",
+      "year": 2026,
+      "quote": "We propose a conjectural classification of unitary solutions of the Yang--Baxter equation.",
+      "supports": "酉解的分类目前只是猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/q-alg/9708015",
+      "title": "Etingof, Varchenko: Solutions of the quantum dynamical Yang-Baxter equation and dynamical quantum groups (q-alg/9708015)",
+      "year": 1997,
+      "quote": "The most interesting solution of the QDYB equation is the elliptic solution, discovered by Felder.",
+      "supports": "基线：带动力学变量的方程成书前的理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41173",
+      "title": "Yanagida: Elliptic dynamical r-matrices and Maillet brackets from four-dimensional Chern–Simons theory (arXiv:2612.41173)",
+      "year": 2026,
+      "quote": "We recover this $r$-matrix from a contraction of the Dolbeault complex of an adjoint bundle over an elliptic curve onto its cohomology.",
+      "supports": "动力学 r 矩阵近期仍在研究。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Yang–Baxter equation（没有讲分类现状）",
+    "lit.py arxiv: regular solutions Yang-Baxter equation classification；classification solutions Yang-Baxter equation（按日期，看 2026 年）；Yang-Baxter spin 1 solutions classification nineteen vertex（0 条）；integrable spin-1 chains R-matrix classification；dynamical Yang-Baxter equation classification（另按日期）",
+    "lit.py show: openai/math CONTENTS.md 查 Yang-Baxter（没有相关条目）",
+    "tinyfish（research_paper，2019 年起）: classification of all regular solutions of the Yang-Baxter equation 9x9 spin-1",
+    "tinyfish（research_paper，2023 年起）: Yang-Baxter equation higher genus R-matrix chiral Potts 2024 2025 2026",
+    "tinyfish（research_paper，2010 年起）: classifying integrable spin-1 nearest-neighbour Hamiltonians 9x9 R-matrix 19-vertex（0 条）"
+  ],
+  "notes": "不立子问题的理由：原文说没做完的只有末段一句“完整地给出杨-巴克斯特方程高自旋和高亏格的解、解的分类……仍有很多的问题需要研究”，没有限定哪个自旋、哪类解、什么等价关系，定不出哪一天算做完。\n最容易被反对的是 4×4 分类：原文说代数构造的解“不能判断某一维数的 YBE 的矩阵解是否完整”，这话说的是已有方法的缺点，末段列为待做的是高自旋和高亏格，不是自旋 1/2；所以 4×4 分类做完写成里程碑，不立成已解决的子问题。若单列，它应为 solved 或 claimed，整篇会变成 partially_solved。\n基线：常数 4×4 解由 Hietarinta 1992 年分类（de Leeuw–Posch 的文献 [8]），是他们的出发点；差型正则解的分类是 2019 年（同文文献 [13]）。\n各预印本的定理没有逐条核对。“没有查到高亏格解的分类”和“更高维没有完整分类”是检索所见加论文结论的说法，不是清点全部文献。集合论型解（辫子、左歪支撑）的大量工作与原文问的带谱参数矩阵解不是一回事，没有写进进展。"
+}

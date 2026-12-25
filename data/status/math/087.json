@@ -1,0 +1,141 @@
+{
+  "id": "math-087",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "一维复几何里，单连通的曲面只有三种：球面、平面、圆盘。原文问高维能不能也靠「弯曲方式」认出空间：处处正弯曲且无限伸展的，是不是必为复欧氏空间（丘成桐猜测）；处处负弯曲的紧致空间，其展开（万有覆盖）是不是必为一块有界区域（伍鸿熙猜测）。两个猜测都没有公认的答案。丘成桐猜测有不少进展：体积增长最大的情形已不再需要曲率有界的假设，2026 年 4 月的预印本又做成了复二维、截曲率为正的情形；OpenAI 2026 年 9 月公布过一份声称全部解决的稿件，没有查到专家确认，也没有形式化。原文提到的「附加的可积条件应自动成立」有 2026 年 10 月的预印本声称证明。伍鸿熙猜测对紧致流形仍未解决。",
+  "subproblems": [
+    {
+      "name": "丘成桐猜测（正曲率、完备非紧）",
+      "statement": "设 M 是 n 维完备非紧 Kähler 流形，全纯双截曲率处处严格为正，则 M 全纯同胚于 Cⁿ。",
+      "posed": "每个具正全纯双截曲率得完备非紧 Kähler 流形必全纯同胚于复欧氏空间  $C^{n}$ .",
+      "status": "unsolved",
+      "progress": "成书时在极大体积增长且曲率有界时已知（陈兵龙–邓少雄–朱熹平复二维，Chau–Tam 任意维）。此后：Gang Liu（2016 年预印本，2019 年刊于 Camb. J. Math.）在极大体积增长时去掉了曲率有界的假设；Datar–Pingali–Seshadri 2026 年 4 月的预印本证明复二维、截曲率为正（比双截曲率为正更强）时成立，不要求无穷远处的条件。一般情形：OpenAI 2026 年 9 月 23 日的稿件声称对所有维数证明，由内部模型产出、没有具名作者核对、没有对应的形式化；同方向的学者只称之为「声称的证明」。沿用它的 Anrui Wang 的笔记，平台标注只有部分内容经人理解。不够「有解决声称」的门槛。"
+    },
+    {
+      "name": "第一陈类可积条件是否自动成立",
+      "statement": "设 (M, ω) 是完备非紧 Kähler 流形，全纯双截曲率处处为正（原文讨论的是复二维）。里奇形式的最高次幂的积分是否必定有限，即 ∫_M Ricⁿ < ∞（复二维即 ∫ c₁² < ∞）？",
+      "posed": "人们猜测该附加的第一陈类可积条件将是自动成立.",
+      "status": "claimed",
+      "progress": "Datar–Pingali–Seshadri 2026 年 6 月先在截曲率为正时证明，10 月 7 日的预印本推广到双截曲率为正、任意维数，正是这里要的命题；推论是这类流形的基本群有限。关键是用一致椭圆的 Bellman 算子逼近蒙日–安培方程，造出总质量有限的 Lipschitz 多重次调和函数。尚未见期刊发表。"
+    },
+    {
+      "name": "伍鸿熙猜测（负曲率、紧致）",
+      "statement": "设 X 是紧致 Kähler 流形，黎曼截面曲率处处为负，则它的万有覆盖全纯同胚于 Cⁿ 中的某个有界域。",
+      "posed": "但关于负曲率流形的伍鸿熙猜测仍基本上毫无进展.",
+      "status": "unsolved",
+      "progress": "紧致情形没有查到证明或反例。去掉「覆盖某个紧流形」这一条件、只要求单连通完备且截曲率夹在两个负常数之间时，OpenAI 2026 年 9 月 25 日的稿件给出复三维反例：不存在处处非退化的有界全纯映射到 C³，因而不是有界域；这一条附有 Lean 形式化。该反例没有被说成某个紧流形的万有覆盖，不直接否定原文的猜测，但说明光靠曲率夹逼不够。"
+    },
+    {
+      "name": "负曲率紧流形的覆盖上有没有非平凡有界解析函数",
+      "statement": "设 X 是截面曲率处处为负的紧致 Kähler 流形，它的万有覆盖上是否必有非常数的有界全纯函数？",
+      "posed": "人们甚至连这样的流形上是否存在非凡的有界解析函数仍不知道",
+      "status": "unsolved",
+      "progress": "Damin Wu 与丘成桐 2019 年的文章说，截曲率有负上界的单连通完备 Kähler 流形有没有一个非常数有界全纯函数，到那时仍是猜想。2026 年 9 月 OpenAI 的另一份稿件给出高维反例（截曲率 ≤ −1、但没有下界），没有形式化。紧流形的万有覆盖曲率自动有下界，不受这个例子影响；2026 年 12 月 Xia 的预印本写明，两边都有负界时该问题仍未定。"
+    }
+  ],
+  "frontier": "（1）丘成桐猜测：已确认的是附加条件下的情形；预印本阶段的是复二维截曲率为正的情形。Datar 等人 2026 年 10 月说已能在 AI 协助下证明复二维的完整猜想，正在成文。OpenAI 稿件若经具名专家核对或形式化，应改记「有解决声称」；经评审发表并被别人使用后改为已解决。（2）可积条件：有具名作者的预印本证明，缺评审发表与第三方确认。（3）伍鸿熙猜测：紧致情形开放。只要求单连通、完备、负夹逼的推广形式，2026 年 9 月有带形式化的否定声称；复二维的同类问题仍未定。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2612.28630",
+      "title": "Xia: A simply connected non-Stein open surface with pinched negative holomorphic bisectional curvature (arXiv:2612.28630)",
+      "year": 2026,
+      "quote": "claims a proof for strictly positive bisectional cur- vature in every dimension without additional curvature bounds, volume growth as- sumptions, or curvature decay hypotheses.",
+      "supports": "2026 年 12 月，同方向学者把 OpenAI 稿件记为「声称」，文中表 1 的状态栏写 Proof claimed。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.28630",
+      "title": "Xia（同上）",
+      "year": 2026,
+      "quote": "Neither example settles whether two-sided negative pinching of K forces H ∞ (V ) ̸= C under completeness and simple connectivity.",
+      "supports": "两边负夹逼时有没有非常数有界全纯函数仍未定（紧流形的万有覆盖属于这一类）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.09989",
+      "title": "Datar, Pingali, Seshadri: Positive bisectional curvature, Ricci mass, and the fundamental group (arXiv:2610.09989)",
+      "year": 2026,
+      "quote": "OpenAI has recently announced a claimed proof of the conjecture in all dimensions, but its approach is quite different from ours.",
+      "supports": "另一组学者也只称之为声称的证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.09989",
+      "title": "Datar, Pingali, Seshadri（同上）",
+      "year": 2026,
+      "quote": "However, it is not even known if such manifolds are simply-connected.",
+      "supports": "丘成桐猜测一般情形的现状。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.09989",
+      "title": "Datar, Pingali, Seshadri（同上，摘要）",
+      "year": 2026,
+      "quote": "We prove the finiteness of the integral of the top power of the Ricci form on a complete, noncompact Kähler manifold with positive bisectional curvature.",
+      "supports": "第一陈类可积条件自动成立（一手来源）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.19806",
+      "title": "Datar 等: The top Yau–Yang conjecture for Kähler manifolds with positive sectional curvature (arXiv:2606.19806)",
+      "year": 2026,
+      "quote": "We prove that the top wedge power of the Ricci form of a complete non-compact Kähler manifold with positive sectional curvature has finite integral.",
+      "supports": "先行结果：截曲率为正的情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.11220",
+      "title": "Datar, Pingali, Seshadri: Uniformisation of complete Kähler surfaces with positive sectional curvature (arXiv:2604.11220)",
+      "year": 2026,
+      "quote": "any complete non-compact Kähler surface with positive sectional curvature is biholomorphic to $\\mathbb{C}^2$",
+      "supports": "丘成桐猜测较弱形式的复二维情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.08958",
+      "title": "Gang Liu: On Yau's uniformization conjecture (arXiv:1606.08958)",
+      "year": 2016,
+      "quote": "This confirms Yau's uniformization conjecture when M has maximal volume growth.",
+      "supports": "极大体积增长情形，不要求曲率有界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0504422",
+      "title": "Chau, Tam: On the complex structure of Kähler manifolds with nonnegative curvature (arXiv:math/0504422)",
+      "year": 2005,
+      "quote": "a complete noncompact Kähler manifold with nonnegative bounded holomorphic bisectional curvature and maximal volume growth is biholomorphic to complex Euclidean space",
+      "supports": "成书前的基线：极大体积增长且曲率有界。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "OpenAI math 仓库目录（第 338 族）",
+      "year": 2026,
+      "quote": "We prove that every complete connected noncompact Kähler manifold with strictly positive holomorphic bisectional curvature is biholomorphic to complex Euclidean space.",
+      "supports": "一般情形的声称；该族没有列出 Lean 文件。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/359.md",
+      "title": "OpenAI math 仓库：第 359 族形式化说明",
+      "year": 2026,
+      "quote": "The formalized result constructs a nonempty contractible complex threefold with a complete Kähler metric whose real sectional curvatures lie between two fixed negative constants.",
+      "supports": "负夹逼、非紧推广形式的反例及其形式化范围。"
+    },
+    {
+      "url": "https://dwu.math.uconn.edu/wp-content/uploads/sites/1743/2019/08/Wu-Yau_Some-negatively-curved-complex-geometry_ICCM_Aug-15-2019.pdf",
+      "title": "Wu, Yau: Some negatively curved complex geometry（作者主页稿，2019 年 8 月）",
+      "year": 2019,
+      "quote": "Up to this moment, it is still a conjecture that such a manifold admits one bounded nonconstant holomorphic function",
+      "supports": "有界全纯函数存在性在 2019 年仍是猜想（such a manifold 指截曲率有负上界的单连通完备 Kähler 流形）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0211373",
+      "title": "Chen, Zhu: Positively curved complete noncompact Kähler manifolds (arXiv:math/0211373)",
+      "year": 2002,
+      "quote": "We prove that a complete noncompact Kähler surface with positive and bounded sectional curvature and with finite analytic Chern number",
+      "supports": "原文所说「第一陈类可积条件」的出处和准确条件。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序）: Yau uniformization conjecture；positive bisectional curvature noncompact biholomorphic；nonnegative bisectional curvature complete Kähler；compact Kähler negative sectional curvature universal cover bounded holomorphic",
+    "tinyfish（2025 年起）: Yau uniformization conjecture complete noncompact Kähler positive bisectional curvature proof 2025 2026",
+    "tinyfish（research_paper，2022 年起）: Wu conjecture compact Kähler negative sectional curvature universal cover bounded domain bounded holomorphic functions",
+    "tinyfish（2026-09-25 之后）: OpenAI proof Yau uniformization conjecture verified / exposition",
+    "tinyfish: Yau \"Commentary on Problem Section\" 2026；Mok 的 ICM 2026 综述；负曲率紧 Kähler 流形万有覆盖上的有界全纯函数（共 3 次）",
+    "OpenAI math 仓库 CONTENTS（bisectional、compact Kähler、bounded holomorphic）、README、lean/docs/359、338（后者不存在）"
+  ],
+  "notes": "丘成桐猜测与 math-075 的猜想 1 是同一个命题，判法一致。不记 claimed 的理由：OpenAI 稿件没有具名作者的人工核对（门槛 a；仓库自称 raw research data），没有形式化（门槛 b，lean/docs/338.md 返回 404），Datar 等人与 Xia 只提到声称、Anrui Wang 的笔记平台标注「Human understanding: some parts」（门槛 c）。若把它改记 claimed，伍鸿熙猜测仍开放，整篇还是 unsolved。Liu 去掉曲率有界假设、Datar 等人的复二维结果写进进展，没有另立子问题：前者原文已当作已知情形叙述，后者还是预印本，立了也不改变整篇状态。\n可积条件一条记 claimed，占门槛 (a)：具名作者、论文形式、已贴出两个半月；作者说明 ChatGPT 提出用截断 Bellman 算子的想法，论证由作者另行写成。定理是任意维的 Ricⁿ 积分有限；与原文「第一陈类可积条件」对应到复二维的 ∫c₁² 有限，已对照陈兵龙–朱熹平的论文摘要（arXiv:math/0211373）：原定理要求复二维、截曲率为正且有界、解析陈数 c₁² 有限，被新定理的情形覆盖。\n伍鸿熙猜测一条：OpenAI 反例针对的是单连通完备负夹逼流形，原文要求来自紧流形，两者不同；「紧流形的万有覆盖曲率自动两边有界」是由紧性得出的常识推断。原文写「由复欧氏空间的某有界域覆盖」，按万有覆盖理解。「没有查到紧致情形的证明或反例」只代表本次检索。Mok 的 ICM 2026 综述（10.1137/25M1805722）经阅读接口读到全文，按关键词查过，没有直接谈伍鸿熙猜测的现状。Frankel 猜测成书前已解决，不立子问题。\n利益关系：两份 OpenAI 稿件是公开手稿，不是公司公告；没有查到 Anthropic 参与。"
+}

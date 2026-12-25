@@ -1,0 +1,169 @@
+{
+  "id": "physics-060",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "黑洞的熵等于视界面积的四分之一（按普朗克单位），原文问这个熵到底在数什么、为什么与面积而不是体积成正比、有没有普遍适用的解释。这些核心问题仍然没有答案：威滕的讲义（2026 年修订版）仍说，现有推导都没有真正解释黑洞为什么会有这么多量子态。成书后有两项重要进展：用引力路径积分可以普遍地数出与熵相符的态数；与黑洞熵紧密相关的广义第二定律（黑洞熵加外部物质熵不减少）在半经典范围内得到了一般的证明，但计入量子引力修正后是否仍成立还不确定。",
+  "subproblems": [
+    {
+      "name": "黑洞熵的统计含义",
+      "statement": "黑洞熵是像普通热力学熵那样数某种微观态（内部态、形成方式或视界上的态），还是信息丢失的量度？",
+      "posed": "但对黑洞系统，由于我们目前对量子引力的了解甚少，黑洞熵深刻的内涵目前仍然不清楚。",
+      "status": "unsolved",
+      "progress": "仍不清楚。威滕的讲义说，洛伦兹号差和欧几里得两条推导路线都没有真正解释这样巨大的简并度。主流的工作假设是：从外部看，黑洞是一个自由度数目为面积四分之一的普通量子系统；2020 年的综述（2021 年正式发表）明说，把面积项理解为对微观态求和仍是假设，只是有弦论的有力旁证。"
+    },
+    {
+      "name": "熵为何只与视界面积有关，是否反映黑洞的全部熵",
+      "statement": "为什么微观态似乎只在视界面上，内部和外部区域的贡献去了哪里？通常的黑洞熵是不是黑洞熵的全部？",
+      "posed": "但人们不免要问为什么如此,为什么黑洞微观态与黑洞视界外甚至视界内的整个区域没有关系或这些区域的微观态的贡献可以忽略。",
+      "status": "unsolved",
+      "progress": "没有公认解释。威滕的讲义说，「自由度住在视界上、每个普朗克面积约一个比特」这幅图像，至今仍难以恰当论证和理解。内部的一侧有了新认识：半经典理论允许的内部态多得多，但它们在引力路径积分里彼此有微小重叠，独立态的数目恰好回到面积给出的数；2026 年的综述说，这种过度完备性意味着什么仍是未定的解释问题。"
+    },
+    {
+      "name": "普适、完整的黑洞熵微观解释",
+      "statement": "有没有不依赖特殊条件的微观解释，并能说明为什么各种特殊计算都给出同一个正确结果？",
+      "posed": "即便如此，我们通常还是不能解释为什么这样会给出正确的结果。总之，我们仍然缺乏一个普适、完整的黑洞熵解释。",
+      "status": "unsolved",
+      "progress": "「普适」有实质进展，「完整」还没有。2022 年起，巴拉苏布拉马尼安、马甘等人用带重物质壳的内部几何构造微观态，由时空虫洞算出它们张成的空间大小等于黑洞熵；2024 年推广到旋转、带电和非超对称的黑洞。这种数法不依赖黑洞种类，但也不告诉人们引力的基本自由度是什么，只假定一个完备的微观理论存在。逐个辨认微观态的计算仍限于特殊情形，例如 2015 年用对偶场论数出一类超对称反德西特黑洞的微观态。"
+    },
+    {
+      "name": "广义第二定律的作用机制",
+      "statement": "黑洞熵与外部物质熵之和为什么不减少？",
+      "posed": "但其真实的内涵以及与之紧密相关的广义黑洞热力学第二定律的具体作用机制和黑洞信息丢失问题近40年来一直是该领域的研究人员希望揭开的谜团。",
+      "status": "unsolved",
+      "progress": "半经典范围内有了一般证明，完整的机制还不清楚：成书前已有的证明各有局限，沃尔 2011 年（发表于 Phys. Rev. D 85）证明，对穿过因果视界的半经典量子场，视界上任一截面的广义熵不小于更早的截面，前提是视界上的可观测量代数满足几条公理，自由场已逐项验证。福克纳和斯佩兰扎 2024 年用引力代数重新导出并推广到相互作用场，机制归结为相对熵的单调性。超出半经典的部分没有闭合：两人说算入次级修正后不能确定定律是否仍成立；柯克林同年的预印本证明了一个修改过的版本。"
+    },
+    {
+      "name": "黑洞信息丢失问题",
+      "statement": "黑洞形成并蒸发后，信息是丢失了还是保留了，怎样出来？",
+      "posed": "但其真实的内涵以及与之紧密相关的广义黑洞热力学第二定律的具体作用机制和黑洞信息丢失问题近40年来一直是该领域的研究人员希望揭开的谜团。",
+      "status": "unsolved",
+      "progress": "2019 年以来由引力直接算出了与信息守恒相符的霍金辐射熵曲线（佩奇曲线），是成书后最重要的进展。但同一篇综述说明，这只算出了熵，没有算出辐射的具体量子态，如何由引力直接计算散射矩阵元仍未解决；所用欧几里得路径积分的精确定义也不清楚。"
+    }
+  ],
+  "frontier": "（1）广义第二定律：半经典情形 2011 年得到一般证明，2024 年由引力代数重新导出；量子引力修正之下只有修改版。（2）普适的态计数：2022–2026 年由引力路径积分数出 e^S 个态，适用于各类黑洞，但基本自由度是什么、过度完备的内部态意味着什么仍不清楚。（3）特殊情形的精确计数：2015 年首次对一类四维反德西特超对称黑洞由对偶场论数出熵。（4）信息问题：由引力导出佩奇曲线，辐射的具体量子态和信息出来的过程仍不能直接计算。（5）引力代数：2022 年把带量子修正的黑洞熵公式导出为一个算子代数的熵（牛顿常数趋于零的极限）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2412.16795",
+      "title": "Witten: Introduction to Black Hole Thermodynamics (arXiv:2412.16795v5)",
+      "year": 2026,
+      "quote": "Neither the Lorentzian approach nor the Euclidean approach really explains this vast degeneracy.",
+      "supports": "现有推导没有真正解释黑洞熵所要求的巨大量子态数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.16795",
+      "title": "Witten: Introduction to Black Hole Thermodynamics (arXiv:2412.16795v5)",
+      "year": 2026,
+      "quote": "Even today it remains a challenge to properly justify and understand this picture.",
+      "supports": "自由度住在视界上、每个普朗克面积约一个比特的图像，至今难以论证。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2006.06872",
+      "title": "Almheiri, Hartman, Maldacena, Shaghoulian, Tajdini: The entropy of Hawking radiation (Rev. Mod. Phys. 93, 035002)",
+      "year": 2020,
+      "quote": "The interpretation of these quantities as arising from sums over microstates is an assumption, a part of the “central dogma,” which is the simplest way to explain the emergence of black hole thermodynamics, and has strong evidence from string theory.",
+      "supports": "面积项是对微观态求和，仍是假设。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.02447",
+      "title": "Balasubramanian, Lawrence, Magan, Sasieta: Microscopic origin of the entropy of black holes in general relativity",
+      "year": 2023,
+      "quote": "the microstates span a Hilbert space of log dimension equal to the Bekenstein-Hawking entropy.",
+      "supports": "由引力路径积分得到：所构造的微观态张成的空间大小与黑洞熵相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.08775",
+      "title": "Climent, Emparan, Magan, Sasieta, Vilar López: Universal Construction of Black Hole Microstates",
+      "year": 2024,
+      "quote": "we first extend the construction to rotating and charged black holes, including extremal and near-extremal solutions, with or without supersymmetry",
+      "supports": "态计数推广到各类黑洞。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114723/",
+      "title": "Sasieta: Interior Microstates and Black Hole Entropy (Entropy, 2026)",
+      "year": 2026,
+      "quote": "It is universal in that it applies independently of the type of black hole and does not rely on detailed assumptions about the microscopic completion of gravity beyond the existence of such a completion.",
+      "supports": "这种推导是普适的，但只假定微观理论存在，不说明它是什么。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114723/",
+      "title": "Sasieta: Interior Microstates and Black Hole Entropy (Entropy, 2026)",
+      "year": 2026,
+      "quote": "they naturally leave open a basic interpretational question: what is the meaning of the overcompleteness of interior microstates, and what are its physical implications for the black hole interior?",
+      "supports": "内部微观态过度完备的含义仍是未定问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.04085",
+      "title": "Benini, Hristov, Zaffaroni: Black hole microstates in AdS4 from supersymmetric localization (JHEP 05 (2016) 054)",
+      "year": 2016,
+      "quote": "This paper addresses a long standing problem, the counting of the microstates of supersymmetric asymptotically AdS black holes in terms of a holographically dual field theory.",
+      "supports": "特殊情形：由对偶场论计数一类超对称反德西特黑洞的微观态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0901.3865",
+      "title": "Wall: Ten Proofs of the Generalized Second Law (JHEP 06 (2009) 021)",
+      "year": 2009,
+      "quote": "Each proof provides valuable insights which should be useful for constructing future, more complete proofs.",
+      "supports": "成书时的十种证明尝试都不完整。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1105.3445",
+      "title": "Wall: A proof of the generalized second law for rapidly changing fields and arbitrary horizon slices (Phys. Rev. D 85)",
+      "year": 2011,
+      "quote": "The generalized second law is proven for semiclassical quantum fields falling across a causal horizon, minimally coupled to general relativity. The proof is much more general than previous proofs in that it permits the quantum fields to be rapidly changing with time, and shows that entropy increases when comparing any slice of the horizon to any earlier slice.",
+      "supports": "半经典范围内广义第二定律的一般证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.00847",
+      "title": "Faulkner, Speranza: Gravitational algebras and the generalized second law",
+      "year": 2024,
+      "quote": "Going beyond the semiclassical limit, we compute subleading corrections to the crossed product entropy, but are unable to determine if the GSL continues to hold after accounting for these.",
+      "supports": "超出半经典极限后，定律是否仍成立没有确定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.00847",
+      "title": "Faulkner, Speranza: Gravitational algebras and the generalized second law",
+      "year": 2024,
+      "quote": "further reproduce Wall's result relating the GSL to monotonicity of relative entropy of the quantum field algebras.",
+      "supports": "重新导出沃尔的结果，并把定律归结为相对熵的单调性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.01903",
+      "title": "Kirklin: Generalised second law beyond the semiclassical regime",
+      "year": 2024,
+      "quote": "We prove that the generalised second law (GSL), with an appropriate modification, holds in perturbative gravity to all orders beyond the semiclassical limit and without a UV cutoff imposed on the fields.",
+      "supports": "超出半经典时成立的是修改过的版本。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.10454",
+      "title": "Chandrasekaran, Penington, Witten: Large N algebras and generalized entropy",
+      "year": 2022,
+      "quote": "it is a derivation of the quantum-corrected Bekenstein-Hawking formula as the entropy of an explicit algebra in the $G \\to 0$ limit of Lorentzian effective field theory quantum gravity.",
+      "supports": "把带量子修正的黑洞熵公式导出为一个算子代数的熵。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2006.06872",
+      "title": "Almheiri, Hartman, Maldacena, Shaghoulian, Tajdini: The entropy of Hawking radiation (Rev. Mod. Phys. 93, 035002)",
+      "year": 2020,
+      "quote": "In other words, we have discussed how to compute the entropy of Hawking radiation, but not how to compute its precise quantum state.",
+      "supports": "信息问题：算出了辐射的熵，没有算出它的量子态。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_hole_information_paradox",
+      "title": "Wikipedia: Black hole information paradox",
+      "year": 2026,
+      "quote": "It is now generally believed that information is preserved in black-hole evaporation. For many researchers, deriving the Page curve is synonymous with solving the black hole information puzzle. But views differ as to precisely how Hawking's original semiclassical calculation should be corrected.",
+      "supports": "多数人相信信息守恒，但如何修正霍金的计算意见不一。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: black hole entropy microscopic origin review state counting \"generalized second law\" information paradox status open problem 2024 2025 2026",
+    "tinyfish（research_paper，2022 年起）: do we understand black hole entropy? universal microstate counting gravitational path integral criticism interpretation of Bekenstein-Hawking entropy",
+    "tinyfish（research_paper）: Mann \"Black-hole thermodynamics\" Nature Reviews Physics 2026 ...（找预印本，没有）",
+    "lit.py arxiv: How to count states in gravity；generalized second law Wall proof review；black hole entropy supersymmetric AdS microstate counting review",
+    "lit.py wiki: Black hole information paradox；黑洞热力学（中文）",
+    "lit.py fetch: arXiv 1105.3445、2006.06872（全文）、2212.02447、2412.16795（全文）、2405.00847、2412.01903、2401.08775（全文）、1511.04085、2209.10454；PMC13114723"
+  ],
+  "notes": "判法：五条子问题都记 unsolved。拿不准的是「广义第二定律」：沃尔 2011 年在半经典范围内给出一般证明，可以看作弱化形式已经成立；但原文问的是「具体作用机制」的完整理解，这个证明依赖几条公理，只对自由场等情形验证过，威滕也只说它证明了定律的「一个版本」，超出半经典后又判不了，按「拿不准记 unsolved」处理，进展写进 frontier。若把它判成 partially_solved，整篇会按固定规则变成 partially_solved。另一处拿不准：广义第二定律和信息丢失算子问题还是背景；原文把它们与黑洞熵的内涵并列为紧密相关的「谜团」，所以单列，算背景的话整篇状态也不变。普适态计数一条：2026 年综述称其普适，但它依赖引力路径积分的解释并留下解释问题，所以不记 solved 或 claimed。信息问题：Wikipedia 说许多研究者把导出佩奇曲线等同于解决，综述作者自己列出没有解决的部分，按后者记 unsolved。没有单列的句子：「通常的黑洞熵真正反映了黑洞熵的全部吗？」并入第二条；「一般情况下如何实现量子引力与背景无关，量子引力的动力学自由度是什么」是量子引力的一般挑战，原文只作举例，不单列。来源情况：Mann 2026 年的 Nature Reviews Physics 综述返回 503，没有读到；从摘要片段看，它仍把黑洞微观结构和信息佯谬列为未解难题。"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "math-159",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这一篇问：一类非线性椭圆型方程去掉「奇函数」这个对称条件以后，是不是仍有无穷多个解。原文的三个问法到 2026 年底都没有公认答案。最重要的动静是 2026 年 1 月李冲、李树杰贴出的预印本，宣布主问题的答案是肯定的，但他们的定理比原文多用了两个条件（非线性项要可导，并且在零点附近比一次函数更小），稿件也没有见到评审发表或别人的确认。带外力项的方程能否把指数放宽到临界值，这篇稿件明说与它的设定不同；次线性情形只查到「扰动足够小时解的个数可以任意多」这类部分结果。",
+  "searches": [
+    "lit.py arxiv: superlinear elliptic equations infinitely many solutions without symmetry；perturbation from symmetry infinitely many solutions（按日期）；infinitely many solutions broken symmetry elliptic；Bahri-Lions multiplicity perturbed（后两条 0 条）",
+    "lit.py search: Kajikiya Symmetric mountain pass lemma and sublinear elliptic equations（限流，退到 Crossref）",
+    "tinyfish（2024 年起）: superlinear elliptic Ambrosetti-Rabinowitz infinitely many solutions without oddness, Rabinowitz open problem solved 2025 2026",
+    "tinyfish（2026-01-22 起）: Chong Li Shujie Li 稿件的引用、漏洞、反例（没有查到评论或引用）",
+    "tinyfish（论文，2015 年起）: -Δu = |u|^{p-1}u + f(x) perturbation from symmetry open problem（0 条）",
+    "tinyfish: Bahri-Lions theorem perturbed symmetric elliptic problem, full subcritical range, Bahri generic f, Ramos Tavares Zou",
+    "tinyfish（论文）: sublinear elliptic infinitely many small solutions without symmetry",
+    "tinyfish: Clark's theorem partially sublinear problems, removing oddness, Kajikiya Liu Wang",
+    "lit.py show: OpenAI 数学成果目录，没有相关条目"
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2601.14825",
+      "title": "C. Li, S. Li, A proof for the conjecture on superlinear problems with Ambrosetti-Rabinowitz condition",
+      "year": 2026,
+      "quote": "under the Ambrosetti-Rabinowitz condition we offer a positive answer to the long-standing open problem on the existence of infinitely many distinct solutions for superlinear elliptic equations without symmetric hypothesis",
+      "supports": "两位具名作者宣布主问题的答案是肯定的；这是预印本。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.14825",
+      "title": "C. Li, S. Li, 同上，引言",
+      "year": 2026,
+      "quote": "for the case N ≥ 2, the renowned conjecture has remained open for over sixty years",
+      "supports": "到 2026 年 1 月这篇稿件之前，主问题在二维及以上一直没有解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.14825",
+      "title": "C. Li, S. Li, 同上，注记 1.3",
+      "year": 2026,
+      "quote": "Our setting differs fundamentally from the extensively studied model with an external force",
+      "supports": "这篇稿件明说带外力项 f(x) 的方程（原文方程 (2)）不在它的设定之内。"
+    },
+    {
+      "url": "http://cmaf.fc.ul.pt/arquivo/docs/preprints/pdf/2008/RamTeh.pdf",
+      "title": "M. Ramos, H. Tehrani, 变号权的对称扰动问题（预印本）",
+      "year": 2008,
+      "quote": "It remains an open problem to decide whether we can allow 2 < p < 2",
+      "supports": "成书前一年，带外力项的方程能否做到整个次临界范围仍是公开问题（该文的 p 等于原文的 p+1）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.01602",
+      "title": "X. Zhang, W. Qi, Multiplicity result on a class of nonhomogeneous quasilinear elliptic system with small perturbations in R^N",
+      "year": 2025,
+      "quote": "This challenging case was considered by Kajikiya in [9] and the existence of at least k distinct solutions of equation (1.3) for any given k ∈ N was obtained",
+      "supports": "零点附近次线性、对称性被任意连续小扰动破坏时，得到的是「至少 k 个解」，不是无穷多个。"
+    }
+  ],
+  "frontier": "超线性主问题：李冲、李树杰 2026 年 1 月的预印本宣布，在 f 可导且导数满足次临界增长、f(x,t)=o(t)（t→0）和 Ambrosetti–Rabinowitz 条件下有能量趋于无穷的无穷多个解；没有这两个附加条件的情形不在定理之内，稿件也未见评审发表。带外力项的方程：普遍成立的最好指数仍是 Bahri–Lions 的 N/(N−2)，整个次临界范围内只对「一般的」f 成立（Bahri 1981 年）。次线性方程：查到的结果是扰动系数足够小时至少有 k 个解，k 可任意取，但允许的扰动大小随 k 变。",
+  "subproblems": [
+    {
+      "name": "超线性方程去掉奇性后的无穷多解",
+      "statement": "只假设 (A₁)–(A₃)（连续、次临界增长、Ambrosetti–Rabinowitz 条件），方程 −Δu=f(x,u) 是否有无穷多个解？",
+      "posed": "一般地, 上述结论在假设 $(\\mathrm{A}_1) - (\\mathrm{A}_3)$ 之下是否成立, 是一个长期以来没有解决的问题",
+      "status": "unsolved",
+      "progress": "2026 年 1 月李冲、李树杰的预印本宣布给出肯定答案，但定理 1.1 另外要求 f 对 t 可导且导数满足增长条件，并要求 f(x,t)=o(t)（t→0）。原文只要求 f 连续，对零点附近没有要求，所以即使稿件正确，原文问的一般情形也没有全部覆盖。没有查到评审发表、他人引用或指出漏洞的材料。"
+    },
+    {
+      "name": "带外力项方程的指数范围",
+      "statement": "对任意 f∈L²(Ω)，方程 −Δu=|u|^{p−1}u+f(x) 有无穷多解的指数范围能否从 (1,N/(N−2)) 扩大到 (1,(N+2)/(N−2))？",
+      "posed": "能否将区间 $p \\in (1, N/(N - 2))$ 扩大为 $p \\in (1, (N + 2)/(N - 2))$ 也是一个尚没有解决的问题",
+      "status": "unsolved",
+      "progress": "没有查到成书后对任意 f 扩大这个范围的结果。Bahri 1981 年已证明整个次临界范围内对一个稠密开集里的 f 有无穷多解，那是成书前的结果，也不是对每个 f。李冲、李树杰 2026 年的稿件明说自己的设定与这个方程根本不同。"
+    },
+    {
+      "name": "次线性方程去掉奇性后的无穷多解",
+      "statement": "只假设次线性条件 (B₁)–(B₃)、不要求奇性，方程 (1) 是否有无穷多个解？",
+      "posed": "在假设  $(\\mathrm{B}_{1})-(\\mathrm{B}_{3})$  之下方程 (1) 是否有无穷多个解, 是与上述问题紧密相关的又一个尚没有解决的问题",
+      "status": "unsolved",
+      "progress": "没有查到肯定证明或反例。刘兆理、王志强 2015 年推广了 Clark 定理，条件放宽很多，但仍要求 f 对 u 是奇函数。Kajikiya 的做法允许用任意连续函数作小扰动破坏对称性，得到的是扰动足够小时至少 k 个解。"
+    }
+  ],
+  "notes": "最可能被反对的一点：李冲、李树杰的稿件是具名作者的完整稿件，贴出已 11 个月，若把它的附加条件看作技术性的，第一条会改成「已宣布解决」；整篇因另两条没有解决仍是「未解决」。取严的理由是原文自己把「在 t=0 附近附加适当条件」当作更弱的部分结论来叙述（王志强的三个解）。\n核查者自己的推断，未经人核对：f 连续时，原文方程 (2) 是主问题的特例，而稿件的条件 f(x,t)=o(t) 恰好把 f(x)≠0 的情形排除在外，所以稿件没有解决第二条，也就没有解决原文字面上的第一条。稿件的证明本身没有核对。\n第二、三条「没有进展」是检索没有查到，不是有近年文献明说仍未解决；第二条明说公开的来源是 2008 年的预印本，因此把握程度只给中等。\nBahri 1981 年的一般性结果依据 Bonheure–Ramos 2009 年论文（numdam）引言的转述。\n没读到的页面：sciencedirect.com（403）、degruyterbrill.com（阅读接口当日额度用完）。"
+}

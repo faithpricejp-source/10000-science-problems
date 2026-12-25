@@ -1,0 +1,179 @@
+{
+  "id": "physics-014",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文自己说 BB84 协议的无条件安全已在理论上得到证明，留下的难处在实际器件：技术还不完善（举的例子是探测器效率不到 100%、脉冲响应不理想），这时量子通信可以被窃听，「绝对理想完美的量子通信技术」还没有实现。到 2026 年这件事仍没有做到：发送端的侧信道仍要靠对器件的刻画，其实验验证仍是开放问题；设备无关协议 2022 年首次做成、2026 年做到 100 公里，但码率极低；2024 年欧洲四国安全机构的立场文件写明，「绝对」「无条件」安全的说法不能用在实际装置上。成书后最大的一步在原文举例的探测器一端：2012 年提出的测量设备无关量子密钥分发（MDI-QKD）把探测端交给不可信的中间方，从原理上去掉了探测端的全部侧信道，并已在几百公里光纤上实现。原文给的当时指标（光纤约 100 公里、自由空间 23 公里、每秒几百比特）已被大幅超过；原文介绍的量子直接安全通信从理论方案发展到了百公里级样机。",
+  "subproblems": [
+    {
+      "name": "实际系统整体上的无条件（绝对）安全",
+      "statement": "原文结语：技术还不完善（例如探测器效率不到 100%、脉冲响应不理想）时，量子通信可以被窃听；「绝对理想完美的量子通信技术」尚未实现。判的是：实际器件下的量子密码通信有没有做到绝对（无条件）安全。",
+      "posed": "但是在相当长的时间内，量子技术的技术还不完善，例如使用的探测器并不是效率为 $100\\%$ 的，探测器当中的脉冲响应也不是理想的，这时候量子通信是可以被窃听的。",
+      "status": "open_direction",
+      "progress": "没有实现，也没有公认的完成判据。原文举例的探测端漏洞成书后已从原理上去掉（MDI-QKD，2012，见 frontier），但发送端仍有侧信道（木马攻击、脉冲间关联、调制泄漏等），安全性证明依赖对器件偏差的界，2023 年的综述说这类界的精确实验验证仍是开放问题，实现安全性是各国机构对该技术标准化的主要顾虑之一。不依赖器件内部工作方式的设备无关协议（DI-QKD）成书后从设想变成实验：Nadlinger 等 2022 年在 Nature 发表了用两个囚禁离子完成的完整协议实验，Lu 等 2026 年在 Science 报道用单原子节点把链路做到 100 公里光纤，但 11 公里处累积 120 万对纠缠用了 624 小时，离实用很远。法、德、荷、瑞典四国安全机构 2024 年的立场文件认为 QKD 在安全上还不够成熟，「绝对」「无条件」安全的说法不适用于实际装置。"
+    },
+    {
+      "name": "传输距离与码率",
+      "statement": "原文：量子密码通信的技术还需要发展和完善；目前光纤中的传输距离约 100 公里，自由空间 23 公里，码率大约每秒几百比特。（原文没有给目标值。）",
+      "posed": "当然量子密码通信的技术还需要发展和完善。目前，量子密码通信在光纤中的传播距离达到了100公里左右，在自由空间中的传输距离达到了23公里。传输的比特率大约在每秒几百个比特。",
+      "status": "open_direction",
+      "progress": "光纤：双场协议 2023 年做到 1002 公里（无中继，码率极低，每脉冲约 10 的负 11 次方量级）。自由空间：2017 年「墨子号」卫星到地面 1200 公里，2018 年经卫星中转在中国和奥地利之间 7600 公里。码率：2023 年在 10 公里标准光纤上做到 115.8 Mb/s，并在 328 公里超低损光纤上成码。"
+    }
+  ],
+  "frontier": "（1）探测端（原文举的例子）：2012 年 Lo、Curty、Qi 提出测量设备无关量子密钥分发（MDI-QKD），通信双方都只发送量子态，由可以完全不可信的中间方做贝尔态测量，从原理上去掉了接收端的全部安全漏洞；2020 年 Reviews of Modern Physics 的综述写这个问题「最终由 MDI-QKD 解决」；实验上 2016 年做到 404 公里光纤，同属一类的双场（TF）协议 2023 年做到 1002 公里。范围限制：前提是发送端可信且被正确刻画，并且要换成「两个发送端加一个中间站」的系统结构，不是给原有点对点 BB84 接收机打补丁。（2）发送端与整体：诱骗态、损耗容忍协议、木马攻击分析等把越来越多的器件缺陷纳入安全性证明，但所依赖的器件偏差界怎样在实验上精确验证仍是开放问题；2023 年综述的结论是理论与实际的差距已显著缩小，「干涉型协议加充分隔离的发送端」看来已是可行方案，但没有说问题已经闭合。（3）设备无关 QKD：2022 年首次完整实验（两个囚禁离子，经光纤相连），2026 年单原子节点间 100 公里光纤，码率极低。（4）指标：光纤 1002 公里（2023，双场协议），卫星到地面 1200 公里（2017），最高码率 115.8 Mb/s（2023，10 公里光纤）；原文的 100 公里、23 公里、每秒几百比特都被超过一个到几个量级。（5）量子直接安全通信（QSDC）：成书时只有理论方案；据新华社 2025 年 2 月的报道，2022 年做到 100 公里但速率只有 0.5 bps，2025 年提出单向 QSDC 并做出样机，在 104.8 公里标准光纤上连续 168 小时以 2.38 kbps 稳定传输；2023 年原作者团队的综述仍把 QSDC 网络的若干问题列为开放挑战。（6）官方评估：2024 年法、德、荷、瑞典四国机构认为 QKD 目前只适合少数场合，安全上还不够成熟，应优先迁移到后量子密码。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1109.1473",
+      "title": "Lo, Curty, Qi: Measurement-device-independent quantum key distribution (Phys. Rev. Lett. 108, 130503; arXiv:1109.1473v2)",
+      "year": 2012,
+      "quote": "How to remove detector side channel attacks has been a notoriously hard problem in quantum cryptography. Here, we propose a simple solution to this problem---*measurement* device independent quantum key distribution. It not only removes all detector side channels, but also doubles the secure distance with conventional lasers.",
+      "supports": "一手来源：MDI-QKD 的提出，去掉全部探测器侧信道。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1109.1473",
+      "title": "Lo, Curty, Qi: Measurement-device-independent quantum key distribution (Phys. Rev. Lett. 108, 130503; arXiv:1109.1473v2)",
+      "year": 2012,
+      "quote": "The results show that long-distance quantum cryptography over say 200km will remain secure even with seriously flawed detectors.",
+      "supports": "即使探测器有严重缺陷，长距离量子密码仍然安全——正对原文点名的探测器不完美。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1903.09051",
+      "title": "Xu, Ma, Zhang, Lo, Pan: Secure quantum key distribution with realistic devices (Rev. Mod. Phys. 92, 025002; arXiv:1903.09051)",
+      "year": 2020,
+      "quote": "Hence, there are more practical security issues on measurement than on source. A full security analysis needs to take account of these measurement deviations. We present it in Section II.D.1. This problem is finally resolved by MDI-QKD (see Section VI.B).",
+      "supports": "2020 年综述：测量端的实际安全问题最终由 MDI-QKD 解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1903.09051",
+      "title": "Xu, Ma, Zhang, Lo, Pan: Secure quantum key distribution with realistic devices (Rev. Mod. Phys. 92, 025002; arXiv:1903.09051)",
+      "year": 2020,
+      "quote": "MDI-QKD completely removes all security loopholes in the detection system and ensures a QKD network security with untrusted relays. It is practical with current technology.",
+      "supports": "MDI-QKD 完全去掉探测系统的安全漏洞，且用现有技术可实现。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1903.09051",
+      "title": "Xu, Ma, Zhang, Lo, Pan: Secure quantum key distribution with realistic devices (Rev. Mod. Phys. 92, 025002; arXiv:1903.09051)",
+      "year": 2020,
+      "quote": "Hence, MDI-QKD can remove all detection side-channels. The assumption in MDI-QKD is that the source should be trusted.",
+      "supports": "范围限制：MDI-QKD 的前提是发送端（光源）可信。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1903.09051",
+      "title": "Xu, Ma, Zhang, Lo, Pan: Secure quantum key distribution with realistic devices (Rev. Mod. Phys. 92, 025002; arXiv:1903.09051)",
+      "year": 2020,
+      "quote": "In the first one, Yin et al., extended the MDI-QKD distance to a record-breaking distance of 404 km by optimizing the implementation parameters and using a ultra-low loss fiber (0.16 dB/km) [485].",
+      "supports": "MDI-QKD 2016 年在 404 公里光纤上实现。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1903.09051",
+      "title": "Xu, Ma, Zhang, Lo, Pan: Secure quantum key distribution with realistic devices (Rev. Mod. Phys. 92, 025002; arXiv:1903.09051)",
+      "year": 2020,
+      "quote": "the recent landmark accomplishment of quantum satellite QKD experiment in 2017 over 1200 km by China [226], and 7600 km in 2018 between China and Austria [225].",
+      "supports": "卫星量子密钥分发：2017 年 1200 公里，2018 年中奥之间 7600 公里。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.20377",
+      "title": "Zapatero, Navarrete, Curty: Implementation security in quantum key distribution (Advanced Quantum Technologies 8, 2300380; arXiv:2310.20377)",
+      "year": 2023,
+      "quote": "Withal, there exists an ultimate solution that rules out all security loopholes concerning the receiver units, namely, interference-based QKD, such as measurement-device-independent [60] (MDI) or twin-field [61] (TF) QKD.",
+      "supports": "2023 年综述：MDI/TF 这类干涉型协议是排除接收端全部安全漏洞的最终方案。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.20377",
+      "title": "Zapatero, Navarrete, Curty: Implementation security in quantum key distribution (Advanced Quantum Technologies 8, 2300380; arXiv:2310.20377)",
+      "year": 2023,
+      "quote": "Withal, a major assumption underlying all of the techniques discussed in this section is that a fidelity-type bound between the real leaky systems and their idealized counterparts is satisfied, its precise experimental verification still being an open problem.",
+      "supports": "发送端：安全性证明依赖实际泄漏系统与理想系统之间的保真度界，其精确实验验证仍是开放问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.20377",
+      "title": "Zapatero, Navarrete, Curty: Implementation security in quantum key distribution (Advanced Quantum Technologies 8, 2300380; arXiv:2310.20377)",
+      "year": 2023,
+      "quote": "At the present time, the implementation security of QKD is one of the main concerns of governments and institutions regarding the standardization of this technology [179–181].",
+      "supports": "实现安全性仍是各国政府和机构对 QKD 标准化的主要顾虑之一。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.20377",
+      "title": "Zapatero, Navarrete, Curty: Implementation security in quantum key distribution (Advanced Quantum Technologies 8, 2300380; arXiv:2310.20377)",
+      "year": 2023,
+      "quote": "In fact, the combination of interference-based QKD with sufficiently isolated transmitters seems to provide an already practical solution today.",
+      "supports": "综述的判断：干涉型协议加充分隔离的发送端「看来」已是可行方案——措辞是进展，不是闭合。"
+    },
+    {
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/Quantum_Positionspapier.pdf?__blob=publicationFile&v=4",
+      "title": "ANSSI, BSI, NLNCSA, Swedish NCSA: Position Paper on Quantum Key Distribution",
+      "year": 2024,
+      "quote": "Claims about \"absolute\" or \"unconditional\" security allegedly offered by QKD can never apply to actual implementations.",
+      "supports": "四国安全机构：「绝对」「无条件」安全的说法不能用于实际装置——正对题名。"
+    },
+    {
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/Quantum_Positionspapier.pdf?__blob=publicationFile&v=4",
+      "title": "ANSSI, BSI, NLNCSA, Swedish NCSA: Position Paper on Quantum Key Distribution",
+      "year": 2024,
+      "quote": "Furthermore, QKD is not yet sufficiently mature from a security perspective.",
+      "supports": "同一文件：QKD 在安全上还不够成熟。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.14600",
+      "title": "Nadlinger, Drmota, Nichol, Araneda, Main, et al.: Experimental quantum key distribution certified by Bell's theorem (Nature 607, 682–686, 2022)",
+      "year": 2021,
+      "quote": "we present here the experimental realisation of a complete quantum key distribution protocol immune to these vulnerabilities.",
+      "supports": "设备无关 QKD 的首次完整实验（两个囚禁离子，经光纤相连）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.09596",
+      "title": "Lu, Yang, Wang, Gao, Zhen, et al.: Device-independent quantum key distribution over 100 km with single atoms (Science 391, 592–597)",
+      "year": 2026,
+      "quote": "We achieved high-fidelity atom-atom entanglement and positive asymptotic key rates for fiber lengths up to 100 km. At 11 km, 1.2 million heralded Bell pairs were prepared over 624 hours, yielding an estimated extractable finite-size secure key rate of 0.112 bits per event against general attacks.",
+      "supports": "2026 年：单原子节点间设备无关 QKD 做到 100 公里光纤；11 公里处 120 万对纠缠耗时 624 小时。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.15795",
+      "title": "Liu, Zhang, Jiang, Chen, Zhang, et al.: Experimental Twin-Field Quantum Key Distribution Over 1000 km Fiber Distance (Phys. Rev. Lett. 130, 210801)",
+      "year": 2023,
+      "quote": "we demonstrate a fiber-based twin-field QKD over 1002 km.",
+      "supports": "光纤距离纪录：1002 公里（双场协议）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.02364",
+      "title": "Li, Zhang, Tan, Lu, Liao, et al.: High-rate quantum key distribution exceeding 110 Mb/s (Nature Photonics 17, 416–421)",
+      "year": 2023,
+      "quote": "Here we report a QKD system that is able to generate key at a record high SKR of 115.8 Mb/s over 10-km standard fibre, and to distribute key over up to 328 km of ultra-low-loss fibre.",
+      "supports": "码率纪录：10 公里标准光纤 115.8 Mb/s。"
+    },
+    {
+      "url": "https://news.cn/tech/20250222/326526338b4b45a69bab7c5fc8b0cf37/c.html",
+      "title": "新华网：我国科研新成果！量子直接通信有望进入实际应用",
+      "year": 2025,
+      "quote": "创造了在104.8km标准光纤通信实验测试中连续168小时、速率为2.38kbps的稳定传输纪录",
+      "supports": "QSDC：2025 年 104.8 公里、2.38 kbps、连续 168 小时（新闻报道，转述北京量子信息科学研究院）。"
+    },
+    {
+      "url": "https://news.cn/tech/20250222/326526338b4b45a69bab7c5fc8b0cf37/c.html",
+      "title": "新华网：我国科研新成果！量子直接通信有望进入实际应用",
+      "year": 2025,
+      "quote": "2022年，我们曾创造了100公里的量子直接通信世界纪录，但速率仅为 0.5bps，仅能传输字数极少的报文。",
+      "supports": "QSDC：2022 年 100 公里时速率只有 0.5 bps（龙桂鲁语）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.13974",
+      "title": "Pan, Long, Yin, Sheng, Ruan, et al.: The Evolution of Quantum Secure Direct Communication: On the Road to the Qinternet (IEEE Communications Surveys & Tutorials 26, 1898–1949, 2024)",
+      "year": 2023,
+      "quote": "Finally, we discuss the open challenges as well as the future trends of QSDC networks",
+      "supports": "QSDC 综述仍列有开放挑战。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Quantum key distribution",
+    "lit.py fetch: ar5iv 1903.09051（Xu 等 RMP 2020）、ar5iv 2310.20377（Zapatero 等实现安全性综述）、arXiv 1109.1473（MDI-QKD 原文）、arXiv 2408.10994（微纳卫星 QKD，摘要里没有距离数字，未引用）",
+    "lit.py arxiv --id: 2310.20377、2109.14600、2303.15795、2307.02364、2311.13974、2602.09596",
+    "lit.py arxiv --sort date: one-way quantum secure direct communication（arXiv 429 后超时，未返回）",
+    "lit.py fetch: BSI 网站上的四国机构 QKD 立场文件；新华网 2025-02-22 报道",
+    "tinyfish (research_paper, 2024+): quantum key distribution implementation security review side channels source imperfections \"remains\" challenge certification 2024 2025（结果多为后量子密码综述，未采用）",
+    "tinyfish (research_paper, 2023+): quantum secure direct communication progress review 2024 2025 record distance experiment Long Guilu",
+    "tinyfish (research_paper, 2025+): device-independent quantum key distribution experiment long distance single atoms fibre 100 km（2024–2026 专项）",
+    "tinyfish (zh, 2024-06-01 之后): 量子直接通信 实验 进展 传输距离 公里 龙桂鲁 2025"
+  ],
+  "notes": "1) 原文是科普式的介绍，没有编号的问题。BB84 的理论安全性原文自己说已证明（成书前的结果，不算）。原文自己说还没做到的是结语那句：技术还不完善时量子通信可以被窃听，「绝对理想完美的量子通信技术」尚未实现；据此立一个可判的子问题（实际系统整体的绝对安全）。原文另写了技术「还需要发展和完善」并给了当时的距离和码率、没给目标，记为开放方向子问题。2) 探测器在原文里是「例如」引出的例子，不是原文单独提出的未解决问题，所以 MDI-QKD 写成 frontier 的里程碑，不立子问题，也不因此记部分解决；它是换协议结构来去掉探测端漏洞，不是让原有 BB84 接收机变得完美，这一点是我的归纳。原文说量子直接安全通信「使用会越来越多」是作者的预言，同样不立子问题，进展写在 frontier。本条记录 2026-12-25 按规程新增的子问题判据修订过：原先把探测器漏洞单列为 solved 子问题、整篇记 partially_solved。confidence 记 medium：子问题 1 的 posed 那句出自结语谈今后「设想」的一段，说的是技术在相当长时间内还不完善、量子通信可以被窃听，兼有预测口吻；若不认这句是原文在说「还没做到」，整篇应记 direction / open_direction，事实部分不变。3) Nadlinger 等实验用的是囚禁离子，见其摘要。4) 四国立场文件抓到的文本里没有印发布日期，文中称 NIST 标准「将在 2024 年」发布；year 记 2024 是按 BSI 网站发布时间（2024 年 1 月）的记忆，没有另行核对。5) QSDC 的两个数字只有新华社报道（转述研究机构和龙桂鲁本人），Science Advances 原论文没有找到可抓取的版本；2025 年「300 公里级四节点 QSDC 网络」只在搜索结果摘要里见到，没有读原文，未写入。6) 2024 年微纳卫星实验的 12900 公里（南非—中国）只见于维基百科条目，论文摘要里没有这个数字，未写入。7) Zapatero 等综述读的是 ar5iv 上的 arXiv 版（2023 年提交），期刊版 2025 年刊出。 9) 2026-12-25 二审（Gemini 盲审）判 open_direction，理由是原文没有给「技术完善」「绝对安全」定可判定的门槛，探测器只是举例；主会话采纳：第 2 点里说的那句 posed 出自结语的设想段、举例口吻，不足以立一个可判真假的问题，子问题 1 改记 open_direction，整篇记 direction / open_direction。事实部分没有改。"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "math-115",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "顶点算子代数是描述二维共形场论对称性的一种代数，也出现在最大的零散有限单群「魔群」的理论里。「有理」指它的一切（容许）表示都能拆成不可再分的小块。原文问：能不能把所有有理的顶点算子代数列全？能不能从代数内部的性质直接判断它是不是有理？两个问题都没有解决。成书后，在两个小范围里接近列全：全纯、中心荷 24 的情形（非零权一空间的恰有 70 个），以及中心荷 1 的情形；判别方面有了比原定义好用的充分条件和等价条件，但都要先假设另一个有限性条件（C2 余有限）。",
+  "frontier": "（1）全纯、中心荷 24：权一空间非零的恰有 70 个，已经由多组人的工作证明（Schellekens 名单）；权一空间为零的应当只有 moonshine 顶点算子代数，2026 年 12 月中旬有两份预印本自称证明了这一唯一性（一份署名 Dong、Jiang、Jing、Ren，含计算机辅助计算；另一份平台标注主要由 AI 写成、没有人理解的部分），贴出不到两周，还没有独立确认。（2）中心荷 1：2026 年 8 月的一份预印本在预酉条件下给出名单，但还要假设其中一个代数（V_{√2ℤ} 的 A5 轨形）是强有理的；9 月的另一份在「中心荷与有效中心荷都为 1」的条件下给出名单。（3）2026 年 11 月的预印本分类了由权一或权二空间生成的有理顶点算子代数。（4）判别：McRae 证明，在自对偶、C2 余有限等条件下，Zhu 代数半单并加上范畴的刚性等条件可推出有理，并据此证明一批 W 代数有理；Wang 与 Yang 2026 年 10 月的预印本称，在单且 C2 余有限的前提下，有理等价于不可约模的单点迹函数空间模不变。一般中心荷下的分类被专家称为看来无法处理。",
+  "subproblems": [
+    {
+      "name": "有理顶点算子代数的完全分类",
+      "statement": "在同构意义下列出所有有理顶点算子代数（任何容许模都完全可约的顶点算子代数）。",
+      "posed": "但到目前为止, 做到对有理顶点算子代数完全分类, 似乎还有相当距离",
+      "status": "unsolved",
+      "progress": "只在小中心荷或附加条件（全纯、低权生成）下有名单；一般情形没有分类，也没有公认的方案。"
+    },
+    {
+      "name": "有理性的内部刻画",
+      "statement": "用顶点算子代数自身的结构（而不是全部容许模的性质）刻画有理性。原文没有说明怎样才算「内部」，没有可判定的完成判据。",
+      "posed": "因此, 在对有理顶点算子代数分类的同时, 给出其有理性的一个内部刻画也是一个很重要的问题",
+      "status": "open_direction",
+      "progress": "成书后有 McRae 的充分条件（2026 年刊于 Camb. J. Math.）和 Wang–Yang 的等价条件（预印本），都以 C2 余有限为前提，后者仍要用到全部不可约模的迹函数，算不算「内部」没有定论。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2609.00347",
+      "title": "Carpi, Gaudio, Giorgetti: Algebra objects in direct limit completions of compact Lie group duals and the classification of c=1 vertex operator algebras (arXiv:2609.00347)",
+      "year": 2026,
+      "quote": "of chiral CFTs appears to be intractable and the research focused on specific directions",
+      "supports": "专家对一般分类现状的判断（上一句的限定是：一般中心荷、不加别的假设）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00347",
+      "title": "Carpi, Gaudio, Giorgetti（同上）",
+      "year": 2026,
+      "quote": "it is now essentially complete in the VOA setting up to the conjectured uniqueness of the moonshine VOA",
+      "supports": "中心荷不超过 24 的全纯情形基本完成，只差 moonshine 的唯一性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00347",
+      "title": "Carpi, Gaudio, Giorgetti（同上，摘要）",
+      "year": 2026,
+      "quote": "we get a complete classification result for strongly rational c = 1 vertex operator algebras, up to the strong rationality of",
+      "supports": "中心荷 1 的分类（该文讨论的是预酉的情形）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.29489",
+      "title": "Shun Xu: Classification of Strongly Rational Vertex Operator Algebras with Central and Effective Central Charge One (arXiv:2609.29489)",
+      "year": 2026,
+      "quote": "We classify the strongly rational vertex operator algebras whose central charge and effective central charge are both one.",
+      "supports": "中心荷 1 的另一个完整名单（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.00849",
+      "title": "Höhn, Möller: Systematic Orbifold Constructions of Schellekens' Vertex Operator Algebras from Niemeier Lattices (arXiv:2010.00849；J. London Math. Soc. 2022；第 3 版)",
+      "year": 2026,
+      "quote": "We present a systematic, rigorous construction of all 70 strongly rational, holomorphic vertex operator algebras $V$ of central charge 24 with non-zero weight-one space $V_1$",
+      "supports": "全纯、中心荷 24、权一空间非零的恰有 70 个。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27814",
+      "title": "Dong, Jiang, Jing, Ren: Uniqueness of the Moonshine Vertex Operator Algebra (arXiv:2612.27814)",
+      "year": 2026,
+      "quote": "be a strongly rational holomorphic vertex operator algebra of central charge $24$ with $V_1=0$",
+      "supports": "唯一性的证明声称，贴出仅八天；只作进展。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.03938v1",
+      "title": "Riesen: Uniqueness of the Moonshine Vertex Operator Algebra via Paired Correlations on Marked Curves (Hexagon 2612.03938v1)",
+      "year": 2026,
+      "quote": "Primarily AI-generated text",
+      "supports": "第二份声称；平台标注主要由 AI 写成。只作线索。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.06983",
+      "title": "Sun, Yang: Classification and C2-cofiniteness of rational vertex operator algebras generated in low conformal weights (arXiv:2611.06983)",
+      "year": 2026,
+      "quote": "We obtain classification results for rational vertex operator algebras generated in low conformal weights.",
+      "supports": "低权生成情形的分类（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.01898",
+      "title": "McRae: On rationality for C2-cofinite vertex operator algebras (arXiv:2108.01898；Camb. J. Math. 14 (2026), 1–115；第 3 版)",
+      "year": 2026,
+      "quote": "is a linear combination of characters of $V$-modules, then the category $\\mathcal{C}$ of grading-restricted generalized $V$-modules is a rigid tensor category",
+      "supports": "判别有理性的条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2108.01898",
+      "title": "McRae（同上，正文）",
+      "year": 2026,
+      "quote": "but this conjecture seems wide open",
+      "supports": "指「有理顶点算子代数的（有限直和条件下的）子代数仍有理」：说明判定有理性仍难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.36565",
+      "title": "Wang, Yang: Equivalence between rationality and modular invariance under C2-cofiniteness (arXiv:2610.36565)",
+      "year": 2026,
+      "quote": "the rationality is equivalent to the modular invariance of the space of complete ordinary one-point trace functions of its irreducible modules",
+      "supports": "在 C2 余有限前提下的等价刻画（预印本）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（均按日期）: classification rational vertex operator algebras；rationality C_2-cofinite vertex operator algebras；holomorphic vertex operator algebras central charge 24；rational vertex operator algebras central charge one；moonshine vertex operator algebra uniqueness；Zhu algebra semisimple rationality；按编号取 2610.36565、2609.29489、2108.01898、2611.06983、2612.27814、2609.00347",
+    "tinyfish（论文，2019 起）: rationality criterion Zhu algebra semisimple internal characterization",
+    "tinyfish（2024-06 之后）: classification of rational vertex operator algebras survey, holomorphic c=24, moonshine uniqueness"
+  ],
+  "notes": "原文只有两句未决的话，各立一条子问题。「给出有理性的内部刻画」没有说明怎样算内部，记开放方向；若把 Wang–Yang 的等价条件当作刻画，它是 2026 年 10 月的预印本，还要 C2 余有限的前提，最多是有解决声称，整篇仍是未解决。\n中心荷 24 全纯情形的分类是对一类对象的结果，原文未点名（原文只提到 moonshine 顶点算子代数是有理的例子），按规程不单列成子问题，只写进进展；若二审认为 Schellekens 名单算有名字的情形，整篇会变成部分解决。moonshine 唯一性同样原文未点名，两份声称都是近两周的稿件。\nHexagon 2612.07761（12 月 25 日贴出）声称中心荷与不可约模个数有界时只有有限多个强有理顶点算子代数，当天的稿件，只在这里提一下。\n原文「顶点算子代数的定义首先由朱永昌……提出」一句，上下文说的是有理性的定义；原书印刷如此。"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "physics-093",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问声致发光的光从哪里来：是不是单靠气泡坍缩把泡内气体加热就够，还是另有机制；光谱里的金属谱线又来自泡内还是泡外液体。成书后的情况是：主流已倾向于「坍缩加热使气体电离，约一万开的等离子体发光」，2024 年的实验论文称它是共识解释；但等离子体到底是近乎透明、以轫致辐射为主，还是不透明、像黑体，两派实验和模型说法相反，仍有文献说机制没有完全弄清。金属谱线多数人用「液滴喷入泡内」解释，也有实验认为泡壁和泡内都可能发光，没有定论。",
+  "subproblems": [
+    {
+      "name": "声致发光的发光机制（泡内气体加热是否足够）",
+      "statement": "原文：声压给每个粒子的能量只有 10⁻¹¹ eV，激发发光要几个 eV。这份能量单靠气泡急剧坍缩时对泡内气体的加热就够吗，还是另有电荷放电、冲击波等机制？原文特别指出，不同波段的光脉冲宽度没有可测差异，与黑体辐射的说法抵触。",
+      "posed": "因此，当声致发光发生时，所需的能量是仅仅通过气泡急剧坍缩过程中对泡内气体的加热就足以达到的吗？还是另有其他机制？",
+      "status": "unsolved",
+      "progress": "各家说法不一。倾向于已解释的一方：哥廷根大学组 2024 年用 X 射线自由电子激光给发光气泡成像，文中称共识解释是绝热加热、水汽和惰性气体离解电离，主要由约一万开等离子体的热轫致辐射发光；Lohse 2018 年的回顾和 Yasui 2021 年的综述也按这个图景讲述和计算。不同意其中发光方式的一方：加州大学洛杉矶分校 Putterman 组 2011、2012 年的实验认为气泡内是不透明的稠密等离子体，不透明度可比稀薄等离子体的萨哈方程算出的高一千倍，发出的是黑体辐射，2018 年仍这样主张。2026 年的分子动力学论文说单泡坍缩的微观物理仍未完全弄清。两派都认为能量来自坍缩加热，分歧在等离子体的状态和辐射方式，正是原文提出的「黑体辐射是否成立」。"
+    },
+    {
+      "name": "光谱中金属谱线的来源",
+      "statement": "原文：声致发光光谱里有金属离子的谱线，它们是金属离子在坍缩瞬间进入泡内发出的，还是泡外的液体也参与了发光？",
+      "posed": "此外，在实验中观察到声致发光光谱中有金属离子的谱线，它们到底来自何处？是金属离子在坍缩瞬间进入泡内，还是泡外的液体也参与到了发光过程中？这些问题迄今为止仍然没有定论。",
+      "status": "unsolved",
+      "progress": "多数文献倾向于泡内。Yasui 2021 年的综述写明钠谱线来自泡内气相，不挥发的钠随液体射流进入非球形气泡；2024 年的实验论文也按「液滴喷入」解读，但用的是「一般认为」的口气，并说钠线与 PO 谱线对应哪一群气泡还需研究。反面：2020 年用单光子计数测钠线闪光时序的预印本说这一问题仍在争论，自己的数据对「泡壁薄液层发光」和「液滴喷入」两种模型都有支持，不排除两处都发光。"
+    }
+  ],
+  "frontier": "（1）2011–2012 年加州大学洛杉矶分校的实验测到氙气泡从透明转为不透明黑体，并认为需要显著降低电离能的稠密等离子体模型。（2）2021 年的综述用含化学反应和电离的气泡动力学模型，把单泡发光算成弱电离等离子体的轫致辐射、复合辐射等之和，多泡发光还要加上 OH 的化学发光；综述同时说电离能降低的程度还要继续研究。（3）2024 年首次用 X 射线自由电子激光脉冲给发光的单气泡成像，与均匀绝热压缩的图景一致，但泡内结构、是否有会聚冲击波、最小半径都还没有看清。（4）金属谱线：液滴喷入是主流解释，钠线发光气泡与连续谱发光气泡在空间上分开；泡壁是否也发光仍有争议。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/ad295b",
+      "title": "Hoeppe et al.: The collapse of a sonoluminescent cavitation bubble imaged with X-ray free-electron laser pulses (New J. Phys. 26, 033002)",
+      "year": 2024,
+      "quote": "the consensus explanation of SBSL involves adiabatic heating, dissociation and ionization of water vapour and trapped noble gases, resulting mainly in thermal bremsstrahlung from a plasma with temperatures around 10 000 K",
+      "supports": "2024 年实验论文称热轫致辐射是单泡声致发光的共识解释。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/ad295b",
+      "title": "Hoeppe et al.: The collapse of a sonoluminescent cavitation bubble imaged with X-ray free-electron laser pulses (New J. Phys. 26, 033002)",
+      "year": 2024,
+      "quote": "some aspects of the energy focusing mechanism, such as the internal bubble structure, potentially including converging shock waves which lead to increased peak temperatures, remain elusive from an experimental point of view",
+      "supports": "同一论文：泡内结构、是否有会聚冲击波，实验上仍看不清。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2001.00848",
+      "title": "Lohse: Bubble puzzles: From fundamentals to applications (Phys. Rev. Fluids 3, 110504; arXiv:2001.00848)",
+      "year": 2020,
+      "quote": "Recombination of ions and electrons leads to light emission through thermal bremsstrahlung",
+      "supports": "Lohse 的回顾：约 15000 K 使气体部分电离，通过热轫致辐射发光。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.108.104302",
+      "title": "Khalid, Kappus, Weninger, Putterman: Opacity and Transport Measurements Reveal That Dilute Plasma Models of Sonoluminescence Are Not Valid (Phys. Rev. Lett. 108, 104302)",
+      "year": 2012,
+      "quote": "We interpret this opacity and transport measurement as demonstrating that sonoluminescencing bubbles can be 1000 times more opaque than what follows from the Saha equation of statistical mechanics",
+      "supports": "加州大学洛杉矶分校组：气泡比稀薄等离子体模型算出的不透明一千倍。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.106.234302",
+      "title": "Kappus, Khalid, Chakravarty, Putterman: Phase Transition to an Opaque Plasma in a Sonoluminescing Bubble (Phys. Rev. Lett. 106, 234302)",
+      "year": 2011,
+      "quote": "Time-resolved spectrum measurements of a sonoluminescing Xe bubble reveal a transition from transparency to an opaque Planck blackbody.",
+      "supports": "氙气泡的时间分辨光谱：由透明转为不透明黑体。"
+    },
+    {
+      "url": "https://pubs.aip.org/asa/poma/article-abstract/34/1/045017/536167",
+      "title": "Putterman, Pree: Towards higher energy density processes in sonoluminescing bubbles (Proc. Mtgs. Acoust. 34, 045017)",
+      "year": 2018,
+      "quote": "the interior undergoes a first order phase transition to a dense plasma. A pulse of blackbody radiation is emitted with temperatures ranging from 6,000K to 20,000K",
+      "supports": "2018 年该组仍主张稠密等离子体的黑体辐射。"
+    },
+    {
+      "url": "https://www.mdpi.com/1420-3049/26/15/4624",
+      "title": "Yasui: Multibubble Sonoluminescence from a Theoretical Perspective (Molecules 26, 4624)",
+      "year": 2021,
+      "quote": "With regard to the degree of ionization potential lowering, further studies are required.",
+      "supports": "综述：泡内电离能降低多少还需研究。"
+    },
+    {
+      "url": "https://www.mdpi.com/1420-3049/26/15/4624",
+      "title": "Yasui: Multibubble Sonoluminescence from a Theoretical Perspective (Molecules 26, 4624)",
+      "year": 2021,
+      "quote": "For the Na-line emission from the gas phase inside bubbles, Na atoms should enter bubbles by liquid jets because Na+ ions are nonvolatile.",
+      "supports": "综述认为钠谱线来自泡内气相，钠随液体射流进入。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.25219",
+      "title": "Cheng, Hyde: A Scalable Time-Based Molecular Dynamics Approach for Simulating Single-Bubble Sonoluminescence (arXiv:2606.25219)",
+      "year": 2026,
+      "quote": "Despite decades of theoretical and experimental investigation, the microphysics of the collapse in single- bubble sonoluminescence (SBSL) remains incompletely understood",
+      "supports": "2026 年论文引言：单泡声致发光坍缩的微观物理仍未完全弄清。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2005.00105",
+      "title": "Gordeychuk, Kazachek: Resolving duration and sequence of Na and continuum flashes during MBSL (arXiv:2005.00105)",
+      "year": 2020,
+      "quote": "The mechanisms of ion reduction with subsequent metal-atom electronic excitation as well as the location of atomic emission are still in debate.",
+      "supports": "金属原子在哪里、怎样发光仍在争论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2005.00105",
+      "title": "Gordeychuk, Kazachek: Resolving duration and sequence of Na and continuum flashes during MBSL (arXiv:2005.00105)",
+      "year": 2020,
+      "quote": "there are no data that deny the possibility of emissions from both zones",
+      "supports": "不排除泡壁和泡内两处都发光。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615137/",
+      "title": "Aghelmaleki et al.: Effect of mechanical stirring on sonoluminescence and sonochemiluminescence (Ultrason. Sonochem. 111, 107145)",
+      "year": 2024,
+      "quote": "SL emissions from non-volatile components are supposed to be facilitated via injection of liquid micro- or nano-droplets into the gas phase of the collapsing bubbles",
+      "supports": "2024 年论文按液滴喷入解读不挥发组分的谱线，措辞是「一般认为」。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Sonoluminescence；Mechanism of sonoluminescence（两条都说确切机制未定）",
+    "lit.py arxiv: sonoluminescence（按日期，2023–2026）；sonoluminescence Putterman；bubble puzzles",
+    "lit.py search: sonoluminescence alkali metal emission（2020 年起）；single-bubble sonoluminescence mechanism（2022 年起，限流退到 Crossref）；Borisenok 的综述（只有题录）",
+    "Europe PMC 检索接口（经 lit.py fetch）: sonoluminescence sodium emission droplet，用来找可读全文的 PMC 版",
+    "tinyfish（research_paper）5 次: 单泡发光机制综述 2019 年起；金属谱线与液滴喷入 2010 年起；碱金属谱线 2021 年起；Putterman 组不透明等离子体 2010 年起。另一次含 2024 2025 的宽泛检索式几乎无结果",
+    "连不上：Borisenok 2015 综述（Springer 503）；Xie 等 2025（World Scientific 拦截，检索摘要里说理论模型仍在争论）；Thiemann 2017、Choi 2017（ScienceDirect 拦截）"
+  ],
+  "notes": "判法：机制一条有两种读法。若只问「加热够不够」，2024 年论文的「共识解释」和两派共同的前提都支持「够」；但原文接着质疑的正是黑体辐射能否成立，而透明等离子体（轫致辐射）与不透明等离子体（黑体）两派在成书后仍各执一词，把前一说当既成事实的 Lohse、Yasui 又是模型的提出者，且他们依据的主要是成书前的工作，所以整条记 unsolved，confidence 记 medium。若二审认为只按字面那一问判，这一条可改 solved，整篇随之变为部分解决。Lohse、Yasui 是模型作者这一点是我的判断。原文说泡内温度计算受水汽反应速率、组分分离等不确定因素影响，这是同一机制问题没解决的表现，没有单列。Crum 2025 年的回顾摘要说现象「最终得到解释」，指的是泡内空气的化学转化，不是发光机制，没有用作证据。Sterling 的 arXiv:2501.16176（未经评审的短综述）说「单泡声致发光已解决」是流行看法，只作线索。"
+}

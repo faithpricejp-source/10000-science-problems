@@ -1,0 +1,83 @@
+{
+  "id": "physics-162",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：量子点接触的电导在第一个量子化平台之前，为什么会多出一个约 0.7×(2e²/h) 的小平台，有没有一个理论能同时解释它随温度、磁场、偏压的变化和自旋极化。到 2025–2026 年仍没有公认答案：双层石墨烯实验论文开头就写「0.7 反常的起源仍在争论」。2013 年《自然》同期发表两种不同解释（势垒顶部的范霍夫脊放大自旋涨落；通道里自发形成的局域态加近藤效应），此后两派都没有取代对方；2025 年还有实验认为 0.7 反常与近藤态起源不同、互相抵消。",
+  "posed": "但到目前为止，还没有一个理论能全面解说“0.7 结构”的所有特点。",
+  "frontier": "（1）2013 年两篇《自然》论文给出不同图像：慕尼黑的 Bauer、von Delft、Ludwig 等认为点接触的几何形状使局域态密度出现「范霍夫脊」，相互作用由此放大局域自旋涨落；格罗宁根的 Iqbal、van der Wal 等用长度可调的点接触看到近藤特征随长度奇偶交替，认为通道里由 Friedel 振荡自发形成一个或几个局域态。（2）2014–2015 年 Heyder 等做出量子点到点接触的连续过渡，说明近藤效应和 0.7 反常低能行为相似是因为都有被几何限制、被相互作用增强的自旋涨落。（3）范霍夫脊理论的缺口：同组 2021 年的博士论文承认起源仍有争议，此前的微观计算还没有算出有限温度下明显的 0.7 肩，认为有限程相互作用可能是缺的一块。（4）2025 年 Lo 等在点接触旁集成电子谐振腔，报告 0.7 反常与近藤自旋单态起源不同且互相抵消，与「同源」的老看法相反。（5）2025–2026 年苏黎世组在双层石墨烯/WSe2 点接触里看到同样的反常，出现在自旋-能谷锁定的一对态之间，说明它不限于纯自旋；作者写明微观机制还需研究。（6）2025 年 Liu 与 Gutman 又提出一种理论：部分透射时 Friedel 振荡经相互作用压低电导。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2511.06384",
+      "title": "Gerber, Ersoy, Masseroni, Niese et al.（含 Meir, Ihn, Ensslin）: Spin-valley 0.7 anomaly in bilayer graphene/WSe2 quantum point contacts (Phys. Rev. B 114, L111401, 2026；读的是 arXiv 2025-11 版)",
+      "year": 2025,
+      "quote": "the origin of the 0.7 anomaly remains under debate, with proposed explanations including spontaneous spin polarization [2], Kondo-like effects [3, 4], and interaction-enhanced local spin fluctuations [5].",
+      "supports": "起源仍在争论，三类解释并存。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2511.06384",
+      "title": "Gerber, Ersoy, Masseroni, Niese et al.（含 Meir, Ihn, Ensslin）: Spin-valley 0.7 anomaly in bilayer graphene/WSe2 quantum point contacts (Phys. Rev. B 114, L111401, 2026；读的是 arXiv 2025-11 版)",
+      "year": 2025,
+      "quote": "Although the precise microscopic mechanism of the 0.7 anomaly requires further investigation, our observations clearly demonstrate that the 0.7 anomaly in graphene-based systems forms between spin–valley locked states within a degenerate Kramers pair.",
+      "supports": "石墨烯体系的新结果；微观机制仍待研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.13397",
+      "title": "Lo, Wang, Ho, Chang, Chen et al.: On-chip quantum sensing of Kondo spins in a high-mobility quasi-one-dimensional nanoconstriction (Nano Lett. 25, 7740–7747, 2025；读的是 arXiv 2026-07 版)",
+      "year": 2026,
+      "quote": "We also show that the 0.7 anomaly, another strongly-correlated state in QPCs, not only has a different physical origin but furthermore counteracts the Kondo spin singlet.",
+      "supports": "实验主张 0.7 反常与近藤态起源不同。"
+    },
+    {
+      "url": "https://edoc.ub.uni-muenchen.de/27878/",
+      "title": "Weidinger: Finite-ranged interactions and multiband effects in quantum point contacts（慕尼黑大学博士论文）",
+      "year": 2021,
+      "quote": "Although experimentally well established, the origin of the 0.7-anomaly is still under debate.",
+      "supports": "范霍夫脊一派自己也写明起源仍有争议。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1307.7167",
+      "title": "Iqbal, Levy, Koop, Dekker, de Jong et al.: Odd and even Kondo effects from emergent localisation in quantum point contacts (Nature 501, 79)",
+      "year": 2013,
+      "quote": "We report evidence that the many-body effects have their origin in one or more spontaneously localised states that emerge from Friedel oscillations in the QPC channel.",
+      "supports": "局域态加近藤的解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.3415",
+      "title": "Heyder, Bauer, Schubert, Borowsky, Schuh et al.: On the relation between the 0.7-anomaly and the Kondo effect (Phys. Rev. B 92, 195401)",
+      "year": 2014,
+      "quote": "we argued that the reason for these similarities is that both a QPC and a KQD feature spin fluctuations that are induced by the sample geometry, confined in a small spatial regime, and enhanced by interactions.",
+      "supports": "慕尼黑组 2013 年《自然》论文的论点（作者自述）及后续工作。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.20678",
+      "title": "Liu, Gutman: Conductance Anomaly in a Partially Open Adiabatic Quantum Point Contact (arXiv:2510.20678)",
+      "year": 2025,
+      "quote": "Our findings reveal a universal mechanism by which interactions modify the conductance of an ideal partially open channel and offer a possible explanation for the anomalous features observed in experiments.",
+      "supports": "2025 年仍在提出新解释。"
+    },
+    {
+      "url": "https://edoc.ub.uni-muenchen.de/27878/",
+      "title": "Weidinger: Finite-ranged interactions and multiband effects in quantum point contacts（慕尼黑大学博士论文）",
+      "year": 2021,
+      "quote": "In 2013, the von Delft group presented the so called van-Hove ridge explanation, which provides an intuitive explanation of the 0.7-physics, tracing its root back to the properties of the non-interacting local density of states (LDOS) which is defined by the geometry of the QPC.",
+      "supports": "2013 年「范霍夫脊」解释的内容。"
+    },
+    {
+      "url": "https://edoc.ub.uni-muenchen.de/27878/",
+      "title": "Weidinger: Finite-ranged interactions and multiband effects in quantum point contacts（慕尼黑大学博士论文）",
+      "year": 2021,
+      "quote": "However, the trademark feature of the 0.7-anomaly – the pronounced shoulder in the finite temperature conductance had not yet been reproduced.",
+      "supports": "范霍夫脊一派的微观计算此前没有重现有限温度下的 0.7 肩。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: 0.7 anomaly quantum point contact",
+    "lit.py arxiv: 0.7 anomaly quantum point contact（按日期）；quantum point contact 0.7 structure spin polarization（按日期）；Bauer Heyder Ludwig von Delft quantum point contact 0.7；--id 1307.7167、2607.13397",
+    "tinyfish（research_paper，2020 年起）: 0.7 anomaly quantum point contact origin review 2024 2025 explanation Kondo van Hove ridge spin polarization unresolved（结果不相干）",
+    "tinyfish（research_paper，2010 年起）: \"0.7 anomaly\" quantum point contact microscopic origin smeared van Hove singularity vs Kondo quasi-localized state",
+    "2024–2026 专项，tinyfish（research_paper，2024 年起）: 0.7 conductance anomaly quantum wire quantum point contact theory experiment 2025 2026 mechanism"
+  ],
+  "notes": "整篇只有一个问题（一个理论解释全部四个特点），不拆子问题；四个特点是判据，不是四个问题。「开放体系里存在束缚态还缺乏说服力」「近藤理论不能解说特点(4)」是对近藤解释的反对理由，属同一问题。Bauer 等 2013 年《自然》501, 73（Microscopic origin of the 0.7-anomaly）的原页返回 503，arXiv 上没检到，论点取自同组 2014 年摘要和 2021 年论文摘要；原文说 0.7 平台处的电流是「静态自旋极化」，这一点在文献里本身有争议，本次没有逐项核。原书「20 多年前」与「近 30 年」前后不一，是印刷如此。"
+}

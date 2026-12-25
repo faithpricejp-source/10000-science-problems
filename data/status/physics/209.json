@@ -1,0 +1,128 @@
+{
+  "id": "physics-209",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问两件事。第一，宏观物体和整个宇宙都由服从量子力学的粒子组成，为什么看起来是经典的，尤其宇宙没有外部环境，这个转变怎样发生。第二，量子力学自己会不会只是某种更深层理论的近似，特·胡夫特为此提出的理论对不对。两件都没有定论。退相干（与环境或内部自由度纠缠，使量子叠加看不出来）能解释宏观叠加为什么极易消失，但这个解释成书前就有，而且综述认为它单独解决不了「为什么每次只出现一个结果」。早期宇宙里的转变，2026 年仍有工作质疑通行说法是否够用。特·胡夫特把他的理论写成了专著，也重新给出可检验的预言，至今没有实验检验。",
+  "subproblems": [
+    {
+      "name": "宏观物体为什么通常没有相干叠加（薛定谔猫）",
+      "statement": "宏观物体由服从薛定谔方程的微观粒子组成，为什么通常看不到它处在死猫加活猫那样的相干叠加里？退相干能不能算完整的答案？",
+      "posed": "为什么通常不存在死猫和活猫的相干叠加？",
+      "status": "unsolved",
+      "progress": "「叠加为什么这么脆弱」今天已有通行答案，就是退相干，但主要工作在成书前；「为什么只看到其中一个结果」仍没有公认答案。2019 年的专题综述说，退相干单独不能实质性地解决测量问题。成书后的进展在实验：维也纳小组 2025 年让超过 7000 个原子的钠纳米颗粒发生量子干涉，没有看到量子力学失效，把「宏观尺度上薛定谔方程要修改」这类理论的余地压到当时最小。"
+    },
+    {
+      "name": "没有外部环境的量子宇宙怎样变成经典宇宙",
+      "statement": "整个宇宙没有外部观察者和环境，它怎样从量子状态约化为我们看到的经典世界？",
+      "posed": "但对于整个宇宙而言，通常不存在外部的观察者(仪器)和环境，为什么我们观察着的宇宙是经典的？",
+      "status": "unsolved",
+      "progress": "没有定论。宇宙学里的通行说法是：暴胀期间，超出视界的扰动被压缩，视界又把宇宙分成「系统」和「环境」，于是退相干。2026 年 Ireland 的文章指出这套论证有隐含假设，在慢滚以外的暴胀情形里，扰动的非线性演化会产生非经典特征，引力造成的退相干能不能盖过它还不知道。同年 Haque 与 Underwood 的工作仍在整理、比较不同的退相干模型。"
+    },
+    {
+      "name": "量子力学是不是更深层理论的近似，特·胡夫特的理论对不对",
+      "statement": "量子态是不是更深一层状态的等价类，量子力学是不是损失信息后衍生出来的有效理论？特·胡夫特 1999 年起提出的这种理论是否正确？",
+      "posed": "最近，著名物理学家特·胡夫特('t Hooft)从量子引力出发提出了这样一种理论[5]，其正确与否有待于未来工作的考验。",
+      "status": "unsolved",
+      "progress": "仍没有判定。特·胡夫特把想法发展成「元胞自动机诠释」（2014 年预印本，2015 年 12 月大改版），预言量子计算机不可能分解几百万位的大数，若做到了，理论就被否定；2020 年他称可以构造出低能下与量子力学一致的确定性模型。同年 Hossenfelder 与 Palmer 的评述说，这一类理论还需要更多工作。现有量子计算机远到不了能检验这个预言的规模（这半句是核查者的判断）。"
+    }
+  ],
+  "frontier": "（1）宏观叠加：2025 年的预印本报告，质量超过 17 万道尔顿、原子数超过 7000 的钠纳米颗粒仍能干涉，宏观度 15.5，比此前所有实验高一个数量级。（2）测量问题：2019 年综述认为退相干单独解决不了。（3）宇宙的经典化：退相干模型越做越细，但 2026 年仍有工作认为，只靠引力是否总能让早期宇宙的扰动变得经典，还有待查明。（4）更深层理论：特·胡夫特给出可证伪的预言（量子计算机分解不了几百万位的数），尚未检验；Palmer 2025 年另提一种把希尔伯特空间离散化的理论，也打算用量子计算机检验；2026 年还有论文批评这一类「超决定论」更像形而上学命题，不像科学理论。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1911.06282",
+      "title": "Schlosshauer: Quantum Decoherence (Physics Reports 综述，arXiv:1911.06282)",
+      "year": 2019,
+      "quote": "Thus decoherence, by itself, cannot address the measurement problem in any substantial way.",
+      "supports": "综述：退相干单独不能实质性地解决测量问题。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_decoherence",
+      "title": "Wikipedia: Quantum decoherence",
+      "year": 2026,
+      "quote": "Decoherence has been developed into a complete framework, but there is controversy as to whether it solves the measurement problem",
+      "supports": "退相干是否解决测量问题仍有争议。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21211",
+      "title": "Pedalino 等: Probing quantum mechanics using nanoparticle Schrödinger cats（arXiv 摘要）",
+      "year": 2025,
+      "quote": "We specifically demonstrate quantum interference of sodium nanoparticles, which can each contain more than 7'000 atoms at masses greater than 170'000 dalton.",
+      "supports": "七千多个原子的纳米颗粒发生干涉。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21211",
+      "title": "Pedalino 等: Probing quantum mechanics using nanoparticle Schrödinger cats（arXiv 摘要）",
+      "year": 2025,
+      "quote": "surpassing all previous experiments by an order of magnitude and providing the most stringent exclusion limit for generic macrorealistic modifications of the Schrödinger equation to date.",
+      "supports": "对「宏观尺度上修改薛定谔方程」的理论给出当时最严的限制。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2604.01283",
+      "title": "Ireland: Expanding Our Horizons: Rethinking Gravity's Role in the Quantum-to-Classical Transition (arXiv:2604.01283)",
+      "year": 2026,
+      "quote": "Naively, gravity alone appears sufficient to drive the quantum-to-classical transition, resulting in a universe which looks, for all practical purposes, classical. But is this guaranteed? While standard lore has long assumed so, recent work casts doubt on this conclusion.",
+      "supports": "早期宇宙经典化的通行说法受到质疑。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2604.01283",
+      "title": "Ireland: Expanding Our Horizons: Rethinking Gravity's Role in the Quantum-to-Classical Transition (arXiv:2604.01283)",
+      "year": 2026,
+      "quote": "Which possibility is realized remains to be seen.",
+      "supports": "退相干能不能盖过非线性演化产生的非经典特征，还不知道。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.07663",
+      "title": "Haque, Underwood: A Landscape of Cosmological Decoherence（arXiv 摘要）",
+      "year": 2026,
+      "quote": "This allowable parameter space reveals a unified geometric landscape of mixed states, allowing us to map and relate distinct models of decoherence and their respective pointer bases.",
+      "supports": "宇宙学里仍并存多种退相干模型。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1405.1548",
+      "title": "'t Hooft: The Cellular Automaton Interpretation of Quantum Mechanics（2015 年 12 月版，arXiv:1405.1548）",
+      "year": 2015,
+      "quote": "factoring a number with millions of digits into its prime factors will not be possible – unless fundamentally improved classical algorithms turn out to exist. If engineers ever succeed in making such quantum computers, it seems to me that the CAT is falsified",
+      "supports": "特·胡夫特自己给出的可证伪预言。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00253/full",
+      "title": "'t Hooft: Deterministic Quantum Mechanics: The Mathematical Equations (Frontiers in Physics 8, 253)",
+      "year": 2020,
+      "quote": "We conclude that an ontological theory for the basic interactions is quite conceivable.",
+      "supports": "作者本人 2020 年的说法也只是「可以设想」。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00139/full",
+      "title": "Hossenfelder, Palmer: Rethinking Superdeterminism (Frontiers in Physics 8, 139)",
+      "year": 2020,
+      "quote": "It is clear that the above discussed theoretical approaches to Superdeterminism require more work.",
+      "supports": "评述把元胞自动机方案列为其中一种，说这类理论还需更多工作。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.02877",
+      "title": "Palmer: Rational Quantum Mechanics: Testing Quantum Theory with Quantum Computers（arXiv 摘要）",
+      "year": 2025,
+      "quote": "This predicted breakdown of QM could be testable in less than 5 years.",
+      "supports": "另一种更深层离散理论也打算用量子计算机检验，作者称五年内可行。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.14316",
+      "title": "Cafiero, Molinari, Hance: The burden of Fundamentality（arXiv 摘要）",
+      "year": 2026,
+      "quote": "highlighting its character as a more metaphysical than scientific proposition",
+      "supports": "2026 年对超决定论一类理论的批评。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: 't Hooft cellular automaton interpretation deterministic quantum mechanics criticism superdeterminism not accepted review",
+    "tinyfish（research_paper，2024 年起）: quantum-to-classical transition of the universe decoherence cosmological perturbations open problem emergence of classicality 2025 review",
+    "tinyfish（research_paper，2024 年起，两次）: deterministic models underlying quantum mechanics 't Hooft …（0 条）；is quantum mechanics emergent from a deeper deterministic theory 't Hooft assessment 2025",
+    "lit.py arxiv（按日期排，看 2024–2026）: quantum-to-classical transition cosmological perturbations；superdeterminism；matter-wave interference nanoparticles macroscopicity；'t Hooft ontological quantum mechanics deterministic",
+    "lit.py wiki: Quantum decoherence、Schrödinger's cat、Superdeterminism；Cellular Automaton Interpretation of Quantum Mechanics（没有专门条目）",
+    "lit.py fetch: 1911.06282、1405.1548、2604.01283（ar5iv），Frontiers 2020 两篇全文；PNAS 上 Palmer 2026 年正式版被拦（403），改用 arXiv 摘要",
+    "lit.py search（中文）: 量子退相干 宇宙 经典约化（OpenAlex 限流，退到 Crossref，没有相关结果）"
+  ],
+  "notes": "基线：退相干的主要工作（Zeh 1970 年、Joos 与 Zeh、Zurek、Gell-Mann 与 Hartle 1993 年，以及原文作者小组 2002 年的内部环境理论）都在成书前，不算成书后的进展。第一条若只按「叠加为什么脆弱」判今天有没有公认答案，会是 solved，整篇就变成 partially_solved；按完整的薛定谔猫问题判，综述说法不一，仍是 unsolved。这里取后一种，因为原文写的也只是「给出可能的物理解答」。第一条单列的理由：它虽然出现在开头，但题名前一半问的就是它，原文也只说退相干给出「可能的物理解答」，没有说已经解决。第二条与第三条在「解释性问题」和「开放方向」之间：它们问的对象很具体（我们的宇宙；特·胡夫特的理论），按规程「还在几种解释之间争论的记 unsolved」处理；若把第二条改成 open_direction，整篇不变。没有单列的句子：玻恩与爱因斯坦的讨论是背景；「因子化的最大数是 10 的 4000 次方……不可能对此进行检验」是第三条的检验手段，并入第三条；「内部环境有可能对量子宇宙的经典约化给出合理的解释」是作者的展望；末段「量子力学与引力结合」是动机。原文的上限写作 10 的 4000 次方，特·胡夫特 2015 年版写的是「几百万位的数」分解不了，两个数不同，照原样记下，没有查 1999 年原文。维基条目和部分论文只引了摘要；纳米颗粒干涉一文只核到 arXiv 版。"
+}

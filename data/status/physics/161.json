@@ -1,0 +1,69 @@
+{
+  "id": "physics-161",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：锰氧化物为什么一加磁场电阻就能降掉 99% 以上（庞磁电阻），双交换、极化子、安德森局域化、相分离四种模型里哪一种最接近真实物理。成书后仍没有公认答案。2021 年的磁电阻综述写明其产生机制「仍有争议」，2026 年的中子散射工作说流行的电声子耦合解释之外「机制更复杂」的证据越来越多。各家都有推进：相分离/相竞争一派的模拟给出了一级的庞磁电阻转变，超晶格实验指认掺杂无序是关键；极化子一派则发现畸变大小、电声子耦合强弱都不能单独决定效应大小。",
+  "posed": "目前学术界对何种模型最接近锰氧化物中的真实物理还没有定论。",
+  "frontier": "（1）相竞争/相分离方向：2010 年 Şen、Alvarez、Dagotto 对含 Jahn-Teller 晶格畸变的双轨道模型做大规模蒙特卡罗模拟，在铁磁金属相与自旋-电荷-轨道有序绝缘相竞争的区域得到约 10000% 的磁电阻，并且转变在部分相图里是一级的，与早先的中子、比热、磁化实验一致；加入弱的淬火无序后一级特征反而更强。（2）无序的作用：2020 年 Miao 等用单原子层三色超晶格把掺杂元素排整齐，据此主张化学掺杂带来的无序对电子相分离和庞磁电阻是关键的。（3）极化子方向：2013 年中子散射测得 La0.7Sr0.3MnO3（磁电阻较弱）过居里温度时晶格畸变的增幅与强磁电阻的锰氧化物一样大，作者认为效应强弱取决于畸变之间的协同，现有理论需要扩展；2026 年 Sterling 等在弱磁电阻的 La1-xSrxMnO3 里看到 Jahn-Teller 光学声子在居里温度以上完全塌缩，即强电声子耦合也不足以保证强磁电阻，他们猜想磁电阻大小与畸变扩散的快慢有关。（4）2021 年综述的说法是：目前认为庞磁电阻可能来自双交换、Jahn-Teller 畸变和相分离，机制仍有争议。没有查到宣称已由单一模型定量解释并被公认的工作。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2110.10454",
+      "title": "Niu, Zhu: Materials and possible mechanisms of extremely large magnetoresistance: A review (J. Phys.: Condens. Matter 34, 113001)",
+      "year": 2021,
+      "quote": "The generation mechanism of CMR is different from that of GMR, and it is still controversial. It is currently believed that CMR may originate from double exchange interaction, Jahn-Teller distortion and phase separation.",
+      "supports": "综述写明庞磁电阻的产生机制仍有争议，几种因素并列。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.06708",
+      "title": "Sterling, Savici, Kajimoto, Ikeuchi, Khan, Weber, Reznik: Collapse of Jahn-Teller Phonons in La1-xSrxMnO3 with Weak Magnetoresistance (arXiv:2603.06708)",
+      "year": 2026,
+      "quote": "The prevailing theory of CMR highlights the essential role of electron-phonon coupling (EPC), but mounting evidence suggests the underlying mechanism is more complicated.",
+      "supports": "2026 年仍认为流行解释不够，机制更复杂。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.06708",
+      "title": "Sterling, Savici, Kajimoto, Ikeuchi, Khan, Weber, Reznik: Collapse of Jahn-Teller Phonons in La1-xSrxMnO3 with Weak Magnetoresistance (arXiv:2603.06708)",
+      "year": 2026,
+      "quote": "We hypothesize the magnitude of magnetoresistance correlates with the rate of diffusion rather than with the strength of Jahn-Teller EPC.",
+      "supports": "新机制目前只是作者的假设。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1309.3747",
+      "title": "Weber, Argyriou, Prokhnenko, Reznik: Large lattice distortions associated with the magnetic transition in La0.7Sr0.3MnO3 (Phys. Rev. B 88, 241106)",
+      "year": 2013,
+      "quote": "Existing theories need to be extended to include correlations between different unit cells to explain and predict the strength of CMR.",
+      "supports": "局域极化子理论不足以解释效应强弱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1007.3904",
+      "title": "Şen, Alvarez, Dagotto: Unveiling First Order CMR Transitions in the Two-Orbital Model for Manganites (Phys. Rev. Lett. 105, 097203)",
+      "year": 2010,
+      "quote": "Our main result is that this CMR transition is found to be of first order in some portions of the phase diagram, in agreement with early results from neutron scattering, specific heat, and magnetization, thus solving a notorious discrepancy between experiments and previous theoretical studies.",
+      "supports": "相竞争模型模拟的进展。"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.1920502117",
+      "title": "Miao, Deng, Yang, Ni, Zheng et al.: Direct experimental evidence of physical origin of electronic phase separation in manganites (PNAS, 2020)",
+      "year": 2020,
+      "quote": "we provide direct experimental evidence to show that the chemical-dopants-induced disorder is crucial for electronic phase separation and colossal magnetoresistance effect.",
+      "supports": "超晶格实验主张掺杂无序是电子相分离和庞磁电阻的关键。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Colossal_magnetoresistance",
+      "title": "Wikipedia: Colossal magnetoresistance",
+      "year": 2026,
+      "quote": "Although there is still no complete understanding of the phenomenon, there is a variety of theoretical and experimental work providing a deeper understanding of the relevant effects.",
+      "supports": "条目写明仍无完整理解。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Colossal magnetoresistance（条目写 there is still no complete understanding of the phenomenon）",
+    "lit.py arxiv: colossal magnetoresistance manganites mechanism（按日期）；manganites colossal magnetoresistance Monte Carlo resistivity peak；manganites nanoscale phase separation magnetoresistance percolation；first order colossal magnetoresistance transitions two-orbital model；manganites polaron metal-insulator transition neutron",
+    "tinyfish（research_paper，2019 年起）: review mechanism of colossal magnetoresistance in manganites phase separation polaron disorder still debated",
+    "2024–2026 专项，tinyfish（research_paper，2024 年起）: origin of colossal magnetoresistance manganites remains controversial 2024 2025 perovskite manganite",
+    "lit.py search 三次（OpenAlex 限流，退到 Crossref）：上面检索到的 PNAS 2020、J. Phys. Chem. C 2025、J. Mater. Chem. C 2026 三篇的题名"
+  ],
+  "notes": "整篇只有一个问题，不拆子问题：双交换、极化子、局域化、相分离是同一个问题的四个候选答案。原文开头说脉冲电场或声波也能引起电阻大变化，是背景，不单列。原文写双交换模型不足以解释输运，这在成书前（1995 年）已有结论，不算未决。末句「笔者认为局域化和相分离或其结合较有可能」是作者看法，不是判据。没读到正文的：PNAS 2020（pnas.org 拦截，只读到 Crossref 收录的 Significance 段）；J. Phys. Chem. C 129, 940（2025，检索摘录里也说机制有争议）和 J. Mater. Chem. C 14, 2134（2026，关于电阻率与庞磁电阻影响因素的综述）都被拦截，未作证据。"
+}

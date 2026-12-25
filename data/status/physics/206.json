@@ -1,0 +1,139 @@
+{
+  "id": "physics-206",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文介绍绝热量子计算，落到一个当时悬而未决的问题：加拿大 D-Wave 公司宣称造出了绝热量子计算机，这到底是真正的重大突破，还是只有新闻效果。成书后，机器确实造了出来（2013 年有 512 比特型号，后来更大），也有实验证据表明它的量子比特之间有纠缠。但它算得是否比经典计算机更好，至今仍在争论：2024–2025 年 D-Wave 团队宣称在模拟自旋玻璃上超出经典计算能力，随后别的小组用经典算法以不大的计算量得到了相当的精度。",
+  "subproblems": [
+    {
+      "name": "D-Wave 的绝热量子计算机是不是真正的突破",
+      "statement": "原文：D-Wave 在 2007 年宣布做成 16 位和 28 位的绝热量子计算机，国际上对这些结果还在争论；它可能只是昙花一现，也可能是真正巨大的突破。要回答的是：机器是否真按量子方式工作，并且由此带来经典计算机做不到的计算能力。",
+      "posed": "当然对 D-wave 的结果国际上还在争论，目前大家都在等待进一步的消息。",
+      "status": "unsolved",
+      "progress": "「是否有量子效应」一半已有较强证据：2014 年 D-Wave 团队报告在 2 比特和 8 比特系统里测到纠缠；2015 年Albash、Lidar 等人的重新分析发现，经典转子模型和模拟量子退火都复现不了实验数据，只有量子主方程可以，认为这加强了纠缠的证据。「是不是突破」一半仍在争：2019 年的综述说明确的量子加速还没有找到；D-Wave 等 2024 年的论文宣称超出经典计算能力，2025 年 Tindall 等用张量网络在同类问题上以不大的计算资源达到了最先进的精度；另一组 2025 年的分析认为，按端到端用时计算，现有量子硬件还没有显示运行时间上的优势。"
+    }
+  ],
+  "frontier": "（1）机器规模：D-Wave 先有最多 128 比特的商用处理器，2013 年换成 512 比特，后续型号更大；它是专做量子退火的机器，不是通用的门模型计算机。（2）量子性：2014 年的纠缠实验和 2015 年的重新分析支持机器里有纠缠。（3）计算优势：2024 年 King 等宣称量子退火机模拟自旋玻璃的淬火动力学，几种领先的经典近似方法在合理时间内达不到同样精度；2025 年 Tindall 等用张量网络加置信传播得到最先进的精度，结果可扩展到二维和三维、数百个量子比特。2026 年 9 月，原声称的作者之一 Wiersema 也用变分蒙特卡洛模拟了同一实验，在若干算例上接近量子机器的误差。2026 年 12 月 23 日的一份预印本称在笔记本电脑上就能模拟其中几个基准，这篇刚贴出，未查到同行回应。（4）理论：2018 年发表的综述把绝热量子计算看作线路模型之外重要的通用计算模型，并有带量子加速的绝热算法例子。（5）模式之争：2026 年的综述说量子计算硬件没有收拢到单一平台，而是多种技术并存。",
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/D-Wave_Systems",
+      "title": "Wikipedia: D-Wave Systems",
+      "year": 2026,
+      "quote": "The 128-qubit processor was superseded by a 512-qubit processor in 2013.",
+      "supports": "512 比特处理器在 2013 年推出。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/D-Wave_Systems",
+      "title": "Wikipedia: D-Wave Systems",
+      "year": 2026,
+      "quote": "as opposed to being operated as a universal gate-model quantum computer",
+      "supports": "D-Wave 机器是专用的量子退火机，不是通用门模型机器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.3500",
+      "title": "Lanting et al.: Entanglement in a quantum annealing processor (Phys. Rev. X 4, 021041)",
+      "year": 2014,
+      "quote": "We present experimental evidence that, during a critical portion of QA, the qubits become entangled and that entanglement persists even as these systems reach equilibrium with a thermal environment.",
+      "supports": "D-Wave 团队报告的纠缠证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.03539",
+      "title": "Albash, Hen, Spedalieri, Lidar: Reexamination of the evidence for entanglement in the D-Wave processor (Phys. Rev. A 92, 062328)",
+      "year": 2015,
+      "quote": "We find that only the master equation is able to reproduce the features of the tunneling spectroscopy experiment, while both the classical rotor model and simulated quantum annealing fail to reproduce the experimental results. We argue that this bolsters the evidence for the reported entanglement.",
+      "supports": "重新分析支持纠缠的证据。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1903.06559",
+      "title": "Hauke, Katzgraber, Lechner, Nishimori, Oliver: Perspectives of quantum annealing: Methods and implementations (arXiv:1903.06559v1)",
+      "year": 2019,
+      "quote": "Thus, a definite quantum speedup remains to be found",
+      "supports": "2019 年综述：明确的量子加速仍未找到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1903.06559",
+      "title": "Hauke, Katzgraber, Lechner, Nishimori, Oliver: Perspectives of quantum annealing: Methods and implementations (arXiv:1903.06559v1)",
+      "year": 2019,
+      "quote": "Nevertheless, there is an ongoing scientific debate whether such quantum annealing devices can offer an actual speedup over classical computers",
+      "supports": "2019 年综述：量子退火机能否真正加速，学界仍在争论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00910",
+      "title": "King et al.: Beyond-classical computation in quantum simulation (arXiv:2403.00910)",
+      "year": 2024,
+      "quote": "We show that several leading approximate methods based on tensor networks and neural networks cannot achieve the same accuracy as the quantum annealer within a reasonable time frame.",
+      "supports": "D-Wave 等宣称超出经典计算能力。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.05693",
+      "title": "Tindall, Mello, Fishman, Stoudenmire, Sels: Dynamics of disordered quantum systems with two- and three-dimensional tensor networks (Science 392, 868)",
+      "year": 2025,
+      "quote": "these experiments were claimed to be beyond the reach of classical computation. Here, we simulate these spin glass models with lattice-specific tensor networks",
+      "supports": "别的小组用经典张量网络模拟了同类问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.05693",
+      "title": "Tindall, Mello, Fishman, Stoudenmire, Sels: Dynamics of disordered quantum systems with two- and three-dimensional tensor networks (Science 392, 868)",
+      "year": 2025,
+      "quote": "We find that state-of-the-art accuracies can be achieved with modest computational resources. Moreover, our results are scalable in both two and three dimensions",
+      "supports": "经典方法用不大的计算资源达到最先进的精度，与「超出经典」的说法相争。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.06337",
+      "title": "Tuziemski, Pawłowski, Tarasiuk, Pawela, Gardas: Recent quantum runtime (dis)advantages (Phys. Rev. Applied 25, 044084)",
+      "year": 2025,
+      "quote": "on current NISQ hardware, runtime-based quantum advantage has not yet been demonstrated under experimentally grounded performance metrics",
+      "supports": "按端到端用时计算，还没有显示运行时间上的量子优势。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.01719",
+      "title": "Wiersema: Numerical simulation of D-Wave's quantum advantage experiment with time-dependent variational Monte Carlo (arXiv:2609.01719)",
+      "year": 2026,
+      "quote": "systematically increasing the variational ansatz size enables t-VMC to approximate the final two-spin correlation errors of the quantum processing unit (QPU).",
+      "supports": "2026 年的经典模拟在若干算例上接近量子机器的误差（作者也是 King 等论文的作者）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39709",
+      "title": "Pérez, Bermejo, Cerezo: Classical Simulation of Quantum Annealing via Coherent Cores (arXiv:2612.39709)",
+      "year": 2026,
+      "quote": "Remarkably, all our simulations are performed on a laptop",
+      "supports": "2026 年 12 月 23 日的预印本：笔记本电脑上模拟其中的基准。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.04471",
+      "title": "Albash, Lidar: Adiabatic Quantum Computing (Rev. Mod. Phys. 90, 015002)",
+      "year": 2016,
+      "quote": "has evolved into an important universal alternative to the standard circuit model of quantum computing",
+      "supports": "综述：绝热量子计算是线路模型之外重要的通用模型。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s44464-026-00033-9",
+      "title": "Govindankutty: A study of qubit modalities in contemporary quantum computing (Discover Quantum Science, 2026)",
+      "year": 2026,
+      "quote": "Rather than converging rapidly toward a single dominant platform, the field has evolved into a heterogeneous hardware landscape",
+      "supports": "2026 年综述：硬件没有收拢到单一平台。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adiabatic_quantum_computation",
+      "title": "Wikipedia: Adiabatic quantum computation",
+      "year": 2026,
+      "quote": "The question of whether the D-Wave processors offer a speedup over a classical processor is still unanswered.",
+      "supports": "维基百科条目：D-Wave 机器能否比经典处理器快，仍无答案。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adiabatic_quantum_computation",
+      "title": "Wikipedia: Adiabatic quantum computation",
+      "year": 2026,
+      "quote": "In May 2013, Google purchased a 512 qubit D-Wave Two.",
+      "supports": "512 比特机器 2013 年已售出。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: D-Wave quantum annealing beyond-classical computation；beyond-classical D-Wave classical simulation spin glass dynamics belief propagation；quantum annealing advantage D-Wave（按日期）；Limits of quantum run-time advantage；按编号取 1401.3500、1506.03539、1611.04471、1706.07124、1903.06559、2403.00910",
+    "tinyfish（research_paper，2025 年起）: quantum annealing D-Wave quantum advantage claim disputed classical simulation review status 2026",
+    "tinyfish（research_paper）: evidence that D-Wave device is quantum annealer entanglement early skepticism 512 qubit independent test review",
+    "lit.py wiki: Adiabatic quantum computation；lit.py wiki --lang zh: 绝热量子计算（只有定义，没有现状）；lit.py fetch: en.wikipedia.org/wiki/D-Wave_Systems、2602.03101（2026 年量子退火综述）、1903.06559、1706.07124、1611.04471 全文"
+  ],
+  "notes": "判法：原文的「D-wave 的结果」我读成一件事：宣称的绝热量子计算机是不是「真正巨大的突破」，包括机器是否真是量子的，以及它有没有经典计算机做不到的能力。前一半已有纠缠证据，后一半各家说法相反，所以整条记 unsolved。没有把「有没有量子效应」拆成单独一条：原文没有这样分开问，拆开会只凭这一条把整篇抬成「部分解决」。若读者只把原文理解成「机器到底是不是量子的」，这一条会更接近已解决。512 比特在原文里是公司的预告和「如果……」的条件句，后来在 2013 年做到，只算里程碑。把「结果」读成包括计算能力，依据是原文「一旦这一结果被证实，将会对信息技术产生巨大的冲击，通信领域和计算机的相关技术要改变，硬件要做更换」。原文「如果 D-wave 不能推出 512bit 的绝热量子计算，那么未来的量子计算模式还是未定的」是条件句，后来 512 比特做到了，前提不成立，所以不立子问题；绝热模式后来没有成为主流，这是我的推断，依据是综述说各种平台并存。「绝热与线路模式等价」（Aharonov 等，2004 年）在原文里已说是证明了的，不算未决。证据的局限：2015 年重新分析的作者 Spedalieri 也是 2014 年纠缠论文的作者，不算完全独立；Wiersema 是 King 等论文的作者之一，他 2026 年的工作不算外人的反驳，外人的反驳主要是 Tindall 等。2612.39709 在核查日前两天才贴出，没有同行回应。King 等的论文据我记忆 2025 年发表在 Science，这次只读到 arXiv 摘要，未核。512 比特的年份只有维基百科的两个条目作来源。2026 年的量子退火综述（arXiv 2602.03101）也说量子优势的说法仍缺乏充分证据，但它的 PDF 是双栏交错，没有引。"
+}

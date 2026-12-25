@@ -1,0 +1,106 @@
+{
+  "id": "physics-070",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：暗物质是不是超对称理论里最轻的那个超粒子（最流行的人选是中性微子，也可能是引力微子）？到 2026 年底仍没有答案。大型强子对撞机两轮运行都没有找到任何超粒子，地下探测器把中性微子与原子核碰撞的可能强度压到很低，但还有不少参数区没有排除。2026 年 9 月 LZ 实验报告了一个反常的高能事件，有人用一种中性微子（希格斯微子，Higgsino）来解释；只有一个事件，显著性 2.6σ，合作组明说没有声称看到暗物质。",
+  "posed": "需要指出，这一令无数人信服的暗物质的理论解释至今没有被实验确立，仍是基本粒子物理和宇宙学领域悬而未决的重大谜团之一。",
+  "frontier": "（1）对撞机：粒子数据组 2026 年版综述写明，LHC 第一、二轮运行没有看到任何新现象；胶微子的搜寻已到约 2.45 TeV，电弱规范微子约 400–1100 GeV，但换一套质量谱假设，这些限制会明显减弱。（2）地下直接探测：LZ 用 4.2 吨·年的数据没有看到超出，与自旋无关的截面上限压到 2.2×10⁻⁴⁸ cm²（质量 40 GeV 处）。更早的 2022 年分析，用 LHC 和 LZ 当时的数据，已排除轻中性微子热遗迹的一部分参数区，另一部分仍可存活。（3）2026 年的新线索：LZ 在扩展的高能窗口里看到一个约 248 keV 的核反冲事件，整体显著性 2.6σ。Freese 等提出它可能来自质量约 1 TeV 的希格斯微子；Pospelov 与 Ramani 随即用 IceCube 没有看到太阳方向高能中微子这一点，排除了质量取热遗迹值（约 1.08 TeV）时的这种解释；Freese 等 10 月重算，认为 1.1 TeV 只剩勉强相容，约 2 TeV 以上的质量仍可同时符合 LZ 事件和 IceCube 的零结果。LZ 手头已有三倍以上的数据待分析。（4）引力微子一类只有引力强度相互作用的人选，原文就说实验可能无从下手；零结果因此不能否定整个设想。",
+  "evidence": [
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The fundamental makeup of the large majority of the DM is, as of yet, unknown.",
+      "supports": "2026 年版粒子数据组综述：绝大部分暗物质是什么仍然未知。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment) (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "places significant constraints on SUSY parameter space",
+      "supports": "LHC 两轮运行没有看到任何新现象（原句主语 The absence of any observation of new phenomena），对超对称参数空间给出很强的限制。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment) (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "Inclusive searches probe production of gluinos at about 2.45 TeV",
+      "supports": "胶微子搜寻已到约 2.45 TeV；同句给出电弱规范微子约 400–1100 GeV。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment) (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "However, depending on the assumptions made on the underlying SUSY spectrum these limits can also weaken considerably.",
+      "supports": "这些限制依赖质量谱假设，不能一概否定超对称。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.17036",
+      "title": "LZ Collaboration: Dark Matter Search Results from 4.2 Tonne-Years of Exposure of the LUX-ZEPLIN (LZ) Experiment (Phys. Rev. Lett. 135, 011802)",
+      "year": 2024,
+      "quote": "we find no evidence for an excess over expected backgrounds. World-leading constraints are placed on spin-independent (SI) and spin-dependent WIMP-nucleon cross sections for masses $\\geq$9 GeV/$c^2$.",
+      "supports": "常规能区的直接探测没有看到信号，给出当时最强的截面限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.06238",
+      "title": "Barman, Bélanger, Bhattacherjee, Godbole, Sengupta: Is the light neutralino thermal dark matter in the pMSSM ruled out? (Phys. Rev. Lett. 131, 011802)",
+      "year": 2022,
+      "quote": "In the $μ<0$ scenario, we find that very light higgsinos in both the $Z$ and $h$ funnels might survive the present constraints",
+      "supports": "轻中性微子的一部分参数区被排除，另一部分仍可能存活。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/zh6b-1771",
+      "title": "LZ Collaboration: Search for Dark Matter Particle Interactions in an Extended Nuclear Recoil Energy Window with the LUX-ZEPLIN (LZ) Experiment (Phys. Rev. Lett. 137, 261002)",
+      "year": 2026,
+      "quote": "A profile likelihood ratio test finds tension with the background-only hypothesis at a global significance of 2.6σ when accounting for look-elsewhere effects",
+      "supports": "LZ 的单个高能事件与纯本底假设有 2.6σ 的张力，远不到发现标准。"
+    },
+    {
+      "url": "https://www.llnl.gov/article/54886/lz-experiment-sees-surprising-result-search-dark-matter",
+      "title": "Lawrence Livermore National Laboratory: LZ experiment sees surprising result in search for dark matter",
+      "year": 2026,
+      "quote": "We are not claiming to have seen dark matter.",
+      "supports": "LZ 合作组发言人 Gaitskell 明说没有声称看到暗物质。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.01583",
+      "title": "Freese, Theodosopoulos: Higgsino Dark Matter Interpretation of the LUX-ZEPLIN 248 keV Nuclear-Recoil Event",
+      "year": 2026,
+      "quote": "We propose Higgsino dark matter as a potential interpretation of the $248~\\mathrm{keV}$ nuclear-recoil event of interest reported by the LUX-ZEPLIN (LZ) experiment.",
+      "supports": "超对称的希格斯微子只是被提出作为「可能的解释」。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.02775",
+      "title": "Pospelov, Ramani: Strong Constraints on Higgsino Dark Matter from Solar Capture",
+      "year": 2026,
+      "quote": "These limits exclude the interpretation of the recent LZ event in terms of endothermic inelastic scattering of Higgsino dark matter on xenon nuclei.",
+      "supports": "用 IceCube 的零结果排除（质量约 1.08 TeV 时）希格斯微子对 LZ 事件的解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.03692",
+      "title": "Freese, Theodosopoulos: Higgsino dark matter compatible with the LUX-ZEPLIN high-energy nuclear-recoil event and IceCube constraints",
+      "year": 2026,
+      "quote": "higher mass Higgsinos are excellent candidates for the LZ event in light of IceCube constraints",
+      "supports": "质量更高的希格斯微子仍可同时符合 LZ 事件与 IceCube 限制：争论未了。"
+    },
+    {
+      "url": "https://cerncourier.com/lz-records-an-intriguing-event/",
+      "title": "CERN Courier: LZ records an intriguing event (13 November 2026)",
+      "year": 2026,
+      "quote": "We now have more than three times as much data available",
+      "supports": "LZ 还有三倍以上的数据待分析，后续可检验这一事件。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: neutralino dark matter LHC LZ constraints；supersymmetric dark matter status；higgsino dark matter；WIMP direct detection results LZ；dark matter review candidates（查出 2026 年 9 月起一批讨论 LZ 高反冲事件的论文）",
+    "lit.py fetch: 粒子数据组 2024、2025、2026 年版 Dark Matter 与 Supersymmetry Part II 综述",
+    "tinyfish（research_paper，2024 年起，专查近年进展）: supersymmetric neutralino dark matter status after LHC Run 3 and LZ XENONnT constraints review",
+    "tinyfish（2026 年 6 月起）: LUX-ZEPLIN 2026 high-energy nuclear recoil event 248 keV result inelastic dark matter LZ collaboration paper significance",
+    "tinyfish（中文，2024 年起）: 超对称暗物质 中性微子 LHC LZ PandaX 限制 现状 尚未发现 2025 2026（没有改变结论的新结果）",
+    "lit.py wiki: Weakly interacting massive particle（写明截至 2026 年各类搜寻都未成功）",
+    "lit.py fetch: LZ 2026 年 PRL 论文页、CERN Courier 与 LLNL 的报道；lit.py arxiv --id: 2609.01583、2609.02775、2610.03692、2410.17036、2207.06238"
+  ],
+  "notes": "原文只有一个问题：超对称对暗物质的解释有没有被实验确立。「谁是最轻的超粒子」是同一问题的一部分，没有另立。「前一个选择将会使未来的实验最终发现暗物质粒子」「将彻底揭开暗物质的神秘面纱」是预言，不立子问题；LHC 和地下实验后来的零结果只把可能范围压小，既没有证实也没有否证。LZ 的 248 keV 事件不记 claimed：合作组自己说没有声称看到暗物质，希格斯微子解释的作者也只说「可能的解释」。Pospelov 与 Ramani 的排除限于质量约 1.08 TeV、吸热非弹性散射的情形；Freese 等随后的预印本（2610.03692）与 2612.28640 都取更大的质量来避开它，未见独立检验。frontier 第（4）点「零结果不能否定整个设想」是据原文推出的，不是综述原话。LZ 2026 年论文只读到期刊摘要页，没有读全文。"
+}

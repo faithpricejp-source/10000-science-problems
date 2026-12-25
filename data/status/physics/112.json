@@ -1,0 +1,178 @@
+{
+  "id": "physics-112",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这篇问能不能在三维无序材料（特别是胶体颗粒堆积体）里让可见光「强局域化」，也就是光被困在原地、不再扩散。到 2026 年底，光频段三维材料里仍没有得到公认的实验证据：曾声称成功的二氧化钛粉末实验，2016 年由原作者自己改判为荧光造成的假象。计算机模拟倒有突破：金属球的无序堆积可以做到，介质材料还有争论。原文另问的三件事（光子晶体加无序的预言有没有实验证实、无序程度怎样决定扩散快慢、非线性会不会破坏局域化）也都没有闭合。",
+  "subproblems": [
+    {
+      "name": "三维无序块材中光局域化的明确实验证据",
+      "statement": "透射率指数衰减也可能来自吸收，成书时还没有无序块材里光强局域化的明确证据。能否在实验上确证？",
+      "posed": "事实上这是观测光局域化的重要障碍,至今还缺乏无序块材中光局域化的明确证据。",
+      "status": "unsolved",
+      "progress": "成书后的声称被撤回，没有新的公认证据。Aegerter 所在的小组 2006、2013 年声称在二氧化钛粉末里看到局域化，2016 年（论文 2015 年 10 月预印）自己说明荧光过程就能解释那些数据。同期的评论文章总结：30 年来多次观测先被认为成功，后被质疑，再被作者自己推翻。2023 年的综述说，光频段三维局域化的实验演示至今够不着。模拟方面，Yamilov 等证明金属球随机堆积能局域化，折射率对比高达 10 的介质球却不能；2026 年 6 月 Grynko 与 Förstner 的预印本声称折射率 3 的不规则介质颗粒堆积里也有局域模式。这只是未经评审的数值证据，作者也说有待实验。"
+    },
+    {
+      "name": "S. John 的预言：带无序的光子晶体中较易实现强局域化",
+      "statement": "完美光子晶体带边附近光子的有效波数很小，加入无序后应较容易强局域化（1987 年）。成书时没有实验证实，概念上也待发展。",
+      "posed": "但是至今这个预言没有得到实验证实，而概念上还有待更深入的理论发展",
+      "status": "unsolved",
+      "progress": "理论和模拟有进展，实验仍未证实。Haberko 等 2018 年预印、2020 年发表的数值计算，在三维无定形介质网络的带边附近看到从扩散到局域化的转变。2026 年 8 月一篇预印本用激光直写做出高折射率硅的三维无序网络，测到漫透射和光子态密度被强烈压低，条件接近局域化起点；作者明说以现有手段和样品厚度，还不能明确证明局域化。"
+    },
+    {
+      "name": "无序程度与光扩散系数的关系",
+      "statement": "实验上无序程度居中时扩散系数最小（2008 年），成书时没有充分的理论解释，也不清楚长程或短程的结构特性是否从本质上影响局域化。",
+      "posed": "胶体颗粒体系中的无序状态的程度同光传播的扩散系数的关系目前也不明确。",
+      "status": "unsolved",
+      "progress": "有了可控无序的样品和统一的描述框架，但关系没有定论。García 等在光子晶体里按比例挖出空位，测量了平均自由程和扩散常数。Scheffold 等 2022 年预印本提出一个框架，称能定量描述无定形介质材料的各种输运状态。综述仍说，从有序到无序的转变对输运参数的影响是活跃的研究领域，结构关联的种类对介观输运的影响有待弄清。"
+    },
+    {
+      "name": "非线性与无序的共同作用：局域化会不会被破坏，孤波与斑图能不能形成",
+      "statement": "非线性存在时安德森局域化会不会遭到破坏；非线性周期结构里有随机涨落时，孤波能否形成，模式不稳定性和斑图是否出现。",
+      "posed": "在非线性存在时 Anderson 局域化会不会遭到破坏",
+      "status": "unsolved",
+      "progress": "在能算到、能测到的时间里，弱非线性会让原本局域的波包缓慢地次扩散展开，这一点已被视为确立；但展开会不会永远持续，2026 年的论文仍称是未决问题。Flach 2015 年的综述区分了弱混沌和强混沌两种破坏方式。孤波方面，本次只查到间接材料，没有查到专门的综述结论。"
+    }
+  ],
+  "frontier": "（1）模拟：Yamilov、Skipetrov、Cao 等 2022 年预印、2023 年发表的全矢量计算在金属球随机堆积里显示三维电磁波局域化；2024 年预印（2025 年发表）的后续工作找到迁移率边，临界指数与正交普适类一致。介质材料仍有冲突：同一组对折射率对比到 10 的介质球没有看到，2026 年 Grynko 与 Förstner 的预印本对不规则颗粒声称看到。（2）实验：二氧化钛的结果 2016 年被改判为荧光；综述认为难点在做出足够厚、折射率足够高、结构可控的三维连通网络。2026 年的硅网络实验已接近起点，但作者说还不能证明局域化。（3）非线性：次扩散展开已在可及时间内确立，渐近归宿未定。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1510.08092",
+      "title": "Sperling, Schertel, Ackermann, Aubry, Aegerter et al.: Can 3D light localization be reached in \"white paint\"? (New J. Phys. 18, 013039)",
+      "year": 2015,
+      "quote": "We further show new data that allow an alternative consistent explanation of these previous data by a fluorescence process.",
+      "supports": "原先声称二氧化钛中光局域化的小组改判为荧光。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/18/2/021001",
+      "title": "Skipetrov, Page: Red light for Anderson localization (评论, New J. Phys. 18, 021001)",
+      "year": 2016,
+      "quote": "the search for Anderson localization of light in three-dimensional (3D) disordered samples yielded a number of experimental observations that were first considered successful, then disputed by opponents, and later refuted by their authors",
+      "supports": "以往的三维光局域化观测先后被质疑、被作者推翻。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2106.13892",
+      "title": "Vynck, Pierrat, Carminati, Froufe-Pérez, Scheffold et al.: Light in correlated disordered media (综述, Rev. Mod. Phys. 95, 045003, 2023)",
+      "year": 2023,
+      "quote": "Experimental demonstrations of photonic gaps and 3D Anderson localization of light in the optical regime have remained out of reach until now and would be great scientific milestones.",
+      "supports": "综述：光频段三维局域化的实验演示至今未做到。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2106.13892",
+      "title": "Vynck, Pierrat, Carminati, Froufe-Pérez, Scheffold et al.: Light in correlated disordered media (综述, Rev. Mod. Phys. 95, 045003, 2023)",
+      "year": 2023,
+      "quote": "The transition from order to disorder in the structure and its impact on the transport parameters is still an active field of research",
+      "supports": "无序程度与输运参数的关系仍在研究。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2106.13892",
+      "title": "Vynck, Pierrat, Carminati, Froufe-Pérez, Scheffold et al.: Light in correlated disordered media (综述, Rev. Mod. Phys. 95, 045003, 2023)",
+      "year": 2023,
+      "quote": "Although the effect of the kind of structural correlation on mesoscopic transport remains to be clarified",
+      "supports": "结构关联种类的影响有待弄清。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.02842",
+      "title": "Yamilov, Skipetrov, Hughes, Minkov, Yu et al.: Anderson localization of electromagnetic waves in three dimensions (Nature Physics 19, 1308, 2023)",
+      "year": 2022,
+      "quote": "We demonstrate three-dimensional localization of vector electromagnetic waves in random packings of metallic spheres, in sharp contrast to the absence of localization for dielectric spheres with a refractive index contrast up to 10.",
+      "supports": "数值里程碑：金属球可以，介质球不行。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.04853",
+      "title": "Yamilov, Cao, Skipetrov: Anderson transition for light in three dimensions (Phys. Rev. Lett. 134, 046302, 2025)",
+      "year": 2024,
+      "quote": "The critical exponent is found to be consistent with the value known for the Anderson transition of the orthogonal universality class.",
+      "supports": "数值上刻画了三维光的安德森转变。"
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-9853008/v1",
+      "title": "Grynko, Förstner: Three-dimensional Anderson localization of light in dielectric disorder (Research Square 预印本 rs-9853008/v1)",
+      "year": 2026,
+      "quote": "Together, the dynamical, spectral and real-space signatures provide converging evidence for Anderson-localized vector electromagnetic modes in a disordered three-dimensional dielectric medium.",
+      "supports": "介质颗粒堆积里局域模式的数值声称。"
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-9853008/v1",
+      "title": "Grynko, Förstner: Three-dimensional Anderson localization of light in dielectric disorder (Research Square 预印本 rs-9853008/v1)",
+      "year": 2026,
+      "quote": "This is a preprint; it has not been peer reviewed by a journal.",
+      "supports": "该稿未经同行评审。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.02095",
+      "title": "Haberko, Froufe-Pérez, Scheffold: Transition from Light Diffusion to Localization in Three-Dimensional Amorphous Dielectric Networks near the Band Edge (Nature Communications 2020)",
+      "year": 2018,
+      "quote": "Near the gap, we find that transport sets off diffusive but, with increasing slab thickness, crosses over gradually to a faster decay, signaling localization.",
+      "supports": "带边附近局域化的数值证据。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00432",
+      "title": "Aguilar Uribe, Hernández Alejandre, Reisner, Aubry, Froufe-Pérez et al.: Strong suppression of the photonic density of states in three-dimensional disordered silicon networks (预印本)",
+      "year": 2026,
+      "quote": "A reduced but finite photonic density of states near a disorder-broadened band gap provides favorable conditions for Anderson localization of light, as originally proposed by John",
+      "supports": "实验针对的正是 John 的设想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00432",
+      "title": "Aguilar Uribe, Hernández Alejandre, Reisner, Aubry, Froufe-Pérez et al.: Strong suppression of the photonic density of states in three-dimensional disordered silicon networks (预印本)",
+      "year": 2026,
+      "quote": "with the present experimental tools and finite sample thicknesses, we cannot yet unambiguously demonstrate",
+      "supports": "原句接「无损介质中电磁波的安德森局域化」：2026 年实验仍不能明确证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.1366",
+      "title": "García, Sapienza, Toninelli, López, Wiersma: Photonic Crystals with Controlled Disorder (Phys. Rev. A 84, 023813, 2011)",
+      "year": 2010,
+      "quote": "we characterize the resulting transport properties from various points of view, including measurements of the transport and scattering mean free path and the diffusion constant",
+      "supports": "可控无序样品上的扩散常数测量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.07774",
+      "title": "Scheffold, Haberko, Magkiriadou, Froufe-Pérez: Light transport through amorphous photonic materials with localization and bandgap regimes",
+      "year": 2022,
+      "quote": "We propose a framework that unifies the description of light transport in three-dimensional amorphous dielectric materials that exhibit both localization and a photonic bandgap.",
+      "supports": "统一描述输运的理论框架。"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.03755",
+      "title": "Yılmaz, Yuce, Bulutay: Destruction of Anderson localization by Kerr nonlinearity in non-Hermitian disordered lattices (Phys. Rev. Research 8, 043211)",
+      "year": 2026,
+      "quote": "Although the ultimate asymptotic fate of this spreading remains an open question, it is well established that nonlinear interactions can strongly weaken or destroy Anderson localization on experimentally and numerically accessible time scales",
+      "supports": "非线性破坏局域化：可及时间内已确立，渐近归宿未决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0708.3315",
+      "title": "Pikovsky, Shepelyansky: Destruction of Anderson localization by a weak nonlinearity (Phys. Rev. Lett. 100, 094101, 2008)",
+      "year": 2007,
+      "quote": "We demonstrate that above a certain critical strength of nonlinearity the Anderson localization is destroyed and an unlimited subdiffusive spreading of the field along the lattice occurs.",
+      "supports": "成书前的基线：次扩散展开的数值结果 2008 年已有。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.01279",
+      "title": "Flach: Spreading, Nonergodicity, and Selftrapping: a puzzle of interacting disordered lattice waves (综述)",
+      "year": 2015,
+      "quote": "it leads to the prediction and observation of two different regimes of destruction of Anderson localization - asymptotic weak chaos, and intermediate strong chaos",
+      "supports": "两种破坏方式。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anderson_localization",
+      "title": "Wikipedia: Anderson localization",
+      "year": 2026,
+      "quote": "was debated for years (Skipetrov et al., 2016) and remains unresolved today",
+      "supports": "词条原句主语是「三维光安德森局域化的存在性」：争论多年，至今未解决（二手，只作旁证）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（多数按日期排序）: Anderson localization of light three dimensions；Light in correlated disordered media；Can 3D light localization be reached in white paint；Destruction of Anderson localization by a weak nonlinearity；amorphous photonic lattices；amorphous photonic materials localization bandgap；solitons Anderson localization disordered nonlinear lattice optical；另有数条 0 条",
+    "lit.py wiki: Anderson localization；中文「安德森局域化」搜不到条目",
+    "lit.py fetch: 2106.13892（ar5iv、PDF）、2609.00432 PDF、2612.03755 HTML、Research Square 预印本、iopscience 评论文章",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: Anderson localization of light in three dimensions experimental observation dielectric remains elusive review",
+    "tinyfish（research_paper，2018 年起）: experiment strong localization of light three-dimensional disordered photonic crystal band gap edge John 1987",
+    "tinyfish（research_paper，2022 年起）: nonlinearity destroys Anderson localization open question subdiffusive spreading",
+    "tinyfish（research_paper，2010 年起）: solitons in disordered nonlinear photonic lattices；light diffusion constant versus degree of disorder colloidal photonic crystal to photonic glass",
+    "没读到: Science Advances 2026 年 Delmotte 等 3D Anderson localization of classical scalar waves（403/超时，摘要片段说是标量波，不是光）"
+  ],
+  "notes": "「据报道已发现多起光子强局域化」是原文自己的转述，紧接着原文又说缺乏明确证据，按后一句立子问题。成书前的二氧化钛声称（2006 年）和 2013 年的后续声称都由原小组推翻：撤回只说明证据不成立，不等于证明了可见光不能局域化。Grynko–Förstner 2026 年的稿件是未经评审的数值结果，回答不了「块材中的实验证据」，所以第一条不记 claimed；它与 Yamilov 等的介质球结论相反，但颗粒形状和判据不同，两者是否真矛盾未核。「非线性」一条把原文连着的三问合并成一条按整体判：综述式说法已把可及时间内的破坏当作确立的事实，若只问这一层可算已答，但原文是一般地问「会不会」，且 2008 年已有同类数值结果（成书前基线），渐近归宿仍被称为未决，因此记未解决；孤波与斑图一问查得不充分，只找到无序光子晶格的零散工作，没读到能一锤定音的来源。原文提到的 Schwartz 等 2007 年二维横向局域化是成书前基线，且不是三维。Grynko–Förstner 稿的正文（折射率 3、把实验检验留给将来）读自 Research Square 的 PDF，证据网址用预印本页。信心记中，是因为非线性一条里孤波一问查得不充分，这一条若改判，整篇会随之变成部分解决。成书前已有的数值工作还有 Conti 与 Fratalocchi 2008 年对反蛋白石结构的三维计算（只见于维基词条的文献表，未读原文），所以「数值上看到局域化」本身不算全新。弱局域化、随机激光、太阳能电池是背景或应用，不单列。综述 Vynck 等引的是 ar5iv 上的 arXiv 稿，年份按 PDF 标的 2023 年 7 月第 2 版写。"
+}

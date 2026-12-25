@@ -1,0 +1,163 @@
+{
+  "id": "math-061",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问：对每个数域 K，在 K 上添加哪些数，就能具体造出它的最大阿贝尔扩域；成书时只有有理数域和虚二次数域做到了。成书后有一大类数域做成了：Dasgupta 与 Kakde（2024 年发表于《杜克数学杂志》）对所有全实数域证明，添加 Brumer–Stark 单位和几个容易写出的平方根，就得到最大阿贝尔扩域，并给出计算这些单位的 p 进公式。限制是公式用 p 进积分，不是希尔伯特设想的复解析函数的特殊值。其他数域（例如只有一个复位的三次域）还只有猜想、数值证据和部分扩张上的结果，一般情形仍然开放。",
+  "subproblems": [
+    {
+      "name": "全实数域的情形（原文未点名）",
+      "statement": "设 F 是全实数域（所有嵌入都落在实数里，例如实二次域）。具体写出一批数，使得添加到 F 上就得到 F 的最大阿贝尔扩域。原文把它包含在「所有其他数域」里，没有单独点名。",
+      "posed": "到目前为止, 除了有理数域和虚二次数域之外, 所有其他数域 K 均未能具体构作出 K 的最大阿贝尔扩域.",
+      "status": "solved",
+      "progress": "Dasgupta 与 Kakde 证明：F 的最大阿贝尔扩域由各个窄射线类域的 Brumer–Stark 单位，加上 F 中 n−1 个元素的平方根生成（n 是 F 的次数），构造不依赖任何猜想；论文 2021 年上网，2024 年发表于《杜克数学杂志》173 卷。他们同时证明了这些单位的 p 进解析公式（精确到一个单位根），可以实际计算，论文里算了实二次域的窄希尔伯特类域作例子。同行的说法：2024 年爱丁堡 ICMS 专题研讨会（组织者 Agboola、Darmon、Gross、Pozzi）的介绍说，这项工作给出了全实域情形的「p 进解答」。限制：作者自己说明，希尔伯特要的是特殊值能生成类域的复解析函数，p 进构造不完全合乎他的框架；复解析的路线（Stark 猜想）仍未证明。"
+    },
+    {
+      "name": "一般数域",
+      "statement": "对任意数域 K（既不是有理数域、虚二次域，也不是全实域），具体构作 K 的最大阿贝尔扩域。",
+      "posed": "到目前为止, 除了有理数域和虚二次数域之外, 所有其他数域 K 均未能具体构作出 K 的最大阿贝尔扩域.",
+      "status": "unsolved",
+      "progress": "仍然开放。恰有一个复位的数域，整体上只有猜想：Bergeron、Charollois、García 2023 年用椭圆 Γ 函数的特殊值构造复三次域上的「椭圆单位」，证明了相应的 Kronecker 极限公式，但这些数是代数数、并生成类域仍是猜想；Morain 2026 年把猜想推广到更高次数，给了 3 到 6 次域的数值例子。Robin Zhang 2026 年 11 月的预印本对复三次域的分圆扩张证明了秩 1 的整 Stark 猜想，并把所得的 Stark 单位用到上面的椭圆 Γ 函数猜想；分圆扩张只是阿贝尔扩张里的一部分，没有给出整个最大阿贝尔扩域。CM 域（全实域的虚二次扩张）的类域「大部分」可由带复乘的对象得到，这是成书前就知道的结果。没有查到对一般数域的证明声称。"
+    }
+  ],
+  "frontier": "（1）全实数域：Dasgupta–Kakde 的 p 进构造已正式发表。它依赖的前一篇论文（《数学年刊》2023 年，证明去掉素数 2 之后的 Brumer–Stark 猜想）在 2026 年 12 月由作者主页放出更正版：主要定理的陈述不变，附录 B 里一处证明缺口用新论证补上；更正说明写明所有核对都由自动化程序完成。（2）实二次域的复解析路线：Radchenko 与 Wheeler 2026 年 9 月的预印本证明 Stark–Shintani 射线类不变量是代数数，也就是 Stark 猜想里的代数性部分；Yalkinoglu 2026 年 10 月的预印本用费马曲线给出实二次域类域的另一套显式构造，并指出有没有代替复乘椭圆曲线的几何对象仍完全不清楚。（3）只有一个复位的数域：一般只有猜想和数值证据；其中复三次域的分圆扩张，2026 年 11 月有预印本证明了秩 1 的整 Stark 猜想。（4）其他数域：没有普遍的构造方法。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2103.02516",
+      "title": "Dasgupta, Kakde: Brumer-Stark Units and Explicit Class Field Theory (Duke Math. J. 173, no. 8 (2024), 1477–1555; arXiv:2103.02516)",
+      "year": 2021,
+      "quote": "In this paper we show that the Brumer--Stark units, along with $n-1$ other easily described elements (these are simply square roots of certain elements of $F$) generate the maximal abelian extension of $F$. We therefore obtain an unconditional construction of the maximal abelian extension of any totally real field, albeit one that involves $p$-adic integration for infinitely many primes $p$.",
+      "supports": "一手来源：无条件构造出任意全实数域的最大阿贝尔扩域，用到无穷多个素数 p 的 p 进积分。"
+    },
+    {
+      "url": "https://sites.math.duke.edu/~dasgupta/",
+      "title": "Samit Dasgupta 主页（论文目录）",
+      "year": 2026,
+      "quote": "Brumer-Stark units and Explicit Class Field Theory, (with Mahesh Kakde), Duke Mathematical Journal, 173 (2024), no. 8, 1477–1555.",
+      "supports": "该文已在《杜克数学杂志》2024 年正式发表。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.02516",
+      "title": "Dasgupta, Kakde: Brumer-Stark Units and Explicit Class Field Theory（arXiv 全文）",
+      "year": 2021,
+      "quote": "the constructions of this paper do not fit neatly into his framework.",
+      "supports": "作者自述：希尔伯特设想的是复解析函数，p 进构造不完全合乎他的框架。"
+    },
+    {
+      "url": "https://icms.ac.uk/archive/workshop/recent-progress-on-hilberts-12th-problem/",
+      "title": "ICMS 研讨会 Recent Progress on Hilbert's 12th Problem（组织者 Agboola, Darmon, Gross, Pozzi）",
+      "year": 2024,
+      "quote": "leads to a p−adic solution to Hilbert’s twelfth problem for this large class of fields.",
+      "supports": "领域学者的说法：Dasgupta–Kakde 的工作给出全实域情形的 p 进解答。"
+    },
+    {
+      "url": "https://icms.ac.uk/archive/workshop/recent-progress-on-hilberts-12th-problem/",
+      "title": "ICMS 研讨会 Recent Progress on Hilbert's 12th Problem（组织者 Agboola, Darmon, Gross, Pozzi）",
+      "year": 2024,
+      "quote": "Although there is now extensive computational evidence that Stark’s conjecture is correct, there has been little progress on its solution.",
+      "supports": "复解析路线的 Stark 猜想到 2024 年进展很少，仍未证明。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_twelfth_problem",
+      "title": "Wikipedia: Hilbert's twelfth problem",
+      "year": 2026,
+      "quote": "In the special case of totally real fields, Samit Dasgupta and Mahesh Kakde provided a construction of the maximal abelian extension of totally real fields using the Brumer–Stark conjecture. The general case of Hilbert's twelfth problem is still open.",
+      "supports": "全实域作为特殊情形已解决，一般情形仍然开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.21892",
+      "title": "Radchenko, Wheeler: Real quadratic fields and finite quantum dilogarithms I (arXiv:2609.21892)",
+      "year": 2026,
+      "quote": "it gives explicit generators of the maximal abelian extension of a totally real field, but via p-adic rather than complex analytic means.",
+      "supports": "别的作者确认：Dasgupta–Kakde 给出全实域最大阿贝尔扩域的显式生成元，手段是 p 进的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.21892",
+      "title": "Radchenko, Wheeler: Real quadratic fields and finite quantum dilogarithms I (arXiv:2609.21892)",
+      "year": 2026,
+      "quote": "We prove that Stark--Shintani ray class invariants (Stark units) associated to real quadratic fields are algebraic numbers.",
+      "supports": "实二次域上 Stark 单位的代数性（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.01201",
+      "title": "Yalkinoglu: Fermat curves and explicit class field theory for real quadratic number fields (arXiv:2611.01201v1)",
+      "year": 2026,
+      "quote": "The main mystery of whether there is a geometric replacement for elliptic curves with CM for a real quadratic number field remains completely open!",
+      "supports": "实二次域上有没有代替复乘椭圆曲线的几何对象，仍完全开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.01201",
+      "title": "Yalkinoglu: Fermat curves and explicit class field theory for real quadratic number fields (arXiv:2611.01201)",
+      "year": 2026,
+      "quote": "This approach complements the recent breakthrough works solving conjectures by Brumer, Stark and Shintani and gives an alternative constructive solution to Hilbert's 12th problem for real quadratic fields.",
+      "supports": "实二次域类域的另一套显式构造（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.11961",
+      "title": "Morain: Computations of higher elliptic units in optimal settings (arXiv:2601.11961)",
+      "year": 2026,
+      "quote": "thus giving a conjectural solution to Hilbert's 12th problem for the number fields with exactly one complex place. We provide several examples to support our conjecture in optimal settings for number fields of degree 3, 4, 5 and 6.",
+      "supports": "恰有一个复位的数域只有猜想性的答案和 3 到 6 次的数值例子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.04110",
+      "title": "Bergeron, Charollois, García: Elliptic units for complex cubic fields (arXiv:2311.04110)",
+      "year": 2023,
+      "quote": "Using this function we construct complex numbers that we conjecture to be units in narrow ray class fields of $K$.",
+      "supports": "复三次域上的椭圆单位：属于类域的单位仍是猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.11961",
+      "title": "Morain: Computations of higher elliptic units in optimal settings (arXiv:2601.11961)",
+      "year": 2026,
+      "quote": "but the algebraicity statement (which is [[BCG23], Conjecture]) remains open.",
+      "supports": "复三次域情形的极限公式已证，代数性仍然开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.33349",
+      "title": "Zhang: Stark units and cyclotomic Iwasawa theory over complex cubic fields (arXiv:2611.33349)",
+      "year": 2026,
+      "quote": "For cyclotomic extensions of complex cubic fields, we prove the integral rank-$1$ and rational rank-$2$ abelian Stark conjectures.",
+      "supports": "复三次域的分圆扩张上，秩 1 的整 Stark 猜想已证（预印本）；只覆盖分圆扩张。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.33349",
+      "title": "Zhang: Stark units and cyclotomic Iwasawa theory over complex cubic fields (arXiv:2611.33349)",
+      "year": 2026,
+      "quote": "We then apply our Stark unit constructions to the Bergeron-Charollois-García conjectures on elliptic gamma values.",
+      "supports": "这些 Stark 单位被用到复三次域的椭圆 Γ 函数猜想上。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.02516",
+      "title": "Dasgupta, Kakde: Brumer-Stark Units and Explicit Class Field Theory（arXiv 全文）",
+      "year": 2021,
+      "quote": "is obtained by taking the compositum of fields of moduli of appropriate CM-motives with",
+      "supports": "CM 域的最大阿贝尔扩域「大部分」可由 CM motive 的模域得到（文中引 1994 年的结果，成书前已知）。"
+    },
+    {
+      "url": "https://sites.math.duke.edu/~dasgupta/papers/Brumer-Stark_changes.pdf",
+      "title": "Dasgupta, Kakde: Corrections to “On the Brumer–Stark Conjecture”（作者主页，2026 年 12 月）",
+      "year": 2026,
+      "quote": "The proof of Kurihara’s conjecture in Appendix B had a gap, which is repaired by a new argument.",
+      "supports": "所依赖的 2023 年论文有一处证明缺口，更正版用新论证补上。"
+    },
+    {
+      "url": "https://sites.math.duke.edu/~dasgupta/papers/Brumer-Stark_changes.pdf",
+      "title": "Dasgupta, Kakde: Corrections to “On the Brumer–Stark Conjecture”（作者主页，2026 年 12 月）",
+      "year": 2026,
+      "quote": "All of this checking was done by automated readers.",
+      "supports": "更正的核对都由自动化程序完成。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Hilbert's twelfth problem；中文版「希爾伯特第十二問題」（内容停在 2008 年）",
+    "lit.py arxiv: Hilbert twelfth problem、explicit class field theory、Brumer-Stark units（均按日期排序）；按编号取 2103.02516、2609.21892、2611.01201、2601.11961、2610.10365、2311.04110；另看了 2611.33349 的摘要",
+    "tinyfish（research_paper，2024 年起）: Hilbert's twelfth problem explicit class field theory number fields 2025 2026 solved proof maximal abelian extension beyond totally real CM fields",
+    "tinyfish（2024-01-01 之后）: Hilbert's 12th problem Dasgupta Kakde totally real fields Brumer-Stark units general case still open 2025 2026",
+    "tinyfish（research_paper，2025 年起）: Stark conjectures proof number fields explicit generation of abelian extensions Hilbert's 12th problem claim",
+    "lit.py fetch: Dasgupta 主页、Brumer–Stark 论文更正版与更正说明、ICMS 2024 年研讨会页面",
+    "lit.py show: OpenAI math 仓库稿件目录，按 twelfth、12th、class field、Stark、maximal abelian 查，没有相关稿件"
+  ],
+  "notes": "判法：全实域情形按规程「文献里有自己名字的情形成了定理」单列为一条，名字里写明原文未点名，posed 抄原文说其他数域都没做到的那句话。记 solved 的理由是原文的问法（「在 K 之上添加哪些复数，就可以生成 K^ab」）被这条定理直接回答，并已正式发表、有领域学者认可；如果按希尔伯特原来的意思要求复解析函数的特殊值，全实域也还没做到，这时整篇应改记 unsolved，所以 confidence 记 medium。《杜克》那篇与《数学年刊》那篇的关系：摘要说它的证明方法是前一篇的推广；更正说明称主要定理的陈述都不变，我只读了更正说明的总述，没有逐条核对，也没有查到《杜克》那篇自己有更正。Radchenko–Wheeler 与 Yalkinoglu 的两份预印本我没有核对证明。 整篇记部分解决，别的部分解决记录都不带 solution 字段，这一篇的已去掉（留着建页时会印成「解决方法」），内容是：{\"result\": \"全实数域情形：最大阿贝尔扩域由 Brumer–Stark 单位和 n−1 个平方根生成，并有计算这些单位的 p 进解析公式\", \"authors\": \"Samit Dasgupta, Mahesh Kakde\", \"year\": 2024, \"method\": \"把 Ribet 的方法用到系数在群环里的希尔伯特模形式上，构造 Ritter–Weiss 型的伽罗瓦模，证明整 Gross–Stark 猜想的 p 部分，由此得到 Brumer–Stark 单位的精确 p 进公式，再证明这些单位连同几个平方根生成最大阿贝尔扩域。\"}"
+}

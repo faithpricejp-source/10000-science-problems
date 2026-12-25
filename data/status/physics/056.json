@@ -1,0 +1,155 @@
+{
+  "id": "physics-056",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文说，从太阳抛出的大团磁化气体（日冕物质抛射）怎样传到地球、在地球周围引起多大扰动，还没有定量而又符合实际的计算。成书后，从日冕算到地球高层大气的数值模型已经成形，其中算地球空间的一段 2016 年起在美国业务化运行，能较好地重现磁暴强度等大尺度量。但传播这一段仍算不准：到达时间的平均误差十几年来一直在 10 小时以上，决定磁暴强弱的南北向磁场分量在抛射到达前很难报出。高层大气密度、亚暴何时触发等也还算不准。2026 年的论文仍称到达时间与到达时性质的预报基本没有解决。",
+  "subproblems": [
+    {
+      "name": "抛射物在日地空间传播的定量计算（到达时间、速度、磁场）",
+      "statement": "原文：抛射物传播中产生激波、加速粒子、衰减耗散，并与背景太阳风相互作用，有磁场时更复杂；从太阳到地球各区域特征尺度悬殊，难以用一组方程统一求解；至今缺乏定量、符合实际的结果。",
+      "posed": "由于以上这些困难，至今还缺乏定量的理论计算及其符合实际情况的结果",
+      "status": "unsolved",
+      "progress": "能算，但不够准。2018 年对 32 个模型 2013–2018 年预报的统计：最好的模型平均绝对误差 13 小时，六年间看不出变准；2025 年的论文仍说平均绝对误差超过 10 小时。2018 年从太阳爆发直接算到地球的「巴士底日」事件，磁云性质与实测很像，但晚到约 8.5 小时、磁场弱约 1.6 倍。磁场结构：2026 年一个新模型在单个事件的事后模拟中，南北分量与实测的相关系数达 0.82–0.87，作者仍称准确预报磁场结构是关键难题。2024 年 3 月借位于日地之间的太阳轨道器数据，首次在抛射到达前实时报出磁结构和磁暴强度。"
+    },
+    {
+      "name": "到达后磁层、电离层、中高层大气扰动的定量计算",
+      "statement": "原文：抛射到达后向地球系统输入能量和动量，加速粒子，产生复杂电流系统；如何定量地数值计算这些扰动是非常困难的问题。",
+      "posed": "如何定量地数值计算这些扰动，就是一个非常困难的问题",
+      "status": "unsolved",
+      "progress": "大尺度量已可业务计算，细节仍不准。密歇根大学的空间天气模型框架（SWMF）的地球空间模型 2016 年起在美国空间天气预报中心全天运行，开发者称能较好重现极盖电势和 Dst 指数，地面磁扰动预报有实用价值；它用太阳风观测作输入，而第一拉格朗日点的实测只能提前几十分钟。高层大气方面，2026 年对 151 次磁暴的评估认为磁暴时密度的准确预报仍有挑战，几种物理模型在高纬持续低估，表现最好的是经验模型。亚暴由什么触发，2026 年综述称是几十年未解的开放问题。"
+    }
+  ],
+  "frontier": "（1）端到端模拟在成书前已有一例：2007 年发表的 2003 年万圣节磁暴模拟，流体性质尚可，但没有正确重现抛射物的磁结构；成书后的 2018 年巴士底日模拟已能给出相似的磁云，时间和强度仍有偏差。（2）到达时间：平均绝对误差从 2013–2018 年的约 13 小时到 2025 年仍超过 10 小时。（3）2024 年 5 月的强磁暴是 2003 年以来最强的一次，2026 年的多卫星观测与高分辨率模拟认为，前后抛射物相互挤压把南向磁场增强到 60 纳特以上；这是事后解释，不是预报。（4）地球空间模型 2016 年进入业务运行，2020 年升级到第二版。（5）下一步的方向是把探测器放到比第一拉格朗日点更靠近太阳的位置，提前实测磁场。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2611.36675",
+      "title": "Mallick et al.: Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction (arXiv:2611.36675)",
+      "year": 2026,
+      "quote": "the problem of predicting the time and properties of CMEs at the first Lagrange (L1) point (typically occurring at several tens of hours after the CME launch from the Sun) remains mostly unsolved, with high uncertainties (~13 h).",
+      "supports": "2026 年仍称到达时间和性质的预报基本未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.07289",
+      "title": "Riley et al.: Forecasting the Arrival Time of Coronal Mass Ejections: Analysis of the CCMC CME Scoreboard (Space Weather 2018)",
+      "year": 2018,
+      "quote": "a mean absolute error of 13 hours, and a precision (s.d.) of 15 hours. Finally, there is no evidence that the forecasts have become more accurate during this interval.",
+      "supports": "最好的模型平均绝对误差 13 小时，2013–2018 年没有变准。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.11217",
+      "title": "Raza et al.: The effect of uncertainties in reproducing the ambient solar wind at Earth on forecasting CME arrival times (arXiv:2508.11217)",
+      "year": 2025,
+      "quote": "Despite increasingly complex models proposed over the past decades, the mean absolute error (MAE) for predictions of CME arrival still surpasses 10 hours.",
+      "supports": "2025 年平均绝对误差仍超过 10 小时。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.05903",
+      "title": "Török et al.: Sun-to-Earth MHD Simulation of the 14 July 2000 \"Bastille Day\" Eruption (ApJ 2018)",
+      "year": 2018,
+      "quote": "We find that the flux-rope center is very similar in character to the observed magnetic cloud, but arrives about 8.5 hours later and about 15 degrees too far to the North, with field strengths that are too weak by a factor of about 1.6.",
+      "supports": "从爆发算到地球的模拟与实测的符合程度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.16004",
+      "title": "Sarkar et al.: Integration of a CME Flux Rope Model with Magnetic Field Draping in Heliospheric Simulations (arXiv:2610.16004)",
+      "year": 2026,
+      "quote": "Accurate prediction of the magnetic structure of interplanetary coronal mass ejections (ICMEs) remains a key challenge in space weather forecasting.",
+      "supports": "磁场结构的准确预报仍是关键难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.16004",
+      "title": "Sarkar et al.: Integration of a CME Flux Rope Model with Magnetic Field Draping in Heliospheric Simulations (arXiv:2610.16004)",
+      "year": 2026,
+      "quote": "with correlation coefficients ranging from 0.64-0.93 for Bx, 0.92-0.95 for By, and 0.82-0.87 for Bz component of the magnetic field.",
+      "supports": "单个事件的事后模拟与实测磁场的相关系数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.13892",
+      "title": "Davies et al.: Real-time prediction of two geomagnetic storms using Solar Orbiter as a far upstream solar wind monitor (Space Weather)",
+      "year": 2025,
+      "quote": "We present the first real-time predictions of coronal mass ejection (CME) magnetic structure and resulting geomagnetic impact at Earth for two events using far-upstream observations from Solar Orbiter during March 2024.",
+      "supports": "首次借远上游实测在到达前报出磁结构与磁暴影响。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.17807",
+      "title": "Wang et al.: Squeezing Drives Southward Magnetic Field Enhancement During 10 May 2024 CME-CME Interaction (ApJL 1013, L13)",
+      "year": 2026,
+      "quote": "find that inherent squeezing during CME-CME interactions generates the sustained enhancement of the southward field, exceeding 60 nT in magnitude near Earth.",
+      "supports": "对 2024 年 5 月强磁暴南向磁场增强的事后解释。"
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2006SW000272",
+      "title": "Tóth et al.: Sun-to-thermosphere simulation of the 28–30 October 2003 storm with the Space Weather Modeling Framework (Space Weather 2007)",
+      "year": 2007,
+      "quote": "The magnetic structure of the coronal mass ejection (CME) observed at the L1 point on the ACE spacecraft is not correctly reproduced because of the insufficient observations and theoretical understanding of the CME initiation mechanism.",
+      "supports": "成书前的端到端模拟及其不足。"
+    },
+    {
+      "url": "https://www.swsc-journal.org/articles/swsc/full_html/2021/01/swsc210015/swsc210015.html",
+      "title": "Gombosi et al.: What sustained multi-disciplinary research can achieve: The space weather modeling framework (J. Space Weather Space Clim. 11)",
+      "year": 2021,
+      "quote": "An operational version of the SWMF/Geospace model has been running 24/7 at SWPC since 2016.",
+      "supports": "地球空间模型 2016 年起业务运行。"
+    },
+    {
+      "url": "https://www.swsc-journal.org/articles/swsc/full_html/2021/01/swsc210015/swsc210015.html",
+      "title": "Gombosi et al.: What sustained multi-disciplinary research can achieve: The space weather modeling framework (J. Space Weather Space Clim. 11)",
+      "year": 2021,
+      "quote": "the operational SWMF/Geospace models can well reproduce large-scale features such as Cross Polar Cap Potential (CPCP) and Dst",
+      "supports": "大尺度量能较好重现（开发者自述）。"
+    },
+    {
+      "url": "https://www.swsc-journal.org/articles/swsc/full_html/2021/01/swsc210015/swsc210015.html",
+      "title": "Gombosi et al.: What sustained multi-disciplinary research can achieve: The space weather modeling framework (J. Space Weather Space Clim. 11)",
+      "year": 2021,
+      "quote": "In 2020, the NOAA/SWPC upgraded to version 2 of the SWMF/Geospace model, which has a higher grid resolution near the Earth and better ionospheric conductance.",
+      "supports": "2020 年升级到第二版。"
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2025SW004782",
+      "title": "Wang et al.: Comprehensive and open assessment of thermospheric models during geomagnetic storm times within CCMC framework (Space Weather 2026)",
+      "year": 2026,
+      "quote": "Accurate specification and forecasting of thermospheric neutral density during geomagnetic storms remain challenging.",
+      "supports": "磁暴时高层大气密度仍难准确预报。"
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2025SW004782",
+      "title": "Wang et al.: Comprehensive and open assessment of thermospheric models during geomagnetic storm times within CCMC framework (Space Weather 2026)",
+      "year": 2026,
+      "quote": "Latitude-local time maps reveal persistent high-latitude underestimation of neutral density and diurnal structure in several physics-based models.",
+      "supports": "几种物理模型在高纬持续低估密度。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2610.37927",
+      "title": "Upendran & Ferdousi: Machine learning applications in the heliosphere (arXiv:2610.37927)",
+      "year": 2026,
+      "quote": "The physical trigger of onset is a decades-long open problem, with multiple competing theories proposed for how and where in the magnetosphere-ionosphere system the instability is initiated.",
+      "supports": "亚暴触发机制仍是开放问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.36315",
+      "title": "Möstl et al.: Calculation of distant retrograde orbits and their use in space weather forecasting (arXiv:2610.36315)",
+      "year": 2026,
+      "quote": "There is current renewed interest in using Sun-Earth distant retrograde orbits (DROs) for a space weather forecasting mission, which would temporarily place spacecraft at a position near the Sun-Earth line, but closer to the Sun than the L1 point",
+      "supports": "更靠近太阳的上游监测是下一步方向。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.01561",
+      "title": "Masso Moreno et al.: X-CME: From In Situ Flux-Rope Reconstruction to CME Propagation Forecasting (arXiv:2512.01561)",
+      "year": 2025,
+      "quote": "while in situ measurements at L1 provide excellent magnetic-field information but only tens of minutes of warning.",
+      "supports": "第一拉格朗日点的实测能给出好的磁场信息，但提前量只有几十分钟。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2022 年起）: CME propagation Sun to Earth modeling review arrival time error Bz prediction 2024 2025 2026",
+    "tinyfish（research_paper，2024 年起）: Sun-to-Earth end-to-end simulation May 2024 Gannon superstorm geospace model",
+    "tinyfish（research_paper，2023 年起）: MAGE geospace model May 2024 superstorm Dst thermosphere density coupled model",
+    "tinyfish（research_paper）: Space Weather Modeling Framework Sun-to-Earth Halloween 2003 operational Geospace validation",
+    "lit.py arxiv（按日期）: CME arrival time prediction error；CME magnetic field Bz forecasting；Sun-to-Earth MHD Bastille Day；geospace model May 2024；SEP/CME 激波模型；--id 1810.07289",
+    "lit.py search: Space Weather Modeling Framework（OpenAlex）；lit.py fetch: swsc-journal 2021、AGU 三篇（另两篇 2025SW004868、2018SW002108 被拦截，没读到）"
+  ],
+  "notes": "（1）原文列的三方面困难并成两条：第一、三两方面（尺度悬殊难以统一求解，传播中的激波、粒子加速、与太阳风作用）归入传播一条，第二方面（地球系统的扰动）单列。原文说的「用一组方程统一求解」，成书后实际走的是把各区域的模型耦合起来的路线，且成书前已有耦合模拟，所以不把「能不能算」本身记为成书后的解决，判的是「定量且符合实际」。（2）地球空间一条记 unsolved 而不是 partially_solved：大尺度指数已能业务计算，但文献没有把它当作一个有名字的已解决命题，且评价出自开发者自述。（3）观测方面「需要很好地测定」各种参数是任务描述，没有说成哪一件还没做到，不单列。（4）传播中激波加速粒子的定量预报没有找到合适的近年综述，记录里没有给结论。（5）文末的「可以期望在本世纪内取得重要突破」是展望。"
+}

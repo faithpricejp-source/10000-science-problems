@@ -1,0 +1,119 @@
+{
+  "id": "physics-153",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文有两个没做到的事。一是钠钴氧（NaxCoO2）为什么既像金属又有很大的热电势，成书时没有公认解释；2017 年的光电子能谱实验支持「带有强相互作用修饰的普通能带电子」这一解释，而不是原文倾向的自旋熵，但没有查到综述把它当作定论。二是热电优值 ZT 要到 2～3 才能让温差发电和通电制冷实用化。实验室里高温区已有材料报出 2.6（2014 年，硒化锡单晶）和约 3.1（2021 年，硒化锡多晶），可是室温附近仍在 1.4 左右，商用材料仍是 1 左右，大规模实用没有实现。",
+  "subproblems": [
+    {
+      "name": "NaxCoO2 大热电势的起源",
+      "statement": "三角格子层状钴氧化物 NaxCoO2 电阻率像金属，热电势却很大，来源是什么（自旋/轨道熵，还是特殊的能带结构与电子关联）。",
+      "posed": "但是，对于这种材料大热电势的起源到目前仍然没有共同认可的解释，这对寻找同类的新材料是不利的。",
+      "status": "unsolved",
+      "progress": "两种图像并存。2017 年Su-Di Chen、Zhi-Xun Shen 等用角分辨光电子能谱对比同结构、关联较弱的 KxRhO2，认为室温附近及以下的大热电势来自被电子—声子和电子—电子相互作用「穿上衣服」的巡游准粒子，不是自旋、轨道熵的直接结果；这篇文章引言写明此前起源「仍然难以捉摸」。这与原文引用的自旋熵解释（2003 年，磁场压制热电势）不同。2021 年对钙钛矿氧化物的理论工作仍把高温热电势解释为载流子携带的自旋、轨道熵（对象不是 NaxCoO2）。没有查到 2018 年以后的专家综述宣布争论已定。"
+    },
+    {
+      "name": "把 ZT 提高到 2～3，使温差发电和通电制冷实用化",
+      "statement": "成书时商用热电材料的最大 ZT 只有 1 左右，效率低于 10%；原文认为温差发电和通电制冷要实用化，ZT 都需要达到 2～3，并希望材料稳定、易合成。",
+      "posed": "这些材料的最大量纲为一的优值只有 1 左右，对应的热电转换效率也小于 10%，远小于传统的发电、制冷方式 $^{[2]}$ 。而且，这些合金型材料制备条件要求较高，需在一定的气体保护下进行，不适于在高温下工作以及含有对人体有害的重金属等缺点，使得使用时受限制较大。其实实现温差发电和通电制冷实用化的目标都需要 ZT 值达到 2\\~3。",
+      "status": "unsolved",
+      "progress": "材料的峰值 ZT 在高温区已进入 2～3：硒化锡单晶 2.6±0.3（923 K，2014 年），提纯除氧化物后的硒化锡多晶约 3.1（783 K，2021 年）。2025 年综述称 ZT 大于 2 的材料在实验室里已经常见，但变成商业上可行的发电器件还要解决规模制备、器件集成等关键问题；用于制冷和低温余热的室温附近，改性碲化铋约 1.4，商用材料仍约 1。2024 年《科学》的硒化锡综述也说，做成有商业价值的器件还需提高器件效率和服役稳定性。"
+    }
+  ],
+  "frontier": "（1）峰值 ZT：成书时商用材料约 1；2014 年硒化锡单晶 2.6±0.3（923 K），2021 年硒化锡多晶约 3.1（783 K），都在高温区。（2）室温附近：改性碲化铋约 1.4，离 2～3 还远；有一项赫斯勒合金异质结构的研究推测 ZT 约 5，2025 年综述说还没有被成功重复。（3）实用化：综述认为主要障碍已转到规模制备、器件集成和长期稳定性。（4）NaxCoO2 机理：2017 年的光电子能谱支持巡游准粒子加能带重整化的解释；动态平均场等计算（2013 年）也把它当作仍有挑战的强关联问题。",
+  "evidence": [
+    {
+      "url": "https://escholarship.org/content/qt8vp0152s/qt8vp0152s.pdf",
+      "title": "Chen et al.: Large thermopower from dressed quasiparticles in the layered cobaltates and rhodates (Phys. Rev. B 96, 081109(R)，作者存档 PDF)",
+      "year": 2017,
+      "quote": "origin of the large thermopower remains elusive.",
+      "supports": "引言：这项工作之前，NaxCoO2 大热电势的起源仍难以捉摸。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.081109",
+      "title": "Chen et al.: Large thermopower from dressed quasiparticles in the layered cobaltates and rhodates (Phys. Rev. B 96, 081109(R)，摘要页)",
+      "year": 2017,
+      "quote": "As such, the large thermopower emerges from the itinerant quasiparticles dressed by hierarchical electron-phonon and electron-electron interactions.",
+      "supports": "2017 年提出的解释：大热电势来自被相互作用修饰的巡游准粒子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0406125",
+      "title": "Wang, Rogado, Cava, Ong: Spin entropy as the likely source of enhanced thermopower in NaxCo2O4 (Nature 423, 425, 2003；arXiv 2004)",
+      "year": 2004,
+      "quote": "Spin entropy as the likely source of enhanced thermopower",
+      "supports": "成书前的对立解释：自旋熵是可能的来源（原文文献 [6]）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.07769",
+      "title": "Kobayashi: Thermopower in transition-metal perovskites (Phys. Rev. B 104, 245108)",
+      "year": 2021,
+      "quote": "High-temperature thermopower is interpreted as entropy that a carrier carries. Owing to spin and orbital degrees of freedom, a transition metal perovskite exhibits large thermopower at high temperatures.",
+      "supports": "2021 年对同类过渡金属氧化物仍沿用自旋、轨道熵的解释（对象是钙钛矿，不是 NaxCoO2）。"
+    },
+    {
+      "url": "https://www.nature.com/articles/nature13184",
+      "title": "Zhao et al.: Ultralow thermal conductivity and high thermoelectric figure of merit in SnSe crystals (Nature 508, 373)",
+      "year": 2014,
+      "quote": "Here we report an unprecedented *ZT* of 2.6 ± 0.3 at 923 K, realized in SnSe single crystals",
+      "supports": "2014 年：硒化锡单晶 ZT 2.6±0.3。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41563-021-01064-6",
+      "title": "Zhou et al.: Polycrystalline SnSe with a thermoelectric figure of merit greater than the single crystal (Nature Materials 20, 1378)",
+      "year": 2021,
+      "quote": "Here, we report that hole-doped SnSe polycrystalline samples with reagents carefully purified and tin oxides removed exhibit an ZT of roughly 3.1 at 783 K.",
+      "supports": "2021 年：硒化锡多晶 ZT 约 3.1。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/energymater.2025.32",
+      "title": "Martín-González, Lohani, Neophytou: Phonon and electron transport engineering for enhanced thermoelectric performance and the challenges of device integration (Energy Materials 2025, 综述)",
+      "year": 2025,
+      "quote": "While materials with zT > 2 are now commonplace in laboratory settings, their translation into commercially viable TEGs requires addressing critical challenges at the device integration level.",
+      "supports": "实验室 ZT 大于 2 已常见，但还没有变成商业上可行的发电器件。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/energymater.2025.32",
+      "title": "Martín-González, Lohani, Neophytou: Phonon and electron transport engineering for enhanced thermoelectric performance and the challenges of device integration (Energy Materials 2025, 综述)",
+      "year": 2025,
+      "quote": "The best commercial materials are based on compounds and alloys of Bi, Te and Pb, and provide zT ~ 1, which corresponds to ~ 10% of the Carnot efficiency",
+      "supports": "商用材料的 ZT 仍约为 1，和原文成书时一样。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/energymater.2025.32",
+      "title": "Martín-González, Lohani, Neophytou: Phonon and electron transport engineering for enhanced thermoelectric performance and the challenges of device integration (Energy Materials 2025, 综述)",
+      "year": 2025,
+      "quote": "achieving a zT of ~ 1.4 for Bi2Te3 with various modifications around 300 K",
+      "supports": "室温附近（制冷、低温余热）的 ZT 约 1.4，没到 2～3。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/energymater.2025.32",
+      "title": "Martín-González, Lohani, Neophytou: Phonon and electron transport engineering for enhanced thermoelectric performance and the challenges of device integration (Energy Materials 2025, 综述)",
+      "year": 2025,
+      "quote": "Although not yet reproduced successfully",
+      "supports": "赫斯勒异质结构 ZT 约 5 的推测值尚未被重复。"
+    },
+    {
+      "url": "https://www.science.org/doi/abs/10.1126/science.adp2444",
+      "title": "Qin, Kanatzidis, Zhao: The development and impact of tin selenide on thermoelectrics (Science 2024, 综述摘要)",
+      "year": 2024,
+      "quote": "Similar to other thermoelectrics, building commercially viable SnSe-based devices requires advances in device efficiency and service stability.",
+      "supports": "2024 年综述：硒化锡器件要有商业价值，还需提高效率和稳定性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1306.2559",
+      "title": "Boehnke, Lechermann: Getting back to Na_xCoO_2: spectral and thermoelectric properties (Phys. Status Solidi A 211, 1267)",
+      "year": 2013,
+      "quote": "still poses a challenging problem in condensed matter",
+      "supports": "2013 年：NaxCoO2 仍是有挑战的问题。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: cobaltate thermopower；Heikes formula cobaltate；spin entropy thermopower oxide；Na_xCoO_2 thermopower correlations；layered cobalt oxide thermoelectric（按日期排序）",
+    "tinyfish（论文，2016 年起）: origin of large thermopower in layered cobaltates NaxCoO2 spin entropy versus band structure still debated",
+    "tinyfish（论文，2021 年起）: sodium cobalt oxide Na0.7CoO2 large Seebeck coefficient mechanism（只返回 1 条无关结果）；另一条 2020 年起的同题检索返回 0 条",
+    "tinyfish（论文，2024 年起，专查近年进展）: thermoelectric materials review 2025 ZT above 2 SnSe average ZT device efficiency；figure of merit room temperature Bi2Te3 state of the art",
+    "lit.py fetch: Science 2024 硒化锡综述、Energy Materials 2025 综述、Nature 2014、Nature Materials 2021"
+  ],
+  "notes": "（1）ZT 一条按哪种判：原文的话是「实现温差发电和通电制冷实用化的目标都需要 ZT 值达到 2~3」，要的是发电、制冷两头都能实用，并要求材料稳定、易合成，不是某个样品首次测到 ZT 大于 2，所以按「通用、实用的方案」判，记未解决。若只看数字指标，高温区已达到，会改判为部分解决；这是本篇最可能被改判的地方，把握记中等。（2）基线：据核查者所知，成书前文献里已有 ZT 大于 2 的报告（2001 年碲化铋超晶格薄膜、2004 年 AgPbSbTe 体系），原文没有提到；这一点没有重新查证。（3）NaxCoO2 一条只查到一家的新解释，这是解释性问题，自旋熵、特殊能带形状、电子关联几种解释并存，作者自己的措辞也只到「观测支持（favors）巡游图像」，并承认自旋和轨道自由度仍通过能带结构起作用，所以记未解决，不记声称；2019 年以后专门讨论 NaxCoO2 热电势来源的文章没有查到。（4）自旋和轨道自由度与氧化物热电性「密切相关」是作者自己的论断，低维化提高热电势是途径介绍，没有单列。（5）2020 年 Gutiérrez Moreno 等的综述和 2018 年 Fujii 等的文章所在 Springer/Nature 页面返回 503，没读到；Chemical Reviews 2025 与 iScience 2025 综述被站点拦截。"
+}

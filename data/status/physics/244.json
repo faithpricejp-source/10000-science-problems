@@ -1,0 +1,194 @@
+{
+  "id": "physics-244",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文列了重离子在库仑势垒附近碰撞时的几个反常现象，问它们的原因。到 2026 年没有一个被公认解释清楚。（1）弱束缚核在势垒以下的熔合是增强还是减弱：丰中子一侧初步有了规律（不稳定核垒上压低、垒下增强），丰质子一侧的实验仍互相矛盾。（2）弱束缚核光学势的「破裂阈异常」：通行解释是破裂道产生排斥性的极化势，但这个解释在成书前就已提出，而且 6He+209Bi 的数据后来发现不服从作为解释基础的色散关系，原因未明。（3）熔合数据要求的势弥散参数比弹性散射的大：仍无定论。（4）极深垒下熔合截面偏小：有「突然」和「绝热」两种模型，同样能重现数据，分不出对错。",
+  "subproblems": [
+    {
+      "name": "弱束缚核破裂对垒下熔合截面的影响",
+      "statement": "弱束缚核（包括晕核）的破裂使势垒以下的熔合截面增大还是减小？成书时实验结果不一致。",
+      "posed": "目前看来，垒上熔合截面有压低趋势，垒下熔合截面难以做出结论。",
+      "status": "unsolved",
+      "progress": "垒上一侧已清楚：稳定弱束缚核的全熔合比紧束缚核低约 20–30%。垒下一侧，2026 年综述说丰中子区的系统规律「初步建立」：稳定弱束缚核的总熔合正常；不稳定弱束缚核的总熔合垒上压低、垒下增强。通行的定性说明是破裂道的极化势排斥、转移道的极化势吸引，垒下由转移主导时截面增大（Gomes 等）。但同一篇 2026 年综述说丰质子区的结果不一致：8B+58Ni 在垒上反而增强，8B+28Si、8B+40Ar 则压低。 同一研究所 2024 年的中文综述也说丰质子弱束缚核数据非常缺乏、结论不一致。"
+    },
+    {
+      "name": "破裂光学势阈异常的理论解释",
+      "statement": "弱束缚核弹性散射抽取的光学势，虚部在反应阈能附近随能量减小而上升，实部的变化也与正常阈异常不同，原因是什么？",
+      "posed": "这种新的异常称为破裂光学势阈异常[11]，还有待理论解释。",
+      "status": "unsolved",
+      "progress": "今天已有通行的解释，但主要工作在成书前：Hussein、Gomes、Lubian、Chamon 2005–2006 年提出，与破裂道的强耦合在垒下仍然存在，使虚部上升、实部下降，仍符合色散关系，等于破裂产生排斥性的极化势；2016 年前后的综述沿用这一说法。成书后又出现新问题：中国原子能科学研究院用转移反应抽取 6He+209Bi 的光学势，发现实部的变化与色散关系的预言不符，2026 年综述说原因「需要进一步研究」。"
+    },
+    {
+      "name": "垒上熔合要求的核势弥散参数偏大的起因",
+      "statement": "拟合垒上熔合数据得到的核势弥散参数 a 为 0.75–1.5 fm，且随弹靶电荷乘积增大，而弹性散射给出约 0.63 fm。差别的起因是什么？",
+      "posed": "这个异常可能反映描述库仑势垒内部的核势不恰当，或者涉及反应动力学的问题，目前理论上对该异常起因完全不清楚。",
+      "status": "unsolved",
+      "progress": "矛盾仍在，起因没有定论。2022 年综述仍用 16O+208Pb 作例：拟合熔合数据要用 a=1.12 fm，而散射数据用与双折叠势一致的 a（约 0.63 fm）就能拟合。综述只列出可能的原因：双折叠模型漏掉了近距离上重要的多种交换项（泡利原理），高激发的集体态和非集体态的耦合「也可能起作用」。"
+    },
+    {
+      "name": "极深垒下熔合截面低于耦合道理论（熔合阻碍）",
+      "statement": "在远低于势垒的能量，实验熔合截面比常规耦合道计算下降得更快；用加大弥散参数去拟合时，垒上和垒下要求的 a 值又不同。原因是什么？",
+      "posed": "为了重现实验结果，要求加大弥散参数 $a$ 值，但得出垒上和垒下的 $a$ 值各异，这是不合理的，这对理论提出了挑战。",
+      "status": "unsolved",
+      "progress": "现象已在许多体系中证实，机制未定。主要有两种模型：突然近似模型（近距离排斥使势阱变浅，由原文引的 Misicu 和 Esbensen 2006 年工作发展而来）和绝热模型（两核接触后振动耦合被阻尼，Ichikawa 等）。2022 年综述说两者重现数据同样好，单靠熔合截面分不出来。2017 年 Simenel 等用微观方法算出泡利排斥能压低隧穿概率，作者称它是「答案的一部分」。2025 年对 12C+28Si 的测量倾向绝热模型，并说轻体系里的熔合阻碍是否存在还没有确立。"
+    },
+    {
+      "name": "弹性散射、破裂与熔合的统一计算",
+      "statement": "在一个理论框架里统一算出近垒弱束缚核的弹性散射、破裂和熔合。原文只说「仍需进一步做大量工作」，没有给完成判据。",
+      "status": "open_direction",
+      "progress": "基于连续态离散耦合道（CDCC）方法的新模型 2019 年起能分别算出全熔合与不完全熔合：7Li+209Bi 在垒上、垒下都与实验符合很好（Rangel 等），2022 年推广到 6Li。2022 年的综述仍说要同时包含破裂、转移和非弹性激发还很困难。"
+    }
+  ],
+  "frontier": "（1）弱束缚核熔合：垒上全熔合压低约 20–30% 已成共识；丰中子不稳定核垒下增强有初步规律，丰质子核（8B、17F）结果矛盾。（2）破裂阈异常：在更多体系（9Be+197Au、d+197Au 等）中观测到；6He+209Bi 上首次测到虚部在更低能量下降到零的阈能（0.68 倍势垒），同时发现色散关系不适用。（3）弥散参数：2022 年综述仍列为双折叠模型的失败。（4）熔合阻碍：突然模型、绝热模型和泡利排斥并存，需要熔合截面以外的观测量（如复合核平均角动量）来判别。（5）统一计算：CDCC 类模型已能分开计算全熔合和不完全熔合。什么情况下应改判：有判别性实验把突然模型和绝热模型分开并被综述采纳，或有一个不调弥散参数的计算同时重现熔合与弹性散射；丰质子弱束缚核的熔合数据取得一致。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/48",
+      "title": "Yin, C. Lin, Yang et al.: Nuclear Exotic Structures, Exotic Decays and Near-Barrier Reactions (Particles 9, 48)",
+      "year": 2026,
+      "quote": "systematic trends of fusion cross-sections for weakly bound nuclei in the neutron-rich region have been preliminarily established [1]: For stable weakly bound nuclei, the total fusion cross-section exhibits normal behavior, while the complete fusion cross-section is suppressed at above-barrier energies. In contrast, for unstable weakly bound nuclei, the total fusion cross-section is characterized by above-barrier suppression and sub-barrier enhancement.",
+      "supports": "2026 年综述：丰中子区的规律只是初步建立。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/48",
+      "title": "Yin, C. Lin, Yang et al.: Nuclear Exotic Structures, Exotic Decays and Near-Barrier Reactions (Particles 9, 48)",
+      "year": 2026,
+      "quote": "Regarding fusion reactions, current results in the proton-rich region are inconsistent",
+      "supports": "2026 年综述：丰质子区熔合实验结果不一致。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/48",
+      "title": "Yin, C. Lin, Yang et al.: Nuclear Exotic Structures, Exotic Decays and Near-Barrier Reactions (Particles 9, 48)",
+      "year": 2026,
+      "quote": "The underlying physical reasons for this discrepancy require further investigation.",
+      "supports": "6He+209Bi 的光学势不服从色散关系，原因未明。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/48",
+      "title": "Yin, C. Lin, Yang et al.: Nuclear Exotic Structures, Exotic Decays and Near-Barrier Reactions (Particles 9, 48)",
+      "year": 2026,
+      "quote": "these results also provide the first evidence that the causality-based dispersion relation is not applicable to this halo nucleus system",
+      "supports": "色散关系对 6He+209Bi 不适用。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/48",
+      "title": "Yin, C. Lin, Yang et al.: Nuclear Exotic Structures, Exotic Decays and Near-Barrier Reactions (Particles 9, 48)",
+      "year": 2026,
+      "quote": "marking the first observation of the reaction threshold energy in a halo nucleus system",
+      "supports": "6He+209Bi 上首次测到反应阈能（综述正文给出 0.68 倍势垒）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.09980",
+      "title": "Giudice, Abriola, Arazi et al.: Study of the threshold anomaly in the elastic scattering of d+197Au (J. Phys. G 50, 045103)",
+      "year": 2023,
+      "quote": "the energy dependence of these integrals presented the breakup threshold anomaly around the coulomb barrier, a typical signature of weakly bound nuclei",
+      "supports": "破裂阈异常在更多弱束缚体系中观测到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14587",
+      "title": "Gollan, Abriola, Arazi et al.: Energy dependence of the optical potential of the weakly bound 9Be projectile on the 197Au target (Nucl. Phys. A 1000, 121789)",
+      "year": 2020,
+      "quote": "Dispersion relation calculation demonstrates the presence of the breakup threshold anomaly proposed for weakly bound systems.",
+      "supports": "9Be+197Au 上也观测到破裂阈异常。"
+    },
+    {
+      "url": "https://repositorio.usp.br/directbitstream/eee4177e-2c54-4d37-af89-4d6a3c44a2f7/Gomes2016_Article_ReactionsWithWeaklyBoundNuclei.pdf",
+      "title": "Gomes, Lubian, Canto et al.: Reactions with weakly bound nuclei, at near barrier energies, and the breakup and transfer influences on the fusion and elastic scattering (Few-Body Systems)",
+      "year": 2016,
+      "quote": "followed by a decrease of its real part, which means\nthat the polarization potential is repulsive",
+      "supports": "综述沿用「破裂产生排斥性极化势」来说明破裂阈异常。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0502011",
+      "title": "Hussein, Gomes, Lubian, Chamon: Breakup Threshold Anomaly: New Manifestation of the Dispersion Relation (Phys. Rev. C 73, 044610)",
+      "year": 2005,
+      "quote": "Owing to the strong coupling to the breakup channel even at sub-barrier energies, the imaginary potential strength seems to increase as the energy is lowered down to below the natural, barrier, threshold, accompanied by a decrease in the real potential strength. This feature is consistent with the dispersion relation.",
+      "supports": "破裂阈异常的理论解释在成书前（2005–2006 年）已提出。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "One can clearly see that both models work equally well. This indicates that fusion",
+      "supports": "突然模型和绝热模型重现极深垒下数据同样好（双栏图文交错，引文截取连续的一行）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "do not distinguish the two models and other observables are needed to judge",
+      "supports": "接上条：单靠熔合截面分不出两种模型。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "the surface diffuseness parameter has to be phenomenologically increased to fit the experimental fusion",
+      "supports": "熔合数据仍要求人为加大弥散参数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "Moreover, couplings to high-lying collective and non-collective states may also play a role in fusion\nreactions at energies above the barrier",
+      "supports": "弥散参数异常的原因只有「可能」的说法。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "suppressed by ∼20-30% compared to the case of tightly bound nuclei",
+      "supports": "垒上全熔合压低已是综述认可的事实。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.09512",
+      "title": "Hagino, Ogata, Moro: Coupled-channels calculations for nuclear reactions: from exotic nuclei to superheavy elements (review, arXiv:2201.09512)",
+      "year": 2022,
+      "quote": "it has still\nbeen difficult to include breakup, transfer, and inelastic excitations simultaneously",
+      "supports": "统一计算仍有困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.22349",
+      "title": "Stefanini, Montagnoli et al.: Fusion of 12C+28Si at deep sub-barrier energies (arXiv:2509.22349)",
+      "year": 2025,
+      "quote": "The existence of fusion hindrance is not well established in light heavy-ion systems.",
+      "supports": "2025 年：轻体系里熔合阻碍是否存在仍未确立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.02663",
+      "title": "Simenel, Umar, Godbey, Dasgupta, Hinde: How the Pauli exclusion principle affects fusion of atomic nuclei (Phys. Rev. C 95, 031601)",
+      "year": 2017,
+      "quote": "Pauli repulsion is part of the solution to the long-standing deep sub-barrier fusion hindrance problem.",
+      "supports": "泡利排斥被提出为答案的一部分。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.07925",
+      "title": "Rangel, Cortes, Lubian, Canto: Quantum theory of complete and incomplete fusion in collisions of weakly bound nuclei (arXiv:1910.07925)",
+      "year": 2019,
+      "quote": "The method is applied to the $^{7}{\\rm Li}+^{209}{\\rm Bi}$ system and the results are compared to experimental data. The overall agreement between theory and experiment is very good, above and below the Coulomb barrier.",
+      "supports": "统一计算的进展：能分别算出全熔合与不完全熔合。"
+    },
+    {
+      "url": "https://doi.org/10.1360/tb-2024-0956",
+      "title": "Chang, Yang, Lin et al.: 近垒能区质子滴线核7Be反应机制的研究现状和实验进展（科学通报，题名据英文题录转述）",
+      "year": 2024,
+      "quote": "但是对于近垒能区丰质子弱束缚核的实验数据非常缺乏, 且实验结论不一致",
+      "supports": "中文综述：丰质子弱束缚核近垒数据缺乏且结论不一致。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv 'fusion hindrance deep sub-barrier' --sort date（最新到 2025-09）；'fusion hindrance adiabatic sudden coupled-channels'",
+    "lit.py arxiv 'weakly bound nuclei fusion suppression enhancement'；'breakup threshold anomaly'；'Lubian Rangel Canto complete fusion weakly bound'",
+    "lit.py arxiv 'surface diffuseness anomaly heavy-ion'；'diffuseness fusion above-barrier Woods-Saxon'；'Hagino Ogata Moro coupled-channels'",
+    "tinyfish research_paper: review … heavy-ion fusion weakly bound nuclei … breakup threshold anomaly（2014 年以后，命中 2025、2026 年综述）",
+    "tinyfish research_paper: large diffuseness Woods-Saxon potential above-barrier fusion elastic scattering discrepancy origin …",
+    "tinyfish research_paper: deep sub-barrier fusion hindrance origin still debated … 2024 2025 2026（0 条）",
+    "tinyfish research_paper: unified coupled-channel CDCC calculation complete and incomplete fusion …（2019 年以后）",
+    "tinyfish research_paper: anomalously large nuclear potential diffuseness …（0 条）；tinyfish: Newton Dasgupta Hinde systematic failure of the Woods-Saxon nuclear potential …",
+    "lit.py search '弱束缚核 熔合 破裂 阈异常'（命中科学通报 2024 年综述）",
+    "lit.py wiki '核聚变 库仑势垒 重离子' --lang zh、'Nuclear fusion heavy ion Coulomb barrier'（只有通论条目，无用）",
+    "在 Hagino、Ogata、Moro 2022 年综述全文里查 threshold anomaly、dispersion relation、polarization potential（均无命中）"
+  ],
+  "notes": "（1）破裂阈异常一条属于「答案成书前就有」：关键工作是 Hussein 等 2005 年预印本、2006 年发表。若按今天有没有公认答案判：仍记 unsolved，整篇不变。理由是 6He+209Bi 的数据不服从这个解释所依据的色散关系，且沿用该解释的综述（Gomes、Lubian 等）就是提出方，2022 年 Hagino 等的综述没有谈到它。（2）垒下熔合一条没有记 partially_solved：综述只说规律「初步」建立，且限于丰中子区；若审稿人认为「不稳定丰中子核垒下总熔合增强」算一个已做成的命题，则整篇应为 partially_solved。（3）统一计算一条原文没有完成判据，记 open_direction；若看重「统一计算弹性散射、破裂、熔合」这个具体对象，也可记 unsolved，整篇不变。（4）原文提到实验上「特别缺乏破裂反应的关联数据」，是统一计算的条件，并入该条，没有单列。（5）2026 年综述的作者来自中国原子能科学研究院，与原文作者同一单位；垒上压低和两种模型未分胜负这两点另有 2022 年 Hagino、Ogata、Moro 的综述支持，而「丰质子区不一致」和「色散关系不适用」只有这一家的说法（2024 年科学通报综述也出自同一单位），没有找到别家的确认或反对。（6）Springer 上 Jiang 等 2021 年和 Montagnoli、Stefanini 2023 年的两篇欧洲物理学报综述连不上（503），未能引用；弥散参数一条 2022 年以后的专门工作没有检索到。（7）Gomes 等的综述读的是圣保罗大学仓库里的出版版 PDF，因为 Springer 站点当天连不上。"
+}

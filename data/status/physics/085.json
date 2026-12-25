@@ -1,0 +1,141 @@
+{
+  "id": "physics-085",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文说，2007 年提出的「被捕获的彩虹」（渐变厚度的左手材料波导让光逐渐减速直到停住）只是理想模型，没有计入实际材料的色散和损耗，也没有做全波分析，而这些问题必须解决才能走到实际器件。成书后这些分析补上了，结论多数对原方案不利：2012 年 He 等用数值、守恒律论证和微波实验主张，即使材料没有损耗，光到临界厚度也会全部反射回去，停不住，2013 年和 2021 年别的小组沿用了这一看法。原方案的提出者 2014 年另提了一种在均匀等离激元结构里停光、能耐受实际损耗的理论方案，还有人用单向波导在仿真里避开了反射。双曲超材料里的慢光效应已在实验上用来增强倍频。但损耗仍把金属类结构里的光停留时间限制在不到一皮秒，没有查到能实用的低损耗慢光存储器件。",
+  "subproblems": [
+    {
+      "name": "计入实际材料的色散和损耗后，人工电磁材料慢光（停光）波导能否做成可用的器件",
+      "statement": "原文：现有人工电磁材料色散强烈、损耗大，左手材料「被捕获的彩虹」方案的理论分析没有计入这两点，也没有对实际模型做全波分析；从理想模型走到实际器件，这些问题必须得到解决。",
+      "posed": "以上研究小组的理论分析,既没有考虑实际材料的色散和损耗对导波的影响,更没有对实际模型进行电磁波全波分析。在从理想模型进展到实际器件的过程中这些问题必须得到解决。",
+      "status": "open_direction",
+      "progress": "分析一步做了，器件没有做成。2010 年 Hess 组对加了增益层的五层波导做全波时域仿真，在理论上用增益抵消损耗。2012 年 He 等论证原方案本身有更基本的障碍：前向模与后向模在临界厚度附近强烈耦合，能量全部反射，无损耗也停不住；他们认为若能挡住这种耦合，存储光仍有希望。2014 年 Tsakmakidis、Hess 等在理论上给出另一种办法：用随时间变化的光源激发均匀等离激元结构里的特殊模式，光脉冲停在注入点，能耐受实际的损耗，但会随时间衰减。2021 年 Xu 等用外加磁场的单向太赫兹波导，在计入小损耗的有限元仿真里得到没有反射的「真正」捕获，但这是仿真。损耗仍在：2021 年的论文说，用到金属的结构因不可避免的欧姆损耗，被捕获模式的寿命不到一皮秒。"
+    },
+    {
+      "name": "各向异性人工电磁材料包层的介质（空气）波导中的慢波：全面研究",
+      "statement": "原文：在某些参数组合下，各向异性人工电磁材料中的介质（或空气）导波结构也可能支持慢波，能量主要在低损耗的芯层里，因此可能有优良的低损耗特性；充分全面地研究这问题有理论和应用意义。",
+      "status": "open_direction",
+      "progress": "有持续的理论和仿真工作：原文作者小组 2011 年把空气平板波导推广到圆柱介质波导，并给出银/二氧化硅多层膜等两种可能的实现；2018 年有人用双曲超材料包层的等离激元波导仿真出 1.55 μm 附近的慢光带，可缓冲约 20 飞秒的脉冲。没有查到对这类空气芯慢波结构直接测出低损耗慢光的实验。"
+    }
+  ],
+  "frontier": "（1）原方案受到直接质疑：2012 年 He 等用模式匹配、有限元、守恒律论证和微波实验主张，渐变左手材料波导里的光在临界厚度处全反射，不会停住，与有没有损耗无关；2013 年 Hu 等说许多仿真都得到完全停光通常做不到，2021 年 Xu 等也沿用。（2）绕开反射的新路：Tsakmakidis、Hess 等 2014 年的理论方案不用渐变结构，称可在实际损耗水平下停住脉冲；单向（非互易）波导的「真正彩虹捕获」已在含损耗的仿真中得到，2022 年的方案同时使用梯度折射率的人工材料。（3）各向异性（双曲）材料走通的是另一种用途：2013 年提出的渐变双曲超材料波导按设计用普通金属/介质多层膜就能实现，但仿真里损耗使它成为宽带吸收体而不是存储器；2021 年实验上用金/氧化锌多层结构的慢光效应把可见光倍频增强 50 倍以上。（4）损耗没有解决：金属类结构的捕获寿命在皮秒以下，研究者转向全介质光子晶体等。还缺：在实际材料里既低损耗又能存储并释放宽带光的人工电磁材料波导。2025 年已有综述把彩虹捕获推广到光子、声学、弹性波和拓扑结构。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570783",
+      "title": "Hu, Ji, Zeng, Liu, Gan: Rainbow trapping in hyperbolic metamaterial waveguide (Sci. Rep. 3, 1249)",
+      "year": 2013,
+      "quote": "Many simulation results have shown that adiabatic metallic metamaterials or plasmonic structures usually do not permit the complete “stopping” of light waves",
+      "supports": "别的小组沿用：完全停光通常做不到。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.167401",
+      "title": "Tsakmakidis, Pickering, Hamm, Page, Hess: Completely Stopped and Dispersionless Light in Plasmonic Waveguides (Phys. Rev. Lett. 112, 167401，摘要)",
+      "year": 2014,
+      "quote": "enabling complete and dispersionless stopping of light pulses, resilient to realistic levels of dissipative, radiative, and surface-roughness losses",
+      "supports": "原方案提出者一方的后续：另一种结构的理论停光方案，称能耐受实际损耗。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2110.13441",
+      "title": "Xu et al.: Realization of broadband truly rainbow trapping in gradient-index heterostructures (Opt. Express 30, 3941)",
+      "year": 2021,
+      "quote": "By utilizing the finite element method, the realization of the broadband TRT without backward reflection is verified in gradient-index structures",
+      "supports": "单向波导在有限元仿真中得到没有反射的捕获。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3419922",
+      "title": "He, He, Jin: Revealing the truth about 'trapped rainbow' storage of light in metamaterials (Sci. Rep. 2, 583)",
+      "year": 2012,
+      "quote": "In fact, we have shown here that light cannot be trapped in such a tapered slow light metamaterial waveguide even if all the materials are lossless.",
+      "supports": "原方案即使无损耗也停不住光。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22900141",
+      "title": "He, He, Jin: Revealing the truth about 'trapped rainbow' storage of light in metamaterials（摘要）",
+      "year": 2012,
+      "quote": "The occurrence of energy reflection is unambiguously proved using several independent methods, (1) the semi-analytical mode matching technique, (2) the numerical finite element simulation, (3) the requirement of energy and momentum conservation, and (4) an experimental verification at microwave frequency.",
+      "supports": "全反射的四种独立论证，含微波实验。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3419922",
+      "title": "He, He, Jin: Revealing the truth about 'trapped rainbow' storage of light in metamaterials (Sci. Rep. 2, 583)",
+      "year": 2012,
+      "quote": "“Trapped rainbow” for storage of light is still hopeful if we can find a smart way to block the coupling between the forward and backward modes in a slow light metamaterial waveguide.",
+      "supports": "还缺什么：挡住前向与后向模的耦合。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570783",
+      "title": "Hu, Ji, Zeng, Liu, Gan: Rainbow trapping in hyperbolic metamaterial waveguide (Sci. Rep. 3, 1249)",
+      "year": 2013,
+      "quote": "the metal loss was neglected in previous theoretical designs of trapped rainbow of THz waves in metamaterial5 and plasmonic surface grating structures6, which resulted in a debate on the feasibility of the proposed “stop” light effect23,24",
+      "supports": "忽略损耗的早期设计引起可行性争论，与原文的批评一致。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570783",
+      "title": "Hu, Ji, Zeng, Liu, Gan: Rainbow trapping in hyperbolic metamaterial waveguide (Sci. Rep. 3, 1249)",
+      "year": 2013,
+      "quote": "However, lossless assumption cannot explain the physics of broadband absorber accurately. When the large absorption of Al is taken into account in the calculation, the dispersion curves split into two branches",
+      "supports": "双曲超材料波导计入实际金属损耗后的色散分析；结构表现为宽带吸收体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1010.5468",
+      "title": "Kirby, Hamm, Pickering, Tsakmakidis, Hess: Evanescent Gain in \"Trapped Rainbow\" Negative Refractive Index Heterostructures",
+      "year": 2010,
+      "quote": "Analytic transfer-matrix calculations and full-wave time-domain simulations are deployed to calculate, both in the frequency- and in the time-domain, the losses or gain experienced by complex-wavevector and complex-frequency modes.",
+      "supports": "计入损耗与增益的全波分析（理论与数值）。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/0022-3727/44/47/475103/meta",
+      "title": "Zhang, Jiang, Feng: Slow-light propagation in a cylindrical dielectric waveguide with metamaterial cladding (J. Phys. D 44, 475103)",
+      "year": 2011,
+      "quote": "For practical implementation, we present two possible realizations of the slow-light waveguide structure: one consists of silver and silicon dioxide multilayered thin films as the metamaterial cladding and the other consists of isotropic plasmonic material as the cladding.",
+      "supports": "原文作者小组的后续：圆柱波导与两种可能的实现方式，属理论分析。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/2040-8986/aabc18/meta",
+      "title": "Liang et al.: Plasmonic slow light waveguide with hyperbolic metamaterials claddings (J. Opt. 20, 065001)",
+      "year": 2018,
+      "quote": "the hetero-HIH waveguide presents a slow-light band with a zero group velocity dispersion wavelength of 1.55 μm and is capable of buffering pulses with pulse width as short as ∼20 fs",
+      "supports": "双曲超材料包层波导的慢光带（仿真）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2110.13441",
+      "title": "Xu et al.: Realization of broadband truly rainbow trapping in gradient-index heterostructures (Opt. Express 30, 3941)",
+      "year": 2021,
+      "quote": "On the other hand, due to the coupling effect and reflection, most of the rainbow trapping systems cannot truly capture the EM waves",
+      "supports": "2021 年仍认为多数彩虹捕获系统不能真正捕获电磁波。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.04489",
+      "title": "Sharma, Mondal, Das: Infrared rainbow trapping via optical Tamm modes in one-dimensional dielectric chirped photonic crystals",
+      "year": 2021,
+      "quote": "In the latter cases, unavoidable ohmic losses result in sub-picosecond trapped-mode lifetimes.",
+      "supports": "含金属的彩虹捕获结构受欧姆损耗限制，寿命不到一皮秒。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8571340",
+      "title": "Li et al.: Full-color enhanced second harmonic generation using rainbow trapping in ultrathin hyperbolic metamaterials (Nat. Commun. 2021)",
+      "year": 2021,
+      "quote": "For a proof-of-concept demonstration, we fabricated a nanostructured Au/ZnO multilayer, and enhanced second harmonic generation can be observed within the visible wavelength range (400-650 nm). The enhancement factor is over 50 within the wavelength range of 470-650 nm",
+      "supports": "双曲超材料中慢光效应的实验用途：倍频增强。"
+    },
+    {
+      "url": "https://doi.org/10.1080/23746149.2025.2517551",
+      "title": "Soliman, Barlou, Tsakmakidis, Wong: Rainbow trapping for advanced wave control (Adv. Phys. X 10, 2517551，摘要)",
+      "year": 2025,
+      "quote": "Initially demonstrated in tapered metamaterial systems, this concept has since been extended to plasmonic, photonic, acoustic, and elastic platforms",
+      "supports": "2025 年综述：概念已推广到多种平台。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki（中文）: 慢光（条目很短，没有相关进展）；lit.py fetch: PRL 112, 167401 摘要页",
+    "tinyfish（论文，2010 年起）: trapped rainbow slow light metamaterial waveguide dispersion loss full-wave experimental demonstration review",
+    "tinyfish（论文，2023 年起，专查 2024–2026 年进展）: rainbow trapping slow light review 2024 2025 losses true stopping light hyperbolic metamaterial waveguide progress",
+    "tinyfish（论文，2010 年起）: air waveguide anisotropic (hyperbolic, indefinite) metamaterial cladding slow light experiment low loss measured group velocity",
+    "tinyfish: Revealing the truth about 'trapped rainbow'…；Rainbow trapping for advanced wave control 2025；Rainbow Trapping in Hyperbolic Metamaterial Waveguide",
+    "lit.py arxiv: trapped rainbow metamaterial；anisotropic metamaterial cladding waveguide；slow light hyperbolic metamaterial waveguide；rainbow trapping loss（按日期）",
+    "lit.py search: Rainbow trapping for advanced wave control（2025 年起；OpenAlex 限流，退到 Crossref）"
+  ],
+  "notes": "二审后改判（2026-12-25）：第一条原记未解决。Gemini、Kimi 盲审都判开放方向，理由相同：原文要求的是把色散、损耗和全波分析补上并走向实用，这是一项研究计划，没有可以被某一项成果完成的单一命题；补上的分析（He 等 2012 年）否定的是原来那一种方案，后来的各条路线对象和「捕获」的含义都不一样。采纳，第一条和整篇改记开放方向。Crossref/OpenAlex 把 2025 年综述的第一作者写作 Elshahat，ADS 和作者主页写作 Soliman，按后者。2014 年 PRL 只读到摘要，写明是理论演示，没有查到实验；它声称停光能耐受实际损耗，但不是原文的左手材料渐变波导，也不是做成的器件，所以不改变判定。「2013、2021 年别组沿用」指他们引用并采纳结论，不是独立重做证明。判法：原文没有一个写成问句的命题，明说「没做到」的是「没有考虑色散和损耗、没有做全波分析，这些问题必须解决才能走到实际器件」。只补上分析可以算做成了，但原文要的是走到实际器件，分析只是其中一步，所以没有单列成「已解决」，合成一条按器件判。第二条（各向异性包层波导）原文只说值得充分研究，没有完成判据，记方向。整篇也可以看成研究方向（direction），我取了有原句可抄的那种读法，因此置信度记中等。未单列：「制造各向同性的左手材料相当困难」是背景；慢光对全光网络的需求是动机。原文说「以上研究小组」没有考虑损耗；成书前 2008 年《自然》已有关于实际材料能否停光的争论（Reza 等及作者答复），只在参考文献里看到，没读到原文。没有查到低损耗慢波的直接测量，只说明这几次检索没找到，不等于没有。来源问题：2025 年综述全文（tandfonline、doaj）被拦，只用了 Crossref 登记的摘要；Optica 期刊页返回验证码页，没有引用；nature.com 返回 503，改用 PMC。"
+}

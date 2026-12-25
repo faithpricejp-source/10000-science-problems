@@ -1,0 +1,169 @@
+{
+  "id": "physics-055",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文说弱引力透镜的测量方法和理论计算都赶不上下一代巡天，点出四个拦路的误差来源。到 2026 年都有明显进展，但没有一个被公认为已经解决。只考虑引力时，小尺度上的非线性演化已能用「仿真器」（拿大批数值模拟训练的快速计算工具）算到约 1%，是走得最远的一个，不过没有查到文献明说已达到新巡天的要求。星系形状测量的误差现在约 1%，新一代巡天要求约 0.2%。星系形状的内禀排列只能用带自由参数的模型一起拟合。气体受黑洞和恒星反馈推动而偏离暗物质分布，影响有多大没有共识，离原文说的 1% 精度还远。",
+  "subproblems": [
+    {
+      "name": "非线性区引力成团的精确、快速计算",
+      "statement": "原文：弱引力透镜的主要信号来自非线性区域，这一区域的精确、快速计算（包括数值模拟）存在很大困难。这里只指引力造成的非线性，重子效应另列。",
+      "posed": "非线性效应导致这一区域的弱引力透镜精确、快速计算(包括数值模拟)存在很大困难",
+      "status": "unsolved",
+      "progress": "四个误差来源里进展最大。欧几里得合作组 2021 年发表的 EuclidEmulator2 用 250 多次高分辨率模拟训练，在波数 0.01–10 h/Mpc、红移不大于 3 的范围内与只含暗物质的模拟相差不到约 1%；中国 CSST 的仿真器在红移 2 以内也到 1%。2026 年综述说这些仿真器是为满足第四代巡天的要求而建，但没有说要求已经满足；2025 年综述仍把改进非线性结构形成（连同重子效应）的建模列为今后工作的第一项。三点以上的非高斯统计更难建模。"
+    },
+    {
+      "name": "星系形状测量与点扩散函数修正",
+      "statement": "原文：测量方法的精度赶不上下一代巡天；修正望远镜点扩散函数是关键步骤，是不可忽略的系统误差之一。",
+      "posed": "目前弱引力透镜宇宙学的测量方法和理论计算的精度都无法与下一代弱引力透镜巡天的能力匹配",
+      "status": "unsolved",
+      "progress": "方法大有改进（在图像上人为加剪切来自我校准等），现有巡天已够用，但新一代要求仍未达到。2026 年综述：第四代巡天要求剪切乘性偏差的不确定度约 0.002、加性约 0.0001，目前测量约为 0.01 和 0.001；星系图像重叠、欠采样、点扩散函数随颜色变化都要处理。2025 年的模拟研究发现，未被识别的暗星系重叠就能带来 −0.008 的乘性偏差，远高于欧几里得的要求。"
+    },
+    {
+      "name": "源星系形状的内禀排列",
+      "statement": "原文：星系自身形状与大尺度结构有关联，既彼此关联，也与透镜信号关联，目前无法从统计上完全修正。",
+      "posed": "而且和弱引力透镜信号相互关联，目前无法从统计上完全修正",
+      "status": "unsolved",
+      "progress": "通行做法是把内禀排列写成带自由参数的模型（NLA、TATT），与宇宙学参数一起拟合，不是把它完全修正掉。模型该多复杂仍是公开问题。2026 年暗能量巡天六年结果中，内禀排列和重子反馈的模型选择可使 S₈ 移动多达 1σ；欧几里得合作组 2025 年的研究指出，若忽略内禀排列，哈勃常数可偏 6σ。"
+    },
+    {
+      "name": "重子物质的天体物理机制对物质分布的影响",
+      "statement": "原文：重子除引力外受其他天体物理机制影响，小尺度分布与暗物质不可忽略地偏离，目前难于在 1% 的精度上量化。",
+      "posed": "但是，这些天体物理机制非常复杂，目前难于在 $1\\%$ 的精度上量化其影响",
+      "status": "unsolved",
+      "progress": "离 1% 还远，而且各家数字不一致。2025 年联合 X 射线气体质量与动力学 SZ 效应的研究，得出波数 1 h/Mpc 处功率谱被压低 10±2%，换一套 X 射线样本则是 5±4%；同一批作者写明无论模拟还是观测都没有共识，且观测到的气体外抛比多数模拟强。现有巡天多用舍弃小尺度数据的办法避开。"
+    }
+  ],
+  "frontier": "（1）巡天：2026 年暗能量巡天六年数据用约 1.4 亿个星系测出宇宙剪切，信噪比 83，S₈ 精度 1.8%–2.5%；作者说不确定度主要来自舍弃小尺度数据和对内禀排列参数的边缘化，正是原文点名的两类困难。（2）理论：只含引力的物质功率谱，仿真器与模拟相差约 1%，计算很快；还缺的是「已满足第四代巡天要求」的公认结论。（3）测量：剪切乘性偏差约 0.01，新一代要求约 0.002。（4）重子反馈：用动力学 SZ、X 射线和透镜联合标定成为主要路线，2026 年的论文称它是即将到来的透镜巡天的首要系统误差；预测 Rubin 与新的微波背景数据可把压低量限制到百分之几。（5）2026 年综述仍把剪切校准、内禀排列、重子效应列为第四代巡天要过的关。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "the nonlinear gravitational effects can be studied rather accurately thanks for the fast developments of N-body simulations leading to the predictions of the nonlinear matter power spectrum. On the other hand, however, non-gravitational effects from baryonic physics are still less understood.",
+      "supports": "综述把引力非线性当作已能准确研究，重子效应则仍不清楚。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "To fulfill the Stage IV requirements, different cosmological emulators have been built",
+      "supports": "仿真器是为满足第四代巡天要求而建（没有说已满足）。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "For the CSST emulator, the accuracy of the nonlinear matter power spectrum reaches 1% for z ≤ 2 at k ≤ 10h Mpc−1 and 2% for 2 ≤ z ≤ 3 at k≤6h Mpc−1.",
+      "supports": "CSST 仿真器的精度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.11288",
+      "title": "Euclid Collaboration, Knabenhans et al.: Euclid preparation IX. EuclidEmulator2 (MNRAS 505, 2840)",
+      "year": 2020,
+      "quote": "Nonlinear correction factors emulated with EuclidEmulator2 are accurate at the level of 1% or better for 0.01 $h$/Mpc $\\leq k \\leq$ 10 $h$/Mpc and $z\\leq3$ compared to high-resolution dark matter only simulations.",
+      "supports": "只含暗物质时非线性修正达到 1% 或更好，且计算快速。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2501.07938",
+      "title": "Prat & Bacon: Weak Gravitational Lensing (Encyclopedia of Astrophysics, arXiv:2501.07938)",
+      "year": 2025,
+      "quote": "Improved modeling of nonlinear structure formation, including baryonic effects.",
+      "supports": "2025 年综述把改进非线性结构形成的建模列为今后工作第一项。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "noting that the current shear measurements reach m ∼ 0.01 and c ∼ 0.001. This is not an easy goal to reach as it requires thorough understandings of different instrumental effects as well as physical effects.",
+      "supports": "现有剪切测量精度与第四代要求（m 约 0.002、c 约 0.0001）仍有差距。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "For Stage IV surveys, the shear multiplicative and additive biases need to be known accurately with the uncertainties of m ∼ 0.002 and c ∼ 0.0001, respectively",
+      "supports": "第四代巡天对剪切校准的要求。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.00666",
+      "title": "Voigt: Controlling weak-lensing shear biases from undetected galaxies in the era of Stage IV Surveys (arXiv:2512.00666)",
+      "year": 2025,
+      "quote": "In our baseline simulations, faint blends induce a multiplicative shear bias of -0.008, well above Euclid's requirement.",
+      "supports": "未识别的暗星系重叠造成的偏差远高于欧几里得的要求。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2501.07938",
+      "title": "Prat & Bacon: Weak Gravitational Lensing (Encyclopedia of Astrophysics, arXiv:2501.07938)",
+      "year": 2025,
+      "quote": "It is currently an open question in the community how much complexity intrinsic alignment models warrant in practise for cosmological analyses.",
+      "supports": "内禀排列模型该多复杂仍是公开问题。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "For IA, we need to involve more complicated models and to consider the dependence of IA on the properties of galaxies",
+      "supports": "内禀排列建模对第四代巡天仍不够。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.10065",
+      "title": "DES Collaboration: Dark Energy Survey Year 6 results: Cosmological constraints from cosmic shear (PRD 2026)",
+      "year": 2026,
+      "quote": "We find that the model choice for IA and baryon feedback can impact the value of our $S_8$ constraint up to $1σ$. For our fiducial model choices, the resultant uncertainties in $S_8$ are primarily degraded by the removal of scales, as well as the marginalization over the IA parameters.",
+      "supports": "内禀排列与重子反馈仍显著限制最新巡天结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.10065",
+      "title": "DES Collaboration: Dark Energy Survey Year 6 results: Cosmological constraints from cosmic shear (PRD 2026)",
+      "year": 2026,
+      "quote": "obtain cosmic shear measurement with a signal-to-noise of 83, a factor of 2 higher than the Year 3 analysis.",
+      "supports": "巡天进展：信噪比 83。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.10021",
+      "title": "Euclid Collaboration, Blot et al.: Euclid preparation. CLOE 6: Impact of systematic uncertainties on the cosmological analysis (A&A 713, A191)",
+      "year": 2025,
+      "quote": "We find that intrinsic alignment modelling has the most severe impact with a bias up to $6\\,σ$ on the Hubble constant $H_0$ if neglected",
+      "supports": "忽略内禀排列造成的偏差最严重。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.10455",
+      "title": "Siegel et al.: Joint X-ray, kinetic Sunyaev-Zeldovich, and weak lensing measurements (arXiv:2509.10455)",
+      "year": 2025,
+      "quote": "There is no consensus on how baryon feedback shapes the underlying matter distribution from either simulations or observations.",
+      "supports": "重子反馈的影响没有共识。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.02954",
+      "title": "Siegel et al.: The suppression of the matter power spectrum (MNRAS 2026)",
+      "year": 2025,
+      "quote": "prefer more moderate power suppression than the kSZ and eROSITA data: $5 \\pm 4\\%$ at $k=1~h~\\mathrm{Mpc}^{-1}$.",
+      "supports": "不同数据给出的功率谱压低量不一致（10±2% 与 5±4%）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.29091",
+      "title": "Ganguly et al.: Direct shear × kSZ correlation: controlling baryons without modeling galaxies (arXiv:2607.29091)",
+      "year": 2026,
+      "quote": "suppressing the small-scale matter power spectrum at a level that is now the leading systematic for upcoming weak-lensing surveys",
+      "supports": "重子反馈是即将到来的透镜巡天的首要系统误差。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1674-4527/ae842c/meta",
+      "title": "Fan: Weak Lensing Cosmology in the Large Survey Era (Research in Astronomy and Astrophysics 26, 084007)",
+      "year": 2026,
+      "quote": "its impact on the matter power spectrum should be modeled to the accuracy of percent level to k ∼ 10h Mpc−1",
+      "supports": "重子效应需要做到百分之一级，仍是待达到的要求。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: weak lensing cosmology review 2024 2025 2026 systematic errors shear calibration intrinsic alignment baryonic feedback Stage IV",
+    "tinyfish（research_paper，2019 年起）: nonlinear matter power spectrum emulator one percent accuracy Euclid LSST",
+    "tinyfish（research_paper，2026 年起）: Euclid DR1 cosmic shear first results 2026 shear calibration intrinsic alignment baryonic feedback",
+    "lit.py arxiv（按日期）: intrinsic alignments review weak lensing；baryonic feedback matter power spectrum weak lensing kSZ；shear measurement Euclid requirement；KiDS-Legacy cosmic shear；--id 2010.11288、2602.10065、2510.10021（中途 arXiv 限流 429，重试后取到）",
+    "lit.py fetch: iopscience 2026 年综述全文；ar5iv 2501.07938、2601.14859",
+    "lit.py wiki: Weak gravitational lensing（条目没有谈各项误差的现状）；lit.py fetch: ar5iv 2010.11288，查 requirement / sufficient"
+  ],
+  "notes": "（1）「非线性」一条是最接近解决的，曾考虑记 solved（那样整篇是 partially_solved）。没有这样记：在 2026 年综述和 EuclidEmulator2 论文里专门找过「已满足要求」的说法，没有找到；综述说的 1% 是仿真器相对暗物质模拟的误差；原文自己也说纯引力部分已能「较精确计算」。规程要求拿不准记 unsolved。以后若有综述明说纯引力非线性预言已达第四代巡天要求，这条应改 solved，整篇改 partially_solved。（2）总括句「测量方法和理论计算的精度都无法与下一代巡天匹配」用作形状测量一条的 posed；原文对点扩散函数只说是「不可忽略的系统误差」「关键步骤」，没有另写一句「还没做到」。（3）引力透镜绘制暗物质三维分布、探索暗能量是意义介绍，不立子问题。（4）没有查到欧几里得第一批正式数据（DR1）的宇宙剪切结果。"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "physics-237",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：怎样从能解释散射数据的自由超子-核子（ΛN）二体相互作用出发，算出 Λ 超核能级的精细结构（Λ 自旋与核芯自旋耦合产生的成对能级的间距，几十到几百 keV）。当时用 G 矩阵方法的结果随所用二体力模型相差很大，有的连符号都相反。成书后计算方法有了大突破：2014 年起无芯壳模型可以直接从二体、三体力出发计算 p 壳超核，多体计算这一关在轻超核上基本过了。但答案没有闭合：2025 年综述写明，只用二体力时 ⁷ΛLi 下面一对能级的间距算得太小、上面一对的次序是错的，要加进 ΛNN 三体力才有改善，作者自己称 p 壳超核的工作仍在进行中。",
+  "posed": "近期类似的尝试可见文献[1]，其中对三种微观二体力做了 $\\Lambda \\mathrm{N}$ 有效相互作用参数的计算与比较，发现不同模型的结果相差比较大，有的甚至符号相反。对此尚待深入研究。",
+  "frontier": "（1）计算方法：2014 年 Wirth 等首次对 p 壳单 Λ 超核（⁷ΛLi、⁹ΛBe、¹³ΛC）做从头计算，直接用手征有效场论的超子-核子力，显式包含 Λ-Σ 转换，不必先求核物质中的有效二体力。领头阶的力给出的激发能在截断依赖范围内与实验相符；2016 年加上相似重整化群诱导的三体项后，激发能重现得好，但 Λ 分离能普遍偏大。（2）二体力本身：2023 年 Knöll 和 Roth 指出散射数据太少，超子-核子力的低能常数约束很差，改用 p 壳超核的基态和能谱数据来定参数，这已不是只从自由二体力出发。（3）三体力：2025 年综述（Haidenbauer、Meißner、Nogga）用 N2LO 手征力算 ⁷ΛLi，不加 ΛNN 三体力时下双重态间距太小、上双重态次序错误，加上后改善；作者称 p 壳工作仍在进行，截断依赖和其他三体力项还要考察。（4）唯象一路：Millener 的壳模型参数化加上 Λ-Σ 耦合，到 2010 年已能用一致的参数较好地说明 p 壳双重态间距，主要例外是 ⁷ΛLi 需要更大的自旋-自旋参数；2026 年 Gamow 壳模型用同一套拟合出来的 ΛN 力描述 ⁵ΛHe 到 ¹⁶ΛO。这些参数来自拟合超核数据，不是从自由二体力推出来的。什么情况下应改判：用散射数据（加上由 s 壳定下的三体力）确定的相互作用，不再调参就把 p 壳各超核的双重态间距都算对，并且对不同的相互作用和截断稳定，且得到别的小组确认。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2508.05243",
+      "title": "Haidenbauer, Meißner, Nogga: Ab initio description of hypernuclei (review, arXiv:2508.05243)",
+      "year": 2025,
+      "quote": "Without YNN force, the doublet splitting for the lower states are too small and the ordering of states\nin the second doublet is wrong. For the lowest doublet, the uncertainties are quite small and indicate a deviation from\nexperiment when no YNN force is considered. This improves when including the YNN forces.",
+      "supports": "只用二体力算 ⁷ΛLi：下双重态间距偏小，上双重态次序错误；加三体力后改善。直接对应原文「由二体相互作用计算精细结构」。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2508.05243",
+      "title": "Haidenbauer, Meißner, Nogga: Ab initio description of hypernuclei (review, arXiv:2508.05243)",
+      "year": 2025,
+      "quote": "Note that our work on p-shell hypernuclei in general is still work in progress. It will be especially important to get\nmore insight into the uncertainty estimates by, e.g. variation of the cutoff",
+      "supports": "综述作者说明 p 壳超核的计算仍在进行，不确定度还要考察：没有闭合。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2508.05243",
+      "title": "Haidenbauer, Meißner, Nogga: Ab initio description of hypernuclei (review, arXiv:2508.05243)",
+      "year": 2025,
+      "quote": "YN interactions based on phenomenological approaches result in very different predictions even for the light hypernuclei,\nand even when their description of ΛN and ΣN data is quite similar",
+      "supports": "不同的唯象超子-核子力即使同样符合散射数据，对轻超核的预言仍相差很大：原文说的模型依赖问题仍在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1403.3067",
+      "title": "Wirth, Gazda, Navrátil, Calci, Langhammer, Roth: Ab Initio Description of p-Shell Hypernuclei (Phys. Rev. Lett. 113, 192502)",
+      "year": 2014,
+      "quote": "We present the first ab initio calculations for p-shell single-Lambda hypernuclei.",
+      "supports": "2014 年首次对 p 壳单 Λ 超核做从头计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1403.3067",
+      "title": "Wirth, Gazda, Navrátil, Calci, Langhammer, Roth: Ab Initio Description of p-Shell Hypernuclei (Phys. Rev. Lett. 113, 192502)",
+      "year": 2014,
+      "quote": "We show that the chiral hyperon-nucleon interactions provide ground-state and excitation energies that agree with experiment within the cutoff dependence.",
+      "supports": "领头阶手征超子-核子力给出的能量在截断依赖范围内与实验相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.08677",
+      "title": "Wirth, Roth: Induced Hyperon-Nucleon-Nucleon Interactions and the Hyperon Puzzle (Phys. Rev. Lett. 117, 182501)",
+      "year": 2016,
+      "quote": "show a good reproduction of experimental excitation energies while hyperon binding energies are typically overestimated.",
+      "supports": "领头阶的力重现激发能较好，但 Λ 结合能普遍偏大。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.11577",
+      "title": "Knöll, Roth: Hyperon-Nucleon Interaction Constrained by Light Hypernuclei (arXiv:2307.11577)",
+      "year": 2023,
+      "quote": "However, the low-energy constants in these hyperon-nucleon interactions are poorly constraint due to the very limited amount of experimental scattering data available.",
+      "supports": "自由超子-核子力本身因散射数据太少而约束很差，只好再用超核数据定参数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1011.0367",
+      "title": "Millener: Structure of p-shell hypernuclei (J. Phys. Conf. Ser. 312, 022005)",
+      "year": 2010,
+      "quote": "doublet spacings in p-shell hypernuclei are rather well\naccounted for by a consistent set of ΛN interaction parameters ∆, SΛ , and T together with the\ncontributions from Λ-Σ coupling. The main problem with consistency is that a larger value of\nthe spin-spin matrix element ∆ is required near the beginning of the shell",
+      "supports": "唯象参数化：一致的参数加 Λ-Σ 耦合能较好说明 p 壳双重态间距，主要例外在 p 壳开头的 ⁷ΛLi。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.26961",
+      "title": "Cruz Dassie, Hiyama, Michel, Płoszajczak: Gamow shell model description of the hypernuclei (Phys. Rev. C 114, 024331)",
+      "year": 2026,
+      "quote": "The effective Hamiltonian includes Woods-Saxon core potentials and two-body interactions (central, spin-orbit, tensor) optimized to experimental data.",
+      "supports": "2026 年的 p 壳超核计算仍使用拟合实验数据得到的有效 ΛN 力，不是从自由二体力推出。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv 'hypernuclei no-core shell model' --from-year 2010 --sort date（最新到 2026-11）",
+    "lit.py arxiv 'Wirth Roth hypernuclei'；'Millener hypernuclei'；--id 1403.3067,1712.05694,2307.11577",
+    "lit.py arxiv 'hypernuclei three-body forces chiral'、'hypernuclei doublet spin-dependent'（超时，无结果）",
+    "lit.py search 'ab initio Lambda hypernuclei level spacing…'（OpenAlex 限流）",
+    "tinyfish research_paper: ab initio Λ hypernuclei spectrum 7ΛLi chiral hyperon-nucleon ΛNN three-body forces level splittings 2024 2025 2026",
+    "tinyfish research_paper: review strangeness nuclear physics Lambda hypernuclei spin-dependent ΛN interaction p-shell…（2016 年以后）",
+    "lit.py fetch 综述全文 arXiv:2508.05243（2025）、arXiv:2506.00864（2025）、arXiv:1605.00557（2016）",
+    "lit.py wiki '超核' --lang zh（只有一句定义）；lit.py search 'Λ超核 能谱 超子-核子相互作用'（没有相关命中）"
+  ],
+  "notes": "（1）判 unsolved 而不是 open_direction：原文点了具体对象（Λ 超核能谱的精细结构）和具体要求（由自由 ΛN 二体力算出、不同模型结果应当一致），能说出哪一天算做完。（2）原文末句「上述尝试性工作的正确性和可靠性还都存在不少问题有待解决」说的是 G 矩阵和 Millener 参数化这两种做法本身，是同一个问题没解决的表现，没有单列；唯象参数化后来的情况写在 frontier。（3）没有记 partially_solved：从头计算在领头阶重现了激发能，但有截断依赖、结合能偏大，到更高阶只用二体力时间距又不对，不能算某个具名命题已经做成。（4）最可能被反对的一点：如果把题目理解成「有没有可行的计算方法」，无芯壳模型对 A≤13 左右的超核已经给出了方法；这里按原文「不同模型结果相差大、符号相反，尚待深入研究」来判，要的是可靠的结果。（5）成书时的基线：Millener 的参数化主要完成于 2001–2008 年，原文文献 [2] 就是它；s 壳超核（A≤5）的少体计算 2002 年前后已有（这个年份凭记忆，未核）。（6）这一篇最可能被改判为 open_direction：原文题名是「如何计算」，末尾只说「尚待深入研究」。"
+}

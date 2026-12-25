@@ -1,0 +1,101 @@
+{
+  "id": "physics-175",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文的猜想是：松果、向日葵上那种由左右两组螺旋组成、条数为相邻斐波那契数的排列，就是相同圆盘在锥面上能量最低的排法；作者问怎样用数学证明它，另外还问是什么决定了螺旋的左右手性。没有查到对这个猜想的证明或否证，也没有查到有人检验「改变圆盘尺寸，手性会交替变化」。成书后对锥面上粒子排列的计算和实验都没有报告斐波那契螺旋是最低能量态：除少数特殊锥角外，排列中会出现接缝或缺陷。",
+  "subproblems": [
+    {
+      "name": "斐波那契双螺旋是锥面上的最低能量构型（怎样证明）",
+      "statement": "相同单元在锥面上密排时，能量最低的构型是不是一对相邻斐波那契数标记的双螺旋？能否从数学上证明？",
+      "posed": "但是，如何从数学上对这一猜想加以证明呢？",
+      "status": "unsolved",
+      "progress": "没有查到针对这个猜想的证明或反例。相邻的结果多半不利于「能量最低」这种说法，但都不是对锥面猜想的直接判定：2023 年哈佛大学小组的圆盘密排模拟指出，锥面上只有在几个特殊的「魔角」才能排出完美晶体，其余锥角都要有接缝，锥尖附近还会无序；2021 年杜伦大学的硕士论文用全局优化算法求锥面上 200 个左右粒子的最低能量构型，归类出的是无缺陷晶体、线缺陷等，全文没有提到斐波那契。成书前（1998 年）Lee 和 Levitov 对圆柱面已经算过：斐波那契结构是逐步加压时沿局部最低点走出来的，全局能量最低点则在斐波那契和非斐波那契结构之间无规律地跳。"
+    },
+    {
+      "name": "斐波那契螺旋的手性由什么决定",
+      "statement": "是什么因素使最终花样取某个特定手性？作者猜想：锥面上朝锥尖密排相同圆盘时，改变圆盘尺寸会看到手性交替变化。",
+      "posed": "这个猜想是否正确,也有待未来的实验或理论上的证实。",
+      "status": "unsolved",
+      "progress": "没有查到检验「圆盘尺寸改变手性」的实验或理论。1998 年的圆柱面力学理论给出一个基本事实：左右两种手性互为镜像、能量相等，结构在第一次分叉时取其中一种。植物方面，2026 年对侏罗纪南洋杉球果化石的研究统计到 66% 为顺时针，但作者说不清这是结构原因还是标本采集偏差，并说这种生长花样的生物学解释仍有争论。"
+    }
+  ],
+  "frontier": "（1）锥面上的粒子排列成了软物质物理的一个小方向：2023 年的圆盘密排模拟和 2025 年发表于《物理评论快报》的胶体结晶实验（哈佛大学 Manoharan、Nelson 等）都说明，锥面绕一圈要首尾对接，这一条件会妨碍晶体长完整；2023 年论文写明模拟没有包含动力学和热涨落，还需要更多模拟和实验。（2）植物叶序：2017 年 Mughal 和 Weaire 的模型显示，在局部规则（密排、均匀、连续）下，向下迁移的圆盘会自然产生斐波那契螺旋，这是生长规则的结果，不是全局能量最低的证明；2025 年的论文仍说叶序排列的真正机制不清楚。（3）还没有人把原文的猜想写成严格的数学命题（锥角、作用势、边界怎么取），这也是它难以证明或否证的原因之一（这一句是核查者的推断）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2309.14446",
+      "title": "Sun, Plummer, Zhang, Nelson, Manoharan: Geometric frustration of hard-disk packings on cones（Phys. Rev. E 108, 054608）",
+      "year": 2023,
+      "quote": "except at special commensurate cone angles -- crystals typically form a seam that runs along the axial direction of the cone, while near the tip, a disordered particle packing forms.",
+      "supports": "锥面圆盘密排：除特殊锥角外都有接缝，锥尖附近无序。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2309.14446",
+      "title": "Sun, Plummer, Zhang, Nelson, Manoharan: Geometric frustration of hard-disk packings on cones（全文）",
+      "year": 2023,
+      "quote": "Future simulations and experiments are therefore needed to develop a more complete physical understanding of conical crystal growth.",
+      "supports": "锥面晶体生长的完整物理图像还有待更多模拟和实验。"
+    },
+    {
+      "url": "https://etheses.durham.ac.uk/id/eprint/14353/1/MSc_by_Thesis_Project_Adam_Finlay_Gerrand_Final.pdf?DDD25+",
+      "title": "A. F. Gerrand: Colloidal Crystals on Conical Surfaces（杜伦大学硕士论文）",
+      "year": 2021,
+      "quote": "conical surfaces have zero Gaussian curvature and so can in principle host defect-free crystals.",
+      "supports": "用全局优化找锥面晶体最低能量构型的工作：锥面原则上可容纳无缺陷晶体，受挫来自首尾对接条件。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2101.02652",
+      "title": "Lee, Levitov: Universality in Phyllotaxis: a Mechanical Theory（1998 年文集论文，2021 年上传 arXiv）",
+      "year": 2021,
+      "quote": "the Fibonacci structures, appearing upon a gradual increase of the stress, characterize the progression, or time sequence, of deformation, rather than the result of global energy minimization.",
+      "supports": "圆柱面模型：斐波那契结构是变形过程的产物，不是全局能量最低的结果（成书前的结果）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2101.02652",
+      "title": "Lee, Levitov: Universality in Phyllotaxis: a Mechanical Theory（1998 年文集论文，2021 年上传 arXiv）",
+      "year": 2021,
+      "quote": "The two opposite-helicity states are related by mirror symmetry, and thus have equal energies.",
+      "supports": "左右两种手性能量相等（成书前的结果）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.05824",
+      "title": "Mughal, Weaire: Phyllotaxis, disk packing and Fibonacci numbers（Phys. Rev. E 95, 022401）",
+      "year": 2016,
+      "quote": "We show that spiral structures characterised by the widely observed Fibonacci sequence (1,1,2,3,5,8,13...), as well as related structures, occur naturally under such rules.",
+      "supports": "局部密排规则可以产生斐波那契螺旋。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.06498",
+      "title": "M. F. Staddon: Phyllotaxis in a Keller-Segel model (arXiv:2509.06498)",
+      "year": 2025,
+      "quote": "While there are many models which can reproduce spiral formation, the actual mechanism of arrangement remains unclear.",
+      "supports": "2025 年：叶序排列的真正机制仍不清楚。"
+    },
+    {
+      "url": "https://academic.oup.com/aob/article-abstract/137/6/1817/8404839",
+      "title": "Howell, Rößler, Gee: Phyllotaxis, ontogeny and CT imaging（Annals of Botany 137, 1817）",
+      "year": 2026,
+      "quote": "At this time, it is unclear whether there is a structural character, such as seed shape or symmetry, that would pack more efficiently in a particular direction of growth, or whether collection bias is a factor.",
+      "supports": "球果手性偏向的原因不清楚。"
+    },
+    {
+      "url": "https://www.math.ou.edu/~jalbert/courses/projects.pdf",
+      "title": "J. Albert（俄克拉何马大学）: 学生课题列表（无日期，文中称 2008 年夏）",
+      "year": 2008,
+      "quote": "Researchers conjecture that least-energy configurations of discs (I think) on a cone lie in Fibonacci spirals, and provide some experimental evidence with microstructures.",
+      "supports": "原文所说的二十个猜想第十五项：出处是一份课程课题列表，猜想本身没有严格表述。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（含按日期查 2024–2026 年）: phyllotaxis；Fibonacci spiral packing；conical surface crystal particles；Fibonacci spiral cone disk packing；phyllotaxis conical energy minimum；Thomson problem cone particles",
+    "lit.py search: Fibonacci spiral packing conical surface energy minimum phyllotaxis（2024 年起）；crystal packing on cone ground state（2024 年起）；斐波那契 螺旋 锥面 最小能量（2010 年起）。OpenAlex 限流，退到 Crossref，没有相关结果",
+    "tinyfish（research_paper）: Fibonacci spiral packing disks on cone least energy configuration conjecture phyllotaxis proof",
+    "tinyfish（research_paper）: densest packing of equal disks on conical surface parastichy numbers chirality transitions",
+    "tinyfish（research_paper）: colloidal crystal assembly on a cone surface ground state repulsive particles",
+    "tinyfish（research_paper）: Cao Zexian Li Chaorong Fibonacci spirals minimum energy conical surface（0 条）",
+    "tinyfish（research_paper）: crystals on cones particles defects Tanjeem Manoharan Nelson",
+    "tinyfish（research_paper）: handedness of phyllotactic spirals chirality determination mechanism"
+  ],
+  "notes": "没有一篇文献点名讨论曹则贤的这个猜想，「未解决」依据的是多路检索查不到证明或否证，再加上相邻工作的内容，所以把握记中等。Lee 和 Levitov 的论文 arXiv 编号是 2021 年，实际是 1998 年文集里的旧文，属于成书前的基线；它算的是圆柱面，作者说结论可推广到锥面和圆盘（指斐波那契数的稳定性），没有给出锥面上全局最低能量的计算，不能当作对猜想的否证。原文开头「相互间作用为球对称势的全同单元，其在三维空间的能量最低构型是面心立方结构吗？对这个问题的数学证明至今未能给出」是引出二维球面、锥面问题的背景，和题目不是同一件事，没有单列；Thomson 问题同理。作者自己 2005、2007 年的应力实验（Science、Appl. Phys. Lett.）是成书前的结果。2025 年 PRL 的胶体实验读的是作者主页上的全文；Shipman 2025 年关于圆盘叶序密排的专著章节（RSC）和 O'Hara 的硕士论文被站点拦截，没读到，前者的检索摘录提到从圆柱到锥面的密排，可能相关。Annals of Botany 论文 2025 年 12 月 26 日在线、2026 年 6 月刊出，年份记 2026。"
+}

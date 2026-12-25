@@ -1,0 +1,183 @@
+{
+  "id": "physics-043",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "全息原理说，一块空间里的全部信息可以写在它的边界上。1997 年起，人们在「反德西特空间」这种特殊的时空里找到了精确的例子，但我们的宇宙在膨胀，不属于这一类。原文问：能不能为宇宙学也找到一个一般的全息理论？到 2026 年仍然没有。方案比成书时多了很多，也有几个能算的玩具模型，但 2022 年和 2025 年的专家文献都明说，膨胀宇宙的全息描述还不完整、还没有着落。",
+  "subproblems": [
+    {
+      "name": "一般的宇宙学全息理论",
+      "statement": "原文：针对特殊背景的宇宙学全息理论已经提出，但不完善，也只适用于特殊背景；需要一个更一般的理论。",
+      "posed": "但是很明显,这些理论还不是完善的,而且只是针对特殊的背景。",
+      "status": "unsolved",
+      "progress": "仍然没有。成书后的主要路线有：把对偶理论放在未来无穷远的 dS/CFT；放在观测者视界附近的「静态片」全息；把宇宙嵌进反德西特时空、用普通的共形场论描述的大爆炸/大挤压宇宙；2025 年提出的「宇宙场论」。2022 年的社区白皮书说这些方案「目前都不完整」，2025 年的博士论文说德西特空间里还没有一个完全实现的明确全息对应。"
+    },
+    {
+      "name": "宇宙学背景下弦论的一般表述",
+      "statement": "原文：反德西特空间的全息来自弦论中的 D 膜，而在宇宙学情形还不能一般地写出弦论表述，根子在于一般宇宙学背景没有 S 矩阵。",
+      "posed": "而在宇宙学的情形，目前我们还不能一般地写出弦论表述",
+      "status": "unsolved",
+      "progress": "没有做到。2025 年提出宇宙场论的作者承认，不知道怎样为假想的对偶弦论找到世界面模型，也不知道它与已知弦论有什么关系；他们还指出，由弦论自上而下推导 dS/CFT 仍然缺乏，弦论里有没有完全受控的德西特真空也仍在争论。"
+    },
+    {
+      "name": "全息图在宇宙的哪个面上、有几维",
+      "statement": "原文：背景随时间变化时，还没有找到一条原理来确定全息理论的时空维度，以及它与宇宙学背景中的哪一个超曲面有关。",
+      "posed": "当背景随着时间变化时，我们还没有找到一个帮助我们确定全息理论时空维度以及全息理论应该和宇宙学背景中的哪一个超时空曲面有关的原理",
+      "status": "unsolved",
+      "progress": "没有公认的原理。不同方案把全息图放在不同地方：未来无穷远、宇宙视界，或者另一块反德西特区域的边界。2025 年的论文仍写道，全息自由度应该放在哪里、这样的屏幕能不能编码整个时空，都远不清楚。"
+    },
+    {
+      "name": "时间是不是呈现出来的概念",
+      "statement": "原文：在全息理论里空间是呈现出来的而非基本的，那么时间是否也是？",
+      "posed": "那么，时间是否也应该是呈现出来的概念？",
+      "status": "unsolved",
+      "progress": "有了可计算的线索，没有答案。高柳匡等人提出「伪熵」和「类时纠缠熵」，认为它们的虚部与 dS/CFT 中时间的出现有关；他 2025 年在《物理评论快报》的展望文章里仍把「时间坐标能否也由量子信息的自由度产生」列为重要问题，把伪熵虚部的含义列为未解决。"
+    },
+    {
+      "name": "全息的语言和翻译字典",
+      "statement": "原文：对一般黑洞和整个世界，不知道储存信息的语言和怎样翻译；在反德西特空间，语言找到了，但完整而简单的翻译办法还没有被发现。",
+      "posed": "一套完整的同时简单的翻译办法还没有被发现。找出这个简明对照字典也是目前的一大难题。",
+      "status": "unsolved",
+      "progress": "反德西特一侧的字典大大扩充，例如用边界的量子纠缠算出内部曲面的面积、判断边界的一块区域能重建内部的哪一部分，但仍不完整：2020 年的讲义说，还不知道怎样把关于内部的所有问题翻译成边界上的问题；2022 年的白皮书把黑洞视界以内的量子描述列为关键问题。对反德西特以外的时空，连字典的两端都还没有确定。"
+    }
+  ],
+  "frontier": "（1）德西特空间：Chandrasekaran、Longo、Penington、Witten（2022）构造了静态片的可观测量代数，由此给出熵的定义，空的德西特空间对应最大熵态。（2）封闭宇宙：近年的论证指向封闭宇宙的量子引力希尔伯特空间只有一维，Harlow 等（2025）提出把观测者算进去来调和，争论仍在继续。（3）反德西特路线：Antonini 等（2025）主张大爆炸/大挤压的封闭宇宙可以编码在共形场论里。（4）反面检验：Chen、Stanford 等（2026）发现静态片全息的一个版本给出的关联函数与希尔伯特空间迹的基本性质冲突。（5）新提案：Thavanesan 和 Wall（2025）的宇宙场论。宇宙创生、宇宙学奇点、时间起源这些原文希望借此回答的问题也都没有答案。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.03096",
+      "title": "Bousso, Dong, Engelhardt, Faulkner, Hartman, Shenker, Stanford: Snowmass White Paper: Quantum Aspects of Black Holes and the Emergence of Spacetime",
+      "year": 2022,
+      "quote": "There are a number of proposals for formulating a holographic description, but as of now they are incomplete.",
+      "supports": "2022 年社区白皮书：封闭或膨胀宇宙的全息描述方案都不完整。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.03096",
+      "title": "Bousso, Dong, Engelhardt, Faulkner, Hartman, Shenker, Stanford: Snowmass White Paper: Quantum Aspects of Black Holes and the Emergence of Spacetime",
+      "year": 2022,
+      "quote": "Finding a nonperturbative description of quantum gravity in such cosmologies is a problem of central importance",
+      "supports": "膨胀宇宙的非微扰量子引力描述是核心未解问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.03096",
+      "title": "Bousso, Dong, Engelhardt, Faulkner, Hartman, Shenker, Stanford: Snowmass White Paper: Quantum Aspects of Black Holes and the Emergence of Spacetime",
+      "year": 2022,
+      "quote": "This highlights a key question: what is the proper quantum description of bulk dynamics inside the horizon?",
+      "supports": "黑洞视界以内的量子描述仍不知道，字典不完整。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.15787",
+      "title": "Franken: Information-theoretic constraints in quantum gravity and cosmology（博士论文）",
+      "year": 2025,
+      "quote": "an analogous holographic description of expanding spacetimes, such as our own, remains elusive.",
+      "supports": "2025 年：膨胀时空的全息描述仍没有着落。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.15787",
+      "title": "Franken: Information-theoretic constraints in quantum gravity and cosmology（博士论文）",
+      "year": 2025,
+      "quote": "no explicit holographic correspondence has been fully realized in de Sitter space.",
+      "supports": "德西特空间里还没有完全实现的明确全息对应。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.15787",
+      "title": "Franken: Information-theoretic constraints in quantum gravity and cosmology（博士论文）",
+      "year": 2025,
+      "quote": "it is far from clear where the holographic degrees of freedom should be located, and whether such a holographic screen encodes the whole spacetime.",
+      "supports": "全息图应放在哪里仍不清楚。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.06595",
+      "title": "Takayanagi: Emergent Holographic Spacetime from Quantum Information (Phys. Rev. Lett. 134, 240001)",
+      "year": 2025,
+      "quote": "Can the time coordinate in holographic spacetimes also emerge from some degrees of freedom in quantum information?",
+      "supports": "时间能否呈现出来，2025 年仍作为重要问题提出。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.06595",
+      "title": "Takayanagi: Emergent Holographic Spacetime from Quantum Information (Phys. Rev. Lett. 134, 240001)",
+      "year": 2025,
+      "quote": "The quantum information interpretation of the imaginary part of the pseudo-entropy is an important open problem, related to the emergence of time in cosmological holography",
+      "supports": "与时间呈现有关的伪熵虚部如何解释，仍未解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.06595",
+      "title": "Takayanagi: Emergent Holographic Spacetime from Quantum Information (Phys. Rev. Lett. 134, 240001)",
+      "year": 2025,
+      "quote": "Our understanding of holography is still far from complete, partly because we do not have any complete proof of the AdS/CFT correspondence and partly because extending holography to more general spacetimes beyond anti-de Sitter spaces is not straightforward.",
+      "supports": "对全息的理解远不完整，推广到反德西特以外并不直接。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.09457",
+      "title": "Doi, Harper, Mollabashi, Takayanagi, Taki: Pseudo Entropy in dS/CFT and Time-like Entanglement Entropy",
+      "year": 2022,
+      "quote": "We find that the imaginary part of pseudo entropy implies an emergence of time in dS/CFT.",
+      "supports": "伪熵虚部与时间出现有关的提议。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.21701",
+      "title": "Thavanesan, Wall: Kosmic Field Theories: Towards Holographic Duals for Unitary String Cosmologies",
+      "year": 2025,
+      "quote": "explicit candidate boundary theories for dS/CFT have mostly remained elusive, with the exceptions mentioned above.",
+      "supports": "dS/CFT 的边界理论除少数例外仍找不到。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.21701",
+      "title": "Thavanesan, Wall: Kosmic Field Theories: Towards Holographic Duals for Unitary String Cosmologies",
+      "year": 2025,
+      "quote": "Without supersymmetry, or top-down string derivations of the duality, it is difficult to constrain the spectrum and interactions of the hypothetical boundary theory.",
+      "supports": "缺少由弦论自上而下的推导。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.21701",
+      "title": "Thavanesan, Wall: Kosmic Field Theories: Towards Holographic Duals for Unitary String Cosmologies",
+      "year": 2025,
+      "quote": "we do not know how to identify a bulk worldsheet model for this bulk string theory",
+      "supports": "不知道对应的弦论世界面模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.00587",
+      "title": "Kajuri: Lectures on Bulk Reconstruction (SciPost Phys. Lect. Notes 22)",
+      "year": 2020,
+      "quote": "But we still don't know how to translate all the questions about bulk physics to questions about the boundary CFT.",
+      "supports": "反德西特空间里的字典也还不完整。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.10780",
+      "title": "Chandrasekaran, Longo, Penington, Witten: An Algebra of Observables for de Sitter Space",
+      "year": 2022,
+      "quote": "There is a maximum entropy state, which corresponds to empty de Sitter space",
+      "supports": "德西特静态片可观测量代数与熵。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.02359",
+      "title": "Harlow, Usatyuk, Zhao: Quantum mechanics and observers for gravity in a closed universe",
+      "year": 2025,
+      "quote": "have given fairly compelling evidence that the Hilbert space of quantum gravity in a closed universe is one-dimensional and real.",
+      "supports": "封闭宇宙希尔伯特空间一维的论证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.10649",
+      "title": "Antonini, Rath, Sasieta, Swingle, Vilar López: The Baby Universe is Fine and the CFT Knows It",
+      "year": 2025,
+      "quote": "Big bang/big crunch closed universes can be realized in AdS/CFT, even though they lack asymptotically AdS boundaries.",
+      "supports": "用共形场论描述特殊封闭宇宙的路线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.14042",
+      "title": "Chen, Stanford, Tang, Yang: Negative shocks versus static patch holography",
+      "year": 2026,
+      "quote": "We find that the OTOC conflicts with two basic properties of a trace in a Hilbert space: cyclicity and positivity.",
+      "supports": "2026 年对静态片全息一个版本的反面检验。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期，查 2024–2026 年进展）: holography cosmology review；de Sitter holography review；holographic cosmology closed universe Hilbert space；emergent time holography；celestial holography review；bulk reconstruction review AdS/CFT",
+    "lit.py arxiv: Kosmic Field Theories；de Sitter space holography Galante；Static patch holography；observers closed universe holography；Cosmology Flauger Gorbenko；algebra observables de Sitter Witten；cosmology AdS/CFT Van Raamsdonk；time-like entanglement emergent time；Lectures on Bulk Reconstruction",
+    "tinyfish（research_paper，2022 年起）: holographic description of cosmology open problem no complete holographic dual de Sitter FRW string theory review quantum cosmology status",
+    "tinyfish（research_paper，2022 年起）: AdS/CFT dictionary incomplete bulk reconstruction open problems black hole interior emergent time review 2024 2025",
+    "tinyfish（research_paper，2024 年起）: string theory in cosmological time-dependent backgrounds worldsheet formulation still lacking de Sitter observables 2024 2025 2026 review",
+    "lit.py fetch: 2201.03096、2203.07629、2306.10141、2506.06595、2510.15787、2510.21701 的 ar5iv 全文"
+  ],
+  "notes": "判法：五条子问题对应原文五处「还不能」「还没有找到」「是否也应该」「不完善」「没有被发现」的说法，没有一条查到已闭合的证据。「弦论的一般表述」一条没有找到专门谈「一般宇宙学背景」的综述，依据是 2025 年论文关于自己方案和 dS/CFT 的说法，推到「一般背景仍没有」是我的推断。第五条的「字典大大扩充」依据 2022 年白皮书关于 Ryu–Takayanagi 公式的叙述。「黑洞与整个世界的储存语言未知」和「反德西特字典不简明」原文分两处说，内容相连，合为一条。末句的宇宙创生、奇点、时间起源是原文寄望全息理论帮助理解的大问题，不单列。原文「1972 年 Bekenstein」等历史叙述是背景。检索中 arXiv 接口限流过一次，有几条检索返回 0 条或中断。"
+}

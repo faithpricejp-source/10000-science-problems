@@ -1,0 +1,76 @@
+{
+  "id": "math-117",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "一段声音在每一时刻的音高可以用「瞬时频率」来描述；这篇问的是，图像（二维信号）的每一点上，纹理有多密、朝哪个方向，能不能也有一个合理、可计算、能检验的「二维瞬时频率」定义。原文认为当时的几种尝试都不够科学，并列了四条要求，但这四条没有给出可以判定达标的标准，所以按研究方向记。成书后，二维同步压缩类方法给出了一批有定理保证的做法：把图像看成若干条「缓慢变化的波」之和，把每条波的相位梯度当作瞬时频率，在各条波分得足够开时可以证明能估准。没有查到哪种定义被公认为最终答案。",
+  "frontier": "（1）成书前的基线：国外 AM-FM 图像模型的文献早已把二维瞬时频率向量定义为相位的梯度，Pattichis 与 Bovik 的论文（检索结果记为 IEEE TPAMI 2007 年）称它是「被广泛接受的定义」；难处在于一幅实图像怎样分成几个分量、相位取哪一个。（2）2012 年 Clausel、Oberlin、Perrier 用单演信号（解析信号在二维的一种推广）定义「内蕴单演模式」，把瞬时频率取为相位梯度，证明了单个模式的瞬时频率估计误差界，以及模式之间分得足够开时的分解定理；他们也指出相位可以整体变号，瞬时频率因此有正负号的歧义，要另加约定。（3）2013 年 Yang 与 Ying 用同步压缩曲波变换证明，波向量分得足够开的带状波叠加可以逐个识别，并精确估计局部波向量。（4）仍缺的：多复变函数的路子，北京师范大学邓冠铁的主页把本文这个问题列为研究兴趣；Knight 2025 年的博士论文说一维里无歧义的 Blaschke 乘积做法推广到高维仍未成功；Cavassi 等 2025 年的论文说，高维自适应分解里滤波器支集怎样取最优仍是未决问题。",
+  "evidence": [
+    {
+      "url": "http://utw10503.utweb.utexas.edu/publications/2007/marios_pami.pdf",
+      "title": "Pattichis, Bovik: Analyzing Image Structure by Multidimensional Frequency Modulation (IEEE Trans. PAMI, 2007)",
+      "year": 2007,
+      "quote": "We begin with the widely accepted definition of the instantaneous frequency vector (IF) as the gradient of the phase",
+      "supports": "成书前的基线：图像的瞬时频率向量已有通行定义，即相位的梯度。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1211.5082",
+      "title": "Clausel, Oberlin, Perrier: The Monogenic Synchrosqueezed Wavelet Transform (arXiv:1211.5082)",
+      "year": 2012,
+      "quote": "The natural bidimensional counterpart of the notion of Intrinsic Mode is then the concept of “Intrinsic Monogenic Mode” that we define.",
+      "supports": "成书后给出的二维单成分（内蕴模式）定义。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1211.5082",
+      "title": "Clausel, Oberlin, Perrier（同上）",
+      "year": 2012,
+      "quote": "there is an ambiguity in the definition of the instantaneous frequency",
+      "supports": "相位可以变号，瞬时频率的定义仍有歧义，要另加正号约定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1211.5082",
+      "title": "Clausel, Oberlin, Perrier（同上）",
+      "year": 2012,
+      "quote": "Under this additional assumption, our method yields an estimate of the amplitude and of the instantaneous frequency of an IMMF",
+      "supports": "加上正号约定后，单个模式的振幅和瞬时频率可以估计（其后为命题 3.3 的误差界）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.6079",
+      "title": "Yang, Ying: Synchrosqueezed Curvelet Transform for 2D Mode Decomposition (arXiv:1310.6079)",
+      "year": 2013,
+      "quote": "it is proved that the synchrosqueezed curvelet transform is capable of recognizing each component and precisely estimating local wave-vectors",
+      "supports": "波向量分得足够开时，二维多成分信号的局部波向量可以精确估计。"
+    },
+    {
+      "url": "https://math.bnu.edu.cn/jzg/bmfl/fxjys/212933.htm",
+      "title": "邓冠铁主页，北京师范大学数学科学学院（无日期，文中最晚年份 2016）",
+      "year": 2016,
+      "quote": "北京大学彭立中教授在10000 个科学难题一书中把``2D\" 瞬时频率”作为数学难题提出",
+      "supports": "成书后有数学家直接接着本文这个问题做，走多复变函数的路子。"
+    },
+    {
+      "url": "https://escholarship.org/content/qt3wr8t8pm/qt3wr8t8pm.pdf",
+      "title": "Knight: New Methods for Measuring Interpretable Features in Images（UC Davis 博士论文，2025-12-06）",
+      "year": 2025,
+      "quote": "Unfortunately, so far higher dimensional extensions have remained elusive.",
+      "supports": "一维里避开相位歧义的 Blaschke 乘积分解，在高维还没有成功的推广。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-3197/13/5/112",
+      "title": "Cavassi, Cicone, Pellegrino, Zhou: A Novel Algorithm for the Decomposition of Non-Stationary Multidimensional and Multivariate Signals (Computation 13(5), 2025)",
+      "year": 2025,
+      "quote": "its optimal definition in higher dimensions is still an open problem",
+      "supports": "高维自适应分解（IMF 类方法）里滤波器支集的最优取法仍未解决；its 指滤波器支集的计算。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: monogenic synchrosqueezed；synchrosqueezed wave packet；monogenic instantaneous frequency；bidimensional empirical mode decomposition；two-dimensional instantaneous frequency；two-dimensional mode decomposition synchrosqueezed；multidimensional iterative filtering；Peng Lizhong；Riesz transform image amplitude phase decomposition（多数按日期排序，含 2024–2026 年）",
+    "lit.py search: two-dimensional instantaneous frequency image definition（被限流，退到 Crossref，没有相关结果）",
+    "tinyfish（research_paper，2019 年起）: definition of instantaneous frequency for two-dimensional signals images monogenic",
+    "tinyfish: 彭立中 二维瞬时频率 定义 图像 解析信号",
+    "tinyfish（research_paper，2012 年及以前）: image AM-FM model instantaneous frequency vector gradient of phase Havlicek Bovik（查成书前的基线）",
+    "tinyfish（research_paper，2024 年起）: image decomposition local wave vector instantaneous frequency nonstationary images definition open problem"
+  ],
+  "notes": "为什么记研究方向：原文说「这里一个关键概念——“2D瞬时频率”还没有建立」，但它要的是一个「合理」「科学」的定义，四条要求里「相当广泛的适用性」「模式混叠不能太严重」都没有给出标准，定不出哪一天算做完。另一种读法是把「给出 2D 瞬时频率的定义」当成一个具体对象，那样应记 unsolved；两种读法下都不是已解决。\n基线：原文说 AM-FM 分解「没有对相位求导，没有涉及频率的概念」，与文献不符。Pattichis 与 Bovik 的论文已把瞬时频率向量定义为相位的梯度，并称这是被广泛接受的定义，成书前就有。检索结果里还见到 Maragos、Bovik 1995 年和 Havlicek 等 2000 年的同类论文，只见到检索摘录，没有读原文，不列入证据。因此不能把「有了相位梯度的定义」算成书后的进展；成书后新增的是有误差界和分解定理的二维方法。\n原文开头和 HHT 一段说「瞬时频率的数学描述和计算方法还没有完全满意解决」「如何保证分解出的每个 IMF 都是单成分……都是待解决的问题」，讲的是一维，是引出二维问题的背景，没有单列。\nClausel 等和 Yang–Ying 两篇读的是 arXiv 版，期刊版没有去核。邓冠铁主页转述了本文，页面无日期。没有查到综述明确评价「二维瞬时频率的定义是否已经统一」，所以 confidence 记 medium。"
+}

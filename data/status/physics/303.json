@@ -1,0 +1,206 @@
+{
+  "id": "physics-303",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "high",
+  "summary": "原文最先问的「实验室能否实现惯性约束聚变点火」已经有了答案：能。美国国家点火装置 2021 年 8 月首次达到点火条件，2022 年 12 月 5 日用 2.05 兆焦激光放出 3.15 兆焦聚变能，首次「产出大于输入」；到 2025 年 5 月底增益超过 1 的共八次，最高增益 4.13。其余几问没有闭合：I 类和 II 类超新星怎样爆炸，中微子加热已被广泛接受为多数 II 类爆发的动力，但哪些星会炸仍有争议，Ia 型的爆发机制仍未解决；专门设计的高能量密度实验里已看到湍流混合，但聚变内爆里算不算真正的湍流，专家综述仍称是开放问题；点火实验能不能帮助弄清超新星和重元素合成，还只是刚起步的方向。整篇因此记部分解决。",
+  "subproblems": [
+    {
+      "name": "实验室能否实现 ICF 热核点火",
+      "statement": "原文：1972 年提出惯性约束聚变中心点火以来，激光器越造越大，但始终没有实现点火；篇末第一问是「实验室能否实现 ICF 热核点火」。",
+      "posed": "激光器越造越大，但始终没有实现 ICF 点火。",
+      "status": "solved",
+      "progress": "已经实现。美国国家点火装置（NIF）2021 年 8 月 8 日的实验首次达到点火（综述的定义：聚变产物的自加热使反应在热力学上失稳、不断加强）；2022 年 12 月 5 日用 2.05 兆焦激光得到 3.15 兆焦聚变能（论文摘要取整为 3.1），靶增益 1.5，2024 年正式发表于《物理评论快报》。之后多次重复，到 2025 年 5 月底共八次增益超过 1，2025 年 4 月 7 日用 2.08 兆焦得到 8.6 兆焦，增益 4.13。限制：只在一台装置、间接驱动这一条路线上做成；增益按打到靶上的激光能量算，不计激光器本身的耗电；离发电所需的高增益和每秒多次的重复频率还很远。"
+    },
+    {
+      "name": "内爆中流体不稳定性的非线性发展规律",
+      "statement": "原文：内爆中流体不稳定性的非线性演化和可压缩湍流混合是多尺度强非线性复杂体系，对其规律仍相当缺乏了解。没有给出「了解到什么程度算完」。",
+      "posed": "至今人们对其非线性发展规律仍相当缺乏了解",
+      "status": "open_direction",
+      "progress": "对具体扰动来源的认识和控制有很大进步：2025 年的综述说，减小固定靶丸的薄膜和充气管造成的扰动是实现点火的主要因素之一，几十年对不稳定性和混合的理解使点火成为可能。但描述混合层增长的标度系数仍在研究，通用模型怎样处理从线性到湍流的过渡仍是障碍。"
+    },
+    {
+      "name": "I 类和 II 类超新星的爆炸机制",
+      "statement": "原文：已发展了很多超新星爆炸模型，但都有缺陷，I 类和 II 类超新星的爆炸机制仍不清楚。",
+      "posed": "至今 I 类和 II 类超新星爆炸机制仍不清楚。",
+      "status": "unsolved",
+      "progress": "大质量恒星坍缩（II 类等）：中微子加热机制现在被广泛接受为多数爆发的动力，但它在哪颗恒星上成功、哪颗上失败仍有争议；2021 年的综述也说还有许多问题要处理。白矮星热核爆炸（Ia 型）：2024 年的综述说前身星和爆发机制到今天仍是未解决的问题。"
+    },
+    {
+      "name": "高增益燃烧能否帮助理解超新星爆炸和重元素核合成",
+      "statement": "原文篇末第二问：ICF 高增益燃烧是否有助于理解超新星爆炸机制，以及重元素的核合成。「有助于理解」没有可判定的完成判据。",
+      "posed": "ICF 高增益燃烧是否有助于理解超新星爆炸机制, 以及重元素的核合成?",
+      "status": "open_direction",
+      "progress": "平台已有，用处还没充分兑现。2026 年的平台论文说，NIF 同时具备类似恒星内部的等离子体和地球上别处没有的中子通量，为研究慢、快中子俘获过程的相关反应打开了机会；已做的主要是氢、氦等轻核反应，作者称这些早期实验只触及了表面，快速取回放射性样品等工具还没有。没有查到用点火实验直接弄清超新星爆炸机制的工作。"
+    },
+    {
+      "name": "高能量密度等离子体中是否存在湍流转捩",
+      "statement": "原文篇末第三问：高能量密度等离子体中是否存在湍流转捩。",
+      "posed": "高能量密度等离子体中是否存在湍流转捩?",
+      "status": "unsolved",
+      "progress": "成书前的基线：2008 年 12 月 Drake 等的综述说，已系统观测到的两类不稳定性还没有产生明确的湍流转捩。此后在专门设计的实验里证据已经不少，在聚变内爆里仍未定。2012 年 Hurricane 等报告首次定量测量高能量密度等离子体中的湍流混合；2016 年洛斯阿拉莫斯小组在 NIF 上让剪切混合层从有序结构变成无序的强混合，只有加入湍流混合的模型才符合；2017–2018 年牛津–芝加哥小组用激光产生的对撞等离子体流看到湍流放大磁场。2021 年的综述说，多个实验表明在类似聚变的条件下湍流能很快发展起来。但 2025 年的《流体力学年评》综述说，自相似或湍流的描述是否适用于惯性约束聚变仍是开放问题，热斑里的高黏性会抑制向湍流的转变。"
+    }
+  ],
+  "frontier": "（1）点火：NIF 2021 年 8 月 8 日首次点火；2022 年 12 月 5 日靶增益 1.5；2025 年 4 月 7 日 8.6 兆焦、增益 4.13；到 2025 年 5 月底增益超过 1 共八次。2026 年 Lindl 等估计装置升级到 2.6 兆焦后很可能超过 20 兆焦。（2）超新星：中微子加热被广泛接受为多数核坍缩爆发的动力，单颗恒星炸不炸仍有争议；Ia 型爆发机制仍未解决。（3）湍流：剪切层、对撞等离子体流的实验都报告了湍流行为，综述仍说湍流描述是否适用于聚变内爆是开放问题。（4）核天体物理：NIF 和 OMEGA 上已测轻核反应，与重元素合成有关的中子俘获实验还在准备工具。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.065102",
+      "title": "Abu-Shawareb 等（Indirect Drive ICF Collaboration）: Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment（Phys. Rev. Lett. 132, 065102，摘要）",
+      "year": 2024,
+      "quote": "This is the first laboratory demonstration of exceeding “scientific breakeven” (or Gtarget>1) where 2.05 MJ of 351 nm laser light produced 3.1 MJ of total fusion yield, a result which significantly exceeds the Lawson criterion for fusion ignition as reported in a previous NIF implosion",
+      "supports": "2022 年 12 月 5 日实验：靶增益大于 1，明显超过劳森点火判据。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2539985",
+      "title": "Zhou, Sadler, Hurricane: Instabilities and Mixing in Inertial Confinement Fusion（Annu. Rev. Fluid Mech. 57, 197，OSTI 版）",
+      "year": 2025,
+      "quote": "The August 8, 2021, NIF experiment was the first to reach ignition",
+      "supports": "综述把 2021 年 8 月 8 日的实验列为首次点火。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.02063",
+      "title": "O'Neill, Appelbe, Crilly 等: Burn Propagation in Magnetized High-Yield Inertial Fusion（arXiv:2410.02063，摘要）",
+      "year": 2024,
+      "quote": "Recent experiments at the National Ignition Facility (NIF) have demonstrated ignition for the first time in an inertial confinement fusion (ICF) experiment",
+      "supports": "后续理论工作把点火当作已成立的事实。"
+    },
+    {
+      "url": "https://doi.org/10.1017/hpl.2023.38",
+      "title": "Danson, Gizzi: Inertial confinement fusion ignition achieved at the National Ignition Facility – an editorial（High Power Laser Sci. Eng. 11, e40）",
+      "year": 2023,
+      "quote": "the implosion produced a total of 3.15 MJ of fusion energy with 2.05 MJ of laser energy, demonstrating that the process can produce more fusion energy than the laser energy delivered to the target.",
+      "supports": "实验室以外的学者（英国、意大利）在期刊社论中确认点火已实现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.01314",
+      "title": "Lan, Qiao, Li 等: Amplifier scheme: driven by direct-drive under 10 MJ laser toward inertial fusion energy（arXiv:2501.01314，摘要）",
+      "year": 2024,
+      "quote": "The National Ignition Facility successfully achieved target gain 2.4 thus marginally entering into burn stage.",
+      "supports": "另一组作者把 NIF 的增益当既成事实引用，并认为只是刚进入燃烧阶段。"
+    },
+    {
+      "url": "https://str.llnl.gov/str-julyaugust-2025/future-ignition",
+      "title": "LLNL Science & Technology Review: The Future of Ignition（2025 年 7/8 月号）",
+      "year": 2025,
+      "quote": "eight times as of late May 2025.",
+      "supports": "到 2025 年 5 月底增益超过 1 共八次。"
+    },
+    {
+      "url": "https://str.llnl.gov/str-julyaugust-2025/future-ignition",
+      "title": "LLNL Science & Technology Review: The Future of Ignition（2025 年 7/8 月号）",
+      "year": 2025,
+      "quote": "NIF’s April 7, 2025, experiment used 2.08 MJ of laser energy to deliver an authorized yield of 8.6 MJ to the target, producing a target gain of 4.13.",
+      "supports": "最高增益 4.13。"
+    },
+    {
+      "url": "https://osti.gov/biblio/3367337",
+      "title": "Lindl, Landen 等: Key metrics of progress in the NIF ignition implosions and future challenges on the path to higher yields（Phys. Plasmas，2026 年 5 月，摘要）",
+      "year": 2026,
+      "quote": "It is very likely that NIF can get more than 20 MJ of yield and possibly 50–70 MJ yields when fully optimized at an ultraviolet laser energy of 2.6 MJ",
+      "supports": "2026 年对进一步提高产额的估计。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2539985",
+      "title": "Zhou, Sadler, Hurricane: Instabilities and Mixing in Inertial Confinement Fusion（Annu. Rev. Fluid Mech. 57, 197，OSTI 版）",
+      "year": 2025,
+      "quote": "It remains an open question if self-similar/turbulent descriptions apply to ICF.",
+      "supports": "综述：湍流描述是否适用于惯性约束聚变仍是开放问题。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2539985",
+      "title": "Zhou, Sadler, Hurricane: Instabilities and Mixing in Inertial Confinement Fusion（Annu. Rev. Fluid Mech. 57, 197，OSTI 版）",
+      "year": 2025,
+      "quote": "will inhibit the transition to turbulence despite an approximately half-order of magnitude span of inertial range",
+      "supports": "热斑中的高黏性（很低的雷诺数）会抑制向湍流的转变。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2539985",
+      "title": "Zhou, Sadler, Hurricane: Instabilities and Mixing in Inertial Confinement Fusion（Annu. Rev. Fluid Mech. 57, 197，OSTI 版）",
+      "year": 2025,
+      "quote": "Reducing the size of the tent and fill tube perturbations was a major contributor to the ignition experiment.",
+      "supports": "对不稳定性来源的控制是实现点火的主要因素之一。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/2539985",
+      "title": "Zhou, Sadler, Hurricane: Instabilities and Mixing in Inertial Confinement Fusion（Annu. Rev. Fluid Mech. 57, 197，OSTI 版）",
+      "year": 2025,
+      "quote": "Accounting for the first two phases of this in a RANS paradigm remains a stumbling block as RANS models assume a turbulent state.",
+      "supports": "通用湍流模型处理线性到湍流的过渡仍是障碍。"
+    },
+    {
+      "url": "https://royalsocietypublishing.org/doi/10.1098/rsta.2020.0021",
+      "title": "Casner: Recent progress in quantifying hydrodynamics instabilities and turbulence in ICF and high-energy-density experiments（Phil. Trans. R. Soc. A 379, 20200021）",
+      "year": 2021,
+      "quote": "several recent HED experiments have shown turbulence can grow quickly under ICF like conditions",
+      "supports": "综述：多个实验表明类似聚变的条件下湍流能很快发展。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.155004",
+      "title": "Hurricane, Smalyuk, Raman, Schilling 等: Validation of a Turbulent Kelvin-Helmholtz Shear Layer Model Using a High-Energy-Density OMEGA Laser Experiment（Phys. Rev. Lett. 109, 155004，摘要）",
+      "year": 2012,
+      "quote": "this Letter reports on the first quantitative measurement of turbulent mixing in a high-energy-density plasma.",
+      "supports": "首次定量测量高能量密度等离子体中的湍流混合。"
+    },
+    {
+      "url": "https://doi.org/10.1103/physrevlett.117.225001",
+      "title": "Flippo, Doss, Kline 等: Late-Time Mixing Sensitivity to Initial Broadband Surface Roughness in High-Energy-Density Shear Layers（Phys. Rev. Lett. 117, 225001，摘要）",
+      "year": 2016,
+      "quote": "we demonstrate the ability to transition the shear mixing layer from a highly ordered system of coherent structures to a randomly ordered system with a faster growing mix layer",
+      "supports": "NIF 剪切实验：混合层由有序结构转为无序强混合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.03016",
+      "title": "Tzeferacos, Rigby, Bott 等: Laboratory evidence of dynamo amplification of magnetic fields in a turbulent plasma（arXiv:1702.03016；Nat. Commun. 9, 591）",
+      "year": 2017,
+      "quote": "Here we demonstrate, using laser-produced colliding plasma flows, that turbulence is indeed capable of rapidly amplifying seed fields to near equipartition with the turbulent fluid motions.",
+      "supports": "激光产生的对撞等离子体流中存在湍流并放大磁场。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges（arXiv:2502.14836；Annu. Rev. Nucl. Part. Sci. 75, 425）",
+      "year": 2025,
+      "quote": "Although the neutrino-heating mechanism is widely accepted as driver of most CCSN explosions now, its success or failure in individual progenitor stars (progenitor “explodability”) is still controversial",
+      "supports": "核坍缩超新星：主流机制被广泛接受，但单颗恒星能否爆发仍有争议。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.14157",
+      "title": "Burrows, Vartanyan: Core-Collapse Supernova Explosion Theory（Nature 589, 29）",
+      "year": 2021,
+      "quote": "The delayed neutrino-heating mechanism is emerging as a robust solution, but there remain many issues to address",
+      "supports": "2021 年综述：机制渐趋稳固，仍有许多问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.09740",
+      "title": "Blondin: Type Ia supernovae（arXiv:2411.09740，综述章节）",
+      "year": 2024,
+      "quote": "the exact nature of the progenitors and explosion mechanisms of SNe Ia remains an unsolved question to date.",
+      "supports": "Ia 型超新星的前身星和爆发机制仍未解决。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/3027824",
+      "title": "Gatu Johnson 等: The inertial confinement fusion experimental platform and diagnostics for studies of nuclear reactions relevant to nuclear astrophysics（Plasma Phys. Control. Fusion，2026，OSTI 稿）",
+      "year": 2026,
+      "quote": "These early experiments only begin to scratch the surface of the opportunities the platform affords",
+      "supports": "用聚变平台研究核合成反应刚刚起步。"
+    },
+    {
+      "url": "https://doi.org/10.1088/0031-8949/2008/T132/014022",
+      "title": "Drake, Harding, Kuranz: Approaches to turbulence in high-energy-density experiments（Phys. Scr. T132, 014022，摘要）",
+      "year": 2008,
+      "quote": "The first two of these have been systematically observed, but have not yet produced a system with a clear transition to turbulence.",
+      "supports": "成书前的基线（2008 年 12 月）：高能量密度实验还没有做出明确的湍流转捩。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: transition to turbulence high energy density plasma laser experiment National Ignition Facility…",
+    "tinyfish（2025 年起，查最新进展）: National Ignition Facility ignition target gain highest yield 2025 2026 review…",
+    "tinyfish（research_paper，2022 年起）: inertial fusion ignition achieved supernova relevance laboratory astrophysics nucleosynthesis…",
+    "tinyfish（research_paper，2021 年起）: transition to turbulence laser-driven high-energy-density experiment Rayleigh-Taylor NIF…",
+    "tinyfish（限 osti/llnl 等）: Zhou Sadler Hurricane Instabilities and Mixing in Inertial Confinement Fusion",
+    "lit.py search: Achievement of Target Gain Larger than Unity…；Instabilities and Mixing in ICF；Approaches to turbulence in HED experiments（查 2009 年以前基线）；ICF ignition achieved editorial",
+    "lit.py arxiv --sort date: National Ignition Facility ignition gain implosion；turbulent laser-produced plasma",
+    "超新星部分沿用 physics-067、physics-035 已查到的综述，引文由验收门与缓存核对"
+  ],
+  "notes": "整篇的部分解决只靠「点火」一条撑着。它算原文自己提出的未决问题：题名第一项就是它，第一段明说「始终没有实现 ICF 点火」，篇末第一个科学问题就是「实验室能否实现 ICF 热核点火」。按「首次演示」判，不按实用方案判：原文问的是「实验室能否实现」，没有要求发电或高增益；「高增益燃烧」只出现在第二问，现有增益约 4，还谈不上高增益。最容易被反对的一点：点火只在 NIF 一台装置上做成，没有第二家重复；这里套的是规程「实验上的发现被综述当作既成事实使用的，记 solved」，另有同一装置上的多次重复。1.8 MJ、5000 倍压缩、耗资是背景数字，没有立子问题。「湍流转捩」一条拿不准：若只问「高能量密度等离子体里有没有湍流」，已有三组不同实验，可以判 solved；我记 unsolved，因为只读到一家综述（Casner 2021）说实验已看到湍流很快发展，没有第二家综述明说已普遍接受，而 2025 年综述明说湍流描述是否适用于聚变仍开放。无论怎样判，整篇都是部分解决。基线：湍流转捩成书前没有做成，依据是 Drake 等 2008 年 12 月的摘要；Robey 等 2003 年（Phys. Plasmas 10, 614）的摘要也说雷诺数虽够大，但流动持续时间不够长，形不成湍流惯性区（只读到摘要）；Harding 等 2009 年 7 月在 OMEGA 上看到开尔文–亥姆霍兹不稳定性（同时期，月份据卷期推断，未核），还不是湍流。超新星一条与 physics-035（机制记 unsolved）一致；physics-067 把「中微子机制能否炸开」单列记 solved、Ia 型燃烧转变记 unsolved，这里原文只笼统问两类爆炸机制，合并一条记 unsolved。原文「X 光观测支持块团混合、重元素丰度又需要小尺度均匀混合」并入超新星机制一条，没有单查。原文说流体不稳定性是超新星机制不清的「主要原因」，是作者看法。增益「八次」是实验室自己的刊物所说。综述作者 Hurricane 等属 LLNL，所以另引了外部作者。"
+}

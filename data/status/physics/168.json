@@ -1,0 +1,74 @@
+{
+  "id": "physics-168",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "把铁磁体和反铁磁体贴在一起、在磁场里冷却，铁磁层的磁滞回线会整体偏向一边，这叫「交换偏置」，硬盘读头早已在用。原文说许多基本物理问题没有澄清：各种模型都有局限，数值模拟又难以和真实样品对照。到 2023 年，专门的综述仍写「它的起源还没有完全弄清」，许多实验现象没有被完整地建模。大致图像（界面上被钉住、没有相互抵消的反铁磁自旋造成偏移）用得很广，2026 年有文章称普通薄膜里已有成熟的理论和实验框架，但还没有一个能定量解释各类材料的统一机理。",
+  "posed": "许多基本物理问题尚未得到彻底澄清，对具体应用也造成制约。",
+  "frontier": "（1）模型：2021 年的综述梳理了从界面自旋、随机场、畴壁到「畴态」模型的各种版本，说新模型仍不断出现，往往只针对特殊体系；界面粗糙度的作用在多数模型里没有弄清，计算结果常与实验不符。（2）现象与材料：偏置的研究扩展到纳米结构、不需加场冷却就出现的「自发交换偏置」（2024 年综述），以及层状的范德瓦尔斯磁体，后者单一晶体自身也能产生偏置（2026 年综述）。（3）说法不一：2026 年关于范德瓦尔斯体系的文章把普通薄膜中的交换偏置称为已有成熟框架，2021、2023 年两篇专门综述则说仍有未解释之处、起源没有完全弄清。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/2079-4991/13/17/2418",
+      "title": "Blachowicz, Ehrmann, Wortmann: Exchange Bias in Nanostructures: An Update (Nanomaterials 13, 2418)",
+      "year": 2023,
+      "quote": "While the effect is used in hard disk read heads and several spintronics applications, its origin is still not fully understood.",
+      "supports": "2023 年综述：起源仍没有完全弄清。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-4991/13/17/2418",
+      "title": "Blachowicz, Ehrmann, Wortmann: Exchange Bias in Nanostructures: An Update (Nanomaterials 13, 2418)",
+      "year": 2023,
+      "quote": "there are still many effects that have been experimentally investigated without fully modeling them",
+      "supports": "2023 年综述结论：许多实验现象还没有被完整建模。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/11/2/122",
+      "title": "Blachowicz, Ehrmann: Exchange Bias in Thin Films—An Update (Coatings 11, 122)",
+      "year": 2021,
+      "quote": "Several models have been developed since its discovery in 1956 which still have some drawbacks and some unexplained points",
+      "supports": "2021 年薄膜综述：各模型仍有缺陷和解释不了的地方。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/11/2/122",
+      "title": "Blachowicz, Ehrmann: Exchange Bias in Thin Films—An Update (Coatings 11, 122)",
+      "year": 2021,
+      "quote": "in most models its influence on the exchange bias is not fully understood, and modeled results are often not consistent with the experiment",
+      "supports": "界面粗糙度的作用没有弄清，模型常与实验不符。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/11/2/122",
+      "title": "Blachowicz, Ehrmann: Exchange Bias in Thin Films—An Update (Coatings 11, 122)",
+      "year": 2021,
+      "quote": "there are still many new models being presented, often taking into account special systems or effects",
+      "supports": "新模型仍在不断提出，多针对特殊体系。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.10397",
+      "title": "Bufaiçal, Bittar: Essential aspects of the spontaneous exchange bias effect（综述，arXiv:2405.10397）",
+      "year": 2024,
+      "quote": "a phenomenon in which some materials exhibit unidirectional magnetic anisotropy even without the assistance of an external magnetic field applied during its cooling process",
+      "supports": "自发交换偏置：不需加场冷却的新现象。"
+    },
+    {
+      "url": "https://www.cell.com/newton/fulltext/S2950-6360(26)00071-X",
+      "title": "Kumar, Balan, Hameed, Wang, Kläui: Prospects and challenges for exchange bias in van der Waals heterostructures (Newton)",
+      "year": 2026,
+      "quote": "In conventional thin-film systems, this effect has been extensively investigated, forming a well-established theoretical and experimental framework.",
+      "supports": "相反的口气：普通薄膜体系已有成熟框架。"
+    },
+    {
+      "url": "https://www.cell.com/newton/fulltext/S2950-6360(26)00071-X",
+      "title": "Kumar, Balan, Hameed, Wang, Kläui: Prospects and challenges for exchange bias in van der Waals heterostructures (Newton)",
+      "year": 2026,
+      "quote": "self-induced EB without a separate AFM layer",
+      "supports": "层状范德瓦尔斯磁体不需要另加反铁磁层，自身就能产生偏置。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2020 年起）: exchange bias mechanism review still not fully understood ferromagnet antiferromagnet interface",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 年进展）: exchange bias origin microscopic mechanism uncompensated spins antiferromagnet domain new model 2025 2026 long-standing puzzle（只返回 1 条，不相关）",
+    "lit.py fetch: Nanomaterials 13:2418、Coatings 11:122、arXiv:2405.10397、Newton 2026；lit.py arxiv: exchange bias spin-glass antiferromagnetic coexisting"
+  ],
+  "notes": "判法：原文通篇问同一件事——交换偏置的物理机理，所以不拆子问题。没有单列的句子：「界面畴壁模型不能说明界面为补偿界面时存在交换偏置」「随机场模型过分地依赖于所引进的随机场大小」「采用这些数值方法计算所得到的结果在物理上难同实际系统进行比较」，都是机理没有弄清的具体表现；矫顽场增强、磁锻炼效应是同一现象的伴随特征。这是解释性问题，综述说法不一（见 frontier 第 3 点），按规程记 unsolved；「没有统一的定量机理」是我由两篇综述归纳的，不是哪一篇的原话。没读到的：Maniv 等 2021 年 Nature Physics 关于自旋玻璃与反铁磁共存产生交换偏置的论文（nature.com 返回 503），没有写进 frontier。"
+}

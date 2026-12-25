@@ -1,0 +1,127 @@
+{
+  "id": "physics-191",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文讲「量子安全直接通信」（不先分发密钥，直接用量子态传机密信息）要走通的几个关键：有噪声时的安全性分析和可允许误码率、量子存储设备、实验与实用化。原文没有点名哪个协议、做到什么指标算完成，属于研究方向。成书后进展明显：实验从桌面演示做到 100 公里光纤和 15 个用户的网络，并想出不用量子存储器的编码办法；但综述仍说安全性证明「还在进行中」，速率低，实用化没有完成。",
+  "subproblems": [
+    {
+      "name": "有噪声信道下的安全性分析与可允许误码率",
+      "statement": "原文：密钥分发可以用秘密放大把泄漏的信息压到任意小，直接通信里这个问题不好解决，特别是单光子来回传的方案；安全性分析和可允许误码率是关键。",
+      "posed": "但是在量子安全直接通信中这一个问题并不好解决,特别是基于单光子双向运动的物理模型。",
+      "status": "open_direction",
+      "progress": "有了通用的分析框架：把窃听者看成「窃听信道」，只要误码率低于某个门槛，保密容量就大于零；几种主要协议的门槛已有计算，对集体攻击（窃听者对每个光子用同样手法，最后一起测量）已有有限码长的结果。但综述（作者含原文作者之一）仍说安全性证明在进行中，双向传输、不完善器件和有限码长都还要研究；2026 年还有新论文在补理论。"
+    },
+    {
+      "name": "量子态存储设备",
+      "statement": "原文：直接通信要成块传输，通信一方必须有量子态存储设备，这是技术关键。",
+      "posed": "因此要求通信的一方具有量子态存储设备,而这一设备也是长距离量子通信和量子计算所需要的。",
+      "status": "open_direction",
+      "progress": "2016 年首次用原子量子存储器做了原理演示。另一条路是绕开它：用编码办法做「不用量子存储器」的直接通信。综述说现有量子存储器的相干时间仍相当有限。"
+    },
+    {
+      "name": "实验研究与实用化",
+      "statement": "原文：实验研究和实用化是另一个关键，迫切需要实验来推动。",
+      "posed": "量子直接安全通信有比量子密钥分配更强的安全性要求，因此迫切需要实验研究来推动。",
+      "status": "open_direction",
+      "progress": "2015 年单光子演示；2018 年 1.5 km 光纤上 50 比特每秒；2021 年 15 用户网络，40 km 内每对用户 1 千比特每秒；2022 年 100 km 光纤，速率只有 0.54 比特每秒；2026 年 1.4 km 自由空间接 10 km 光纤，4.22 千比特每秒（作者称为「准」直接通信）。没有说到什么程度算实用。"
+    }
+  ],
+  "frontier": "（1）距离：从 2015 年桌面演示到 2018 年 1.5 km、2022 年 100 km 光纤。（2）速率：100 km 时 0.54 比特每秒；几十公里内到千比特每秒量级。（3）组网：2021 年 15 用户。（4）安全性：主要协议在集体攻击下有分析，但综述认为证明仍在进行中。（5）量子存储：有原理演示，实际系统多用编码办法绕开。（6）2026 年 12 月有用压缩光做单向直接通信的预印本，但它假设信道是被动的（只有损耗、窃听者不主动干预），不是一般的安全性证明。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "The security proof of QSDC protocols is still considered to be work in progress. The challenge in this context is that Eve can attack the qubits traveling along the two-way channel.",
+      "supports": "安全性证明仍在进行中，难点正是原文说的双向信道。"
+    },
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "The security proof QSDC still requires further research.",
+      "supports": "综述的「待解决的挑战」一节再次说明安全性证明还要研究。"
+    },
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "A crucial parameter in this context is the tolerable QBER threshold, below which the protocol exhibits a non-zero secrecy capacity.",
+      "supports": "可允许误码率已有明确的定义和按协议的计算。"
+    },
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "However, at the time of writing quantum memory has a rather limited coherence time. A compelling solution is to use an ingenious coding method to reduce the reliance on quantum memory",
+      "supports": "量子存储器仍不够用，改用编码办法绕开。"
+    },
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "In 2022, the communication distance of QSDC was extended to 100 km",
+      "supports": "2022 年光纤距离做到 100 km。"
+    },
+    {
+      "url": "https://arxiv.org/html/2311.13974v2",
+      "title": "Pan、龙桂鲁等：The Evolution of Quantum Secure Direct Communication（综述，IEEE Communications Surveys & Tutorials 26, 1898；读的是 2024-12-26 的 arXiv 第 2 版）",
+      "year": 2024,
+      "quote": "Qi et al. [98] experimentally demonstrated a 15-user QSDC network based on entanglement distribution, achieving an information transmission rate of 1 kbps between any pair of users separated by a distance as high as 40 km.",
+      "supports": "2021 年的 15 用户网络。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.00451",
+      "title": "胡建勇等：Experimental quantum secure direct communication with single photons",
+      "year": 2015,
+      "quote": "Here we report the first experimental demonstration of quantum secure direct communication with single photons.",
+      "supports": "山西的小组首次做单光子的直接通信实验（自称）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.09184",
+      "title": "张伟等：Quantum Secure Direct Communication with Quantum Memory",
+      "year": 2016,
+      "quote": "In this paper, we report the experimental demonstration of QSDC with state-of-the-art atomic quantum memory for the first time in principle.",
+      "supports": "首次把原子量子存储器用进直接通信的原理演示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.11806",
+      "title": "戚若阳等：Implementation and Security Analysis of Practical Quantum Secure Direct Communication",
+      "year": 2018,
+      "quote": "The security is analyzed in the Wyner wiretap channel theory.",
+      "supports": "用窃听信道理论分析实际系统的安全性，系统在 1.5 km 上跑到 50 比特每秒。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.21265",
+      "title": "Su、Wang、Bloch：A Quantum-Memory-Free Quantum Secure Direct Communication Protocol Based on Privacy Amplification of Coded Sequences",
+      "year": 2026,
+      "quote": "We develop an information-theoretic analysis of Quantum-Memory-Free (QMF) Quantum Secure Direct Communication (QSDC) under collective attacks",
+      "supports": "2026 年美国小组仍在补不用量子存储器的方案的安全性理论，考虑的是集体攻击。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.06624",
+      "title": "孙泽洲等：High-speed phase-encoded quantum secure direct communication over 11.4 km heterogeneous free-space and fiber links",
+      "year": 2026,
+      "quote": "The free-space quantum states were directly coupled into the fiber and transmitted over an additional 10 km",
+      "supports": "2026 年：1.4 km 城市自由空间接 10 km 光纤。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07575",
+      "title": "Zaunders 等：Practical quantum secure direct communications using squeezed light",
+      "year": 2026,
+      "quote": "However, existing implementations typically rely on complex architectures featuring two-way communication, eavesdropping detection or secrecy-capacity-based security.",
+      "supports": "2026 年 12 月别家小组对现有实现的评价：架构复杂。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date：quantum secure direct communication；… security proof；… experiment；secure direct communication long distance 100 km；evolution of quantum secure direct communication",
+    "lit.py wiki：quantum secure direct communication（没有专条，落到 Quantum cryptography）；量子安全直接通信（中文，也没有专条）",
+    "tinyfish（论文，2024 年起）：quantum secure direct communication review security analysis tolerable error rate secrecy capacity experimental progress quantum memory-free",
+    "tinyfish（2024 年 6 月起，专搜近年进展）：quantum secure direct communication experiment 2025 2026 kilometers fiber network rate record long distance",
+    "tinyfish：2024 年综述的 arXiv 版本",
+    "lit.py fetch：综述 HTML 版（2311.13974v2）、2601.21265、2612.07575、2602.06624 的 PDF"
+  ],
+  "notes": "（1）为什么记方向：原文三处都说「是关键」「迫切需要」，没有点名哪个协议、哪种攻击、多大误码率或多远距离，定不出哪一天算做完。若把「这一个问题并不好解决」当成具体命题，应记 unsolved（综述说安全性证明仍在进行中），整篇也会变成 unsolved；没有哪种读法能到 solved。（2）利益关系：原文作者龙桂鲁是这一方向的提出者之一，也是引用的那篇综述和多项实验的作者；综述既说进展大，也承认安全性证明没有完成，这里主要取后一句。2015 年单光子实验、2016 年存储器实验和 2026 年的 2601.21265、2612.07575 摘要页列出的作者里没有龙桂鲁、邓富国（只看到前五位）。（3）双向量子密钥分发的安全性证明（Lu 等 2011、Beaudry 等 2013，只见于综述的文献表，没有读原文）证明的是密钥分发，不能当作直接通信安全性已解决。（4）成书时的基线：纠缠光子的确定性安全编码实验 2008 年 9 月已发表（Ostermeyer、Walenta，只见题录），所以「有没有实验」不是成书后才从无到有；两步协议、单光子协议都是原文作者 2003—2004 年提出的。（5）100 km 的 0.54 比特每秒和 2021 年网络的数字取自综述的表和正文，没有读原论文。（6）「更加严格的安全要求」「必须使用块传输」是背景说明，没有单列；「需要对量子态做纯化处理」并入第一条。"
+}

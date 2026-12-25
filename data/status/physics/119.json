@@ -1,0 +1,177 @@
+{
+  "id": "physics-119",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文列出统计物理处理约束满足问题的五个挑战，都围绕随机 K-SAT（随机生成的布尔公式能否满足）。前四个仍开放：局域搜索算法为何在某处失效、能量图景到底多复杂、Survey Propagation 为何在临界点附近失效、怎样高效证明一个公式不可满足。第五个是严格算出公式从可满足变为不可满足的临界密度，进展最大：K 充分大的情形 2022 年已正式发表证明；2026 年 12 月又有预印本声称对所有 K≥3 都证完并附 Lean 形式化验证，K=3 时临界值约 4.26678，尚待同行确认。",
+  "subproblems": [
+    {
+      "name": "挑战 1：聚焦式随机局域搜索在哪里、为什么失效",
+      "statement": "WALKSAT 一类带「关注步骤」的随机局域搜索，适用区间为何看起来一致，效率从哪里开始、为什么急剧下降。",
+      "posed": "实际上人们对这些算法的效率在哪儿开始急剧下降和为什么开始急剧下降并不真的理解。",
+      "status": "unsolved",
+      "progress": "大 K 时有了严格界：WalkSAT 在密度低于 c'·2^K/K 时线性时间成功（2014 年），高于 c·2^K·ln²K/K 时失效（2017 年），中间仍有间隙。小 K 时靠近似：2025 年的近似主方程能预测 3-SAT 上两种聚焦算法的阈值，但作者仍说这类算法为何表现好「了解甚少」。同年另一项工作显示模拟退火的阈值随允许的运行时间（线性、平方、立方）而变，并说超线性算法总体上还缺理论。"
+    },
+    {
+      "name": "挑战 2：能量图景是像物理学家说的那样崎岖，还是更简单",
+      "statement": "计算机科学界认为高维空间里真正的局域极小很稀少，统计物理学家认为自旋玻璃的能量图景有大量势阱和高势垒，两种看法怎样统一，它与算法难度是什么关系。",
+      "posed": "这和统计物理学家所相信的无序系统的能量图景相矛盾。",
+      "status": "unsolved",
+      "progress": "部分澄清而未统一。「重叠间隙」性质把解空间几何与算法难度严格联系起来：2021 年证明低阶多项式算法（含若干轮的消息传递）在密度约 4.911·2^K·ln K/K 以上找不到解。2022 年的综述同时指出，已证明的成簇只针对大多数解而不是全部解，这些例外对算法影响很大；把算法与能量图景的物理性质严格联系起来仍列为展望。"
+    },
+    {
+      "name": "挑战 3：Survey Propagation 为何在临界点附近失效",
+      "statement": "K 不大时最好的 Survey Propagation 算法，为什么在非常接近满足/不满足相变点时也失效。",
+      "posed": "尽管文献中有过猜测，但是我们仍然不知道为什么这个算法在非常接近于满足/不满足相变点的时候也失效了。",
+      "status": "unsolved",
+      "progress": "大 K 时严格证明基本版的 Survey Propagation 引导抽取在密度约 2^K·ln K/K 处就失效，比相变点低近 K 倍（2016 年）。K=3、4 时，带回溯的版本能走到离相变点很近的地方，实验支持「所有解都含冻结变量时线性时间算法便无解可找」的猜想，但仍是猜想，原文问的小 K 失效原因没有定论。"
+    },
+    {
+      "name": "挑战 4：高效证明随机公式不可满足",
+      "statement": "找到虽不完备、但对足够大的体系平均而言高效的算法，能给出公式不可满足的证据。",
+      "posed": "没有明确的结果显示典型的DPLL算法在不满足的区域可以跟已知的少数DPLL算法在可满足的区间内表现得一样好。",
+      "status": "unsolved",
+      "progress": "原文关心的常数约束密度仍没有多项式时间算法：2026 年 10 月的论文仍说随机 3-SAT 只在约束密度达到 √n 量级以上时才有多项式时间的强反驳；2025 年的综述说改进这个谱阈值自 2004 年以来一直开放，而且越来越多证据显示可能做不到。另外，2026 年 10 月 OpenAI 与 Anthropic 分别宣布 3-SAT 的次指数时间算法，正由专家核查。"
+    },
+    {
+      "name": "挑战 5：严格计算 K-SAT 满足/不满足相变点（所有 K≥3）",
+      "statement": "能否用计算机辅助证明一类的技巧，把空腔方法的数值结果变成满足/不满足相变点的严格上下限。",
+      "posed": "如果以上提到的技巧(或者其他技巧)可以有效地用于种群动力学模拟, 那么这必将极大程度增进对 K-SAT 问题的满足/不满足相变点和其他相变点的上下限的严格计算。",
+      "status": "partially_solved",
+      "progress": "部分解决：大 K 的情形已是发表的定理，所有 K≥3 的情形只有预印本的声称。大 K 的情形已是定理：Ding、Sly、Sun 证明对充分大的 K，相变点存在且等于一阶复本对称破缺的预言（2014 年预印本，2022 年发表于《数学年刊》），走的是矩方法与树递推，不是种群动力学。Achlioptas 与 Vorobyev 2026 年 12 月的预印本声称对每个 K≥3 确定了相变点，等于 Survey Propagation 的预言，K=3 时为 4.266784294…，误差小于 4×10⁻²¹。证明含区间算术检验的计算机辅助部分，正是原文设想的那类技巧；作者说已核对全文并负全责，还称对所有 K≥3 做了 Lean 4 验证。此前 2026 年 11 月 Carenini 证明极限阈值存在，Panchenko 用变分公式刻画了它。都还是预印本。主稿还依赖作者自己前一份预印本（arXiv:2611.40512）里关于 Survey Propagation 迭代的定理和计算机辅助不等式。"
+    }
+  ],
+  "frontier": "（1）相变点：K 充分大已是定理；全部 K≥3 有 2026 年 12 月的预印本声称证完。那份预印本的确认目前只有作者自述的核对和 Lean 4 验证，没有查到作者以外的人确认形式化的命题或复核证明；它与所依赖的几份稿件都是 2026 年 9 月以后的未评审稿；论文发表于同行评审刊物、或有别家综述当既成结果引用时，应改为已解决。（2）算法：大 K 时，已知多项式算法到 2^K·ln K/K 量级，低阶多项式类算法在其约 4.911 倍以上被证明无效，而解一直存在到约 2^K·ln2。（3）小 K 时带回溯的 Survey Propagation 离相变点最近，但为何止步没有证明。（4）不可满足性证明：3-SAT 的多项式时间强反驳仍需约 n^1.5 个子句，与原文关心的 O(n) 个子句相距很远。",
+  "evidence": [
+    {
+      "url": "https://annals.math.princeton.edu/2022/196-1/p01",
+      "title": "Ding, Sly, Sun: Proof of the satisfiability conjecture for large k (Annals of Mathematics 196, 1–388)",
+      "year": 2022,
+      "quote": "We show that the threshold $\\alpha_{\\mathrm{SAT}}(k)$ is given explicitly by the one-step replica symmetry breaking prediction from statistical physics.",
+      "supports": "大 K 情形的关键论文（读到摘要），已正式发表：相变点存在且等于一阶复本对称破缺的预言。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.21251",
+      "title": "Achlioptas, Vorobyev: The Random k-SAT threshold (arXiv:2612.21251v2)，全文",
+      "year": 2026,
+      "quote": "Ding, Sly and Sun [12] proved the physics prediction for all sufficiently large k.",
+      "supports": "作者以外的后续论文把大 K 情形当作既成定理引用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.21251",
+      "title": "Achlioptas, Vorobyev: The Random k-SAT threshold (arXiv:2612.21251v2)",
+      "year": 2026,
+      "quote": "We determine the random $k$-SAT threshold for every $k\\ge3$.",
+      "supports": "预印本声称对所有 K≥3 确定了相变点。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.21251",
+      "title": "Achlioptas, Vorobyev: The Random k-SAT threshold (arXiv:2612.21251v2)，全文",
+      "year": 2026,
+      "quote": "The authors have checked the paper and take full responsibility for its contents.",
+      "supports": "作者核对过全文并负责，满足「声称解决」的门槛 (a)。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.21251",
+      "title": "Achlioptas, Vorobyev: The Random k-SAT threshold (arXiv:2612.21251v2)，全文致谢",
+      "year": 2026,
+      "quote": "This work was carried out with AI systems.",
+      "supports": "该证明由 AI 系统参与写成（致谢列出 OpenAI 的 Astra 和 Anthropic 的 Claude）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.35973",
+      "title": "Panchenko: The satisfiability threshold for random K-SAT and the zero-temperature Mézard–Parisi formula (arXiv:2611.35973)",
+      "year": 2026,
+      "quote": "Carenini recently proved that random $K$-SAT has a limiting satisfiability threshold for every fixed $K\\ge 3$. In this survey we give another proof and identify the threshold as the largest clause density at which the zero-temperature Mézard-Parisi variational value vanishes.",
+      "supports": "另一位学者给出所有 K≥3 阈值存在的证明，并用变分公式刻画；没有算出数值。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.06757",
+      "title": "Machado, González-García, Mulet: Local equations describe unreasonably efficient stochastic algorithms in random K-SAT (PNAS 2025)",
+      "year": 2025,
+      "quote": "the good performance of certain algorithms in solving hard combinatorial optimization tasks remains poorly understood. This gap in understanding stems largely from the lack of theoretical tools for analyzing their out-of-equilibrium dynamics.",
+      "supports": "挑战 1 仍开放：局域搜索为何表现好仍了解甚少。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.11174",
+      "title": "Angelini et al.: Algorithmic thresholds in combinatorial optimization depend on the time scaling (Physical Review X)",
+      "year": 2025,
+      "quote": "However, a theory for polynomial and superlinear algorithms is in general lacking.",
+      "supports": "挑战 1：超线性算法的阈值缺少理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.00346",
+      "title": "Coja-Oghlan, Haqshenas, Hetterich: Walksat stalls well below the satisfiability threshold (SIAM J. Discrete Math.)",
+      "year": 2016,
+      "quote": "is ineffective with high probability if $m/n>c2^k\\ln^2k/k$",
+      "supports": "挑战 1：大 K 时 WalkSAT 失效的严格上界。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2210.08312",
+      "title": "Gamarnik, Moore, Zdeborová: Disordered Systems Insights on Computational Hardness (J. Stat. Mech.)",
+      "year": 2022,
+      "quote": "we hope to understand the universal characteristics that make problems easy or hard, unifying larger and larger classes of polynomial-time algorithms and connecting them rigorously with physical properties of the energy landscape",
+      "supports": "挑战 2：算法难度与能量图景的严格联系仍是展望。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.02129",
+      "title": "Bresler, Huang: The Algorithmic Phase Transition of Random k-SAT for Low Degree Polynomials (FOCS 2021)",
+      "year": 2021,
+      "quote": "This class encompasses Fix, message passing algorithms including Belief and Survey Propagation guided decimation (with bounded or mildly growing number of rounds), and local algorithms on the factor graph.",
+      "supports": "挑战 2、3：大 K 时低阶多项式类算法（含 SP 引导抽取）在约 4.911·2^K·lnK/K 以上失效。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.08519",
+      "title": "Hetterich: Analysing Survey Propagation Guided Decimation on Random Formulas",
+      "year": 2016,
+      "quote": "in the present paper we prove that the basic version of Survey Propagation Guided Decimation fails to solve random $k$-SAT formulas efficiently already for",
+      "supports": "挑战 3：大 K 时基本版 SP 引导抽取失效的证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.05117",
+      "title": "Marino, Parisi, Ricci-Tersenghi: The backtracking survey propagation algorithm for solving random K-SAT problems (Nature Communications)",
+      "year": 2015,
+      "quote": "All solutions found have no frozen variables, thus supporting the conjecture that only unfrozen solutions can be found in linear time",
+      "supports": "挑战 3：小 K 时失效原因仍以猜想形式存在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.05430",
+      "title": "Chan, Xu: Strong Refutation for Random Quantum 3-SAT at Constant Density (arXiv:2610.05430)",
+      "year": 2026,
+      "quote": "This stands in sharp contrast to classical random $3$-SAT, for which polynomial-time strong refutation is known only at constraint density",
+      "supports": "挑战 4：经典随机 3-SAT 在常数密度下仍没有多项式时间强反驳。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis",
+      "title": "Wikipedia: Exponential time hypothesis",
+      "year": 2026,
+      "quote": "announced separate claimed disproofs of ETH found by internal LLMs, exhibiting explicit algorithms claimed to run in subexponential time. A team of experts, including those who formulated ETH, announced a collaboration to examine this work.",
+      "supports": "挑战 4 的相关进展：3-SAT 次指数算法的声称仍在核查。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.02129",
+      "title": "Bresler, Huang: The Algorithmic Phase Transition of Random k-SAT for Low Degree Polynomials (FOCS 2021)",
+      "year": 2021,
+      "quote": "We prove that the class of low degree polynomial algorithms cannot find a satisfying assignment at clause density $(1 + o_k(1)) κ^* 2^k \\log k / k$ for a universal constant $κ^* \\approx 4.911$.",
+      "supports": "低阶多项式类算法失效的密度界。"
+    },
+    {
+      "url": "https://www.cs.princeton.edu/~kothari/CACMRH.pdf",
+      "title": "Guruswami, Kothari, Manohar: New Spectral Algorithms for Refuting Smoothed k-SAT (Communications of the ACM)，作者主页稿",
+      "year": 2025,
+      "quote": "has been open (with accumulating evidence that this maybe impossible) ever since the 2004 work",
+      "supports": "挑战 4：随机 3-SAT 反驳的谱阈值自 2004 年以来未能改进。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2020 年起）: random k-SAT local search WalkSAT algorithmic threshold clustering freezing open problem",
+    "tinyfish（research_paper，2018 年起）: refuting random k-SAT efficient algorithm refutation constant density hardness conjecture",
+    "tinyfish（research_paper，2010 年起）: survey propagation decimation fails random k-SAT threshold rigorous analysis",
+    "tinyfish（research_paper，2014 年起与 2019 年起各一次）: 3-SAT threshold rigorous bounds computer-assisted / best known lower and upper bound（都是 0 条）",
+    "tinyfish: Exponential Time Hypothesis refuted 2026 subexponential 3-SAT random 3-SAT refutation Feige hypothesis",
+    "lit.py arxiv（按日期排，看 2024–2026 年）: random 3-SAT threshold bound；satisfiability threshold small k random；random k-SAT algorithm；survey propagation decimation；refutation random 3-SAT；Feige hypothesis random 3-SAT；WalkSAT random；overlap gap random k-SAT",
+    "lit.py fetch: arXiv 2612.21251（摘要与 PDF 全文）、2611.40512、2611.35973；Annals 196-1 摘要页；2210.08312 综述；CACM 综述（princeton.edu/~kothari/CACMRH.pdf）"
+  ],
+  "notes": "二审后改判（2026-12-25）：挑战 5 原记有解决声称、整篇未解决。Gemini、Kimi 盲审都把挑战 5 判部分解决、整篇判部分解决，理由相同：Ding、Sly、Sun 对充分大 K 的定理（《数学年刊》2022，预印本 2014 年，在成书之后）是原文点名的相变点问题里一个有名字、已发表的特例；所有 K≥3 的结果（Achlioptas–Vorobyev，2026 年 12 月预印本，致谢写明 Claude 参与）仍只是声称，不因它升档。采纳。整篇的部分解决只靠挑战 5 这一条撑着：它是原文列出的五个挑战之一，原文明说要「严格计算」相变点，是可判定的数学命题。利益关系：全 K 的预印本有 Claude 参与，核查者同源，这次改判依据的是与它无关的大 K 定理和两家外部审稿人的意见。下面是改判前的说明。利益关系：Achlioptas–Vorobyev 预印本的致谢写明 Anthropic 的 Claude 重写了行文与证明、补了第 16–20 节的论证并复跑了计算验证；挑战 4 里的次指数 3-SAT 算法有一份来自 Anthropic。核查者本身也是 Claude，这两处的判定应以别家模型的二审和一手来源为准。为什么没有据大 K 定理记部分解决：《数学年刊》那篇的题目就是「大 k 的可满足性猜想之证明」，按「文献里有自己名字的情形成了定理」可以单列并把整篇抬成 partially_solved；没有这样做，是因为原文没有点名大 K，挑战 5 那句是「如果…可以有效地用于种群动力学模拟」的条件句，要的是把空腔方程的数值解变成严格界，而大 K 证明没有走这条路，拿不准，按规程记 unsolved，大 K 定理当里程碑写进进展。二审若认为大 K 应单列，整篇为 partially_solved。挑战 5 记 claimed 的依据：作者自述核对过全文并负责（门槛 a）；翻看了正文，证明完整、数值步骤以区间算术检验并给出程序存档，但没有逐步验证，也没有打开 Lean 存档核对命题。原文同句还提到「其他相变点」（成簇、凝聚等）的严格上下限，预印本不覆盖，那一部分仍不完整，未单列。未单列的还有：第 1 节「人们相信(但尚未能够证明!)不管用何种算法都需要指数时间」，那是解释 NP 完备性的背景句；3-SAT 次指数算法若成立会推翻它的字面说法。以下是推断：那种算法若成立，任何 3-SAT 公式的不可满足性都能在次指数时间内判定，但它不是多项式时间，所以不满足挑战 4 说的「高效」。挑战 2 的 posed 是原文说两种看法相矛盾的那句，原文没有更直接的「不知道」。PNAS 页面被拦截，Machado 等改读 arXiv 版；CACM 综述引的是作者主页稿，年份取自检索结果的题录。"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "math-082",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问一个刚性问题：把一个低维复单位球全纯地、逆紧地嵌进高维复单位球，如果嵌入后的像被一个离散对称群保持，而且这个群在像上的作用是余紧的（商空间紧致），那么这个嵌入是不是只能是最简单的线性嵌入。它等价于复双曲空间的一个超刚性猜想。到 2026-12-25 仍未解决：一般情形仍只知道 N ≤ 2n−1 时成立，那是成书前的结果。2026 年的一份预印本证明，只要映射在边界上的 Hölder 指数大于 1/2 答案就是肯定的，但猜想的条件只能保证映射有某个 Hölder 指数，指数不超过 1/2 的情形还没有覆盖，所以没有闭合。",
+  "posed": "还未被解决的重要情形是当 $G_{1} = \\mathrm{Aut}(B^{n}),G_{2} = \\mathrm{Aut}(B^{N})$ 并且 $1 < n < N,\\Gamma_1$ 在 $G_{1}$ 中co-compact且 $\\phi (\\Gamma_1)$ convex co-compact",
+  "frontier": "（1）一般情形：已知的仍是目标维数 N ≤ 2n−1 的情形（Cao–Mok 1990，Yue 1996 把它用到凸余紧表示），成书前就有。（2）Huang、Park、Skenderi、Srimurthy、Wen、Zimmer 2026 年 2 月的预印本把原问题改写成「能 Hölder 连续延拓到边界、对称群的投影含一致格的逆紧全纯映射必为线性」，并在 Hölder 指数大于 1/2 时给出证明；一般的凸余紧表示只保证某个 Hölder 指数，所以还差指数不超过 1/2 的情形。此前 Gevorgyan、Wang、Zimmer 2023 年的预印本处理了 C^2 光滑到边界的情形。（3）相关但不相同的问题（Siu 的浸入问题：两个紧球商之间的全纯浸入是否必为全测地）：Baldi、Miller、Stover、Ullmo 2025 年发表的论文在「有无穷多条闭测地线映到真全测地子簇」这类附加条件下给出肯定回答；Du 2026 年 10 月的预印本在法丛分解为线丛直和时给出肯定回答，对余维数没有限制，并说在高余维范围内他不知道有任何源为紧致的非全测地浸入。没有查到一般情形的证明或反例的声称。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2602.05795",
+      "title": "Huang, Park, Skenderi, Srimurthy, Wen, Zimmer: Rigidity of proper holomorphic maps between balls with Hölder boundary regularity (arXiv:2602.05795v3，2026-09-28)",
+      "year": 2026,
+      "quote": "Using the work of Cao–Mok [CM90], Yue [Yue96] proved this conjecture in the\nspecial case when M ≤ 2m − 1.",
+      "supports": "上一段陈述的 Conjecture 1.4 就是原文的超刚性情形；到 2026 年 9 月仍称猜想，一般结果只有 M ≤ 2m−1。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.05795",
+      "title": "Huang, Park, Skenderi, Srimurthy, Wen, Zimmer（同上）",
+      "year": 2026,
+      "quote": "provides a proof of the conjecture when the Hölder exponent is strictly larger than 1/2",
+      "supports": "只在 Hölder 指数大于 1/2 时证明了改写后的猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.18590",
+      "title": "Gevorgyan, Wang, Zimmer: A rigidity result for proper holomorphic maps between balls (arXiv:2305.18590v1)",
+      "year": 2023,
+      "quote": "somewhat related to an old conjecture involving complex hy",
+      "supports": "2023 年仍把凸余紧表示保持全测地子空间称为老猜想；该文处理 C^2 光滑到边界的情形。"
+    },
+    {
+      "url": "https://sites.math.rutgers.edu/~huangx/huang-JI-Yin-02.pdf",
+      "title": "Huang, Ji, Yin: On the third gap for proper holomorphic maps between balls（Math. Ann.，作者主页稿）",
+      "year": 2013,
+      "quote": "the following difficult problem initiated from the work of Siu,",
+      "supports": "原文作者成书后把同一问题写成 Siu–Mok 猜想（Conjecture 1.4），并说它开放了三十多年。"
+    },
+    {
+      "url": "https://sites.math.rutgers.edu/~huangx/huang-JI-Yin-02.pdf",
+      "title": "Huang, Ji, Yin（同上）",
+      "year": 2013,
+      "quote": "has been open for more than thirty years",
+      "supports": "同上：该问题当时仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.24374",
+      "title": "Du: Split Normal Bundles and Rigidity of Holomorphic Immersions from Compact Ball Quotients (arXiv:2610.24374，2026-10)",
+      "year": 2026,
+      "quote": "but do not settle the rank-one higher-codimension immersion prob",
+      "supports": "相关的浸入问题：到 2026 年 10 月，高余维情形仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.24374",
+      "title": "Du（同上，摘要）",
+      "year": 2026,
+      "quote": "We prove that if the normal bundle decomposes as a direct sum of holomorphic line bundles, then the immersion is totally geodesic.",
+      "supports": "附加法丛分解条件时的肯定结果，不限余维数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.03601",
+      "title": "Baldi, Miller, Stover, Ullmo: Rich representations and superrigidity (Ergod. Th. Dynam. Sys. 45 (2025), 2249–2272; arXiv:2402.03601v3，2024-11-30)",
+      "year": 2024,
+      "quote": "To our knowledge the only previous result is by Cao and Mok [13]",
+      "supports": "Siu 的浸入问题：2024 年时此前唯一的结果仍是 Cao–Mok。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.03601",
+      "title": "Baldi, Miller, Stover, Ullmo（同上，摘要）",
+      "year": 2024,
+      "quote": "Applications to Siu's immersion problem are also discussed",
+      "supports": "在附加条件下给出 Siu 浸入问题的结果。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: totally geodesic complex hyperbolic immersions；holomorphic maps ball quotients totally geodesic；Cao Mok complex hyperbolic space forms；complex hyperbolic lattice representation convex cocompact（均按日期排序）；proper holomorphic maps between balls",
+    "tinyfish（2023-01-01 之后）: convex cocompact representation of uniform complex hyperbolic lattice totally geodesic superrigidity conjecture Siu Mok Cao–Mok 2026",
+    "tinyfish（research_paper，2015 年起）: holomorphic immersions between compact complex hyperbolic space forms totally geodesic conjecture",
+    "tinyfish（限定 hexagonmath.org）: holomorphic immersion compact ball quotients totally geodesic Siu immersion problem（没有相关稿件）",
+    "lit.py fetch: arXiv 2602.05795、2305.18590、2610.24374、2402.03601、1911.12806 全文；Huang–Ji–Yin 作者主页稿；openai/math 的 CONTENTS.md（无相关稿件）；Mok 2026 年国际数学家大会报告（SIAM 页面拒绝访问，没读到）"
+  ],
+  "notes": "整篇只有一个未决问题：开头的超刚性情形（G1=Aut(B^n)、G2=Aut(B^N)、φ(Γ1) 凸余紧）和后面方框里的「问题」，原文说是用调和分析互相转化的同一件事，所以不拆。「当 n≥2 时，四元数 Q^n 是否有比 C^n 更强的刚性性质？」是同一问的另一种说法（四元数情形由 Corlette 在成书前解决，差别就看复情形是否成立），不另立。N ≤ 2n−1 的情形成书前已解决。Huang–Zimmer 等人的结果带附加条件（Hölder 指数大于 1/2），这个情形没有自己的名字，也不是原文点名的，按规程只算进展；它是预印本，没有查到期刊出版信息。Siu 的浸入问题要求目标也是紧球商，与原文只要求像上余紧不同，因此它的部分结果只写进进展。原文没有要求嵌入的边界光滑性；原文「N < n(n+1)/2 时对边界 C^3 光滑的映射找到了部分线性性质」是成书前的工作。追踪站 mathdb.com 上有条目称该猜想一般情形仍开放，只当线索，未引用。"
+}

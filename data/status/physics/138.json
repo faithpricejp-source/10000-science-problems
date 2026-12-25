@@ -1,0 +1,74 @@
+{
+  "id": "physics-138",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文讲的是一个研究方向：把强关联的过渡金属氧化物做成低维结构（薄膜、单层、界面），看维度怎样改变电荷、自旋、轨道和晶格之间的耦合，并从中找新现象和新材料。文中没有给出可以判定「做成了没有」的具体问题。成书后这个方向进展很大：氧化物已能做到接近单个晶胞厚且不依附衬底；单层铜氧化物超导体的转变温度与块体一样高；镍氧化物薄膜在常压下超导。但维度效应的微观起因在不少体系里仍有争论。",
+  "frontier": "成书后的里程碑：（1）制备：2019 年用反应式分子束外延（正是原文看好的方法）配合水溶性牺牲层，做出几乎薄到单个晶胞的自支撑 SrTiO₃、BiFeO₃ 膜，晶体有序没有临界厚度。（2）高温超导的维度效应：2019 年单层 Bi₂Sr₂CaCu₂O₈₊δ 的最高转变温度与最佳掺杂的块体相同，赝能隙、电荷序和莫特态也与块体无法区分。（3）厚度引起的相变：SrRuO₃ 薄到 3 个晶胞以下由铁磁金属变为反铁磁绝缘体（2023 年），但作者写明这类「死层」转变究竟来自维度本身还是无序，一直有争论；单层 LaNiO₃ 中看到轨道选择性的莫特转变（2025 年）。（4）薄膜与应变带来的新超导体：双层镍氧化物 La₃Ni₂O₇ 块体要加高压才超导，薄膜靠衬底的压应变在常压下即可超导（2026 年综述）。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31168106/",
+      "title": "Ji et al.: Freestanding crystalline oxide perovskites down to the monolayer limit (Nature 570, 87)",
+      "year": 2019,
+      "quote": "Here we report the fabrication of freestanding perovskite films with high crystalline quality almost down to a single unit cell.",
+      "supports": "氧化物低维结构的制备：自支撑膜几乎薄到单个晶胞。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31168106/",
+      "title": "Ji et al. (Nature 570, 87)",
+      "year": 2019,
+      "quote": "we synthesize freestanding SrTiO3 and BiFeO3 ultrathin films by reactive molecular beam epitaxy and transfer them to diverse substrates",
+      "supports": "所用生长方法就是原文看好的反应式分子束外延。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31666697/",
+      "title": "Yu et al.: High-temperature superconductivity in monolayer Bi2Sr2CaCu2O8+δ (Nature 575, 156)",
+      "year": 2019,
+      "quote": "The highest superconducting transition temperature of the monolayer is as high as that of optimally doped bulk.",
+      "supports": "单层铜氧化物超导体的最高转变温度不低于块体。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31666697/",
+      "title": "Yu et al. (Nature 575, 156)",
+      "year": 2019,
+      "quote": "our survey of superconductivity, the pseudogap, charge order and the Mott state at various doping concentrations reveals that the phases are indistinguishable from those in the bulk.",
+      "supports": "单层里的赝能隙、电荷序和莫特态与块体无法区分。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.107.064418",
+      "title": "Zhu et al.: Dimensionality-driven in-plane antiferromagnetism in two-dimensional SrRuO3 (Phys. Rev. B 107, 064418)",
+      "year": 2023,
+      "quote": "However, the origin of such transition has been a subject of debate that both the intrinsic dimensionality effect and the extrinsic disorder effect are proposed to be the driving force.",
+      "supports": "变薄引起的金属—绝缘体转变，起因究竟是维度还是无序仍有争论。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.107.064418",
+      "title": "Zhu et al. (Phys. Rev. B 107, 064418)",
+      "year": 2023,
+      "quote": "Here, we reveal a transition from ferromagnetic metal with perpendicular magnetic anisotropy to antiferromagnetic insulator with in-plane magnetic anisotropy in SrRuO3 epitaxial films down to the monolayer limit.",
+      "supports": "SrRuO₃ 减薄时由铁磁金属变为反铁磁绝缘体。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/n92p-xrhl",
+      "title": "Sohn et al.: Layer-controlled orbital-selective Mott transition in monolayer nickelate (Phys. Rev. Research)",
+      "year": 2025,
+      "quote": "Dynamical mean-field theory calculations show an orbital-selective Mott transition largely due to the localization of dz2 electrons along the c axis in the monolayer limit.",
+      "supports": "单层 LaNiO₃ 的轨道选择性莫特转变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.11235",
+      "title": "Qiu, Yao: Progress of ambient-pressure superconductivity in bilayer nickelate thin films (Front. Phys. 21, 115301)",
+      "year": 2026,
+      "quote": "First, we explain how epitaxial strain engineering enables ambient-pressure superconductivity in La$_3$Ni$_2$O$_7$ thin films, with compressive strain from substrates like SrLaAlO$_4$ stabilizing superconductivity.",
+      "supports": "2026 年综述：双层镍氧化物薄膜靠衬底压应变在常压下超导。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: review dimensionality control correlated oxide ultrathin films heterostructures thickness-dependent metal-insulator transition superconductivity two-dimensional limit",
+    "lit.py arxiv: monolayer Bi2Sr2CaCu2O8 superconductivity；freestanding crystalline oxide perovskites monolayer limit（0 条）；SrVO3 ultrathin dimensional crossover metal-insulator；Guo Jiandong SrTiO3(110) molecular beam epitaxy（0 条）；single-layer FeSe SrTiO3 superconductivity interface",
+    "lit.py arxiv（2024–2026 年进展）: infinite-layer nickelate superconductivity thin film bilayer ambient pressure（0 条）；ambient pressure superconductivity bilayer nickelate thin films",
+    "lit.py fetch: PubMed 31666697、31168106；APS PhysRevB.107.064418、n92p-xrhl；nature.com s43246-025-01032-6（503，没读到）"
+  ],
+  "notes": "（1）全文没有一句说某件具体的事还没做到、还不知道，所以不立子问题，记 direction / open_direction。最接近的两句是「TMO 材料低维结构的制备问题则一度成为……瓶颈」（说的是过去）和「强关联所涉及的基本物理过程往往在现存的物理框架中难以得到准确的描述」（泛指整个领域的背景）。（2）基线：厚度或维度改变氧化物相变在成书前已有报道，原文文献 [3]（2007 年，作者参与）就是一例，所以这类现象本身不算成书后才有，上面列的是更薄、更干净的体系里的新结果。（3）里程碑是在这个宽泛方向里挑的代表，不是穷举；FeSe/SrTiO₃ 单层、LaAlO₃/SrTiO₃ 界面等没有列入，前者不是氧化物，后者的主要发现早于成书。单层与块体一致，提示这一材料的高温超导基本是二维现象，这是我的推断。"
+}

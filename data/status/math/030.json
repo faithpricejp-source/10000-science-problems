@@ -1,0 +1,122 @@
+{
+  "id": "math-030",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文讲的是 Artin 的纲领：把非交换射影曲面（Gelfand-Kirillov 维数为 3 的连通分次诺特整环 A 对应的 proj A）完全分类。其中点名了 Artin 猜想：这类曲面的「函数除环」（超越次数为 2 的可除代数）只有已知的三类，即满足多项式恒等式的（PI）、直纹的、Sklyanin 的；也就是说任何非交换曲面都与已知的曲面双有理等价。这个猜想至今没有证明也没有反例：2021 年 Rogalski–Sierra–Stafford 的论文写「看不到解决的迹象」，2024 年 9 月 Oberwolfach 研讨会上张坚（原文作者之一）的综述报告仍把「解决 Artin 猜想」列为该领域的主要课题。完全分类也没有做成，成书以来的进展是把个别双有理类内部的曲面定了出来（双有理交换的一类、Sklyanin 代数里的极大序）。所以整篇记未解决。",
+  "subproblems": [
+    {
+      "name": "非交换射影曲面的完全分类（总问题）",
+      "statement": "把全部非交换射影曲面 proj A 分类，A 取 Gelfand-Kirillov 维数为 3 的连通分次诺特整环（原文另加若干同调假设）。原文说距离完全解决还有很长的一段路。",
+      "status": "open_direction",
+      "progress": "没有完全分类；2021 年的论文仍称它是非交换代数几何的主要未解决问题之一，只是「在许多特殊情形已解决」。成书以来的里程碑都是在某个双有理类内部做分类：（1）双有理交换的曲面（分次商环是域上的斜 Laurent 环）：Sierra 2009 年贴出的论文把它们全部分类，分成四族；（2）与 Sklyanin 代数双有理的一类（一般情形）：Rogalski–Sierra–Stafford（2013 年贴出，Algebra Number Theory 2015）描述了 Sklyanin 代数的 Veronese 子环 S^(3n) 里与它有相同商环的连通分次子代数，其中的极大序（在一个小的技术条件下）都是在椭圆曲线的除子处做的非交换爆破；Hipwood 2020 年的预印本把极大序的分类扩到整个 S；（3）爆缩与极小模型：同三位作者给出 Castelnuovo 定理的非交换版本（(-1)-线可以收缩，2016 年贴出），证明 Sklyanin 代数和 Van den Bergh 二次曲面满足很强的极小性（2018 年贴出），并用爆破加爆缩把 Van den Bergh 的二次曲面从 Sklyanin 代数得到、给出非交换的 Cremona 变换（2021 年贴出）。按 2021 年那篇论文自己的说法，这条线做的是「定出每个双有理类内部的曲面」，不是 Artin 猜想本身。"
+    },
+    {
+      "name": "Artin 猜想（非交换曲面的双有理分类）",
+      "statement": "从非交换曲面产生的超越次数为 2 的可除代数，必是 PI 的、直纹的、Sklyanin 的三者之一，即每个非交换曲面都与已知的非交换曲面双有理等价。",
+      "status": "unsolved",
+      "progress": "没有证明，也没有三类之外的例子。2014 年 Rogalski 的讲义说猜想仍开放，是非交换射影几何里重要而难以企及的目标；2021 年 Rogalski–Sierra–Stafford 写「看不到解决的迹象」；2024 年 9 月 Oberwolfach 研讨会的报告集里，张坚的报告把「设法解决 Artin 关于超越次数 2 的可除代数的猜想」列为主要课题之一。没有查到文献把某个结果称作这个猜想的部分情形。"
+    }
+  ],
+  "frontier": "Artin 猜想（双有理类只有 PI、直纹、Sklyanin 三种）没有进展到可以称为部分解决的地步，2021 年和 2024 年的来源都把它当作未解决的目标。绕开猜想能做的事是在已知的双有理类内部定出全部曲面：双有理交换的一类已分类（Sierra，四族）；Sklyanin 一类里，Veronese 子环 S^(3n) 中的极大序（Rogalski–Sierra–Stafford）和整个 S 中的极大序（Hipwood，预印本）已分类，并有了非交换的爆破、爆缩（Castelnuovo 收缩定理的类比）、极小模型和 Cremona 变换。要闭合原问题，还缺的是证明或否定「没有第四种双有理类」，以及把各双有理类内部的分类做完。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2107.01991",
+      "title": "Rogalski, Sierra, Stafford: Ring-theoretic blowing down II: Birational transformations（arXiv:2107.01991，2021-07-05）",
+      "year": 2021,
+      "quote": "In [Ar], Artin conjectured that, birationally at least, there is a short list of such surfaces, with the generic case being a Sklyanin algebra.",
+      "supports": "Artin 猜想的内容：双有理意义下非交换曲面只有一张短名单，一般情形是 Sklyanin 代数。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2107.01991",
+      "title": "Rogalski, Sierra, Stafford: Ring-theoretic blowing down II: Birational transformations（arXiv:2107.01991，2021-07-05）",
+      "year": 2021,
+      "quote": "Although no solution of Artin’s conjecture is in sight, it does lead naturally to the question of determining the surfaces within each birational class.",
+      "supports": "2021 年 Artin 猜想没有解决的迹象；现有工作转而在各双有理类内部定曲面。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2107.01991",
+      "title": "Rogalski, Sierra, Stafford: Ring-theoretic blowing down II: Birational transformations（arXiv:2107.01991，2021-07-05）",
+      "year": 2021,
+      "quote": "One of the main open problems in noncommutative algebraic geometry is the classification of noncommutative projective surfaces (or, slightly more generally, of noetherian connected graded domains of Gelfand-Kirillov dimension 3). This has been solved in many particular cases and those solutions have led to some fundamental advances in the subject",
+      "supports": "完全分类在 2021 年仍是主要未解决问题，只在许多特殊情形解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2107.01991",
+      "title": "Rogalski, Sierra, Stafford: Ring-theoretic blowing down II: Birational transformations（arXiv:2107.01991，2021-07-05）",
+      "year": 2021,
+      "quote": "Notably we show that Van den Bergh’s quadrics can be obtained from the Sklyanin algebra by suitably blowing up and down, and we also provide a noncommutative analogue of the classical Cremona transform.",
+      "supports": "里程碑：用爆破和爆缩在 Sklyanin 代数与 Van den Bergh 二次曲面之间建立双有理变换，并给出非交换 Cremona 变换。"
+    },
+    {
+      "url": "https://ems.press/content/serial-article-files/50051",
+      "title": "Oberwolfach Report No. 44/2024：MFO-RIMS Tandem Workshop: Algebraic Geometry and Noncommutative Projective Varieties（2024-09-22 至 27；James Zhang 的报告摘要 Some open questions in noncommutative algebra and noncommutative algebraic geometry）",
+      "year": 2024,
+      "quote": "Another major project is trying to resolve Artin’s conjecture on division algebras of transcendence degree 2.",
+      "supports": "2024 年 9 月 Artin 猜想仍被列为有待解决的主要课题（报告人张坚是原文作者之一）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1403.3065",
+      "title": "Rogalski: An introduction to noncommutative projective geometry（arXiv:1403.3065）",
+      "year": 2014,
+      "quote": "conjectured that these are all the possible ones, with a deformation-theoretic heuristic argument as supporting evidence. Artin’s conjecture is still open and remains one of the important but elusive goals of noncommutative projective geometry.",
+      "supports": "猜想的形式（已知的几族可除环就是全部）和 2014 年的状态：仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0910.5018",
+      "title": "Sierra: Classifying birationally commutative projective surfaces（arXiv:0910.5018 摘要，2009-10-27）",
+      "year": 2009,
+      "quote": "We classify birationally commutative projective surfaces and show that they fall into four families, parameterized by geometric data.",
+      "supports": "里程碑：双有理交换的非交换射影曲面已分类，分四族。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1308.2213",
+      "title": "Rogalski, Sierra, Stafford: Classifying Orders in the Sklyanin Algebra（arXiv:1308.2213 摘要；Algebra Number Theory 9 (2015) 2055–2119）",
+      "year": 2013,
+      "quote": "One of the major open problems in noncommutative algebraic geometry is the classification of noncommutative surfaces, and this paper resolves a significant case of this problem.",
+      "supports": "里程碑：作者自述解决了分类问题的一个重要情形（Sklyanin 代数里的序）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1308.2213",
+      "title": "Rogalski, Sierra, Stafford: Classifying Orders in the Sklyanin Algebra（arXiv:1308.2213 摘要；Algebra Number Theory 9 (2015) 2055–2119）",
+      "year": 2013,
+      "quote": "in which case we prove, subject to a minor technical condition, that A is a noncommutative blowup of S^(3n) at a (possibly non-effective) divisor on the associated elliptic curve E.",
+      "supports": "该结果的内容：S^(3n) 里的极大序（在一个小的技术条件下）是在椭圆曲线的除子处的非交换爆破。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2008.06947",
+      "title": "Hipwood: Maximal Orders in the Sklyanin Algebra（arXiv:2008.06947 摘要，2020-08-16）",
+      "year": 2020,
+      "quote": "In earlier work Rogalski, Sierra and Stafford classified the maximal orders inside the 3-Veronese of S. We complete and extend their work and classify all maximal orders inside S.",
+      "supports": "里程碑：极大序的分类从 3-Veronese 子环扩到整个 Sklyanin 代数 S（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.08128",
+      "title": "Rogalski, Sierra, Stafford: Ring-theoretic blowing down: I（arXiv:1603.08128 摘要，2016-03-26）",
+      "year": 2016,
+      "quote": "we give a noncommutative analogue of Castelnuovo's classic theorem that (-1)-lines on a smooth surface can be contracted.",
+      "supports": "里程碑：非交换的爆缩（Castelnuovo 收缩定理的类比）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.09889",
+      "title": "Rogalski, Sierra, Stafford: Some Noncommutative Minimal Surfaces（arXiv:1807.09889 摘要，2018-07-25）",
+      "year": 2018,
+      "quote": "In the ongoing programme to classify noncommutative projective surfaces (connected graded noetherian domains of Gelfand-Kirillov dimension three) a natural question is to determine the minimal models within any birational class. In this paper we show that the generic noncommutative projective plane (corresponding to the three dimensional Sklyanin algebra R) as well as noncommutative analogues of P^1 x P^1 and of the Hirzebruch surface F_2 (arising from Van den Bergh's quadrics R) satisfy very strong minimality conditions.",
+      "supports": "里程碑：在双有理类内部定极小模型；Sklyanin 代数（一般的非交换射影平面）和 Van den Bergh 二次曲面给出的非交换 P¹×P¹、Hirzebruch 曲面 F₂ 满足很强的极小性。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: noncommutative projective surfaces Artin's conjecture division algebras transcendence degree 2（0 条）",
+    "lit.py wiki: Noncommutative projective geometry（条目只有定义，没有现状）",
+    "lit.py arxiv: noncommutative projective surfaces classification（math.RA，按日期；命中 Rogalski–Sierra–Stafford 2016、2021 和 Hipwood 2018、2020）",
+    "lit.py fetch: ar5iv 2107.01991 全文（引言里有 Artin 猜想的现状）",
+    "lit.py arxiv: birationally commutative projective surfaces classifying；orders Sklyanin algebra Rogalski Sierra Stafford（取各篇摘要）",
+    "tinyfish（research_paper，2024 年起）: \"noncommutative projective surfaces\" classification \"Artin's conjecture\" OR \"Artin conjectured\" birational Sklyanin division ring transcendence degree 2（0 条）",
+    "tinyfish（research_paper，2024 年起）: classification of noncommutative projective surfaces Artin's conjecture division algebras transcendence degree two（命中 Oberwolfach Report 44/2024、Rogalski 2024 年的 AS 正则代数综述、BIRS 2024 的 Poisson valuations 幻灯片；没有证明或反例的声称）",
+    "lit.py arxiv（2024–2026 专搜）: noncommutative surfaces Artin conjecture birational（2022 年起，按日期，只有 1 条 2011 年的无关结果）；noncommutative surfaces（math.RA，2024 年起，按日期，15 条，无一涉及 Artin 猜想或曲面分类的闭合）；division algebras transcendence degree 2（按日期，无相关）",
+    "lit.py fetch: Oberwolfach Report 44/2024（ems.press PDF）；BIRS 2024 幻灯片（被 Cloudflare 拦，没读到）；ar5iv 1403.3065（Rogalski 2014 讲义）",
+    "tinyfish（中文）: 非交换射影曲面 分类 Artin 猜想 非交换代数几何 进展（只有中文维基「非交换代数几何」等概述页和无关的 arXiv 条目，没有谈该猜想现状的中文资料）"
+  ],
+  "notes": "1) 整篇的 kind 按 017 的先例记 conjecture：总问题是方向（子问题记 open_direction），点名的 Artin 猜想可判真假（记 unsolved），按规程整篇取 unsolved。2) PI 一支（曲面上的序，原文提到 Chan、Ingalls、Kulkarni 和 Artin–de Jong 的工作）成书后的进展没有专门检索，只在 arXiv 列表里见到 Chan–Ingalls 关于算术曲面上终端序的论文（2022 年贴出，Algebra Number Theory 2024），没有读，也没有写进进展。3) 各里程碑的发表信息取自 2107.01991 的参考文献表（Classifying orders：Algebra Number Theory 2015；blowing down I：J. Noncommut. Geom. 2017；minimal surfaces：Adv. Math. 2020）；Sierra 2009 和 Hipwood 2020 两篇只读了 arXiv 摘要，正式发表情况没有核对。4) 2024–2026 年没有搜到声称证明或否定 Artin 猜想的论文或预印本；tinyfish 命中的 BIRS 2024 幻灯片（Wang 等，Poisson valuations）摘要片段提到 Artin 猜想，页面被拦，没有读到原文。 6) 推断（非来源原话）：frontier 末句「还缺什么」是我根据猜想的表述和上述各篇的范围归纳的；来源只说了猜想未解决、分类只在特殊情形完成。 7) Oberwolfach 报告人 James Zhang 与原文撰稿人张坚是同一人，这是我的推断：依据是报告集末尾的与会者名单里 James Zhang 的单位是 University of Washington（Seattle），与原文署的「华盛顿大学」一致（原文文献 [1] 的作者也写作 Zhang J J）。来源没有直接这样说。"
+}

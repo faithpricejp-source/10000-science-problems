@@ -1,0 +1,148 @@
+{
+  "id": "physics-277",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：有没有一个味对称群，能同时自然地给出夸克和轻子的质量等级差和混合？如果有，它是什么，又从哪里来？到 2025 年仍没有答案。能拟合数据的模型很多，但两篇 2025 年的综述都说问题没有解决：一篇说没有哪一个模型被数据单独选出来，另一篇（第一作者就是原文作者丁桂军）说同时解释夸克和轻子仍是公开的挑战。原文当作好近似的 tri-bimaximal 混合，因 2012 年测到第三个混合角不为零，已不能精确成立。2017 年以后的主要新方向是「模对称性」。",
+  "subproblems": [
+    {
+      "name": "夸克和轻子共同的味对称群是什么、是否存在",
+      "statement": "原文：能够同时自然得到夸克和轻子的质量等级差和味混合的味对称群是什么？这样的味对称群是否存在？",
+      "posed": "那么能够同时自然得到夸克和轻子的质量等级差和味混合的味对称群是什么？这样的味对称群是否存在？",
+      "status": "unsolved",
+      "progress": "能同时拟合两边数据的候选群有多个（如 T′、S4、模 A4、二十八阶的二面体群 D14），但它们是模型，不是被证实的答案。2025 年的综述说，味对称性可以放进大量不同的模型，没有哪一个被数据单独选出来；另一篇说，把夸克和轻子一起解释清楚的满意理论仍是公开的挑战。"
+    },
+    {
+      "name": "味对称群的深层动力学来源",
+      "statement": "原文：如果存在的话，它的深层次的动力学来源是什么？原文没有说追到哪一步算找到来源，而且以上一问有答案为前提。",
+      "posed": "如果存在的话，它的深层次的动力学来源是什么？",
+      "status": "open_direction",
+      "progress": "主要思路是从弦论的紧致空间推出味对称性。2019 年起，有小组把传统味对称性、模对称性和 CP 对称性统一到同一个框架里；2023 年报告在模空间的特殊点附近拟合出夸克和轻子的质量与混合；2026 年仍在逐一清点各种紧致空间能给出哪些离散对称性。没有得到确认的来源。"
+    },
+    {
+      "name": "解释费米子质量和混合的一般指导原则",
+      "statement": "原文：人们构造了很多模型，但还没有找到很一般的指导原则。原文没有说什么样的原则才算数。",
+      "posed": "但是还没有找到很一般的指导原则，人们对费米子的质量和味混合的认识仍然非常有限。",
+      "status": "open_direction",
+      "progress": "2025 年的综述仍把它称作未知的基本原理，说还看不出众多路线中哪一条最有希望。"
+    }
+  ],
+  "frontier": "（1）没有公认的答案：2025 年两篇综述都说质量和混合的来源没有解决，没有哪个味对称模型被数据单独选出。（2）tri-bimaximal 混合：2012 年大亚湾实验以 5.2 倍标准差测到 θ13 不为零，这个图样不再能精确成立，模型改为在它的基础上修正，或换用别的图样。（3）模对称性：2017 年 Feruglio 提出汤川耦合可以是模形式，此后有模 A4 等模型同时复现轻子和夸克的混合矩阵（2020 年），并用模权重解释质量等级差（2020 年）。（4）来源：弦论紧致化能推出一批离散味对称性，2023 年报告在特殊点附近的成功拟合，2026 年仍在做分类。（5）还缺的：能把众多模型筛到一个的预言和实验检验。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses（2025 年综述）",
+      "year": 2025,
+      "quote": "this fascinating puzzle - one of Nature’s deepest mysteries - remains unsolved",
+      "supports": "费米子质量和混合的来源仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses（2025 年综述）",
+      "year": 2025,
+      "quote": "it is not yet clear which path among the many is the most promising",
+      "supports": "还看不出哪条路线最有希望，即没有一般的指导原则。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses（2025 年综述）",
+      "year": 2025,
+      "quote": "flavor symmetries can be implemented in a large number of different models, none of which seems to be singled out by data",
+      "supports": "味对称模型很多，没有哪个被数据选出。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.16963",
+      "title": "Ding, Valle: The symmetry approach to quark and lepton masses and mixing (Phys. Rept. 1109 (2025) 1-105)，arXiv 第 2 版",
+      "year": 2025,
+      "quote": "Attaining a satisfactory theory that explains both quark and lepton sectors together remains an open challenge",
+      "supports": "同时解释夸克和轻子的理论仍是公开挑战（作者之一即原文作者）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.16963",
+      "title": "Ding, Valle: The symmetry approach to quark and lepton masses and mixing (Phys. Rept. 1109 (2025) 1-105)，arXiv 第 2 版",
+      "year": 2025,
+      "quote": "D14 flavour symmetry can provide a unified description of flavour mixing for both quarks and leptons",
+      "supports": "有候选群能统一描述两边的混合。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2402.16963",
+      "title": "Ding, Valle: The symmetry approach to quark and lepton masses and mixing (Phys. Rept. 1109 (2025) 1-105)，arXiv 第 2 版",
+      "year": 2025,
+      "quote": "It has been taken very seriously until the Daya Bay collaboration [21,314,315] provided a robust measurement of the angle θ13 in 2012.",
+      "supports": "tri-bimaximal 混合在 2012 年测到 θ13 后失去原来的地位。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1203.1669",
+      "title": "大亚湾合作组 (An et al.): Observation of electron-antineutrino disappearance at Daya Bay (Phys. Rev. Lett. 108, 171803)",
+      "year": 2012,
+      "quote": "has measured a non-zero value for the neutrino mixing angle $θ_{13}$ with a significance of 5.2 standard deviations",
+      "supports": "θ13 不为零。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.08749",
+      "title": "Feruglio: Are neutrino masses modular forms?",
+      "year": 2017,
+      "quote": "We explore a new class of supersymmetric models for lepton masses and mixing angles where the role of flavour symmetry is played by modular invariance.",
+      "supports": "模对称性作为味对称性的起点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.14242",
+      "title": "Okada, Tanimoto: Modular invariant flavor model of A4 and hierarchical structures at nearby fixed points (Phys. Rev. D 103, 015005, 2021)",
+      "year": 2020,
+      "quote": "The observed PMNS and CKM mixing matrices can be reproduced at nearby fixed points in some cases of mass matrices.",
+      "supports": "模 A4 模型同时复现轻子和夸克的混合矩阵。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.00969",
+      "title": "S. J. D. King, S. F. King: Fermion Mass Hierarchies from Modular Symmetry (JHEP 09 (2020) 043)",
+      "year": 2020,
+      "quote": "We show how quark and lepton mass hierarchies can be reproduced in the framework of modular symmetry.",
+      "supports": "用模对称性复现质量等级差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.03251",
+      "title": "Baur, Nilles, Trautner, Vaudrevange: Unification of Flavor, CP, and Modular Symmetries",
+      "year": 2019,
+      "quote": "Flavor symmetry plays a crucial role in the standard model of particle physics but its origin is still unknown.",
+      "supports": "2019 年：味对称性的来源仍不清楚；该文把几类对称性统一到弦论框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.14810",
+      "title": "Nilles, Ramos-Sanchez: The Flavor Puzzle: Textures and Symmetries",
+      "year": 2023,
+      "quote": "Successful fits of masses and mixing angles of quarks and leptons are found in the vicinity of these points and lines.",
+      "supports": "弦论来源的方案报告了成功的拟合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.30241",
+      "title": "Hernandez-Segura, Liu, Perez-Martinez, Ramos-Sanchez: The Flavor of Non-Abelian Orbifolds",
+      "year": 2026,
+      "quote": "Our goal is to study the origin of moduli-independent discrete flavor symmetries in symmetric heterotic orbifolds with non-Abelian point groups.",
+      "supports": "2026 年仍在研究味对称性从紧致空间哪里来。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0803.2278",
+      "title": "Ding: Fermion Mass Hierarchies and Flavor Mixing from T' Symmetry (Phys. Rev. D 78, 036011)",
+      "year": 2008,
+      "quote": "We construct a supersymmetric model based on $T'\\otimes Z_3\\otimes Z_9$ flavor symmetry.",
+      "supports": "成书前的基线：原文作者自己已有 T′ 模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0802.0090",
+      "title": "Altarelli, Feruglio, Hagedorn: A SUSY SU(5) Grand Unified Model of Tri-Bimaximal Mixing from A4 (JHEP 0803:052)",
+      "year": 2008,
+      "quote": "also leads to a natural description of the observed pattern of quark masses and mixings",
+      "supports": "成书前的基线：A4×U(1) 加大统一已能描述夸克。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: flavor symmetry review modular quark lepton（按日期）；neutrino mass flavour symmetry review modular invariance；A4 flavour symmetry breaking scheme quark lepton；T' double tetrahedral flavor symmetry quark lepton；modular flavor symmetry string origin（按日期，看到 2026 年 9 月）；flavour puzzle quark lepton unified（按日期）；Gui-Jun Ding fermion mass hierarchies flavor mixing；Ding S_4 flavor symmetry quark（后两条查原文作者的基线）",
+    "lit.py wiki: Froggatt-Nielsen mechanism（没有这个条目）；中文：味对称（返回「味 (粒子物理學)」）",
+    "lit.py search（2010 年起，按日期）: flavor symmetry quark lepton masses mixing（排序差，没有可用的）",
+    "lit.py arxiv --id: 1203.1669、0802.0090、hep-ph/0610250、2002.00969、1706.08749、1901.03251、2311.09282、2506.20755",
+    "lit.py fetch: arXiv 2506.20755 与 2402.16963 全文",
+    "tinyfish（research_paper，2024–2026）: flavor puzzle review 2025 origin of fermion mass hierarchies …；modular flavor symmetry quarks and leptons unified model status challenges … 2026（结果不相关）"
+  ],
+  "notes": "成书前的基线：原文发表前已有好几个同时描述夸克和轻子的模型，如 He–Keum–Volkas（arXiv 2005 年 12 月贴出）、King–Malinsky（2006 年）和 Altarelli–Feruglio–Hagedorn（2008 年 2 月）的 A4 模型，以及原文作者丁桂军自己的 T′ 模型（2008 年 3 月）；他的 S4 模型在 2009 年 9 月贴出，稍晚于成书。所以「能写出一个拟合两边数据的模型」成书前就做到了，不算这一问的答案；原文要的是自然界用的是不是某个味对称群。原文说「A4 不可能是夸克和轻子的共同的味对称群」：上述 A4 模型都加了额外的对称性或大统一，成书后的模 A4 模型也能拟合夸克，但这类做法成书前就有，也没有查到同行公认原文这句错了，所以不立子问题。第一问按解释性问题判：综述没有公认解释，记 unsolved。它若被看成没有完成判据的研究方向，整篇会变成 direction / open_direction；这里没有这样判，因为原文问的是一个具体对象存在不存在。构造能给出 tri-bimaximal 混合的模型，原文自己说已经能做到，不列。两篇主要综述之一的作者是原文作者，所以同时引了另一组作者的综述。模对称性方向的「主要新方向」是核查者根据检索结果和两篇综述的篇幅作的概括。"
+}

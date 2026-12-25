@@ -1,0 +1,119 @@
+{
+  "id": "physics-232",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：有没有「手性」原子核——核内三股互相垂直的转动像左手和右手那样分成两种。理论预言于 1997 年，标志是两条能量几乎相同的转动带。成书后候选大增，到 2019 年已有 47 个核、59 对以上的双重带，许多论文直接把它们称作手性带；但波兰等地的实验组 2024 年仍说，至今看到的都只是间接证据，别的机制也可能造成。更直接的检验（测磁矩，即 g 因子）只在 128Cs 的一个态上做过，结果显示那个态不是手性的，转得更快的态还没有测。所以是否存在，尚没有各家一致的直接确认。",
+  "subproblems": [
+    {
+      "name": "手性原子核是否存在（候选双重带的确认）",
+      "statement": "原文：对候选手征双重带的解释存在不同观点。这些双重带是不是真由手征对称性自发破缺造成？",
+      "posed": "直到今天，对候选的手征双重带的解释依然存在着不同的观点，对手性原子核的确认依然是核物理学界讨论的热点问题。",
+      "status": "unsolved",
+      "progress": "证据大增，但各家说法不一。预言者一方（孟杰等，2024 年）认为双重带已得到验证，当年 134Pr 引起的疑难也由 106Ag 的寿命测量给出了解答，但同文承认 134Pr 本身还要进一步研究。2013 年在 133Ce 中看到两套手性双重带（同一个核里不止一对），以后又有多例，2026 年的一例是 118I。另一方，长期测量 Cs 核的 Grodner 等 2024 年写道，至今只看到间接信号，仍有可能来自手性以外的现象；他们认为 128Cs 较高自旋的态具备全部手性特征，而带头不是手性的。"
+    },
+    {
+      "name": "能否找到更直接确认手性的新观测量",
+      "statement": "原文：除了能谱和电磁跃迁，能否找到新的物理观测量，更直接地确认原子核的手性？",
+      "posed": "实验方面，除了观测能谱和电磁跃迁，能否寻找到新的物理观测量能更直接地确认原子核的手性？",
+      "status": "unsolved",
+      "progress": "有了可用的候选观测量，还没有用它确认任何手性态。g 因子能反映质子、中子和核芯三个角动量的相对取向；128Cs 的 9⁺ 带头已测得 g=0.59(1)，对应三者接近共面的非手性排布。这证明测量办法可行，但高自旋的手性候选态和其他核还没有测。"
+    },
+    {
+      "name": "发展新的理论模型",
+      "statement": "原文：如何突破现有模型的不足，发展新的理论模型，认识手性原子核的特征？",
+      "posed": "理论方面，如何突破现有的理论模型的不足，探索和发展新的理论模型，能够很好地认识和了解手性原子核的特征？",
+      "status": "open_direction",
+      "progress": "没有完成判据，只记里程碑：三维倾斜推转的协变密度泛函理论、角动量投影壳模型、手性集体哈密顿量都已用于手性带；2022 年在三维格点上做了含时计算，不加新参数重现了 135Nd 两对双重带的能量。对形状较软的三轴核仍有待研究。"
+    }
+  ],
+  "frontier": "（1）候选数量：原文写二十多例，到 2019 年为 47 个核中的 59 对以上，其中 8 个核有多对双重带。（2）多重手性双重带：2013 年 133Ce 首例，2026 年 118I 又报告两对。（3）2024 年报告 135Pr 中首次看到手性，由横向摇摆运动随自旋演化而来。（4）直接检验：128Cs 带头的 g 因子为 0.59(1)，不是手性排布；由此推测存在一个临界转动频率，超过它才出现手性，这个临界频率还没有直接测到。（5）理论：2022 年含时协变密度泛函计算给出「手性进动」的图像。",
+  "evidence": [
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1359-2",
+      "title": "Grodner 等: The g-factor measurement as an ultimate test for nuclear chirality (Front. Phys. 19, 34202)",
+      "year": 2024,
+      "quote": "questions about the chiral interpretation still arise due to the fact that only indirect signatures of nuclear chirality were observed so far",
+      "supports": "2024 年综述（非原文作者小组）：至今只看到间接信号，手性解释仍有疑问。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1359-2",
+      "title": "Grodner 等: The g-factor measurement as an ultimate test for nuclear chirality (Front. Phys. 19, 34202)",
+      "year": 2024,
+      "quote": "there is still a risk that the indirect signatures may result from phenomena other than the nuclear chirality",
+      "supports": "同一综述：间接信号可能来自手性以外的现象。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1359-2",
+      "title": "Grodner 等: The g-factor measurement as an ultimate test for nuclear chirality (Front. Phys. 19, 34202)",
+      "year": 2024,
+      "quote": "Measured value of the g-factor which suggests non-chiral character of this state leads to another puzzle in the chirality studies",
+      "supports": "g 因子测量显示 128Cs 带头不是手性的。"
+    },
+    {
+      "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.106.014318",
+      "title": "Grodner 等: Examination of nuclear chirality with a magnetic moment measurement of the I=9 isomeric state in 128Cs (Phys. Rev. C 106, 014318)",
+      "year": 2022,
+      "quote": "The experimental g factor corresponds to the nonchiral geometry of the isomeric bandhead. This observation indicates the existence of the chiral critical frequency in",
+      "supports": "g 因子实验论文：带头为非手性排布，提示有手性临界频率。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "Similarly, the chirality in 134 Pr needs further investigation.",
+      "supports": "预言者一方的综述也承认 134Pr 的手性仍需研究。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "Finding more observables to provide further confirmation for chirality is also important.",
+      "supports": "同一综述：仍需更多观测量来进一步确认手性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "Until 2019, more than 59 chiral doublet bands in 47 nuclei (including 8 nuclei with MχD) have been reported in the A = 80, 100, 130, and 190 regions",
+      "supports": "截至 2019 年的候选数量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1302.0401",
+      "title": "Ayangeakaa 等: Evidence for Multiple Chiral Doublet Bands in 133Ce (Phys. Rev. Lett. 110, 172504)",
+      "year": 2013,
+      "quote": "observed experimentally here for the first time",
+      "supports": "2013 年首次在一个核里看到两套手性双重带。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.10749",
+      "title": "Sensharma 等: Evolution of chirality from transverse wobbling in 135Pr (arXiv:2403.10749)",
+      "year": 2024,
+      "quote": "We report the first observation of chirality in the nucleus",
+      "supports": "2024 年报告在 135Pr 中看到手性。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/typc-d421",
+      "title": "Bai 等: Evidence for two distinct chiral doublet bands entirely based on intruder orbitals (Phys. Rev. C 113, L061304)",
+      "year": 2026,
+      "quote": "The present experimental energy levels and reduced transition probabilities indicate that they are two distinct chiral doublet bands",
+      "supports": "2026 年 118I 的新例，依据仍是能级和电磁跃迁（间接信号）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.03043",
+      "title": "Ren, Zhao, Meng: Dynamics of rotation in chiral nuclei (Phys. Rev. C 105, L011301)",
+      "year": 2022,
+      "quote": "are well reproduced without any adjustable parameters beyond the well-defined density functional",
+      "supports": "理论里程碑：三维格点上的含时计算重现 135Nd 双重带能量。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: nuclear chirality review（无关）；chiral doublet bands（nucl-ex，按日期）；128Cs g-factor chirality（0 条）；134Pr chirality；chiral bands 135Nd lifetime（0 条）；Frauendorf nuclear chirality；chirality wobbling triaxial nuclei",
+    "tinyfish（research_paper，2019 年起）: nuclear chirality review open questions g-factor 128Cs lifetime chiral doublet bands",
+    "tinyfish（research_paper，2018 年起）: chirality critical review Petrache Frauendorf alternative interpretation of chiral partner bands",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 年进展）: nuclear chirality lifetime measurement 2025 2026 evidence or reexamination（无相关结果）",
+    "lit.py fetch: Meng–Wang 2024、Grodner 2024、PRC 106 014318、PRC 113 L061304"
+  ],
+  "notes": "存在性一条没有记 claimed 或 solved：原文作者孟杰就是预言的提出者之一，他一方的综述算作者一方；许多实验组（133Ce、135Pr、118I 等，其中 133Ce 和 135Pr 论文的作者里有另一位预言者 Frauendorf，118I 论文有原文作者亓斌）直接使用「手性带」的说法，而 Grodner 等（不同小组）仍说只有间接信号（独立的依据主要是 2024 年 Frontiers of Physics 这一篇；PRC 106 014318 的作者里有孟杰，不算独立来源），综述说法不一，按规程记 unsolved。这是本篇最容易有分歧的地方：若把双重带的大量观测当作确认，这条会是 claimed 或 solved，整篇会随之变成部分解决或仍为未解决（记 claimed 时整篇不变）。新观测量一条：g 因子方法已演示，但测的唯一一个态是非手性的，没有达到原文说的「更直接地确认」，所以不记 solved。128Cs 的 g 因子首次发表于 2018 年的 PRL，只从 Meng–Wang 综述得知，没读原文。原文说目前流行的判据「不一定适用」于实际核，并入存在性一条。倾斜推转相对论平均场和多粒子转子模型是原文提到的在做的计划，写成里程碑。持怀疑态度的 Petrache 等「Risk of misinterpretation」一文发表于成书前，成书后没有查到系统否定手性的综述，有一本 2024 年的专书（Chirality and Wobbling in Atomic Nuclei）只见到检索摘录，没读到。"
+}

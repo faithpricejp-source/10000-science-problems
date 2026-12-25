@@ -1,0 +1,332 @@
+{
+  "id": "math-036",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "本篇列了仿射 Weyl 群胞腔理论里三个具名猜想和两个开放方向，成书后没有一个被确认闭合。Lusztig 的左胞腔个数公式有了「已被证明」的说法，记为有解决声称：2026 年 11 月 Boixeda Alvarez 与 Hoang 的预印本写明它已在 Bezrukavnikov–Losev 2023 年发表的工作里被隐含证明，但那篇论文自己没有这样说，也没有一份把一般情形写出来的证明（Lusztig 本人 2026 年修订的自述回顾这个等式时只说当年是实验观察到的）；特殊情形有新结果但多为预印本：次低双边胞腔含 |W0|/2 个左胞腔（时俭益的猜想），Xie–Zhou 2026 年对所有型给出统一证明；Hoang 2024 年在辛群 Sp(2n) 的设定下把个数写成 dim H*(B_e)^{A_e}。Lusztig 的左连通猜想在一般仿射型仍未解决（Jensen 2019）。时俭益的独异对合元猜想只在特殊情形得到验证，没有找到一般证明。B̃、C̃、D̃ 型胞腔的显式刻画到 2026 年仍限于个别胞腔和低秩情形。原文说的「正性条件缺失」，在等参数的一般考克斯特群上已由 Elias–Williamson（2014）补上。",
+  "subproblems": [
+    {
+      "name": "B̃、C̃、D̃ 型仿射 Weyl 群胞腔的组合刻画",
+      "statement": "Ã 型以外的经典型仿射 Weyl 群，其左胞腔和双边胞腔能否像 Ã_{n-1} 那样用 tabloid、划分一类的组合对象明确刻画。",
+      "status": "open_direction",
+      "progress": "没有可判真假的终点，按开放方向记。双边胞腔由 Lusztig 的幂幺类双射分类，但这个分类不给出胞腔元素的显式参数化。到 2026 年，显式描述仍限于最低双边胞腔（Shi）、仿射秩不超过 4 的情形，以及 B̃_n 的次低双边胞腔（Shi 的描述，Parkinson 2026 年预印本加细为唯一的长度可加分解）。"
+    },
+    {
+      "name": "Lusztig 的左胞腔个数公式",
+      "statement": "仿射 Weyl 群里与幂幺元 u 的共轭类对应的双边胞腔所含左胞腔的个数，等于 u 处 Springer 纤维的上同调在 u 的中心化子作用下不变部分的维数。",
+      "status": "claimed",
+      "progress": "有专家断言已证，但没有成文的一般证明。2026 年 11 月 Boixeda Alvarez 与 Hoang 的预印本写道：一般情形下左胞腔个数等于 dim H*(B_e)^{A_e}，这是 Lusztig 1983 年的猜想，已在 Bezrukavnikov 的工作里被隐含地证明，举的是 Bezrukavnikov–Losev 2023 年论文的命题 8.25，并说 Hoang 2024 的推论 3.13 讲得更直接。别的来源没有这样说：Lusztig 2021 年的文章把「双边胞腔里的右胞腔集合与典范基上的 F̄-轨道集合等同」的映射标为猜想性的；Bezrukavnikov–Losev（2020 年版预印本）则把有限集 Y 上的 A-轨道与左胞腔的对应作为命题给出；Lusztig 2026 年修订的自述回顾这个等式时只说当年是实验观察到的，没有提到证明。成书后的进展都在特殊情形，而且主要是预印本：次低双边胞腔含 |W0|/2 个左胞腔（Shi 提出猜想并证了上界，B̃_n 型证了等号；Xie–Zhou 2026 年 10 月的预印本对所有型给出统一证明，个数等于 Springer 纤维的欧拉示性数）；Hoang 2024 年的预印本在 G = Sp(2n) 的设定下把个数写成 dim H*(B_e)^{A_e}（推论 3.13），依据是左胞腔与有限集 Y_e 上的轨道一一对应（Bezrukavnikov–Losev）。最低双边胞腔含 |W0| 个左胞腔是成书前就有的结果（Shi 1987）。定向核实（2026-12-25）的结果：Bezrukavnikov–Losev 一文已发表（J. Amer. Math. Soc. 2023），但它的命题 8.25 只是轨道与左胞腔的对应，前提是 χ 为 distinguished、A 交换，文中没有个数公式；Hoang 的文章只查到 arXiv 预印本，推论 3.13 写在 Sp(2n) 的设定下，没有被称作 Lusztig 公式的「经典型情形」；Lusztig 自述里归给 Hoang 的是另一个陈述（Lusztig–Sommers 关于稳定化子群的猜想）。这两处我们核对到的范围都比一般情形窄，所以不记「已解决」；有专家署名的预印本断言已证，记「有解决声称」，占的是门槛 (c)：Bezrukavnikov–Losev 以外的学者在自己的论文里把它说成已证。弱点是我们翻开被引的两处看到的前提都比一般情形窄，一般情形怎样推出，没有人写出来；这一条把握低。还缺：一篇把一般情形的个数公式写成定理的论文，或评审论文、综述把它当已证结果引用。"
+    },
+    {
+      "name": "时俭益的独异对合元猜想",
+      "statement": "仿射 Weyl 群左胞腔 Γ 的独异对合元 d 等于 λ(x^{-1}, x)，其中 x 是 Γ 的任一最短元，λ(x^{-1}, x) 是乘积 T_{x^{-1}}T_x 的展开式里系数非零的 Bruhat 序最大元。",
+      "status": "unsolved",
+      "progress": "已知的都是特殊情形：全交换元所在的左胞腔（Shi）；单连线型仿射 Weyl 群里 a 值不超过 6 的左胞腔，其独异对合元可用最短元写出（Huang–Shi 2013 引 Shi 的定理）。仿射 A 型的独异对合元可用仿射矩阵球构造计算（Kim–Pylyavskyy 2019），但那不是对这个猜想的证明。没有找到一般证明，也没有找到 2019 年以后直接谈这个猜想现状的来源。"
+    },
+    {
+      "name": "Lusztig 的左连通猜想",
+      "statement": "仿射 Weyl 群的每个左胞腔都左连通：胞腔里任意两个室可由胞腔内的一列室连接，相邻两室有公共墙。",
+      "status": "unsolved",
+      "progress": "一般仿射型仍未解决（Jensen 2019）。已验证的仿射情形：仿射秩 2、Ã_n、最低双边胞腔里的胞腔、含唯一既约表达元素的双边胞腔、含全交换元的左胞腔、Ẽ8 中 a 值为 5、6 的左胞腔等。2026 年 11 月 Hexagon 上有一篇 AI 生成稿声称证明了有限 Weyl 群的情形（补上 D_n 型），平台标注没有任何部分经人核对，而且不涉及仿射型。"
+    },
+    {
+      "name": "非有限非仿射型考克斯特群与不等参数情形的胞腔",
+      "statement": "对既非有限型又非仿射型的考克斯特群，以及带不等参数的黑克代数，刻画胞腔并建立相应的结构理论。",
+      "status": "open_direction",
+      "progress": "等参数情形下原文说缺失的正性已经有了：Elias–Williamson 证明任意考克斯特系统的 Kazhdan–Lusztig 多项式系数非负（2014）。a 函数的有界性仍是猜想，双边胞腔是否总有限多个在 2006 年的综述里还不清楚。不等参数方面，Guilhot–Parkinson 2017 年对 G̃_2 型的全部参数证明了 Lusztig 的猜想 P1–P15；2026 年 11 月 Hexagon 上两篇 AI 生成稿声称对 B_n、B̃_n、C̃_n 和扩张仿射 Weyl 群的正整数权函数证明 P1–P15，未见独立复核。"
+    }
+  ],
+  "frontier": "左胞腔个数：没有找到来源说一般公式已证；最低双边胞腔 |W0| 个（Shi 1987），次低双边胞腔 |W0|/2 个（Xie–Zhou 2026，预印本，所有型），Sp(2n) 设定下的一般公式（Hoang 2024，预印本）。渐近环：Bezrukavnikov–Ostrik 证了 Lusztig 猜想的弱形式（允许中心扩张），后来的工作表明中心扩张一般去不掉。左连通：有限型里 A_n、B_n、二面体群和全部例外型已知成立，仿射型只在秩 2、Ã_n、最低双边胞腔等情形验证（Jensen 2019）；2026 年 11 月有 AI 生成稿声称证完有限型，平台标注未经人核对。独异对合元：全交换元情形和单连线型 a 值不超过 6 的情形有显式表达，仿射 A 型有矩阵球算法（2019）。B̃_n：次低双边胞腔的显式分解（Parkinson 2026，预印本）。一般考克斯特群：Kazhdan–Lusztig 多项式的正性已证（Elias–Williamson 2014）。不等参数：G̃_2 型全部参数下 P1–P15 成立（Guilhot–Parkinson 2017）；2026 年 11 月两篇 AI 生成稿声称把 P1–P15 推到 B̃_n、C̃_n 和扩张仿射 Weyl 群，平台分别标注「部分经人核对」和「没有任何部分经人核对」。原文顺带提到、称为「尚未被证实」的正特征表示论里的 Lusztig 猜想已有结论：Williamson 2013 年给出 SL_n 的许多反例（2017 年刊于 J. Amer. Math. Soc.）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1707.09368",
+      "title": "G. Lusztig: Comments on my papers (arXiv:1707.09368v9)",
+      "year": 2026,
+      "quote": "(1) Let W be an affine Weyl group. Then the number of left cells contained in the two-sided cell corresponding under the bijection in [86] to the conjugacy class of a unipotent element u in a reductive group over C of dual type to that of W is equal to the dimension of the part ot the cohomology of the Springer fibre at u invariant under the action of the centralizer of u.",
+      "supports": "Lusztig 本人对 1983 年左胞腔个数问题的表述（2026 年修订版里照录，没有评论现状）：个数等于 Springer 纤维上同调的中心化子不变部分的维数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1707.09368",
+      "title": "G. Lusztig: Comments on my papers (arXiv:1707.09368v9)",
+      "year": 2026,
+      "quote": "Show that A, B are in the same left cell if and only if there exists a sequence of alcoves A = A0 , A1 , ..., An = B (all in the same two sided cell) such that Ai , Ai+1 share a codimension 1 face for i = 0, 1, ..., n −1.",
+      "supports": "Lusztig 本人对 1983 年左连通问题的表述（同一文档，照录，没有说已解决）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1707.09368",
+      "title": "G. Lusztig: Comments on my papers (arXiv:1707.09368v9)",
+      "year": 2026,
+      "quote": "moreover experiments showed that dim H ∗ (Bx )A(x) (where Bx is the Springer fibre at a nilpotent x and A(x) is the =group of components of the centralizer of x in G) is equal to the number of left cells in the corresponding two-sided cell.",
+      "supports": "Lusztig 2026 年修订的自述里回顾 1980 年代的动机时对这个等式的说法：是实验观察到的；全文没有说它已被证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1707.09368",
+      "title": "G. Lusztig: Comments on my papers (arXiv:1707.09368v9)",
+      "year": 2026,
+      "quote": "From this paper one can see that for a unipotent element u ∈ G of type E8 with group of components of centralizer S5 , the various subgroups of S5 which arise as stabilizers of irreducible components of Bu are exactly the same (up to conjugacy) as the subgroups of S5 attached in [77] to the various left cells contained in the two sided cell of the Weyl group attached to u; (the analogous statement for classical types is conjectured in [298] and proved by Do Kien Hoang [2024]). The idea that left cells are related to Bu goes back to [56]; it is made explicit in [77], [251].",
+      "supports": "Lusztig 自述里提到 Hoang 的地方：由 Hoang 在经典型上证明的，是「Springer 纤维不可约分支的稳定化子群与 [77] 里附在（有限）Weyl 群左胞腔上的子群相符」这一陈述（Lusztig–Sommers 的猜想），不是仿射 Weyl 群的左胞腔个数公式。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1707.09368",
+      "title": "G. Lusztig: Comments on my papers (arXiv:1707.09368v9)",
+      "year": 2026,
+      "quote": "[298] G.Lusztig and E.Sommers, Constructible representations and Catalan numbers, arxiv:2403.02550, Pacific J.Math. 336-1 (2025), 339-349.",
+      "supports": "上一条里的 [298]：Lusztig–Sommers 的论文，猜想出自这里。"
+    },
+    {
+      "url": "https://www.ams.org/journals/notices/200605/fea-gunnells.pdf",
+      "title": "P. E. Gunnells: Cells in Coxeter Groups (Notices AMS 53(5))",
+      "year": 2006,
+      "quote": "Lusztig also conjectured [24, 3.6] that the number of left cells in a two-sided cell can be explicitly given in terms of the cohomology of Springer varieties [31].",
+      "supports": "成书前的综述：左胞腔个数公式是 Lusztig 的猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1712.07530",
+      "title": "G. Lusztig: Discretization of Springer fibres (arXiv:1712.07530v3)",
+      "year": 2021,
+      "quote": "(b) The set R(c) of right cells of W that are contained in c.",
+      "supports": "记号：R(c) 是双边胞腔 c 里的右胞腔集合（下一条引文用到）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1712.07530",
+      "title": "G. Lusztig: Discretization of Springer fibres (arXiv:1712.07530v3)",
+      "year": 2021,
+      "quote": "(f) ρ is the (conjectural) map in [L99, 17.1(c)] which identifies R(c) with the set of F̄ -orbits on Be (for the action of F̄ on Be induced by the conjugation action of F on Be );",
+      "supports": "2021 年 Lusztig 本人的说法：把 c 里的右胞腔集合 R(c) 与典范基 B_e 上的 F̄-轨道集合等同起来的映射仍标为猜想性的。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.10105",
+      "title": "Do Kien Hoang: Geometry of the fixed points loci and discretization of Springer fibers in classical types (arXiv:2405.10105v1)",
+      "year": 2024,
+      "quote": "A simple application of Theorem 3.6 is a formula for the number of left cells in a two-sided cell in affine Weyl group. In particular, let c the two-sided cell corresponding to the orbit of e (see Section 5.1). Then the number of left cells in c is the number of Qe -orbits (and hence Ae -orbit) in Ye (see, e.g., [BL20, Proposition 8.25]). This number is F1Ae , so we have obtained the following corollary. Corollary 3.13. The number of left cells in c is 1 X F1Ae (Be ) = dim H ∗ (Be )Ae",
+      "supports": "左胞腔个数公式的部分结果：在该文的设定下，双边胞腔 c 的左胞腔个数等于 dim H*(B_e)^{A_e}（推论 3.13）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.10105",
+      "title": "Do Kien Hoang: Geometry of the fixed points loci and discretization of Springer fibers in classical types (arXiv:2405.10105v1)",
+      "year": 2024,
+      "quote": "In this paper, we mainly work with type C (i.e., G = Sp(2n)). We often assume that the partition of e consists only of even parts. The case of a general nilpotent orbit in Sp(2n) and the case of types B, D will be explained in Section 9.",
+      "supports": "上一条推论的适用范围：全文主要在 C 型（G = Sp(2n)）、且常假设划分只含偶数部分的设定下做，B、D 型放在第 9 节另讲。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2005.10030",
+      "title": "R. Bezrukavnikov, I. Losev: Dimensions of modular irreducible representations of semisimple Lie algebras (arXiv:2005.10030v3；期刊版 J. Amer. Math. Soc., 2023)",
+      "year": 2020,
+      "quote": "Proposition 8.25. The following claims hold: (1) The A-orbits in Y are identified with the left (or right) cells inside the two-sided cell corresponding to O.",
+      "supports": "Hoang 推论所依赖的结论：有限集 Y 上的 A-轨道与该双边胞腔里的左胞腔一一对应。这是通向个数公式的一步，文中没有个数公式本身。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2005.10030",
+      "title": "R. Bezrukavnikov, I. Losev: Dimensions of modular irreducible representations of semisimple Lie algebras (arXiv:2005.10030v3；期刊版 J. Amer. Math. Soc., 2023)",
+      "year": 2020,
+      "quote": "From now on we assume that χ is distinguished and A is abelian.",
+      "supports": "命题 8.25 所在一段的前提：χ 是 distinguished、A 交换，不是对一般幂零元陈述的。"
+    },
+    {
+      "url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2005.10030",
+      "title": "OpenAlex 记录 W3027541533（Bezrukavnikov–Losev 一文的出版信息）",
+      "year": 2023,
+      "quote": "\"doi\":\"https://doi.org/10.1090/jams/1017\",\"title\":\"Dimensions of modular irreducible representations of semisimple Lie algebras\",\"display_name\":\"Dimensions of modular irreducible representations of semisimple Lie algebras\",\"alternate_titles\":[],\"publication_year\":2023,\"publication_date\":\"2023-03-16\"",
+      "supports": "该文已正式发表：DOI 10.1090/jams/1017（J. Amer. Math. Soc.），出版日期 2023-03-16。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.35795",
+      "title": "Xun Xie, Qifan Zhou: Number of left cells in the second lowest two-sided cell (arXiv:2610.35795v1)",
+      "year": 2026,
+      "quote": "We prove Shi's conjecture that the number of left cells in the second lowest two-sided cell of the affine Weyl group attached to a simply connected simple complex group $G$ is exactly $|W_0|/2$, where $W_0$ is the corresponding finite Weyl group.",
+      "supports": "次低双边胞腔的左胞腔个数恰为 |W0|/2（时俭益的猜想），对所有型统一证明；预印本。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.35795",
+      "title": "Xun Xie, Qifan Zhou: Number of left cells in the second lowest two-sided cell (arXiv:2610.35795v1)",
+      "year": 2026,
+      "quote": "Shi conjectured that this number is |W0 |/2 for Wa [Shi11, Conjecture 0.2]. He proved the upper bound |W0 |/2 in [Shi11, Theorem 5.10], and subsequently established the conjecture in type Ben [Shi23, Theorem 4.4].",
+      "supports": "该猜想此前的状态：Shi 证了上界 |W0|/2，并在 B̃_n 型证了等号。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.35795",
+      "title": "Xun Xie, Qifan Zhou: Number of left cells in the second lowest two-sided cell (arXiv:2610.35795v1)",
+      "year": 2026,
+      "quote": "The matrix size is exactly the number of left cells in c0 , namely |W0 | [Shi87].",
+      "supports": "最低双边胞腔含 |W0| 个左胞腔（Shi 1987）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.35795",
+      "title": "Xun Xie, Qifan Zhou: Number of left cells in the second lowest two-sided cell (arXiv:2610.35795v1)",
+      "year": 2026,
+      "quote": "Bezrukavnikov and Ostrik proved a weaker form of this conjecture by allowing central extensions of the point stabilizers [BO04]. Later, Bezrukavnikov, Dawydiak, and Dobrovolska [BDD23], and Qiu and Xi [QX23], showed that these central extensions cannot be omitted in general.",
+      "supports": "Lusztig 关于渐近环的猜想：Bezrukavnikov–Ostrik 证了允许中心扩张的弱形式，后来的工作表明中心扩张一般去不掉。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1901.02323",
+      "title": "L. T. Jensen: The ABC of p-Cells (arXiv:1901.02323v2)",
+      "year": 2019,
+      "quote": "It still appears to be open in finite type Dn and in general affine type: Conjecture 3.19. Every Kazhdan-Lusztig right cell in a Coxeter group is right-connected. In finite type, the conjecture is known to hold for all dihedral groups, in type An (see [KL79, §5]), Bn (see [Gar93, Theorem 3.5.9]) and in all exceptional types H3 , H4 , F4 , E6 , E7 and E8 (see [GH15, Example 7.3]).",
+      "supports": "2019 年的状态：连通性猜想在有限 D_n 型和一般仿射型仍未解决；有限型里二面体群、A_n、B_n 和全部例外型已知成立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1901.02323",
+      "title": "L. T. Jensen: The ABC of p-Cells (arXiv:1901.02323v2)",
+      "year": 2019,
+      "quote": "In affine type, it has been verified in affine rank 2 (see [Lus85, Theorem 11.3]), for W of type A en with n ⩾ 1 (see [Shi86, Theorem 18.2.1]), for Kazhdan-Lusztig right cells contained in the lowest Kazhdan-Lusztig two-sided cell (see [Shi88, Corollary 1.2]), for Kazhdan-Lusztig right cells contained in the Kazhdan-Lusztig two-sided cell of elements with a unique reduced expression (see [Lus83, Proposition 3.8]) and some other special cases (see for example [Xi89], [Shi02, Theorem 4.8] and [Shi06]).",
+      "supports": "仿射型已验证的情形：仿射秩 2、Ã_n、最低双边胞腔里的胞腔、含唯一既约表达元素的双边胞腔，以及另外一些特殊情形。"
+    },
+    {
+      "url": "https://ajc.maths.uq.edu.au/pdf/56/ajc_v56_p153.pdf",
+      "title": "Q. Huang, J.-Y. Shi: Left cells in the affine Weyl group Ẽ8 (Australas. J. Combin. 56)",
+      "year": 2013,
+      "quote": "Lusztig conjectured in [1] that any left cell Γ of an affine Weyl group is left-connected. The conjecture is supported by all the existing data. In the present paper, we prove that all the left cells Γ of E \u00028 with a(Γ) ∈ {5, 6} are left-connected, verifying Lusztig’s conjecture in our case.",
+      "supports": "左连通猜想的表述，以及 Ẽ8 中 a 值为 5、6 的左胞腔都左连通。"
+    },
+    {
+      "url": "https://ajc.maths.uq.edu.au/pdf/56/ajc_v56_p153.pdf",
+      "title": "Q. Huang, J.-Y. Shi: Left cells in the affine Weyl group Ẽ8 (Australas. J. Combin. 56)",
+      "year": 2013,
+      "quote": "when W is an affine Weyl group of simply-laced type and when Γ is a left cell of W with a(Γ) ⩽ 6, the second-named author described the distinguished involution in Γ in terms of elements of Emin (Γ) (see [17, Theorem A])",
+      "supports": "独异对合元的部分结果：单连线型仿射 Weyl 群里 a 值不超过 6 的左胞腔，其独异对合元可用最短元集合 E_min(Γ) 的元素写出。"
+    },
+    {
+      "url": "https://cfc.nankai.edu.cn/_upload/article/files/33/c9/99a45e764e18b406dc60b6f33ed6/a1135d72-062a-4d22-ba68-acc59984c196.pdf",
+      "title": "J.-Y. Shi: Fully commutative elements in the Weyl and affine Weyl groups（作者稿，南开大学组合数学中心存档；期刊版 J. Algebra, 2005）",
+      "year": 2005,
+      "quote": "In [16, Conjecture 8.10], we proposed a conjecture that any distinguished involution d of W should have the form λ(x−1 , x), where x is a shortest element in the left cell of W containing d, and λ(x−1 , x) is the unique maximal element y (under the Bruhat–Chevalley order) with fy 6= 0 in the P product Tx−1 Tx = z fz Tz , fz ∈ A.",
+      "supports": "时俭益独异对合元猜想的表述（作者本人转述）：d = λ(x^{-1}, x)，x 是 d 所在左胞腔的最短元。"
+    },
+    {
+      "url": "https://cfc.nankai.edu.cn/_upload/article/files/33/c9/99a45e764e18b406dc60b6f33ed6/a1135d72-062a-4d22-ba68-acc59984c196.pdf",
+      "title": "J.-Y. Shi: Fully commutative elements in the Weyl and affine Weyl groups（作者稿，南开大学组合数学中心存档；期刊版 J. Algebra, 2005）",
+      "year": 2005,
+      "quote": "So Theorem 4.3 verifies this conjecture for any distinguished involutions in Wc .",
+      "supports": "该猜想对全交换元集合 W_c 里的独异对合元成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.06668",
+      "title": "D. Kim, P. Pylyavskyy: Asymptotic Hecke algebras and Lusztig-Vogan bijection via affine matrix-ball construction (arXiv:1902.06668)",
+      "year": 2019,
+      "quote": "We show that AMBC gives a simple way to compute a distinguished (or Duflo) involution in each Kazhdan-Lusztig cell of affine symmetric groups.",
+      "supports": "仿射 A 型：仿射矩阵球构造给出计算每个胞腔里独异对合元的简单办法。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.25771",
+      "title": "J. Parkinson: Lusztig's asymptotic algebra and a cell factorisation for the second lowest two-sided cell in type B̃_n (arXiv:2610.25771v1)",
+      "year": 2026,
+      "quote": "This classification does not, however, provide explicit parametrisations of the elements of a cell or determine its asymptotic algebra. The latter records the leading coefficients of Kazhdan-Lusztig multiplication and retains the interactions between the left and right cells. Explicit descriptions of these structures remain difficult outside affine type A, the lowest two-sided cell, and low-rank cases",
+      "supports": "2026 年的状态：双边胞腔的分类不给出胞腔元素的显式参数化；显式描述在仿射 A 型、最低双边胞腔和低秩情形之外仍然困难。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.25771",
+      "title": "J. Parkinson: Lusztig's asymptotic algebra and a cell factorisation for the second lowest two-sided cell in type B̃_n (arXiv:2610.25771v1)",
+      "year": 2026,
+      "quote": "Various specific low rank cases in other affine types are known, including all irreducible cases of affine rank at most 4 (see [2, 11, 12, 13, 21, 31, 33, 34, 41]). Shi has determined the structure of the lowest two-sided cell in [30].",
+      "supports": "其他仿射型已知的情形：仿射秩不超过 4 的全部不可约情形，以及最低双边胞腔的结构（Shi）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.25771",
+      "title": "J. Parkinson: Lusztig's asymptotic algebra and a cell factorisation for the second lowest two-sided cell in type B̃_n (arXiv:2610.25771v1)",
+      "year": 2026,
+      "quote": "In this paper we study the second lowest two-sided cell ∆1 in the equal parameter extended affine Weyl group of type B̃n , uniformly for all ranks n ≥ 2. We refine Shi’s recent description [36] of ∆1 into a unique length-additive factorisation",
+      "supports": "B̃_n 型次低双边胞腔：把 Shi 新近的描述加细成唯一的长度可加分解（对所有秩 n ≥ 2 统一处理）。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2611.00406",
+      "title": "Qiyue Tang（贡献者）: A proof of Lusztig's connectedness conjecture in finite type (Hexagon 2611.00406v4)",
+      "year": 2026,
+      "quote": "We prove that every equal-parameter Kazhdan–Lusztig left cell in a finite Weyl group is connected by simple left multiplications.",
+      "supports": "AI 生成稿声称证明有限 Weyl 群的全部左胞腔左连通（只涉及有限型，不涉及本篇问的仿射型）。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2611.00406",
+      "title": "Qiyue Tang（贡献者）: A proof of Lusztig's connectedness conjecture in finite type (Hexagon 2611.00406v4)",
+      "year": 2026,
+      "quote": "Text origin: Primarily AI-generated. None of this contribution has been checked and understood by any human",
+      "supports": "平台标注：该稿主要由 AI 生成，没有任何部分经人核对理解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.0791",
+      "title": "B. Elias, G. Williamson: The Hodge theory of Soergel bimodules (arXiv:1212.0791; Ann. of Math. 180 (2014))",
+      "year": 2014,
+      "quote": "We prove Soergel's conjecture on the characters of indecomposable Soergel bimodules. We deduce that Kazhdan-Lusztig polynomials have positive coefficients for arbitrary Coxeter systems.",
+      "supports": "原文说的「正性条件缺失」在等参数情形已补上：任意考克斯特系统的 Kazhdan–Lusztig 多项式系数非负。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1012.0489",
+      "title": "M. V. Belolipetsky, P. E. Gunnells: Cells in Coxeter groups I (arXiv:1012.0489v4; J. Algebra 385 (2013))",
+      "year": 2014,
+      "quote": "The positivity and boundedness conjectures are widely believed to be true for any Coxeter group and are proved in a number important special cases",
+      "supports": "一般考克斯特群：a 函数有界性是猜想，只在若干特殊情形得证（2013 年发表时的说法；同一句里的正性猜想后来由 Elias–Williamson 证明）。"
+    },
+    {
+      "url": "https://www.ams.org/journals/notices/200605/fea-gunnells.pdf",
+      "title": "P. E. Gunnells: Cells in Coxeter Groups (Notices AMS 53(5))",
+      "year": 2006,
+      "quote": "For general Coxeter groups our knowledge is much more impoverished. First of all, it is not known if there are always only finitely many two-sided cells,",
+      "supports": "一般考克斯特群：连双边胞腔是否总是有限多个都不清楚（2006 年的说法）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.06551",
+      "title": "J. Guilhot, J. Parkinson: A proof of Lusztig's conjectures for affine type G̃_2 with arbitrary parameters (arXiv:1711.06551)",
+      "year": 2017,
+      "quote": "We prove Lusztig's conjectures ${\\bf P1}$--${\\bf P15}$ for the affine Weyl group of type $\\tilde{G}_2$ for all choices of parameters.",
+      "supports": "不等参数：G̃_2 型在全部参数选取下 Lusztig 的猜想 P1–P15 成立。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00205v3",
+      "title": "Qiyue Tang（贡献者）: Lusztig's conjectures for B_n, B̃_n, and C̃_n (Hexagon 2611.00205v3)",
+      "year": 2026,
+      "quote": "We prove Lusztig’s conjectures P1–P15 for every positive integer-valued weight function on the finite Coxeter group of type Bn and the nonextended affine Weyl groups of types Ben and Cen .",
+      "supports": "AI 生成稿声称：对 B_n、B̃_n、C̃_n 的所有正整数权函数证明 P1–P15。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2611.00205",
+      "title": "Qiyue Tang（贡献者）: Lusztig's conjectures for B_n, B̃_n, and C̃_n (Hexagon 2611.00205v3)",
+      "year": 2026,
+      "quote": "Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human",
+      "supports": "平台标注：主要由 AI 生成，只有部分内容经人核对理解。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2611.00411",
+      "title": "Qiyue Tang（贡献者）: A proof of Lusztig’s conjectures for extended affine Weyl groups (Hexagon 2611.00411v4)",
+      "year": 2026,
+      "quote": "We prove Lusztig’s conjectures P1–P15 for extended affine Weyl groups with positive integer-valued weight functions.",
+      "supports": "AI 生成稿声称：对扩张仿射 Weyl 群的正整数权函数证明 P1–P15。"
+    },
+    {
+      "url": "https://hexagonmath.org/abs/2611.00411",
+      "title": "Qiyue Tang（贡献者）: A proof of Lusztig’s conjectures for extended affine Weyl groups (Hexagon 2611.00411v4)",
+      "year": 2026,
+      "quote": "Text origin: Primarily AI-generated. None of this contribution has been checked and understood by any human",
+      "supports": "平台标注：主要由 AI 生成，没有任何部分经人核对理解。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.15962",
+      "title": "Boixeda Alvarez, Hoang: Affine Springer Fibers and Slodowy varieties (arXiv:2611.15962，预印本，2026-11-11)",
+      "year": 2026,
+      "quote": "This was conjectured by Lusztig in [Lus83, p. 3.6] and proved implicitly in work of Bezrukavnikov",
+      "supports": "两位专家在预印本里断言 Lusztig 的左胞腔个数猜想已被隐含证明（指 Bezrukavnikov–Losev 2023 的命题 8.25 和 Hoang 2024 的推论 3.13）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1309.5055",
+      "title": "Williamson: Schubert calculus and torsion explosion (arXiv:1309.5055；J. Amer. Math. Soc. 30 (2017) 1023–1046)",
+      "year": 2017,
+      "quote": "This observation gives many counterexamples to Lusztig's conjecture on the characters of simple rational modules for SL_n over a field of positive characteristic.",
+      "supports": "原文括号里提到的正特征表示论的 Lusztig 猜想：Williamson 给出 SL_n 的许多反例。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Kazhdan-Lusztig cells affine Weyl group（math.RT，2024 年起按日期）；left-connectedness left cells（无结果）；distinguished involutions affine Weyl group；distinguished involutions Kazhdan-Lusztig（2015 年起）；tensor categories attached to cells",
+    "lit.py arxiv --id: 2610.35795, 2405.10105, 2610.25771, 1901.02323, 1212.0791, 1707.09368",
+    "lit.py fetch: arXiv 2610.35795、2405.10105、2610.25771、1901.02323、1012.0489、math/0102220、2005.10030、1707.09368、1712.07530 全文；Gunnells 2006（Notices AMS）；Huang–Shi 2013（Australas. J. Combin.）；Shi 全交换元论文（南开存档）；Hexagon 2611.00406（摘要页和 PDF）、2611.00205、2611.00411",
+    "lit.py search（Crossref）: Fully commutative elements in the Weyl and affine Weyl groups（核对出版年）",
+    "lit.py wiki: Kazhdan–Lusztig polynomial（没有用作证据）",
+    "tinyfish: Lusztig conjecture \"number of left cells\" two-sided cell affine Weyl group Springer fiber cohomology \"A(u)\" invariants proved Bezrukavnikov Ostrik",
+    "tinyfish (2018 年以后): \"left cells\" affine Weyl group \"left-connected\" OR \"left connected\" Lusztig conjecture Shi \"distinguished involutions\" conjecture cells type \"C_n\" OR \"B_n\" open problem",
+    "tinyfish: Shi conjecture \"distinguished involution\" left cell \"shortest element\" affine Weyl group formula d = λ(w^{-1}, w)",
+    "tinyfish (hexagonmath.org, github.com；2026 年): Kazhdan-Lusztig left cells affine Weyl group conjecture Lusztig connectedness distinguished involutions number of left cells",
+    "tinyfish (2024 年以后): \"number of left cells\" two-sided cell affine Weyl group Lusztig conjecture Springer fiber cohomology proved",
+    "tinyfish (2019 年以后): distinguished involutions left cells affine Weyl group conjecture of Shi shortest element of left cell verified OR proved OR counterexample（没有直接谈该猜想现状的结果）",
+    "定向核实（6 次）: lit.py arxiv --id 2005.10030,2405.10105（429 失败）；lit.py search: Dimensions of modular irreducible representations of semisimple Lie algebras（Crossref 没有命中）；lit.py fetch: OpenAlex 单篇记录（arXiv 2005.10030、2405.10105 各一次）、OpenAlex 引用列表（cites:W4397028475）、arxiv.org/abs/2405.10105v2（404）",
+    "lit.py fetch（2026-12-25 二审后补查）: arXiv:2611.15962 全文查 conjectured by Lusztig；arXiv:1309.5055 摘要"
+  ],
+  "notes": "（1）整篇记「未解决」而不是「部分解决」：没有一个原文点名的猜想被闭合，左胞腔个数公式的新进展是特殊情形上的预印本结果，文献里也没有把它们称作该公式的部分解决；按规程「只有声称、没有已确认结果的不算部分解决」处理。这一点有斟酌余地：B̃_n 型次低双边胞腔的个数（Shi 2023）被 Xie–Zhou 2026 当作已确立的结果引用，Parkinson 2026 也沿用了 Shi 对这个胞腔的描述。（2）推断：Hoang 的推论由两条他当作已知引用的事实推出（左胞腔与 Y_e 上的轨道一一对应；Y_e 与 Springer 纤维 B_e 的等变 K 群相同），如果这两条对一般的 G 成立，公式对所有型都成立；但没有找到任何来源直接说「Lusztig 的左胞腔个数猜想已证」，Hoang 的文章也没有提 Lusztig 1983 年的问题。Bezrukavnikov–Ostrik 的原文查过，里面没有左胞腔个数的陈述。（3）公式和左连通问题的表述取自 Lusztig 2026 年 5 月修订的《Comments on my papers》，那里只是照录 1983 年的问题，没有评论现状；该文另一处回顾历史时说这个等式当年是实验观察到的，这是对往事的叙述，不是对现状的判断。关于胞腔与轨道的等同，参考的是他 2021 年《Discretization of Springer fibres》里的措辞；那里说的是胞腔与典范基上轨道的等同仍是猜想，原文没有直接谈个数公式；这个等同若成立可以推出个数公式，反过来推不出，所以它不能证明个数公式未证，这是我的推断。来源之间还有一处对不上：Bezrukavnikov–Losev 2020 年的预印本把轨道与左胞腔的对应当作已知结论（命题 8.25），Lusztig 2021 年的文章仍把类似的等同标为猜想；两处用的有限集定义不同，是否是同一件事我没有核清。（4）时俭益独异对合元猜想「仍未解决」是从找不到证明推出的，没有来源直接这么说。Shi 1990 年的综述原文抓不到，他个人主页上的 SURVEY1.pdf、cox3.pdf 都是 404，猜想的表述取自他后来论文里的转述；那篇论文读到的是没有日期的作者稿，年份按期刊版（J. Algebra，2005，Crossref 记录）写。（5）Belolipetsky–Gunnells 2013 年另外提了关于独异对合元递归结构的猜想，那是他们自己的，不是时俭益的，没有计入。（6）Hexagon 上三篇 AI 生成稿都只写进前沿，没有计入状态：两篇标注「没有任何部分经人核对」；另一篇标注「部分经人核对」，但出处说明里审核也是模型做的，没有署名作者说已核对全文，也没有他人复述，按规程够不上「声称已解决」。（7）原文开头提到的关于素特征下 Weyl 模分解的 Lusztig 猜想是背景，不是本篇的问题，没有核查。（9）定向核实（2026-12-25，6 次抓取）：a. Bezrukavnikov–Losev 一文的出版信息来自 OpenAlex 记录（DOI 10.1090/jams/1017，2023-03-16）；读到的正文是 arXiv v3，期刊版的编号和前提有没有改动没有核对。b. Hoang 的 arXiv:2405.10105 在 OpenAlex 里登记为预印本，没有期刊版；arXiv 上 v2 的地址是 404，即只有 v1。OpenAlex 可能滞后，「没有正式发表」是到这个记录为止的说法。c. OpenAlex 登记的引用这篇预印本的 4 篇全是 Hoang 本人参与的 arXiv 预印本，没有找到同行评审论文把「经典型的左胞腔个数公式」当作已成立的结果引用；OpenAlex 的引用索引不全，这是「没找到」，不是「没有」。Lusztig 自述里的「Do Kien Hoang [2024]」没有给出篇名，我推断指的是 Hoang 2024 年 9 月的另一篇预印本（arXiv:2409.04076，讲分支群在 Springer 纤维不可约分支上的作用），没有核实。arXiv 接口这次又是 429。 2026-12-25 二审（GPT）判整篇 partially_solved，理由有两条。一是左胞腔个数公式已解决，依据是 Boixeda Alvarez–Hoang 2026 年预印本里的一句话；核对属实，但证明没有成文、被引的命题带前提，不到 solved，改记 claimed。二是把原文括号里的正特征 Lusztig 猜想单列并按否证记已解决；那句话在原文里是说明胞腔表示有什么用，不是本篇问的问题，没有单列，结论写进了 frontier。整篇仍是 unsolved。"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "physics-287",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问能量在 1 PeV（10¹⁵ 电子伏）以上的宇宙线由哪些原子核组成；当时各实验结论互相矛盾，有的说成分不变，有的说逐渐变重，有的说很快全变成铁核。问题没有彻底解决，但膝区（约 3–4 PeV，能谱变陡处）进展很大：高海拔宇宙线观测站（LHAASO）2024 年起给出平均质量随能量的变化，并分别测出质子和氦的能谱，结果是平均质量先变轻、到膝之后转向变重，膝主要由质子等轻成分造成。更重的核在膝区还没有逐一测出，更高能量处的成分仍受空气簇射模型不确定性的限制。",
+  "posed": "总的说来，宇宙线界努力了50多年，宇宙线成分的问题仍然没有彻底解决。",
+  "frontier": "（1）平均质量：LHAASO 2024 年在 0.3–30 PeV 测得膝在 3.67 PeV；平均对数质量从 0.3 PeV 处的 1.7 降到 3 PeV 处的 1.3，过膝后转为变重。（2）分成分能谱：LHAASO 2025 年测出 0.15–12 PeV 的质子谱，在 3 PeV 附近达到顶峰后急剧变陡；同年的预印本测出 0.16–13 PeV 的氦谱，约 7 PeV 处变陡；质子在 0.7 PeV 以上成为最多的成分，约 5 PeV 以上又被氦超过。（3）还没分清的部分：外部学者 Evoli 2026 年的综述按 LHAASO 数据估算，膝处质子和氦合起来约占 64%，其余是一个没有分辨开的较重成分。（4）更高能量：KASCADE-Grande 在约 100 PeV 看到重成分的膝；望远镜阵列的 TALE 实验 2026 年报告成分到 10¹⁷ 电子伏一直变重，之后质子比例上升；奥格天文台 2026 年报告约 10^18.4 电子伏以上平均质量增大。（5）直接测量：悟空卫星（DAMPE）测到碳、氧、铁谱直到约 100 TV（铁约 60 TV）刚度，仍在膝以下。（6）瓶颈：模拟空气簇射的强子作用模型仍有系统误差，算出的缪子数少于实测（「缪子之谜」）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2508.21692",
+      "title": "Kang, Haungs: The cosmic-ray spectrum in the PeV to EeV energy range（综述）",
+      "year": 2025,
+      "quote": "However, a general agreement does not exist yet,",
+      "supports": "综述：各实验的全粒子谱在误差内一致，但对膝由哪种质量成分造成还没有一致意见（页面双栏交错，引文截在换栏之前，后文为 on the chemical mass component for the knee）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.28751",
+      "title": "Evoli: A new view of the cosmic-ray knee after LHAASO",
+      "year": 2026,
+      "quote": "A substantial unresolved component is therefore needed, with an effective mass at or below that of carbon, markedly lighter than in standard composition models",
+      "supports": "LHAASO 以外的作者：膝处除质子和氦外还有一个未分辨的成分。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.28751",
+      "title": "Evoli: A new view of the cosmic-ray knee after LHAASO",
+      "year": 2026,
+      "quote": "A remarkable advance of this measurement is its weak dependence on the HIM, traditionally a major source of uncertainty in air-shower studies of the knee.",
+      "supports": "LHAASO 的平均质量测量对强子作用模型（HIM）的依赖较弱，这正是原文指出的主要困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.10010",
+      "title": "LHAASO: All-Particle Energy Spectrum and Mean Logarithmic Mass from 0.3 to 30 PeV (Phys. Rev. Lett. 132, 131002)",
+      "year": 2024,
+      "quote": "These findings suggest that the knee observed in the all-particle spectrum corresponds to the knee of the light component, rather than the medium-heavy components.",
+      "supports": "一手来源：膝对应轻成分的膝；平均对数质量先降后升。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.14447",
+      "title": "LHAASO: Precise measurements of the cosmic ray proton energy spectrum in the knee region (Science Bulletin 70, 4173)",
+      "year": 2025,
+      "quote": "The proton spectrum shows significant hardening relative to low-energy extrapolations, culminating at 3 PeV, followed by sharp softening.",
+      "supports": "一手来源：膝区质子能谱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.05013",
+      "title": "LHAASO: Precise Measurement of the Cosmic Ray Helium Spectrum above 0.1 PeV",
+      "year": 2025,
+      "quote": "The helium spectrum shows a significant hardening centered at $E \\simeq$ 1.1~PeV, followed by a softening at $\\sim$ 7 PeV, indicating the appearance of a helium `knee'.",
+      "supports": "一手来源：膝区氦能谱。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.41198",
+      "title": "Zhang, Cao: The Galactic Cosmic-Ray Knee in the LHAASO Era",
+      "year": 2026,
+      "quote": "The origin of the Galactic cosmic-ray (CR) knee remains unresolved, largely because measurements of individual nuclear spectra around the knee have been limited",
+      "supports": "原文作者之一曹臻参与的 2026 年论文：膝的起源未解决，主要因为单个核素谱的测量有限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.21646",
+      "title": "Kang et al.: Cosmic ray energy spectra derived from KASCADE-Grande data using post-LHC hadronic interaction models",
+      "year": 2025,
+      "quote": "We observed a knee-like structure in the heavy mass component at around 100 PeV and an ankle-like structure in the light component.",
+      "supports": "约 100 PeV 处重成分的膝。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.14804",
+      "title": "Telescope Array: mass composition from 10^16.5 to 10^18.5 eV with the TALE hybrid detector (Phys. Rev. D 113, 062003)",
+      "year": 2026,
+      "quote": "Up to this energy, the composition becomes increasingly heavy, characterized by a growing dominance of heavy nuclei and a steadily decreasing fraction of light primaries. Beyond this energy, the proton fraction increases significantly with energy.",
+      "supports": "约 10¹⁷ 电子伏前后成分的变化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.12598",
+      "title": "Pierre Auger: Depth of Maximum of Air-Shower Profiles above 10^17.7 eV",
+      "year": 2026,
+      "quote": "above ~10^18.4 eV, the average cosmic-ray mass increases, accompanied by a steadily decreasing diversity in the elemental composition.",
+      "supports": "更高能量处平均质量增大。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36949",
+      "title": "Vícha: UHECR Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
+      "year": 2026,
+      "quote": "The interpretation of ultra-high-energy cosmic-ray measurements in terms of primary mass composition is limited by uncertainties in the modelling of hadronic interactions in extensive air showers",
+      "supports": "2026 年 12 月：最高能段的成分判断仍受模型不确定性限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.06148",
+      "title": "Albrecht et al.: The Muon Puzzle (Astrophys. Space Sci. 367, 27)",
+      "year": 2021,
+      "quote": "Air shower simulations with state-of-the-art QCD models show a significant muon deficit with respect to measurements; this is called the Muon Puzzle.",
+      "supports": "模拟的缪子数少于实测。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.05409",
+      "title": "DAMPE: Charge-dependent spectral softenings of primary cosmic-rays below the knee",
+      "year": 2025,
+      "quote": "Here we report direct measurements of the carbon, oxygen, and iron spectra from ~20 gigavolts to ~100 teravolts (~60 teravolts for iron) with 9 years of on-orbit data collected by the Dark Matter Particle Explorer.",
+      "supports": "空间直接测量达到的范围。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0812.0322",
+      "title": "KASCADE: Energy Spectra of Elemental Groups, Update on the Unfolding Analysis (Astropart. Phys. 31, 86)",
+      "year": 2008,
+      "quote": "The results have shown a strong dependence of the relative abundance of the individual mass groups on the underlying model.",
+      "supports": "成书前的基线：KASCADE 已提出膝由轻成分造成，但各成分比例强烈依赖模型。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起）: cosmic ray mass composition knee region review 2025 2026 LHAASO proton knee model dependence uncertainty not consistent KASCADE IceTop",
+    "lit.py arxiv（按日期排序）: LHAASO knee；cosmic ray mass composition knee；Auger mass composition Xmax；LHAASO helium spectrum knee",
+    "lit.py arxiv: KASCADE energy spectra elemental groups cosmic rays unfolding（查成书前基线）",
+    "lit.py arxiv --id: 2403.10010、2505.14447、2105.06148、1906.04317、2511.05409、astro-ph/0505413",
+    "lit.py fetch: arXiv 2610.28751、2609.32649、2508.21692、2611.41198 全文（按关键词读段落）"
+  ],
+  "notes": "为什么记 unsolved 而不是 partially_solved：膝区的平均质量走向和质子、氦能谱是实质突破，但都出自 LHAASO 一家，原文作者之一曹臻就是 LHAASO 论文的作者，按规程不能只凭提出方判解决；没有查到别家综述宣布膝区成分已定。LHAASO 以外的两篇来源说法也不一：Evoli 2026 认为结果有利于「质子造成膝」，Kang 与 Haungs 的综述（期刊网上日期 2024 年 6 月，写作时可能没有充分纳入 LHAASO 的结果，这是推断）说还没有一致意见。若审稿人认为「膝区平均质量怎样变」可以单列并算已解决，整篇会变成部分解决，这是最可能被改判的地方。对象具体（1 PeV 以上的成分）、可以测量，所以记 unsolved 而不是 open_direction。成书前基线：KASCADE 2005 年和 2008 年 12 月的分析已得出膝由轻元素谱变陡造成，所以「膝由轻成分造成」这个说法本身不是成书后首次提出，新的是测量精度和对模型依赖的减弱。没有单列的句子：「极端朝前区的次级粒子的数目和能量分布在加速器的实验中尚无确切数据」是成分定不下来的原因之一，属于同一问题的一步，LHCf、TOTEM 等成书后的测量见同卷 physics-268；若单列并比照该篇记部分解决，本篇整篇也会变成部分解决。各阵列结论不一致是同一问题的表现，并入顶层问题。LHC 两个实验和「今后几年内有希望取得突破」是计划和预言。「膝」的成因是另一个问题，原文写明参看别处。全球样条拟合（Fedynitch 等 2026）读到的段落说各实验数据在校准能量标度后总体相容，仍指出 LHAASO 的通量与平均质量两项分析之间有张力，因双栏交错没有逐字引用。氦谱和悟空的 arXiv 版注明是预印本，悟空一文检索显示 2026 年已在《自然》发表，正式版没有读。"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "physics-054",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "按超新星爆发率推算，银河系里该有的超新星遗迹远多于已找到的，大部分「失踪」了。原文说原因还不清楚。成书后新一代射电巡天找到大量又暗又大的候选体，已确认的遗迹从近 270 个增加到 310 个，候选体又有三百多个，缺口明显缩小；多数作者倾向认为主要是巡天灵敏度不够和银道面上的混淆把暗遗迹漏掉了。但候选体大多还没有证实，2026 年的综述仍把「已知数比预期少两三倍以上，是观测偏差还是普查不全」列为开放问题。原文着重讲的低能量爆炸由什么恒星产生，也没有定论。",
+  "subproblems": [
+    {
+      "name": "大部分银河系超新星遗迹为什么没有找到",
+      "statement": "原文：按每 30–50 年一次爆发、寿命约百万年推算，银河系应有两三万个遗迹，只探测到近 270 个；原因可能是年老变暗、在低密度星风泡中很快消散、爆发能量本来就低，或几者兼有。",
+      "posed": "目前关于失踪的超新星遗迹的疑问正在讨论之中，还远没有定论",
+      "status": "unsolved",
+      "progress": "缺口缩小，原因没有定论。格林星表 2024 年版收 310 个。南非 MeerKAT 银道面巡天 2024 年报出 237 个新候选体，作者说若全部证实，巡天区内的已知遗迹约翻一倍，能补上大部分缺口，并认为差额很可能来自缺少灵敏的射电连续谱数据和银道面的混淆。澳大利亚 ASKAP 巡天 2025 年又给出 6 个新遗迹、37 个新候选体，作者预计失踪的主要是中低面亮度的遗迹，也指出环境差异影响遗迹在射电上可见的时间，使应有总数本身难定，缺口有多大也有争论。2026 年综述仍把这一问题列在开放问题里。"
+    },
+    {
+      "name": "低能量（亚能）超新星爆炸由什么前身星产生",
+      "statement": "原文：亚能爆发的前身星有四种猜想：8–12 倍太阳质量恒星的电子俘获坍缩，25–40 倍太阳质量恒星坍缩并回落成黑洞，吸积诱导坍缩的白矮星，并合诱导坍缩的双白矮星；理论和观测上都没有研究清楚。",
+      "posed": "而无论是理论上还是观测上，这些方面还没有研究清楚",
+      "status": "unsolved",
+      "progress": "天平偏向质量较低的大质量恒星，但机制未定。对低光度 II-P 型超新星的研究（2014 年）认为多数、很可能全部来自 10–15 倍太阳质量的恒星，不支持把它们当作更大质量恒星回落成黑洞的看法。电子俘获超新星：2020 年有论文称 SN 2018zd 具备全部六项特征，2021 年另一组认为它是低质量红超巨星的铁核坍缩，双方分歧部分来自宿主星系距离不准。2026 年的搜寻又挑出 10 个候选体，推得爆发能约 (0.4–2.7)×10⁵⁰ 尔格，作者称在此之前除蟹状星云的前身外只有 SN 2018zd 一个有说服力的候选体，并说要确证还需光谱跟踪。"
+    }
+  ],
+  "frontier": "（1）已确认遗迹：格林星表由 2009 年的 274 个增到 2024 年的 310 个。（2）候选体：MeerKAT 巡天新报 237 个，综述称新一代射电望远镜带来的候选体使银河系可能的遗迹数增加一倍以上；需要偏振或谱指数证认。（3）现有估计的应有数目是一千到几千个，低于原文写的两三万个，两者对「可探测的寿命」取法不同；按新的估计缺口约为两三倍以上。（4）光学深曝光也在银道面以外找到新的遗迹。（5）年轻遗迹：2025 年的论文转述，X 射线探测到的较年轻遗迹没有缺口，与原文「两千年内的也缺」的说法不同。（6）原文举的亚能遗迹 DA 530，2022 年重测距离至少约 4.4 千秒差距。（7）电子俘获超新星从理论预言走到有具体候选体，但还没有一例得到公认。还缺：候选体的逐个证认，以及能算清选择效应的族群模型。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2606.26889",
+      "title": "Ingallinera et al.: Supernova remnants in the new radio astronomy era (arXiv:2606.26889)",
+      "year": 2026,
+      "quote": "it remains uncertain whether the current number of known or candidate Galactic SNRs–at least a factor of 2–3 lower than expected from stellar evolution models–reflects observational biases or an incomplete census",
+      "supports": "2026 年综述把失踪遗迹的原因列为开放问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2606.26889",
+      "title": "Ingallinera et al.: Supernova remnants in the new radio astronomy era (arXiv:2606.26889)",
+      "year": 2026,
+      "quote": "New SNR candidates have been identified, more than doubling the number of possible Galactic SNRs",
+      "supports": "新候选体使可能的银河系遗迹数增加一倍以上。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.03367",
+      "title": "Green: An updated catalogue of 310 Galactic supernova remnants and their statistical properties (arXiv:2411.03367)",
+      "year": 2024,
+      "quote": "A revised catalogue of 310 Galactic supernova remnants (SNRs) is presented, along with some statistics of their properties.",
+      "supports": "2024 年已确认遗迹 310 个。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0905.3699",
+      "title": "Green: A revised Galactic supernova remnant catalogue (BASI 37, 45)",
+      "year": 2009,
+      "quote": "A revised catalogue of 274 Galactic supernova remnants (SNRs) is presented",
+      "supports": "成书时已确认遗迹 274 个。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.16607",
+      "title": "Anderson et al.: Supernova Remnant Candidates Discovered by the SARAO MeerKAT Galactic Plane Survey (A&A 693, A247)",
+      "year": 2024,
+      "quote": "If the 237 candidates are confirmed as true SNRs, it would approximately double the number of known Galactic SNRs in the survey area, alleviating much of the difference between the known and expected populations.",
+      "supports": "237 个新候选体若证实可大幅缩小缺口；前提是证实。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2409.16607",
+      "title": "Anderson et al.: Supernova Remnant Candidates Discovered by the SARAO MeerKAT Galactic Plane Survey (A&A 693, A247)",
+      "year": 2024,
+      "quote": "The difference between the identified population of Galactic SNRs and the expected number is likely due to a lack of sensitive radio continuum data and confusion in the Galactic plane",
+      "supports": "作者认为缺口很可能来自灵敏度不足与混淆（用词为 likely，不是定论）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2409.16607",
+      "title": "Anderson et al.: Supernova Remnant Candidates Discovered by the SARAO MeerKAT Galactic Plane Survey (A&A 693, A247)",
+      "year": 2024,
+      "quote": "suggested that there actually may be a few thousand Galactic SNRs based on the population detected to date and on SNR search selection effects.",
+      "supports": "按选择效应估计，应有数目可能是几千个。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2409.16607",
+      "title": "Anderson et al.: Supernova Remnant Candidates Discovered by the SARAO MeerKAT Galactic Plane Survey (A&A 693, A247)",
+      "year": 2024,
+      "quote": "Although this is still fewer than expected for a Milky Way-type galaxy, the discrepancy is far less severe than it was a few years ago.",
+      "supports": "加上候选体仍少于预期，但缺口已大为缩小。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2507.19625",
+      "title": "Ball et al.: A Catalog of Galactic SNRs and SNR Candidates from the EMU/POSSUM Radio Sky Surveys. I (ApJ 988)",
+      "year": 2025,
+      "quote": "We expect the missing Galactic SNR population to be mostly comprised of medium to low surface brightness sources.",
+      "supports": "预计失踪者多为中低面亮度的遗迹。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2507.19625",
+      "title": "Ball et al.: A Catalog of Galactic SNRs and SNR Candidates from the EMU/POSSUM Radio Sky Surveys. I (ApJ 988)",
+      "year": 2025,
+      "quote": "though there is debate over the size of this discrepancy. Interestingly, there is no discrepancy for X-ray-detected SNRs",
+      "supports": "缺口大小有争论；X 射线探测到的年轻遗迹没有缺口。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2507.19625",
+      "title": "Ball et al.: A Catalog of Galactic SNRs and SNR Candidates from the EMU/POSSUM Radio Sky Surveys. I (ApJ 988)",
+      "year": 2025,
+      "quote": "the exact size of the radio-observable Galactic SNR population is difficult to determine because of the effect of environmental variations on radio-observable lifetime",
+      "supports": "环境影响遗迹可见时间，应有总数难定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.19625",
+      "title": "Ball et al.: A Catalog of Galactic SNRs and SNR Candidates from the EMU/POSSUM Radio Sky Surveys. I (ApJ 988)",
+      "year": 2025,
+      "quote": "We also present six new SNRs and 37 new SNR candidates.",
+      "supports": "ASKAP 巡天新增的遗迹与候选体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.26666",
+      "title": "Fesen et al.: Optical Discovery of New and Candidate Galactic Supernova Remnants (arXiv:2608.26666)",
+      "year": 2026,
+      "quote": "We report the discovery of new and candidate Galactic supernova remnants made through over 2000 hours of H$α$ and [O III] imaging using amateur class instrumentation.",
+      "supports": "2026 年光学成像也找到新的遗迹和候选体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.5426",
+      "title": "Spiro et al.: Underluminous Type II Plateau Supernovae: II. Pointing towards moderate mass precursors (MNRAS 2014)",
+      "year": 2014,
+      "quote": "We find that the majority of LL SNe IIP, and quite possibly all, originate in the core-collapse of intermediate mass stars, in the mass range 10-15 solar masses.",
+      "supports": "低光度 II-P 型超新星多数或全部来自 10–15 倍太阳质量的恒星。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.02176",
+      "title": "Hiramatsu et al.: The electron-capture origin of supernova 2018zd (Nature Astronomy 2021)",
+      "year": 2020,
+      "quote": "show that supernova 2018zd is the only known supernova having strong evidence for or consistent with all six",
+      "supports": "主张 SN 2018zd 是电子俘获超新星。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.12943",
+      "title": "Callis et al.: How low can you go? SN 2018zd as a low-mass Fe core-collapse supernova (arXiv:2109.12943)",
+      "year": 2021,
+      "quote": "While SN 2018zd has previously been proposed as an electron-capture SN, we suggest that it is an Fe core-collapse from a low mass red supergiant progenitor.",
+      "supports": "另一组持相反看法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.14044",
+      "title": "Sato et al.: Electron-capture Supernova Candidates from Light Curves (ApJ 1004, 156)",
+      "year": 2026,
+      "quote": "To robustly identify ECSNe and refine this ratio, spectroscopic follow-ups of ECSN candidates around the middle of the plateau are essential.",
+      "supports": "到 2026 年电子俘获超新星仍只有候选体，确证还需光谱跟踪。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.14044",
+      "title": "Sato et al.: Electron-capture Supernova Candidates from Light Curves (ApJ 1004, 156)",
+      "year": 2026,
+      "quote": "Nevertheless, only one convincing candidate, SN~2018zd, has been proposed other than SN~1054, the progenitor of the Crab Nebula.",
+      "supports": "此前除蟹状星云前身外只有一个有说服力的候选体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.12207",
+      "title": "Booth et al.: A New Distance to the Supernova Remnant DA 530 Based on HI Absorption of Polarized Emission (ApJ 941)",
+      "year": 2022,
+      "quote": "Based on the radio and X-ray characteristics of DA 530, we conclude that the minimum distance is 4.4$^{+0.4}_{-0.2}$ kpc.",
+      "supports": "原文举的 DA 530 的新距离下限。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起）: missing Galactic supernova remnants new candidates radio survey MeerKAT ASKAP GLEAM",
+    "tinyfish（research_paper，2019 年起）: low-energy supernova progenitors electron-capture supernova Crab low-luminosity Type IIP",
+    "tinyfish（research_paper，2020 年起）: total number of Galactic SNRs expected discrepancy low density environment superbubble 2024 2025 2026（只返回两条不相关的）",
+    "lit.py arxiv: missing supernova remnants（按日期）；supernova remnant candidates Galactic（按日期）；Green catalogue；electron-capture supernova 2018zd；DA 530；HI shells old supernova remnants；--id 1401.5426、2608.26666",
+    "lit.py fetch: ar5iv 2606.26889、2507.19625、2409.16607（A&A 页面被拦截，改读 arXiv 版）",
+    "lit.py wiki: Supernova remnant（条目没有谈遗迹数目的缺口）"
+  ],
+  "notes": "（1）引言里列的钛 44 产量、蟹状星云类遗迹缺壳层、哪些遗迹有致密星、与分子云的作用、宇宙线加速、物质能量向星系晕输运等，原文说「在三篇系列短文中分别介绍」，本篇只讲失踪遗迹，因此不单列。（2）第二个子问题与题目的关系：原文把亚能爆发当作遗迹失踪的三个可能原因之一并展开讲，末尾专门说理论和观测上都没有研究清楚。（3）三个可能原因里的第二个（在低密度星风泡中消散）没有查到成书后专门量化它在失踪数里占多少的论文，这一点未写进结论。（4）应有数目从两三万变成一千到几千，两种估计取的遗迹寿命不同，这是我的理解，来源没有直接对照。（5）Spiro 一文的低光度超新星与原文提到的 SN 1997D 同类，摘要本身没有点名 SN 1997D；「不支持把它们当作更大质量恒星回落成黑洞」是我据其质量范围作的推断，不是来源原话。"
+}

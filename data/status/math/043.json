@@ -1,0 +1,171 @@
+{
+  "id": "math-043",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "claimed",
+  "confidence": "medium",
+  "summary": "原文问的是 Bass 1960 年记下的（小）有限维数猜想：域上的有限维代数 Λ，投射维数有限的有限生成模的投射维数有没有统一的上界（fin.dim Λ < ∞）。成书后十几年只是对越来越多的代数类证明它成立，直到 2026 年 6 月专家的文章仍写「一般情形开放」。2026 年 9 月 23 日 OpenAI 公布了一份由其内部模型生成的手稿，构造出复数域上一个有限维代数，它的有限维模的有限投射维数无界，即 fin.dim = ∞，声称否证了这个猜想；仓库附有主结果的 Lean 形式化。手稿没有经同行评审发表，2026 年 11 月领域学者的预印本仍称它「未经核实」，所以记为「有解决声称，待确认」。",
+  "posed": "综上所述, 关于有限维数猜想的研究虽然取得了一些进展, 但离完全解决还有很远的距离.",
+  "solution": {
+    "result": "否证（声称）：存在复数域上的有限维含幺代数 A，对每个整数 m ≥ 1 都有有限维左 A-模 N_m 满足 2m−2 ≤ pd N_m < ∞，于是 fin.dim A = ∞，小有限维数猜想不成立。",
+    "authors": "OpenAI（机构署名的手稿，署期 2026-09-23，由未具名的内部模型生成）；后续改写：Qiyue Tang（Hexagon 2610.00140，推广到任意域）、Andy Jiang（Hexagon 2610.00232，另一个特征零的例子）",
+    "year": 2026,
+    "method": "手稿分三步。第一步造一个有限表现的群代数 R、一个中心幂等元 e 和一个自同构 α，使「取 eY 再沿 α 扭转」这个函子 H 有一族有限维模 Y_m：恰好能迭代 m−1 次不为零、第 m 次为零。第二步把 R 的二次表现编码成一个三个顶点、整体维数不超过 2 的有向代数 B，并构造一个固定的有界 B-双模复形 P，使 P 与模 M(Y) 的导出张量积等于 M(H(Y)) 加上它平移三位的副本，从而用一个张量函子在有限维代数上模拟 H。第三步取整体维数有限的乘积代数 D 和 D-双模 X，令 A = D ⋉ X（平凡扩张）；A-模的 bar 分解按 X 出现的次数分裂，导出张量函子 F 的迭代最终为零就得到投射维数有限，第 r 次迭代不为零就得到投射维数至少为 r。对 N_m = M(Y_m) 有 F^{2m} N_m = 0 而 F^{2m−2} N_m ≠ 0，给出定理。"
+  },
+  "frontier": "已有的确认：（1）形式化。OpenAI 仓库的 Lean 库里有主结果的形式化，并给出供第三方用 Comparator 工具核对的命题文件：存在复数域上的有限维代数，小有限维数为无穷，且对每个 m 有投射维数有限而不小于 2m−2 的有限生成模。（2）复述和沿用。Chen–Chen–Wen–Xia 2026 年 12 月的 arXiv 论文把 OpenAI 的定理当作已有构造来复述，这篇论文的作者声明自己稿件里的证明逐一核对过；Enomoto 2026 年 12 月否证 Gorenstein 对称猜想的稿子给出左边小有限维数有限、右边无穷的代数，但稿子自述几乎全由 AI 完成、平台标注只有部分经人理解；Tang 的改写稿把构造推广到任意域，平台标注没有任何部分经人理解；Jiang 的另一个例子自述没有核对所用的表示论结论。（3）保留意见。Giatagantzidis、Marczinzik 等六人 2026 年 11 月的预印本称这是 OpenAI 宣布的「未经核实的计算」。还缺什么：同行评审的发表；领域专家对证明本身、或对「Lean 里形式化的命题就是原猜想的否定」的公开确认（我没有自己编译核对）。什么时候改成「已解决（否证）」：有同行评审刊物上的论文把这个反例当作已成立的结果引用，或专家综述、问题列表写明猜想已被否证。反例之前十几年的进展（都没有闭合猜想）：Rickard 证明若内射模生成无界导出范畴则猜想对该代数成立；Cummings 证明猜想对全体有限维代数成立等价于「一侧有限则另一侧也有限」；Hanson–Igusa 否证了能推出本猜想的 φ-维数猜想。另外两份 2026 年秋的预印本不改变结论：Liang Chen 声称否证「大」有限维数猜想（允许任意模，那个例子的小有限维数是 2，不是原文问的）；Chen–Chen–Wen–Xia 声称驯顺代数的表示维数不超过 3、因而满足本猜想（只是又一类代数）。",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf",
+      "title": "OpenAI: An algebra of infinite little finitistic dimension（OpenAI Math 仓库手稿，署期 2026-09-23）",
+      "year": 2026,
+      "quote": "We construct a finite-dimensional complex algebra whose finite-dimensional modules have unbounded finite projective dimensions. This disproves the little finitistic-dimension conjecture.",
+      "supports": "一手来源：手稿声称构造出小有限维数无穷的复有限维代数，否证小有限维数猜想。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf",
+      "title": "OpenAI: An algebra of infinite little finitistic dimension（OpenAI Math 仓库手稿，署期 2026-09-23）",
+      "year": 2026,
+      "quote": "Eventual vanishing of F r N yields finite projective dimension, while a nonzero rth iterate forces projective dimension at least r.",
+      "supports": "方法的最后一步：导出张量函子 F 的迭代最终为零给出投射维数有限，第 r 次迭代非零给出下界 r。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "openai/math 仓库 README（无日期，2026 年读到的版本）",
+      "year": 2026,
+      "quote": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.",
+      "supports": "手稿由 OpenAI 未具名的内部模型生成。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "openai/math 仓库 README（无日期，2026 年读到的版本）",
+      "year": 2026,
+      "quote": "This collection includes results at different stages of verification. Not all have accompanying Lean formalizations.",
+      "supports": "仓库里的结果核对程度不一，不是每一篇都有 Lean 形式化。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/198.md",
+      "title": "openai/math 仓库 lean/docs/198.md：第 198 号结果的形式化范围说明（无日期，2026）",
+      "year": 2026,
+      "quote": "The formalized counterexample is a finite-dimensional complex algebra with a finitely generated module of projective dimension at least $2m-2$ and still finite for every $m\\ge1$.",
+      "supports": "主结果（复有限维代数、投射维数有限而不小于 2m−2 的有限生成模）已在 Lean 中形式化。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/LittleFinitistic.lean",
+      "title": "openai/math 仓库 lean/ComparatorChallenges/LittleFinitistic.lean：供 Comparator 核对的命题（无日期，2026）",
+      "year": 2026,
+      "quote": "theorem exists_counterexample : ∃ (A : Type) (_ : Ring A) (_ : Algebra ℂ A), FiniteDimensional ℂ A ∧ littleFinitisticDimension A = ⊤",
+      "supports": "形式化的命题：存在复数域上的有限维代数，小有限维数为无穷。"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.14057v1",
+      "title": "Giatagantzidis, Hartung, Jain, Marczinzik, Rubey, Schmitz: Gorenstein dimensions for stable Auslander algebras of Nakayama algebras (arXiv:2611.14057v1)",
+      "year": 2026,
+      "quote": "Recent unverified computations announced by OpenAI claim to provide the first counterexamples in the class of finite-dimensional algebras in characteristic two and zero [OAI1, OAI2].",
+      "supports": "领域学者 2026 年 11 月的说法：OpenAI 的反例是「未经核实」的声称。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.18361",
+      "title": "Liang Chen, Zhenxian Chen, Yongyi Wen, Weiheng Xia: Finitistic dimensions of affine cellular Artin algebras (arXiv:2612.18361)",
+      "year": 2026,
+      "quote": "The preprint [31, Theorem 1.1] constructs a finite-dimensional complex algebra admitting finitely generated modules of arbitrarily large finite projective dimension.",
+      "supports": "作者以外的学者在自己的论文里复述 OpenAI 的定理 1.1。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.18361",
+      "title": "Liang Chen, Zhenxian Chen, Yongyi Wen, Weiheng Xia: Finitistic dimensions of affine cellular Artin algebras (arXiv:2612.18361)",
+      "year": 2026,
+      "quote": "We carefully checked every proof in the manuscript.",
+      "supports": "这篇复述 OpenAI 结果的论文，作者声明核对过自己稿件里的每个证明。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.01488v1",
+      "title": "Haruhisa Enomoto: A counterexample to the Gorenstein symmetry conjecture (Hexagon 2612.01488v1)",
+      "year": 2026,
+      "quote": "Moreover, the little finitistic dimension of this algebra is finite on the left and infinite on the right.",
+      "supports": "Enomoto 的稿子给出左边小有限维数有限、右边无穷的有限维代数（任意域上）。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.01488v1",
+      "title": "Haruhisa Enomoto: A counterexample to the Gorenstein symmetry conjecture (Hexagon 2612.01488v1)",
+      "year": 2026,
+      "quote": "This work was almost entirely carried out by AI.",
+      "supports": "Enomoto 的稿子自述几乎全由 AI 完成（平台标注：主要由 AI 生成，部分经人理解）。"
+    },
+    {
+      "url": "https://hexagonmath.org/2610.00140v4",
+      "title": "Qiyue Tang: A note of refinements to an algebra of infinite little finitistic dimension (Hexagon 2610.00140v4)",
+      "year": 2026,
+      "quote": "Building on OpenAI’s An algebra of infinite little finitistic dimension, we simplify the exposition and extend the construction to every field.",
+      "supports": "Tang 的改写稿把构造推广到任意域。"
+    },
+    {
+      "url": "https://hexagonmath.org/2610.00140v4",
+      "title": "Qiyue Tang: A note of refinements to an algebra of infinite little finitistic dimension (Hexagon 2610.00140v4)",
+      "year": 2026,
+      "quote": "Human understanding: no parts",
+      "supports": "平台对 Tang 这份稿子的标注：没有任何部分经人理解。"
+    },
+    {
+      "url": "https://hexagonmath.org/2610.00232v1",
+      "title": "Andy Jiang: Another Counterexample to Little Finitistic Dimension Conjecture (Hexagon 2610.00232v1)",
+      "year": 2026,
+      "quote": "Produced in conversation with GPT 6. I have not checked the relevant representation theory inputs.",
+      "supports": "Jiang 的另一个特征零例子：与 GPT 6 对话产生，作者没有核对所用的表示论结论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.10204",
+      "title": "Jan Trlifaj, Mykyta Dubov: Tilting modules for the Cummings construction (arXiv:2606.10204v1)",
+      "year": 2026,
+      "quote": "Though the Second Finitistic Dimension Conjecture has been proven in many particular cases, it remains open in general.",
+      "supports": "OpenAI 手稿之前（2026 年 6 月）的专家说法：第二（小）有限维数猜想一般情形仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.04394",
+      "title": "Charley Cummings: Left-right symmetry of finite finitistic dimension (arXiv:2211.04394；Bull. London Math. Soc. 2024)",
+      "year": 2022,
+      "quote": "We show that the finitistic dimension conjecture holds for all finite dimensional algebras if and only if, for all finite dimensional algebras, the finitistic dimension of an algebra being finite implies that the finitistic dimension of its opposite algebra is also finite.",
+      "supports": "Cummings：猜想对全体有限维代数成立，等价于有限维数的有限性左右对称。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.09801",
+      "title": "Jeremy Rickard: Unbounded derived categories and the finitistic dimension conjecture (arXiv:1804.09801；Adv. Math. 2019)",
+      "year": 2018,
+      "quote": "For non-commutative finite dimensional algebras the question is open, and we prove that if injectives generate for such an algebra, then the finitistic dimension conjecture holds for that algebra.",
+      "supports": "Rickard：内射模生成无界导出范畴，则有限维数猜想对该代数成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.00614",
+      "title": "Eric J. Hanson, Kiyoshi Igusa: A counterexample to the φ-dimension conjecture (arXiv:1911.00614；Math. Z. 2022)",
+      "year": 2019,
+      "quote": "In this paper, we present a counterexample to the φ-dimension conjecture and explain where it comes from.",
+      "supports": "Hanson–Igusa 否证了 φ-维数猜想（它若成立可推出有限维数猜想）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.00433",
+      "title": "Liang Chen: Big Finitistic Dimensions of Radical-Cube-Zero Algebras (arXiv:2610.00433)",
+      "year": 2026,
+      "quote": "An explicit inverse-syzygy construction gives countably generated right modules of every positive finite projective dimension, disproving the big finitistic dimension conjecture.",
+      "supports": "另一份预印本声称否证的是「大」有限维数猜想（允许任意模），不是原文的小有限维数猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41684",
+      "title": "Liang Chen, Zhenxian Chen, Yongyi Wen, Weiheng Xia: Auslander-Reiten translation and the representation dimension of tame algebras (arXiv:2611.41684)",
+      "year": 2026,
+      "quote": "We also prove that every tame algebra has representation dimension at most three. Consequently, tame algebras satisfy the Auslander--Reiten conjecture and the finitistic dimension conjecture.",
+      "supports": "预印本声称驯顺代数满足有限维数猜想（又一类代数，未评审）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Finitistic dimension conjecture（没有对应条目，返回的是无关页面）",
+    "lit.py arxiv（按日期）: finitistic dimension conjecture；finitistic dimension counterexample；infinite finitistic dimension；second finitistic dimension conjecture；finitistic dimension（2026 年起 40 条）",
+    "lit.py arxiv --id 2610.00433、2611.41684、2606.10204、2609.39745；按题名查 Cummings、Rickard、Kershaw–Rickard、Giatagantzidis 的摘要",
+    "tinyfish（research_paper，2024 年起）: finitistic dimension conjecture finite dimensional algebras counterexample OR disproved OR \"remains open\" 2025 2026",
+    "tinyfish（2025-06 以后）: \"finitistic dimension conjecture\" proof OR solved OR counterexample announced 2026 Artin algebras（由此找到 OpenAI 手稿和 Hexagon 上的后续稿）",
+    "tinyfish（2026-09-20 以后）: \"An algebra of infinite little finitistic dimension\" OpenAI counterexample verified OR checked OR confirmed representation theorists",
+    "tinyfish（中文，2026-09 以后）: 有限维数猜想 反例 OpenAI 2026 小有限维数 否定（只有泛谈 AI 数学成果的新闻，没有针对本猜想的中文一手来源）",
+    "lit.py search: finitistic dimension conjecture --from-year 2024 --sort date（OpenAlex，先限流后返回；没有新的线索）",
+    "lit.py fetch: OpenAI 手稿 PDF、openai/math 的 README、CONTENTS.md、history.md、lean/formalization.yaml、lean/docs/198.md、ComparatorChallenges/LittleFinitistic.lean 和 README；Hexagon 2610.00140v4、2610.00232v1、2612.01488v1、2612.01633v2；arXiv 2606.10204、2610.00433、2612.18361、2611.14057、2611.41684 全文",
+    "lit.py fetch: discoveria.ai 上的追踪条目（HTTP 410，没读到）；emergentmind.com 的 OpenAI Math Explorer 第 198 号页面（第三方镜像，只当线索）"
+  ],
+  "notes": "判法：规程给 claimed 定的三条门槛里，（b）有形式化并给出机器核对配置、（c）作者以外的学者在声明逐一核对过的论文里复述，各占一条；（a）不满足（署名是机构，手稿由模型生成，仓库自己说这些稿件是「原始研究数据」）。没有同行评审发表，领域学者 2026 年 11 月仍称「未经核实」，所以不到 solved。我没有自己运行 Lean 或 Comparator，「形式化通过机器检查」依据的是仓库的形式化目录和范围说明。推断（来源没有直接说）：Lean 命题里 littleFinitisticDimension 定义为对有限生成且投射维数有限的模取投射维数的上确界，与原文的 fin.dim 一致，所以形式化的命题就是原文猜想的否定；这一点还没有看到专家出面确认。原文的猜想是「小」有限维数（只取有限生成模）；Liang Chen 预印本针对的「大」有限维数猜想、交换 Noether 环上 Nagata 的反例、第一有限维数猜想（大小相等，1992 年已被 Huisgen-Zimmermann 否证）都是另外的问题。OpenAI 手稿还提到一份姊妹稿（否证 Tachikawa 第二猜想）在特征 2 的域上给出小、大有限维数都无穷的例子，我没有读那一份。"
+}

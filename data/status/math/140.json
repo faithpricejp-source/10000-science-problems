@@ -1,0 +1,127 @@
+{
+  "id": "math-140",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "微分同胚可以理解为一个空间到自身的光滑可逆变换，反复作用就成了动力系统。Palis 猜测说：任何这样的系统，只要允许作任意小的改动，要么能变成「双曲」的（行为规整、受得起扰动），要么能变成带有两种经典不稳定现象（同宿切、异维环）之一的。原文写作时，只有曲面上、并且只在最粗的一种「接近」标准（C¹）下得到证明。成书后，三维及以上有了较弱的版本，原猜测仍未得到确认的证明。2026 年 12 月 16 日两位数学家贴出由 ChatGPT 生成的证明草稿，但写明自己还没有核对完。更精细的接近标准（C²以上）下仍基本没有进展。",
+  "frontier": "（1）C¹、三维及以上：Crovisier 与 Pujals 2010 年贴出的论文证明了把「双曲」放宽为「本质双曲」（有限个双曲吸引子，吸引域合起来稠密）之后的结论，对任何维数成立；Crovisier、Sambarino、D. Yang 2011 年贴出的论文证明，不能用小改动造出同宿切的系统可以逼近为部分双曲的系统。原猜测要的是整个非游荡集双曲，还差一步。（2）最新的声称：Fan Yang 与 Jiagang Yang 2026 年 12 月 16 日贴出研究公告和草稿，称在任何维数证明了 C¹ 情形，三维另有单独论证；草稿由 ChatGPT 6.3 Astra 在两人指导下生成，两人都写明没有完整核对。若两人核对完并对证明负责，应改成 claimed；经评审发表并被引用后再改 solved。（3）C^r（r ≥ 2）：连曲面情形也没有查到证明；Gourmelon 2014 年的公告提出过一个分类同宿点附近 C^r 通有动力学的计划。（4）三维流（常微分方程）的相应猜测已由 Crovisier 与 D. Yang 在 C¹ 下证明，那是 Palis 的另一个命题，不是本篇说的微分同胚情形。",
+  "subproblems": [
+    {
+      "name": "C¹ 拓扑、维数 ≥ 3 的情形",
+      "statement": "设 M 是维数至少为 3 的紧致流形。M 上任一微分同胚是否都能被双曲系统 C¹ 逼近，或被具有同宿切或异维环的系统 C¹ 逼近？（二维情形已由 Pujals 与 Sambarino 在 2000 年证明。）",
+      "posed": "目前, 对于这一猜测的高维情形的研究在 C^1 拓扑下出现了一些重要的进展",
+      "status": "unsolved",
+      "progress": "没有得到确认的证明。成书后已证的是较弱的结论：把「双曲」换成「本质双曲」后对任何维数成立（Crovisier、Pujals，2010 年 11 月贴出）；远离同宿切的系统可逼近为部分双曲系统（Crovisier、Sambarino、D. Yang，2011 年贴出）。2026 年 12 月 16 日 F. Yang 与 J. Yang 的公告称 ChatGPT 6.3 Astra 在他们指导下给出了任何维数的证明，但写明两人都没有完整核对，草稿标着「未经核实」，不够记作解决声称。"
+    },
+    {
+      "name": "C^r 拓扑、r ≥ 2 的情形",
+      "statement": "设 r ≥ 2。紧致流形上任一 C^r 微分同胚是否都能被双曲系统 C^r 逼近，或被具有同宿切或异维环的系统 C^r 逼近？",
+      "posed": "到目前为止, 关于这一猜测所取得的进展都是对 $\\mathrm{C}^{\\wedge}1$ 拓扑而言的",
+      "status": "unsolved",
+      "progress": "没有查到证明、反例或完整解决的声称，曲面情形也没有。查到的只有局部工作：Crovisier 与 Pujals 对中心方向一维的部分双曲吸引子给出 C^{1+α}（α 很小）下的部分版本；Gourmelon 2014 年公告了一个 C^r 下的分类计划。2026 年 12 月的证明草稿只涉及 C¹。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2612.26711",
+      "title": "F. Yang, J. Yang: Aperiodic Classes, Newhouse Phenomenon and the Strong Palis Conjecture（研究公告，arXiv:2612.26711v1，2026-12-16）",
+      "year": 2026,
+      "quote": "Neither of us has checked the proofs fully.",
+      "supports": "声称 C¹ 情形的证明由 ChatGPT 生成；署名作者写明没有完整核对。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.26711",
+      "title": "F. Yang, J. Yang（同上，定理 C）",
+      "year": 2026,
+      "quote": "-approximated by a diffeomorphism satisfying Axiom A and the no-cycle condition, or exhibiting a homoclinic tangency or a heterodimensional cycle.",
+      "supports": "公告声称的命题就是 C¹ 的 Palis 猜测。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.26711",
+      "title": "F. Yang, J. Yang（同上，第 4 节）",
+      "year": 2026,
+      "quote": "proved the strong conjecture on surfaces. Crovisier and Pujals",
+      "supports": "已确认的只有曲面情形；下文说 Crovisier 与 Pujals 证明的是本质双曲的稠密性。"
+    },
+    {
+      "url": "https://fanyang-math.github.io/Palis_2026-12-16.pdf",
+      "title": "The strong C¹ Palis conjecture in dimension three and in arbitrary dimension（讨论稿，2026-12-16，F. Yang 主页）",
+      "year": 2026,
+      "quote": "This manuscript has not been fully verified by human mathematicians.",
+      "supports": "证明草稿自述的地位。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.3836",
+      "title": "Crovisier, Pujals: Essential hyperbolicity and homoclinic bifurcations (arXiv:1011.3836)",
+      "year": 2010,
+      "quote": "or by one which is essentially hyperbolic",
+      "supports": "成书后的弱化版本：任何维数，C¹。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1011.3836",
+      "title": "Crovisier, Pujals（同上，引言）",
+      "year": 2010,
+      "quote": "topology for a weaker notion of hyperbolicity.",
+      "supports": "作者自己说明证明的是较弱双曲概念下的猜测。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1103.0869",
+      "title": "Crovisier, Sambarino, D. Yang: Partial hyperbolicity and homoclinic tangencies (arXiv:1103.0869)",
+      "year": 2011,
+      "quote": "approximated by diffeomorphisms exhibiting a homoclinic tangency or by diffeomorphisms having a partial hyperbolic structure",
+      "supports": "远离同宿切的系统可 C¹ 逼近为部分双曲系统（摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1405.0305",
+      "title": "Crovisier: Dynamics of C1-diffeomorphisms: global description and prospects for classification (arXiv:1405.0305，ICM 2014 综述)",
+      "year": 2014,
+      "quote": "In higher dimensions some partial results have been obtained",
+      "supports": "综述：曲面 C¹ 已解决，高维只有部分结果。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.03649",
+      "title": "Chaidez, Huang: Convex hypersurfaces and robust heterodimensional dynamics (arXiv:2607.03649)",
+      "year": 2026,
+      "quote": "is exhibited by the following famous conjecture of Palis",
+      "supports": "2026 年 7 月仍作为猜想引用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.12412",
+      "title": "Barrientos, Díaz 等: Robust heterodimensional cycles of co-index two via split blending machines (arXiv:2511.12412)",
+      "year": 2025,
+      "quote": "Homoclinic tangencies and heterodimensional cycles are conjectured to be the two primary",
+      "supports": "2025 年仍是猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0605387",
+      "title": "Crovisier: Birth of homoclinic intersections (arXiv:math/0605387)",
+      "year": 2006,
+      "quote": "can be C1-approximated by a Morse-Smale diffeomorphism or by a diffeomorphism having a transverse homoclinic intersection",
+      "supports": "成书前的基线：Palis 的弱猜测，2006 年已贴出证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.1758",
+      "title": "Gourmelon: Steps towards a classification of C^r-generic dynamics close to homoclinic points (arXiv:1410.1758)",
+      "year": 2014,
+      "quote": "This paper only contains announcements and a few sketches of proofs",
+      "supports": "C^r 情形只有计划和公告。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.5130",
+      "title": "Crovisier, Yang: On the density of singular hyperbolic three-dimensional vector fields: a conjecture of Palis (arXiv:1404.5130)",
+      "year": 2014,
+      "quote": "those who are singular hyperbolic or exhibit a homoclinic tangency form a dense subset of the space of $C^1$-vector fields",
+      "supports": "三维流的相应猜测已证（不是微分同胚情形）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: Palis conjecture；Palis density conjecture；homoclinic tangencies heterodimensional cycles hyperbolicity；essential hyperbolicity homoclinic；Palis conjecture C^r topology surface；partial hyperbolicity homoclinic tangencies；mildly dissipative diffeomorphisms；Palis program C^2 diffeomorphisms 等",
+    "tinyfish（2025-06-01 之后）: Palis density conjecture diffeomorphisms approximated by hyperbolic or homoclinic tangency or heterodimensional cycle proof 2026",
+    "tinyfish（research_paper，2020 年起）: Palis conjecture homoclinic tangencies heterodimensional cycles C^1 higher dimension remains open survey",
+    "tinyfish（2018 年起）: Palis conjecture C^r topology r≥2 surface diffeomorphisms homoclinic tangencies density of hyperbolicity open problem",
+    "lit.py show: openai/math 的 CONTENTS.md 缓存页（按 Palis、homoclinic 查，没有相关稿件）",
+    "lit.py fetch: Yang–Yang 公告与草稿、Crovisier–Pujals、Crovisier ICM 综述、Chaidez–Huang、Barrientos 等、Díaz–Yang–Zhang"
+  ],
+  "notes": "为什么没有把 C¹ 高维一条记 partially_solved：Crovisier–Pujals 的「本质双曲」版本是成书后证出的弱化形式，Crovisier 2014 年的综述把它列在「partial results」之下，但它在文献里没有作为 Palis 猜测某个情形的专名，原文也没有点名；文献里有名字的「弱 Palis 猜测」（Morse–Smale 或横截同宿相交）是成书前的结果（arXiv 2006 年 5 月）。按「拿不准记 unsolved」取严的一档。另一种读法：把这个弱化形式算作文献明确承认的部分解决，则这一条和整篇都是 partially_solved。\n为什么 Yang–Yang 的公告不记 claimed：证明由 AI 生成，两位作者写明没有完整核对，没有形式化，又是只贴出 9 天的纯文字稿；三个理由各自都够。\n基线：成书前已有曲面的 C¹ 情形（2000 年，原文已写）、三维和任何维数的弱 Palis 猜测（Crovisier 2006 年预印本，据 Crovisier 综述三维情形更早）。综述还说保守系统（保体积、辛）的 C¹ Palis 猜测成立，引的也是上述论文；原文没有点名，没有单列。没有查到 2009 年 5 月以前对 C¹ 高维原猜测或 C^r（r ≥ 2）情形的证明。\n相近而不同的结果：Arroyo 与 Pujals 2009 年 4 月的预印本（arXiv:0904.2561）说，带边界曲面上的一个相应版本在 C² 拓扑下不成立；那是成书前的，也不是原文说的无边界情形。文献里另有一个「Palis 猜测」讲吸引子个数有限、吸引域占满测度，与本篇不是同一命题；三维流的情形见 frontier。\nr ≥ 2 一条只有「没有查到」的依据，检索以 arXiv 和 tinyfish 为限；没有找到近年综述明写「C^r 情形仍开放」的原句，所以 confidence 记 medium。\nMatheus 2020 年的综述 PALIS' CONJECTURES（carlos.matheus.perso.math.cnrs.fr）连不上，Berger 的 ICM 2026 综述在 HAL 上只抓到一千余字的页面，都没有引用。Crovisier–Sambarino–Yang 一文（arXiv:1103.0869）只读了摘要。"
+}

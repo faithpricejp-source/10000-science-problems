@@ -1,0 +1,142 @@
+{
+  "id": "physics-062",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问伽马射线暴激波里的磁场长什么样、怎么产生，以及带电粒子在激波里靠什么机制加速（观测拟合出的电子能谱比标准费米加速给出的陡得多）。到 2026 年三件事都没有定论。计算机粒子模拟已能展示激波自己激发湍动磁场并把粒子加速，电子能谱指数约 2.2；但模拟的时间尺度比真实激波短好几个数量级。暴本身的伽马射线是靠激波还是靠磁场重联耗散能量、发光区磁场是什么结构，近年综述仍说不清楚。",
+  "subproblems": [
+    {
+      "name": "伽马暴激波磁场是什么结构、什么形态",
+      "statement": "原文：火球激波模型用同步辐射，等于假定激波磁场是均匀场；同步-曲率辐射拟合和 3C 273 喷流的观测提示它不均匀，但究竟是什么形态还不能推定。",
+      "posed": "但究竟是一种什么形态，目前尚不能推定。",
+      "status": "unsolved",
+      "progress": "「不均匀」这一点得到粒子模拟支持：2024 年最长的一次二维模拟里，激波后的磁场集中在一块块局部区域，大部分同步辐射功率来自这些强场斑块。另一项计算（2024 年上网、2025 年发表）也表明，让磁场在电子发光期间快速衰减，同步辐射就能重现多数暴的低能谱。但发光区磁场到底是激波里生成的乱场还是从中心带出来的有序场，要靠伽马射线偏振来分辨；2021 年的偏振综述说，目前的理论认识有限而且带有相当大的猜测成分。"
+    },
+    {
+      "name": "伽马暴激波磁场是怎样产生的",
+      "statement": "原文：对伽马暴激波磁场的认识还很肤浅，对它的产生没有任何完善的理论；它们是通过什么机制产生的？",
+      "posed": "目前对伽马暴激波磁场的认识还很肤浅，对它的产生更没有任何完善的理论",
+      "status": "unsolved",
+      "progress": "有了较具体的图像：在弱磁化的相对论激波里，被加速的粒子跑到激波前方，靠等离子体微观不稳定性自己激发出磁湍动，湍动反过来维持加速。但专门的综述列出的未决问题里就有这一项：激波前方的湍动区在长时间上怎样演化仍有争论，不能排除次级不稳定性改变磁湍动的强度和相干长度；模拟都假定了理想化条件，时间尺度比天文观测短好几个数量级。"
+    },
+    {
+      "name": "激波加速机制与谱指数矛盾",
+      "statement": "原文：用同步辐射或同步-曲率辐射拟合几个暴，要求电子能谱指数 p 约为 5–6，而费米加速模拟只给出 2.2–2.5；这个矛盾怎样解决？激波中是否有其他更有效的加速机制？",
+      "posed": "加速机制是一个十分重要、又亟待解决的问题",
+      "status": "unsolved",
+      "progress": "费米加速在弱磁化相对论激波中能起作用、谱指数趋于约 2.2，得到了从第一性原理出发的粒子模拟支持；散射各向异性时会变陡到 2.4–2.7，仍远小于原文所说的 5–6。原文期待的「其他更有效的机制」出现了有力的候选者：磁重联（方向相反的磁力线断开重接并释放能量）。但 2024 年的综述仍把暴的能量耗散机制、把粒子加速到辐射的过程列为不清楚、有争议的大问题，没有公认解释。"
+    }
+  ],
+  "frontier": "（1）磁场：粒子模拟显示相对论激波能自己激发磁湍动，且磁场很不均匀、集中成斑块；快速衰减的磁场能解释多数暴的低能谱形。（2）加速：弱磁化激波中费米加速的谱指数趋于约 2.2；磁重联在过去十年成为解释粒子加速和能量耗散的有力候选。（3）仍缺：模拟时间比真实激波短好几个数量级；发光区磁场的结构要靠灵敏度更高的伽马射线偏振观测来分辨，综述把希望寄托在下一批仪器上；暴本身的能量耗散机制（内激波、磁重联还是光球辐射）没有定论。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2109.03286",
+      "title": "Gill, Kole, Granot: GRB Polarization: A Unique Probe of GRB Physics (综述，arXiv:2109.03286)",
+      "year": 2021,
+      "quote": "Our theoretical understanding of the B-field structure in the emission region in a given type of flow is still limited and rather speculative.",
+      "supports": "发光区磁场结构的理论认识仍有限且带猜测性。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2109.03286",
+      "title": "Gill, Kole, Granot: GRB Polarization: A Unique Probe of GRB Physics (综述，arXiv:2109.03286)",
+      "year": 2021,
+      "quote": "the dominant radiation mechanism responsible for their bright and highly variable prompt emission remains poorly understood.",
+      "supports": "暴本身的主导辐射机制仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.02392",
+      "title": "Groselj, Sironi, Spitkovsky: Long-term Evolution of Relativistic Unmagnetized Collisionless Shocks (ApJL 963, L44)",
+      "year": 2024,
+      "quote": "The post-shock field is concentrated in localized patches, which maintain a local magnetic energy fraction $\\varepsilon_B\\sim 0.1$.",
+      "supports": "2024 年模拟：激波后的磁场集中在局部斑块，不是均匀场。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.04023",
+      "title": "Daigne, Bošnjak: Gamma-Ray Burst prompt emission from the synchrotron radiation of relativistic electrons in a rapidly decaying magnetic field (A&A 693, A320)",
+      "year": 2024,
+      "quote": "We conclude that efficient synchrotron radiation in a rapidly decaying magnetic field can reproduce low-energy photon indices ranging from $α=-3/2$ to $-2/3$, in agreement with the measured value in the majority of GRB spectra.",
+      "supports": "快速衰减的磁场中的同步辐射能重现多数暴的低能谱。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "a number of open issues, with potentially important consequences for phenomenology, remain open.",
+      "supports": "相对论激波微观物理仍有一批未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "More generally speaking, how the precursor evolves on long timescales remains a question of debate.",
+      "supports": "激波前方磁湍动区的长期演化仍有争论，磁场产生的理论未完善。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "they have been restricted to timescales orders of magnitude below those probed by astrophysical observations.",
+      "supports": "粒子模拟的时间尺度比天文观测短好几个数量级。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "In the presence of anisotropic scattering, the spectral index is typically steeper, with s ≃ 2.4 − 2.7",
+      "supports": "费米加速的谱指数在各向异性散射时变陡到 2.4–2.7，仍远低于原文所说的 5–6。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "it reaches an asymptotic value s ≃ 2.2 in the relativistic regime",
+      "supports": "相对论激波中费米加速的谱指数趋于约 2.2。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.18681",
+      "title": "Pe'er: Gamma-ray bursts: what do we know today that we did not know 10 years ago? (Galaxies 13, 2，综述)",
+      "year": 2024,
+      "quote": "the rapid progress in this field in the past 10 years puts reconnection as a very viable method for explaining particle acceleration.",
+      "supports": "磁重联成为粒子加速的有力候选。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.18681",
+      "title": "Pe'er: Gamma-ray bursts: what do we know today that we did not know 10 years ago? (Galaxies 13, 2，综述)",
+      "year": 2024,
+      "quote": "The nature of the energy dissipation mechanism that leads to the observed prompt emission signal (flux, spectrum and lightcurve) is unclear.",
+      "supports": "暴的能量耗散机制仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.18681",
+      "title": "Pe'er: Gamma-ray bursts: what do we know today that we did not know 10 years ago? (Galaxies 13, 2，综述)",
+      "year": 2024,
+      "quote": "Many details of these events are uncertain",
+      "supports": "从能量转换、粒子加速到辐射的一连串过程，许多细节仍不确定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.01141",
+      "title": "Vanthieghem, Lemoine, Plotnikov, Grassi, Grech 等: Physics and phenomenology of weakly magnetized, relativistic astrophysical shock waves (Galaxies 8, 33，综述)",
+      "year": 2020,
+      "quote": "the magnetized turbulence that sustains the acceleration process, and (possibly) the secondary radiation itself, is self-excited by the accelerated particles themselves",
+      "supports": "激波中维持加速的磁湍动由被加速的粒子自己激发。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2109.03286",
+      "title": "Gill, Kole, Granot: GRB Polarization: A Unique Probe of GRB Physics (综述，arXiv:2109.03286)",
+      "year": 2021,
+      "quote": "High-sensitivity polarimetric observations from upcoming instruments in this decade may help answer such key questions in GRB physics.",
+      "supports": "分辨喷流成分和耗散机制要靠下一批偏振仪器。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2020 年起）: gamma-ray burst relativistic shocks magnetic field generation amplification microphysics particle acceleration open questions review collisionless shocks",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: GRB prompt emission polarization magnetic field configuration unresolved prompt emission mechanism electron spectral index 2025 2026",
+    "tinyfish（research_paper，2024 年起）: gamma-ray burst prompt emission review open questions magnetic field jet composition energy dissipation particle acceleration mechanism",
+    "tinyfish（中文，2020 年起）: 伽马射线暴 激波 磁场 起源 粒子加速机制 辐射机制 仍不清楚 进展（没有切题结果）",
+    "lit.py arxiv --sort date: gamma-ray burst prompt emission mechanism review；--id 2401.02392",
+    "lit.py arxiv: GRB afterglow electron spectral index distribution not universal shock acceleration（0 条）",
+    "lit.py wiki: Gamma-ray burst；fetch: 2002.01141、2109.03286、2412.18681、Gill 与 Granot 2022 年综述"
+  ],
+  "notes": "判法：题目问激波磁场与加速机制，原文三句明说未解决的话各立一条。不单列的句子：（1）「中心能源机制仍旧是伽马射线暴最重要、也是最令人迷惑不解的难题」是背景，原文自己说火球激波模型不考虑它，后文也不再讨论；成书后短暴来自双中子星并合由 2017 年的 GW170817/GRB 170817A 证实，只算里程碑，没有据此抬档。（2）「伽马射线暴爆发后其能量是如何辐射出来的」并入磁场形态和加速机制两条。原文的谱指数矛盾依据的是对个别暴的特定拟合（p 约 5–6），没有查到成书后专门回应这几个拟合的文献；近年文献讨论的是相邻的问题（低能谱形、辐射机制、耗散机制），把两者对应起来是我的推断。中文检索没有切题结果。"
+}

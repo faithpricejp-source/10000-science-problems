@@ -1,0 +1,99 @@
+{
+  "id": "physics-012",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文给了明确判据：找到一种数学上严格、普遍适用的办法，让量子蒙特卡罗的计算量只随系统尺寸和温度倒数按幂次增长，从而根本消除负符号（相位）问题。到 2026 年仍没有这样的通用办法。成书后的进展是分情形的：一批带特定对称性的费米子模型被证明可以无符号问题地模拟（反幺正对称、Majorana 表示、分裂正交群等），另有一类手征拓扑物态被证明符号问题「内禀」、无法靠换表象消除；连「减轻」符号问题一般而言也被证明是 NP 完全的。原文问的「这个问题是不是无解」也没有无条件的答案：2005 年（成书前）的 NP 困难性结果只说明通用解法几乎不可能存在，且 2022 年的综述指出它不能推出所有符号问题都是 NP 困难的。",
+  "posed": "量子蒙特卡罗方法的负符号问题，是一个公认的科学难题。多年以来，人们尝试着用各种方法来解决这个问题，但都没有取得实质性的进展。这个问题无解吗？目前还没有答案。",
+  "frontier": "通用解法：没有。2022 年 Pan–Meng 的综述写明「没有普遍方法，不同物理体系有不同的解法」，2026 年的论文仍把符号问题称作数值精确量子蒙特卡罗的根本障碍。能做的范围在扩大：（1）带反幺正对称等特定对称性的相互作用费米子模型、可用 Majorana 表示的模型，被证明无符号问题；2026 年又有人给出玻色辅助场量子蒙特卡罗无符号问题的两个充分条件（时间反演对称、反射正定性），覆盖了一部分几何阻挫的玻色模型；（2）一部分原来指数衰减的平均符号被证明其实只按幂次衰减（符号界理论），转角莫尔体系等可以实际算；（3）反方向的结果：一大类有能隙的手征拓扑物态被证明存在内禀符号问题，不存在无符号问题的表示（2020）；用换基办法减轻符号问题在一般情形下是 NP 完全的（2020）；借助量子计算机加常数能量平移的方案经检验只是减轻、不是消除（2025 年预印本，2026 年发表）。原文所要的「严格、普适、多项式代价」的方法没有出现，是否可能存在也只有成书前那个以 P≠NP 为前提的否定性论证。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2204.08777",
+      "title": "Pan, Meng: Sign Problem in Quantum Monte Carlo Simulation (arXiv:2204.08777v2; Encyclopedia of Condensed Matter Physics, 2nd ed., 2024)",
+      "year": 2022,
+      "quote": "How to reduce the exponential computation complexity introduced by the sign problem, there is no general methods, and there are different solutions for different physical systems.",
+      "supports": "2022 年的专家综述：没有通用办法，只有逐类体系的解法。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2204.08777",
+      "title": "Pan, Meng: Sign Problem in Quantum Monte Carlo Simulation (arXiv:2204.08777v2)",
+      "year": 2022,
+      "quote": "Interacting fermion models (mainly Hubbard-type) at certain basis with certain symmetries, such as anti-unitary symmetry, have been proved to be sign problem free",
+      "supports": "成书后的正面进展是分类的：带反幺正对称等特定对称性的相互作用费米子模型被证明无符号问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.08219",
+      "title": "Li, Yao: Sign-Problem-Free Fermionic Quantum Monte Carlo: Developments and Applications (arXiv:1805.08219v3; Annu. Rev. Condens. Matter Phys. 10, 337, 2019)",
+      "year": 2019,
+      "quote": "Here, we concisely review recent progresses made in developing new sign-problem-free QMC algorithms, including those employing Majorana representation and those utilizing hot-spot physics.",
+      "supports": "2019 年的综述：新的无符号问题算法（Majorana 表示等）是成书后发展出来的一条线。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2204.08777",
+      "title": "Pan, Meng: Sign Problem in Quantum Monte Carlo Simulation (arXiv:2204.08777v2), abstract",
+      "year": 2022,
+      "quote": "one could distinguish when the average sign has the usual exponential scaling and when it is bestowed with an algebraic scaling at the low temperature limit. Fermionic QMC simulations with such algebraic sign problems have been successfully carried out for extended Hubbard-type and quantum Moiré lattice models.",
+      "supports": "部分体系的平均符号只按幂次衰减，扩展 Hubbard 型与莫尔晶格模型已实际算成。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2204.08777",
+      "title": "Pan, Meng: Sign Problem in Quantum Monte Carlo Simulation (arXiv:2204.08777v2)",
+      "year": 2022,
+      "quote": "The example is very special and the proof does not address QMC solutions of systems, such as Hubbard model without particle-hole symmetry and SU(2) frustrated quantum spin models, which are not directly associated with the difficulties of simulating classical frustrated glassy systems with complicated energy landscapes. So we can not conclude that all sign problems are NP-hard.",
+      "supports": "2005 年的 NP 困难性证明只针对一个特殊例子，不能推出所有符号问题都 NP 困难；「是否无解」没有定论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0408370",
+      "title": "Troyer, Wiese: Computational complexity and fundamental limitations to fermionic quantum Monte Carlo simulations (Phys. Rev. Lett. 94, 170201, 2005)",
+      "year": 2004,
+      "quote": "Here we show, that such a solution is almost certainly unattainable by proving that the sign problem is NP-hard, implying that a generic solution of the sign problem would also solve all problems in the complexity class NP (nondeterministic polynomial) in polynomial time.",
+      "supports": "成书前已有的背景结果：通用多项式解法几乎不可能（以 NP 问题无多项式解法为前提）。不算成书后的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.05566",
+      "title": "Golan, Smith, Ringel: Intrinsic sign problem in fermionic and bosonic chiral topological matter (Phys. Rev. Research 2, 043032, 2020)",
+      "year": 2020,
+      "quote": "Here, we establish the existence of an intrinsic sign problem in a broad class of gapped, chiral, topological phases of matter. Within this class, we exclude the possibility of stoquastic Hamiltonians for bosons (or 'qudits'), and of sign-problem-free determinantal Monte Carlo algorithms for fermions.",
+      "supports": "一类手征拓扑物态存在内禀符号问题，没有无符号问题的表示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.02309",
+      "title": "Hangleiter, Roth, Nagaj, Eisert: Easing the Monte Carlo sign problem (arXiv:1906.02309v3; Science Advances 6, eabb8341, 2020)",
+      "year": 2020,
+      "quote": "we prove that easing the sign problem in terms of those measures is in general an NP-complete task for nearest-neighbour Hamiltonians and simple basis choices by a polynomial reduction to the MAXCUT-problem.",
+      "supports": "用换基办法减轻符号问题，一般情形下是 NP 完全的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.31541",
+      "title": "Yu, Wei, Li: Sign-problem-free Bosonic Auxiliary Field Quantum Monte Carlo (arXiv:2610.31541)",
+      "year": 2026,
+      "quote": "The sign problem poses a fundamental barrier to numerically exact quantum Monte Carlo simulations, severely hindering our understanding of quantum many-body physics across disciplines ranging from condensed matter to particle and nuclear physics.",
+      "supports": "2026 年仍被表述为数值精确量子蒙特卡罗的根本障碍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.31541",
+      "title": "Yu, Wei, Li: Sign-problem-free Bosonic Auxiliary Field Quantum Monte Carlo (arXiv:2610.31541)",
+      "year": 2026,
+      "quote": "Here, we develop a bosonic auxiliary-field quantum Monte Carlo (BAFQMC) method and rigorously prove that time-reversal symmetry and reflection positivity each provide a general sufficient condition for sign-problem-free simulations.",
+      "supports": "2026 年的新类别：玻色辅助场方法下，时间反演对称和反射正定性各是无符号问题的充分条件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.13017",
+      "title": "Ng, Yang: Mitigating the sign problem by quantum computing (arXiv:2509.13017v3; Phys. Rev. A 113, 032611, 2026)",
+      "year": 2026,
+      "quote": "Here we critically examine this framework and show that it does not strictly resolve the sign problem for Hamiltonians with non-commuting terms. Instead, it provides a practical mitigation strategy that suppresses the occurrence of negative weights.",
+      "supports": "2025 年提出的量子计算随机级数展开加能量平移方案，经检验只能减轻而不能消除符号问题。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Numerical sign problem",
+    "lit.py search: sign problem quantum Monte Carlo review (2019+；OpenAlex 限流，退到 Crossref，只当线索)",
+    "lit.py arxiv --sort date: sign problem quantum Monte Carlo（arXiv 接口 429，未取到）",
+    "tinyfish (research_paper, 2024+): fermion sign problem quantum Monte Carlo \"remains\" unsolved general solution review 2024 2025",
+    "tinyfish (research_paper, 2024+, arxiv/aps/nature/scipost): quantum Monte Carlo sign problem intrinsic OR \"no generic solution\" OR \"NP-hard\" sign-problem-free new class 2025",
+    "lit.py arxiv --id: 2204.08777, cond-mat/0408370, 1805.08219, 1906.02309, 2005.05566, 2509.13017, 2610.31541, 2611.23514；lit.py fetch ar5iv 2204.08777 全文",
+    "lit.py wiki --lang zh: 符号问题 量子蒙特卡罗（中文维基没有对应条目，落到「量子力学」，未用）"
+  ],
+  "notes": "按原文自己给的判据（严格、普适、多项式代价）判为一个问题，不拆子问题；「某一类模型无符号问题」属于对某类对象成立的结果，只写进 frontier。2024–2026 年专门检索（两次 tinyfish 加 Crossref 列表）没有见到声称给出通用解法的论文：见到的是新的无符号问题类别（核力模型、玻色辅助场）、微扰或参考系统展开（Iskakov 等 2024，题名用了 solution 一词，实为围绕无符号问题参考系的微扰展开）、神经网络控制变量、量子计算减轻方案等。"
+}

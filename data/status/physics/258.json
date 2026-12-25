@@ -1,0 +1,146 @@
+{
+  "id": "physics-258",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原子核里某些单粒子能级成对地几乎简并，这叫赝自旋对称性。原文认为它是一种相对论性的对称性，并列出三个待答的问题：怎样绕开数学奇点、用微扰论解释它的破缺；怎样把解释推广到含非局域势的理论；怎样和量子色动力学接上。成书后第一问进展最大：以谐振子势为参考态的微扰计算可以避开奇点，并已被别的小组沿用，但破缺的确切机制仍被说成「难以捉摸」。第二、三问都有进展而没有闭合。",
+  "subproblems": [
+    {
+      "name": "① 克服奇点，用微扰论自洽地解释赝自旋对称性的破缺",
+      "statement": "主导破缺的赝自旋-轨道势有数学奇点，而且在严格对称的极限下核子不再束缚，因此能否用微扰论处理成了疑问。原文要的是自洽地用微扰论把破缺解释清楚。",
+      "posed": "① 如何克服数学上的奇点，自洽地运用微扰论解释赝自旋对称性的破缺",
+      "status": "unsolved",
+      "progress": "方法上已经走通一条路，解释还没有定论。原文作者所在的小组（2010 年 4 月预印本，2011 年发表）直接对狄拉克哈密顿量做微扰，算符都不含奇点：从原来的对称极限（标量势与矢量势之和为常数）出发不行，从相对论谐振子势出发可以，赝自旋双重态的劈裂可看作它的小微扰。2013 年他们又把超对称量子力学、相似重整化群和微扰论合起来，在最低阶（薛定谔方程）的例子里说明破缺项是很小的微扰，并称高阶项的研究有待进行。2025 年法国小组沿用谐振子参考态，做到二阶微扰并给出劈裂的闭合公式，一阶就能抓住典型趋势；但同一篇也写道破缺的确切机制「仍难以捉摸」，对个别核中赝自旋对称性的偶然恢复还要更深入的分析。2024 年日本小组用非相对论计算指出张量力可能与它密切相关，并说现在下结论还太早。"
+    },
+    {
+      "name": "② 把相对论解释推广到含非局域势的原子核系统",
+      "statement": "原文说当时的相对论解释只适用于局域势或等效局域势，而更一般的介子交换理论含有非局域的（交换项）势场。",
+      "posed": "② 如何把目前的赝自旋对称性的相对论理论解释推广到包含非局域势的原子核系统",
+      "status": "unsolved",
+      "progress": "在含交换项的相对论 Hartree-Fock 理论里，计算表明赝自旋对称性在许多情形仍然保持得很好，但它的来源没有像局域势那样的简单解释。2015 年的综述写明：由于非局域势，追溯起源更复杂，严格的对称极限不再像局域势情形那么简单；常用办法仍是换成等效局域势，而这正是原文已提到的局限。成书后的工作多在具体核上讨论它的恢复与破缺：2019 年两篇相对论 Hartree-Fock 研究把恢复归因于核内吸引与排斥的介质平衡、以及中心密度的变化。没有看到给出非局域势下一般对称条件的工作。"
+    },
+    {
+      "name": "③ 把赝自旋对称性与量子色动力学结合起来",
+      "statement": "原文说一些探索已预示两者关系密切，希望把二者结合。没有说做到什么程度算完成。",
+      "posed": "③ 如何将原子核的赝自旋对称性与量子色动力学理论结合",
+      "status": "open_direction",
+      "progress": "最接近的一步是 2025 年预印本、2026 年发表于 PRL 的工作：从手征有效场论的核力出发，用相似重整化群降低分辨尺度，看到壳结构从自旋对称过渡到赝自旋对称，幻数同时出现；换用相对论单玻色子交换势也有类似图像。但手征有效场论是量子色动力学的低能有效理论，不是直接从夸克胶子推出；该文自己说，这些对称性从基本强相互作用而来的微观来源还没有被完全理解，用量子色动力学直接描述原子核并不可行。"
+    }
+  ],
+  "frontier": "（1）微扰论：不含奇点的微扰方案已有两种，一种以相对论谐振子势为参考态（2011 年），一种借超对称伙伴哈密顿量（2013 年，最低阶）；前者在 2025 年被法国小组沿用并推到二阶、给出闭合公式。（2）非局域势：相对论 Hartree-Fock 计算显示赝自旋对称性近似保持，但严格的对称极限写不出局域势那样的简单条件。（3）与强相互作用理论的联系：2026 年的 PRL 论文从手征核力出发看到赝自旋对称性随分辨尺度降低而出现。（4）机制之争未了：2024 年有非相对论计算强调张量力的作用。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1004.2320",
+      "title": "Liang, Zhao, Zhang, Meng, Van Giai: Perturbative interpretation of relativistic symmetries in nuclei (Phys. Rev. C 83, 041301)",
+      "year": 2010,
+      "quote": "It is shown that the limit of S-V=const and relativistic harmonic oscillator (RHO) potentials can be connected to the actual Dirac Hamiltonian by the perturbation method, while the limit of S+V=const cannot",
+      "supports": "谐振子参考态的微扰论可行，原来的赝自旋对称极限不可行。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1411.6774",
+      "title": "Liang, Meng, Zhou: Hidden pseudospin and spin symmetries and their origins in atomic nuclei (Phys. Rep. 570, 1)",
+      "year": 2015,
+      "quote": "it is remarkable that all involved operators H, H0 , and W are Hermitian, and they do not contain any singularity. This allows us to perform the order-by-order perturbation calculations.",
+      "supports": "该微扰方案的算符不含奇点，可以逐阶计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.6211",
+      "title": "Liang, Shen, Zhao, Meng: Pseudospin symmetry in supersymmetric quantum mechanics: Schrödinger equations (Phys. Rev. C 87, 014334)",
+      "year": 2012,
+      "quote": "The perturbative nature of PSS in the present potential without spin-orbit term is demonstrated by the perturbation calculations, and the PSS-breaking term can be regarded as a very small perturbation on the exact PSS limits.",
+      "supports": "超对称加微扰的方案，限于不含自旋-轨道项的薛定谔方程例子。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1411.6774",
+      "title": "Liang, Meng, Zhou: Hidden pseudospin and spin symmetries and their origins in atomic nuclei (Phys. Rep. 570, 1)",
+      "year": 2015,
+      "quote": "The corresponding studies with the effective mass term and higher-order terms are expected in the near future.",
+      "supports": "作者综述承认高阶项的研究尚待进行。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1411.6774",
+      "title": "Liang, Meng, Zhou: Hidden pseudospin and spin symmetries and their origins in atomic nuclei (Phys. Rep. 570, 1)",
+      "year": 2014,
+      "quote": "Open issues in this field are also discussed in detail, including the perturbative nature, the supersymmetric representation with similarity renormalization group, and the puzzle of intruder states.",
+      "supports": "作者自己的综述把「是不是微扰性质」列为未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/html/2501.19037",
+      "title": "Heitz, Ebran, Khan: Patterns of spin and pseudo-spin symmetries in nuclear relativistic mean-field approaches (Phys. Rev. C 111, 064306)",
+      "year": 2025,
+      "quote": "However, it has been shown that a harmonic oscillator state provides a well-defined reference for a perturbative computation of PSS splittings",
+      "supports": "别的小组把谐振子参考态的微扰法当作已有结果沿用。"
+    },
+    {
+      "url": "https://arxiv.org/html/2501.19037",
+      "title": "Heitz, Ebran, Khan: Patterns of spin and pseudo-spin symmetries in nuclear relativistic mean-field approaches (Phys. Rev. C 111, 064306)",
+      "year": 2025,
+      "quote": "the precise mechanism responsible for breaking PSS remains elusive",
+      "supports": "同一篇：赝自旋对称性破缺的确切机制仍难以捉摸。"
+    },
+    {
+      "url": "https://arxiv.org/html/2501.19037",
+      "title": "Heitz, Ebran, Khan: Patterns of spin and pseudo-spin symmetries in nuclear relativistic mean-field approaches (Phys. Rev. C 111, 064306)",
+      "year": 2025,
+      "quote": "Typical trends in pseudo-spin splittings can be captured at first order in perturbation theory. However, a more detailed understanding of the accidental restoration of pseudo-spin symmetry in specific nuclei",
+      "supports": "一阶微扰抓住典型趋势，更细的理解还需深入分析。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.05524",
+      "title": "Nakada, Inakura: Significance of tensor force in pseudo-spin symmetry",
+      "year": 2024,
+      "quote": "Even though it is too early to be conclusive, this result elucidates the significance of the tensor force when discussing the PSS.",
+      "supports": "非相对论计算强调张量力，机制尚无定论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1411.6774",
+      "title": "Liang, Meng, Zhou: Hidden pseudospin and spin symmetries and their origins in atomic nuclei (Phys. Rep. 570, 1)",
+      "year": 2015,
+      "quote": "it is more sophisticated to trace the origin of the PSS and the exact PSS limit is no longer as simple as",
+      "supports": "非局域势下追溯起源更复杂，严格对称极限不再简单（引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0603068",
+      "title": "Long, Sagawa, Meng, Van Giai: Pseudo-spin symmetry in density-dependent relativistic Hartree-Fock theory (Phys. Lett. B 639, 242)",
+      "year": 2006,
+      "quote": "these Fock terms in the PSOP are counteracted by other exchange terms due to the non-locality of the exchange potentials",
+      "supports": "成书时的基线：2006 年已在含交换项的理论里研究过赝自旋对称性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.00597",
+      "title": "Geng, Li, Long, Niu, Chang: Pseudo-spin symmetry restoration and the in-medium balance between nuclear attractive and repulsive interactions (Phys. Rev. C 100, 051301)",
+      "year": 2019,
+      "quote": "The mechanism that restores the pseudo-spin symmetry (PSS) are investigated under the relativistic Hartree-Fock (RHF) approach, by focusing on the in-medium balance between nuclear attractive and repulsive interactions.",
+      "supports": "2019 年在相对论 Hartree-Fock 框架内讨论恢复机制（介质平衡）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.02879",
+      "title": "Li, Chang, Zhao, Long, Niu: Restoration of pseudo-spin symmetry in N=32 and 34 isotones described by relativistic Hartree-Fock theory",
+      "year": 2019,
+      "quote": "such effects can be self-consistently interpreted by the evolution of the proton central density profiles along both isotonic chains",
+      "supports": "2019 年在 N=32、34 链上把恢复归因于中心密度的变化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.09148",
+      "title": "Ding, Wang, Yao, Hergert, Liang, Bogner: From spin to pseudospin symmetry: The origin of magic numbers in nuclear structure (Phys. Rev. Lett. 136, 052501)",
+      "year": 2026,
+      "quote": "We uncover a novel transition from spin symmetry to pseudospin symmetry as the resolution scale decreases, during which magic numbers emerge naturally.",
+      "supports": "从手征核力出发看到自旋对称向赝自旋对称的过渡。"
+    },
+    {
+      "url": "https://arxiv.org/html/2504.09148",
+      "title": "Ding, Wang, Yao, Hergert, Liang, Bogner: From spin to pseudospin symmetry: The origin of magic numbers in nuclear structure (Phys. Rev. Lett. 136, 052501)",
+      "year": 2026,
+      "quote": "the detailed microscopic origins of the strong SO potential and pseudospin symmetry from the fundamental strong interaction are not fully understood. Using quantum chromodynamics (QCD) to directly model nuclei in terms of quarks and gluons is not feasible",
+      "supports": "从基本强相互作用来的微观来源仍未完全理解，QCD 直接描述原子核不可行。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2006 年起）: pseudospin symmetry relativistic Hartree-Fock non-local Fock terms origin restoration density-dependent nuclei",
+    "tinyfish（research_paper，2024 年起，专查近年进展）: pseudospin symmetry atomic nuclei origin breaking mechanism remains open problem 2024 2025 2026",
+    "lit.py arxiv: pseudospin symmetry nuclei（2019 年起按日期）；relativistic Hartree-Fock pseudospin；pseudo-spin symmetry Hartree-Fock；similarity renormalization group relativistic symmetry；pseudospin symmetry Dirac perturbative；pseudospin symmetry QCD（0 条）",
+    "lit.py fetch: 1411.6774（综述 PDF）、2504.09148（PDF 与 HTML）、2501.19037（PDF 与 HTML）、2611.30958、mdpi.com/2073-8994/16/5/631"
+  ],
+  "notes": "第一问怎么判是本篇最拿不准的地方。原文前面说「能否运用微扰论进行处理成为一个疑问」，后面列题时说「自洽地运用微扰论解释赝自旋对称性的破缺」。这里按后一句（要的是把破缺解释清楚）判 unsolved，依据是：作者 2015 年综述把「是不是微扰性质」放在未决问题一章；法国小组 2025 年仍说确切机制难以捉摸；可行的微扰法以谐振子势为参考态，不是从赝自旋对称极限出发。若按前一句（能不能用微扰论）判，答案是「能，但要换参考态」，已由原文作者小组在成书后做出并被别的小组沿用，这一条就是 solved（或 partially_solved），整篇变成 partially_solved。成书时的基线：Typel 2008 年（arXiv:0802.0929，Nucl. Phys. A 806）已用超对称方法得到没有奇点的赝自旋对称性破缺势；Long 等 2006 年（Phys. Lett. B 639）已在含非局域交换项的理论里做过分析，用的是换算成等效局域势的办法，也就是原文所说「等效局域势」；Desplanques 和 Marcos 用非局域势连接两种对称极限的工作是 2009 年 4 月的预印本，与成书同时，按基线处理。利益关系：①③ 的主要成书后工作都有原文作者梁豪兆参与，所以没有只凭他们自己的说法判已解决。③ 没有完成判据，记 open_direction。综述 PDF 页首印的 2018 年是排版日期，HTML 版法国论文页上的 2026 年 8 月是渲染日期，年份按预印本与期刊写。「原子核中幻数的消失和产生」是背景，没有单列。"
+}

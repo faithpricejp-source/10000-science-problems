@@ -1,0 +1,126 @@
+{
+  "id": "physics-001",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这是一篇综述性随笔。原文自己说还没做到或还不知道的事有三条，都仍开放：用观测从上百种暴涨模型里选出一种——观测排除了一批模型，下凹势的慢滚模型受偏爱，但没有选出唯一的一个，原初引力波也没有测到；宇宙在空间上是否有限——普朗克在小于最后散射面直径的尺度上未探测到紧致拓扑（搜的是环面、平板等情形），更大的尺度没有结论；中微子背景辐射仍没有被直接探测到。另有一条作者的预言有了结果，与预期相反：原文说普朗克卫星「几乎可以肯定」会测到微波背景涨落偏离高斯分布，普朗克 2013 年和 2018 年都没有测到原初非高斯性（局域型 f_NL = 2.7 ± 5.8 和 −0.9 ± 5.1）。这是里程碑，原初非高斯性有没有仍然开放。",
+  "subproblems": [
+    {
+      "name": "用观测从上百种暴涨模型里选出一种",
+      "statement": "原文：暴涨模型有一百多种，理论家希望实验和观测能从中选出一种；这个希望「现在看来还过于奢侈」，但 WMAP 已经能排除一些模型。现在选出来了吗？",
+      "posed": "作为理论家，我们非常希望实验和观测能够帮助我们在这些众多的可能性中选出一种。这个希望在现在看来还过于奢侈",
+      "status": "unsolved",
+      "progress": "没有。限制紧了很多：普朗克 2018 给出标量谱指数 n_s = 0.9649 ± 0.0042，势函数下凹的慢滚模型越来越受数据偏爱；BICEP/Keck 2021 年把张标比压到 r < 0.036（95% 置信），原初引力波没有测到。但 2025 年的综述仍在并列讨论 Starobinsky 模型、希格斯暴涨、α 吸引子等多个都能拟合数据的模型，以及为拟合 ACT 新数据而提出的模型，没有哪一个被单独选出。"
+    },
+    {
+      "name": "宇宙在空间上是否有限（多连通拓扑）",
+      "statement": "原文：宇宙是否有限？目前没有这方面的证据，但有一派人认为宇宙像一个有 12 面墙、相对的面粘合在一起的房间（十二面体空间）。有证据了吗？",
+      "posed": "我们接着问，宇宙是否是有限的？目前没有这方面的证据",
+      "status": "unsolved",
+      "progress": "没有定论。普朗克 2015 年用温度和偏振数据搜索非平凡拓扑，在小于最后散射面直径的尺度上没有探测到紧致拓扑，给出了环面等情形的尺度下限。2024 年发表的 COMPACT 合作组论文指出，「没有成对圆环」的观测限制仍给多种拓扑留有余地，在庞大的拓扑空间里搜索信号是很大的计算难题。"
+    },
+    {
+      "name": "直接探测中微子背景辐射",
+      "statement": "原文：宇宙学预言了中微子背景辐射，但目前还没有办法直接探测到，WMAP 只是间接看到。现在直接探测到了吗？",
+      "posed": "宇宙学预言了中微子背景辐射，很像微波背景辐射，但目前还没有办法直接探测到这种辐射。",
+      "status": "unsolved",
+      "progress": "没有。KATRIN 实验 2022 年公布的直接搜寻（氚 β 衰变端点附近的中微子俘获）没有发现信号，灵敏度只够限制本地遗迹中微子的超密度小于约 10¹¹ 倍（90% 置信 9.7×10¹⁰），离标准宇宙学预言的密度差十个量级以上。间接证据很强，直接探测仍被认为多年内难以实现。"
+    }
+  ],
+  "frontier": "（1）非高斯性（原文的预言，不是原文说还没解决的事，所以不立子问题）：原文说 WMAP 5 年结果里涨落的高斯分布「也不是绝对的」，并预言精度好十倍的普朗克卫星「几乎可以肯定」会测到偏离。普朗克合作组用三种最优双谱估计量处理全天图，2013 年得到局域型、等边型、正交型 f_NL = 2.7 ± 5.8、−42 ± 75、−25 ± 39，都与零相容，数据里测到的非高斯性来自残余点源和 ISW–透镜效应，不是原初的；2018 年终版（加入 E 模偏振）给出局域型 −0.9 ± 5.1，对各类扩展模型也没有探测到信号，WMAP 时期的迹象没有被证实。大尺度结构巡天开始给出独立限制（DESI 第一批数据的类星体与普朗克透镜交叉相关：f_NL = 2 +28/−34），精度还不如微波背景。零结果只是把界压低：幅度约为 1 的原初非高斯性存在与否，以普朗克约 ±5 的误差答不了。（2）暴涨：n_s = 0.9649 ± 0.0042；张标比 r < 0.036，原初引力波未探测到；下凹势受偏爱，但仍有多个模型并存。（3）拓扑：小于最后散射面直径的紧致拓扑没有被探测到，更大尺度的可能性没有排除。（4）中微子背景：直接探测未实现，KATRIN 只给出本地超密度的上限。原文谈到的多重宇宙、暴涨之前有没有时间、视界之外是否「存在」，没有可判定的判据，未列入。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1303.5084",
+      "title": "Planck Collaboration: Planck 2013 Results. XXIV. Constraints on primordial non-Gaussianity (A&A 571, A24, 2014)",
+      "year": 2013,
+      "quote": "Using three optimal bispectrum estimators, separable template-fitting (KSW), binned, and modal, we obtain consistent values for the primordial local, equilateral, and orthogonal bispectrum amplitudes, quoting as our final result fNL^local= 2.7+/-5.8, fNL^equil= -42+/-75, and fNL^ortho= -25+\\-39 (68% CL statistical). NG is detected in the data; using skew-C_l statistics we find a nonzero bispectrum from residual point sources, and the ISW-lensing bispectrum at a level expected in the LambdaCDM scenario.",
+      "supports": "普朗克首批结果：原初非高斯性的三种形状幅度都与零相容；数据里测到的非高斯性来自点源和 ISW–透镜，不是原初的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.05697",
+      "title": "Planck Collaboration: Planck 2018 results. IX. Constraints on primordial non-Gaussianity (arXiv:1905.05697)",
+      "year": 2019,
+      "quote": "Our combined temperature and polarization analysis produces the following results: f_NL^local = -0.9 +\\- 5.1; f_NL^equil = -26 +\\- 47; and f_NL^ortho = - 38 +\\- 24 (68%CL, statistical).",
+      "supports": "普朗克终版：f_NL^local = −0.9 ± 5.1 等，仍与零相容。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.05697",
+      "title": "Planck Collaboration: Planck 2018 results. IX. Constraints on primordial non-Gaussianity (arXiv:1905.05697)",
+      "year": 2019,
+      "quote": "We consider a large number of additional cases, e.g. scale-dependent feature and resonance bispectra, isocurvature primordial NG, and parity-breaking models, where we also place tight constraints but do not detect any signal.",
+      "supports": "对各类扩展模型（带特征、等曲率、宇称破缺等）也没有探测到原初非高斯信号。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.17865",
+      "title": "Chiarenza, Krolewski, Bonici, Chaussidon, de Belsunce et al.: Constraining primordial non-Gaussianity from DESI DR1 quasars and Planck PR4 CMB Lensing (arXiv:2512.17865v2)",
+      "year": 2026,
+      "quote": "Fitting simultaneously for the non-Gaussianity parameter $f_{\\mathrm{NL}}$ and the linear bias amplitude in each redshift bin, we obtain $f_{\\mathrm{NL}} = 2^{+28}_{-34}$ for a response parameter $p=1.6$, and $f_{\\mathrm{NL}} = 6^{+20}_{-24}$ for $p=1.0$.",
+      "supports": "2025 年的独立测量（大尺度结构）同样与零相容，误差比普朗克大。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.06211",
+      "title": "Planck Collaboration: Planck 2018 results. X. Constraints on inflation (arXiv:1807.06211v2; A&A 641, A10, 2020)",
+      "year": 2019,
+      "quote": "Planck temperature, polarization, and lensing data determine the spectral index of scalar perturbations to be $n_\\mathrm{s}=0.9649\\pm 0.0042$ at 68% CL and show no evidence for a scale dependence of",
+      "supports": "普朗克 2018：标量谱指数 n_s = 0.9649 ± 0.0042。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.06211",
+      "title": "Planck Collaboration: Planck 2018 results. X. Constraints on inflation (arXiv:1807.06211v2; A&A 641, A10, 2020)",
+      "year": 2019,
+      "quote": "In the framework of single-field inflationary models with Einstein gravity, these results imply that: (a) slow-roll models with a concave potential, $V\" (\\phi) < 0,$ are increasingly favoured by the data; and (b) two different methods for reconstructing the inflaton potential find no evidence for dynamics beyond slow roll.",
+      "supports": "下凹势的慢滚模型越来越受数据偏爱；是「偏爱一类」，不是选出一个。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.00483",
+      "title": "BICEP/Keck Collaboration: BICEP / Keck XIII: Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season",
+      "year": 2021,
+      "quote": "The likelihood analysis yields the constraint $r_{0.05}<0.036$ at 95% confidence. Running maximum likelihood search on simulations we obtain unbiased results and find that $\\sigma(r)=0.009$. These are the strongest constraints to date on primordial gravitational waves.",
+      "supports": "张标比 r < 0.036（95% 置信），原初引力波未探测到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.13646",
+      "title": "Kallosh, Linde: On the Present Status of Inflationary Cosmology (arXiv:2505.13646; General Relativity and Gravitation)",
+      "year": 2025,
+      "quote": "We give a brief review of the basic principles of inflationary theory and discuss the present status of the simplest inflationary models that can describe Planck/BICEP/Keck observational data by choice of a single model parameter. In particular, we discuss the Starobinsky model, Higgs inflation, and $\\alpha$-attractors, including the recently developed $\\alpha$-attractor models with $SL(2,\\mathbb{Z})$ invariant potentials. We also describe inflationary models providing a good fit to the recent ACT data",
+      "supports": "2025 年仍有多个暴涨模型（Starobinsky、希格斯暴涨、α 吸引子等）并列为与数据相容，另有为 ACT 新数据提出的模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.01593",
+      "title": "Planck Collaboration: Planck 2015 results. XVIII. Background geometry & topology (arXiv:1502.01593v2; A&A 594, A18, 2016)",
+      "year": 2016,
+      "quote": "These searches yield no detection of a compact topology at a scale below the diameter of the last scattering surface. The limits on the radius $R_i$ of the largest sphere inscribed in the topological domain (at log-likelihood-ratio $\\Delta\\ln{L}>-5$ relative to a simply-connected flat Planck best-fit model) are $R_i>0.97\\chi_{rec}$ for the cubic torus and $R_i>0.56\\chi_{rec}$ for the slab.",
+      "supports": "普朗克：尺度小于最后散射面直径的紧致拓扑没有被探测到，并给出尺度下限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.11426",
+      "title": "Akrami, Anselmi, Copi, Eskilt, Jaffe et al. (COMPACT): Promise of Future Searches for Cosmic Topology (arXiv:2210.11426v4; Phys. Rev. Lett. 132, 171501, 2024)",
+      "year": 2024,
+      "quote": "We show that observational constraints from the lack of matched temperature circles in the microwave background leave many possibilities for such topologies. We evaluate the detectability of microwave background multipole correlations for sample cases. Searches for topology signatures in observational data over the large space of possible topologies pose a formidable computational challenge.",
+      "supports": "宇宙拓扑问题仍开放：现有限制给多种拓扑留有余地。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.04587",
+      "title": "Aker et al. (KATRIN): New Constraint on the Local Relic Neutrino Background Overdensity with the First KATRIN Data Runs",
+      "year": 2022,
+      "quote": "The analysis is sensitive to a local relic neutrino overdensity of 9.7e10 (1.1e11) at a 90% (95%) confidence level. A fit of the integrated electron spectrum over a narrow interval around the kinematic endpoint accounting for relic neutrino captures in the Tritium source reveals no significant overdensity.",
+      "supports": "直接搜寻遗迹中微子没有信号，只能限制约 10¹¹ 倍的本地超密度。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cosmic_neutrino_background",
+      "title": "Wikipedia: Cosmic neutrino background",
+      "year": 2026,
+      "quote": "so the CνB may not be directly observed in detail for many years, if at all. However, Big Bang cosmology makes many predictions about the CνB, and there is very strong indirect evidence that the CνB exists.",
+      "supports": "中微子背景仍只有间接证据，直接观测被认为多年内难以实现。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起）: primordial non-Gaussianity f_NL latest constraints 2025 Planck no detection SPHEREx DESI status",
+    "tinyfish（research_paper，2024 年起）: inflation models constraints after ACT DR6 Planck BICEP/Keck which inflationary models favored ruled out 2025 tensor-to-scalar ratio",
+    "lit.py arxiv --id 1303.5084、1905.05697（普朗克非高斯性）、1807.06211（普朗克暴涨）、2110.00483（BICEP/Keck）、2505.13646（暴涨现状综述）、1502.01593（普朗克拓扑）、2210.11426（COMPACT）、2202.04587（KATRIN）",
+    "lit.py arxiv: primordial non-Gaussianity DESI quasars lensing（按日期排序，取到 2025–2026 年的两篇）",
+    "lit.py wiki: Cosmic neutrino background"
+  ],
+  "notes": "这篇是科普随笔，没有一个单一的「难题」；三个子问题是原文自己说「还过于奢侈」「目前没有这方面的证据」「目前还没有办法」的三件事，posed 抄的就是这几句。其中「选出一种暴涨模型」一条，原文的说法是「这个希望在现在看来还过于奢侈」，算不算「原文说还没做到」带有判断，所以 confidence 记 medium。原先单列过「普朗克会不会测到原初非高斯性」，那是作者的预言而不是原文说还没解决的事，按规程不立子问题，结果写在 frontier（1）里。原文还有两句「还没有 / 还不能」的话没有立子问题：暴涨时期「没有直接的观测证据，但有一些间接的证据」（与选模一条的原初引力波未测到是同一件事），「我们现在还不能肯定暴涨之前时间和空间肯定消失了」（没有可判定的判据）。frontier 里的「WMAP 时期的迹象没有被证实」是我由普朗克的数值与零相容推出的，「幅度约为 1 的非高斯性答不了」是我由误差大小推的，来源没有直接这样说。引的 arXiv 摘要是 arXiv 接口给的最新一版，evidence 的年份按提交历史里最新一版的年份写（DESI 一条首版 2025 年 12 月、第二版 2026 年 4 月；COMPACT 一条第四版 2024 年；普朗克暴涨和拓扑两篇的第二版分别是 2019、2016 年）。KATRIN「差十个量级以上」是我由超密度上限约 10¹¹ 推的。没有列入的：哈勃常数（原文说已精确到 2% 以内，没有当作问题提出；后来出现的不同测量方法之间的分歧没有查）、暗能量的本质（原文只是提到）。"
+}

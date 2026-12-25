@@ -1,0 +1,90 @@
+{
+  "id": "physics-102",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "这篇问的是：层状复合板（例如飞机用的碳纤维板）在还没长出裂纹之前，能不能用超声波准确评价它疲劳到了什么程度。到 2026 年仍做不到。成书后已在实验室证明，测量超声在材料里产生的倍频信号，能看出早期损伤的变化，比测声速和衰减灵敏。但是 2026 年两篇文章都说离准确评价还差一截：一篇写明现有方法还不能可靠预测剩余强度、剩余寿命和失效概率；另一篇综述列出的难点包括多种非线性来源混在一起，以及定量反推能力不足。",
+  "subproblems": [
+    {
+      "name": "准确评价层状复合板的早期疲劳损伤程度",
+      "statement": "原文：早期疲劳损伤对声速和声衰减影响很小，用超声体波、导波、表面波的常规办法都不足以准确评价微裂纹形成甚至萌生之前的损伤；希望用非线性超声导波发展出一种能准确评价层状复合板早期疲劳损伤的方法。",
+      "posed": "采用超声体波、超声导波以及表面波等方法，均不足以准确评价材料或结构的早期疲劳损伤(微裂纹形成甚至萌生之前)程度。",
+      "status": "unsolved",
+      "progress": "能看出变化，但定不准程度。2012 年 Li、Cho、Achenbach 发现，碳纤维/环氧层合板在反复冷热循环后，二次谐波兰姆波给出的非线性参数比声速、衰减更灵敏。2019 年起南卡罗来纳大学的 Banerjee 小组在力学疲劳试件上测到非线性响应的变化，同时发现卸载静置 8 小时它就会回落最多 26.8%，测量时间不控制好就会误判。他们 2026 年的总结说，这套方法在实验室里对早期状态变化灵敏，但还不能可靠预测剩余强度、剩余疲劳寿命或失效概率，试件少、数据有重叠，不算独立重复。"
+    },
+    {
+      "name": "各向异性层状复合板中非线性超声导波的理论，以及它与疲劳的联系",
+      "statement": "原文：层状复合板各向异性又有多个界面，非线性超声导波的理论分析非常复杂和困难；要在理论和实验上弄清疲劳引起的界面性质、三阶弹性常数变化怎样影响非线性导波，为评价方法奠定物理基础。",
+      "status": "open_direction",
+      "progress": "理论往前走了一步：已有工作对各向异性（横观各向同性）复合板中累积二次谐波兰姆波的产生条件作了理论分析，所需条件与各向同性板相同；2024 年 Shan、成利等分析了各向异性对低频「准累积」二次谐波的影响，并用热老化的碳纤维板做了实验。但同一篇论文仍说，对复合层合板中二次谐波产生的理解在很大程度上还不够。"
+    }
+  ],
+  "frontier": "（1）检出：非线性超声导波对复合板早期损伤比线性方法灵敏，热疲劳（2012 年）、力学疲劳（2019 年起）和热老化（2024 年）都有实验。（2）理论：各向异性板中二次谐波累积的条件已推广得到，低频准累积模式也有分析；疲劳引起的材料参数变化与信号之间的定量关系仍没有普遍结果。（3）2026 年 12 月的综述列出的难点：多种非线性机制互相耦合、仪器系统自身的非线性干扰、非线性特征不够稳定、定量反演能力不足。（4）走向应用还要更大的独立数据集、不确定度估计、环境补偿，以及在真实结构件上的验证。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/1424-8220/26/19/6190",
+      "title": "Ahmed, Banerjee: Ultrasonic Assessment of Precursor Fatigue Damage in CFRP Composites (Sensors 26, 6190)",
+      "year": 2026,
+      "quote": "does not yet provide reliable prediction of residual strength, remaining fatigue life, or probability of failure.",
+      "supports": "到 2026 年，复合材料早期疲劳损伤的超声评价仍不能给出可靠的定量预测。"
+    },
+    {
+      "url": "https://www.mdpi.com/1424-8220/26/19/6190",
+      "title": "Ahmed, Banerjee: Ultrasonic Assessment of Precursor Fatigue Damage in CFRP Composites (Sensors 26, 6190)",
+      "year": 2026,
+      "quote": "the guided-wave nonlinear response decreased by as much as 26.8% during the 8 h unloaded period.",
+      "supports": "非线性响应会随卸载静置而回落，干扰损伤评价。"
+    },
+    {
+      "url": "https://www.mdpi.com/1424-8220/26/19/6190",
+      "title": "Ahmed, Banerjee: Ultrasonic Assessment of Precursor Fatigue Damage in CFRP Composites (Sensors 26, 6190)",
+      "year": 2026,
+      "quote": "the overlapping datasets and small specimen groups do not constitute independent statistical replication.",
+      "supports": "现有结果缺少独立重复。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6501/aecebc/meta",
+      "title": "Guo 等: Nonlinear ultrasonic nondestructive testing of defects in multilayer composite structures: A review (Meas. Sci. Technol., accepted manuscript)",
+      "year": 2026,
+      "quote": "challenges remain, including complex coupling among nonlinear mechanisms, interference from system nonlinearity, limited stability of nonlinear features, and insufficient quantitative inversion capability.",
+      "supports": "2026 年综述列出的未决难点。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S096386952400029X",
+      "title": "Shan, Ke, Ma, Song, Cheng: Quasi-phase-matched nonlinear Lamb waves in composite laminates for material degradation monitoring (NDT & E Int. 143, 103064)",
+      "year": 2024,
+      "quote": "understanding of the second harmonic generation in composite laminates remains largely insufficient, which hinders practical SHM applications.",
+      "supports": "层合板中二次谐波产生的理论理解仍不够。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S096386952400029X",
+      "title": "Shan, Ke, Ma, Song, Cheng: Quasi-phase-matched nonlinear Lamb waves in composite laminates for material degradation monitoring (NDT & E Int. 143, 103064)",
+      "year": 2024,
+      "quote": "Zhao et al. carried out a theoretical analysis of the cumulative second harmonic Lamb wave generation in transversely isotropic composite plates [44], demonstrating the need for the same non-zero power flux and phase matching conditions as in isotropic structures.",
+      "supports": "各向异性复合板中累积二次谐波的理论条件已有分析。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/0964-1726/21/8/085019/meta",
+      "title": "Li, Cho, Achenbach: Detection of thermal fatigue in composites by second harmonic Lamb waves (Smart Mater. Struct. 21, 085019)",
+      "year": 2012,
+      "quote": "it is found that nonlinear acoustic parameters are more promising indicators of thermal fatigue damage than linear ones.",
+      "supports": "非线性参数比声速、衰减更适合指示复合材料热疲劳损伤。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0041624X18307029",
+      "title": "Patra, Ahmed, Saadatzi, Banerjee: Evidence of dissipative and growing nonlinearity in Lamb waves due to stress-relaxation and material degradation in composites (Ultrasonics)",
+      "year": 2019,
+      "quote": "It was found that the stress relaxation in composite is inherently coupled with the second order nonlinear parameter derived from the Lamb wave modes.",
+      "supports": "应力松弛与非线性参数耦合，解释了为什么读数不只反映损伤。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: nonlinear guided waves composite laminates fatigue damage early stage evaluation second harmonic review challenges",
+    "tinyfish（research_paper，2010 年起）: second harmonic Lamb waves fatigue damage carbon fiber reinforced composite laminate experiment acoustic nonlinearity increases with fatigue cycles matrix cracking",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: early fatigue damage CFRP laminate nonlinear ultrasonic guided wave quantitative evaluation 2025 2026 remains difficult",
+    "lit.py arxiv: nonlinear guided waves composite laminate；second harmonic Lamb waves composite；nonlinear ultrasonic fatigue composite（都返回 0 条）",
+    "lit.py fetch: 上述各篇的出版商页面；Rauter 等 2016（Composite Structures，复合材料疲劳的二次谐波导波检测）和 Li 等 2020（Science Progress）被拦，没有读到"
+  ],
+  "notes": "1) 第一条的 posed 句说的是一般「材料或结构」，但上下文讲的就是板状复合材料，末段又把目标写成「有望发展出一种可准确评价层状复合板材早期疲劳损伤的有效方法」，所以按层状复合板判。2) 理论一条，原文只说「复杂和困难」「应加以深入研究」，没有完成判据，记方向；疲劳与非线性效应的「内在联系」并在这一条里。3) 基线：原文说各向同性单层板已能非常准确地定征（引作者自己 2007 年的论文），属成书前结果，没有算作进展。4) Banerjee 小组的总结文章只归纳他们自己的六篇论文，不是全领域综述；Guo 等的综述只读到摘要。「疲劳与信号之间的定量关系仍没有普遍结果」是我据两者作的推断。5) Zhao 等的理论工作是从 Shan 等 2024 年论文的介绍转述，没有读原文。"
+}

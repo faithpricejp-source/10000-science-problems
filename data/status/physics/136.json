@@ -1,0 +1,85 @@
+{
+  "id": "physics-136",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：能不能不靠实验参数，从理论上精确预言量子点、纳米线这类含几千到几百万原子的纳米结构长成什么形状、电子结构如何。当时第一性原理计算通常只能算一两千个原子，而且材料生长不是平衡过程，要用动力学模型。成书之后，算得动多大体系这道关松了很多：线性标度的密度泛函计算在 2026 年的预印本里做到两亿个硅原子，机器学习势函数能以接近第一性原理的精度模拟上亿原子的运动。但从头预言真实生长条件下的形貌仍做不到：采样和时间尺度跟不上，近年综述说这类计算以第一性原理精度去做，除最简单的体系外代价仍高得不可行，所以记未解决。",
+  "posed": "所以精确预言复杂纳米结构的形貌和电子结构，仍然是一个尚待解决的科学难题",
+  "frontier": "（1）电子结构的规模：2009 年 11 月 Conquest 程序的作者已报告百万原子的线性标度计算可行（与成书同时，算基线）。2026 年 9 月的预印本 XLSDFT 报告用密度泛函算了两亿原子的硅晶体（自称比此前纪录大二十倍）和 1100 万原子的固态电池界面；同一摘要也承认，常规计算仍限于几百到几千个原子。（2）用机器学习绕开自洽计算：2021 年起的 DeepH 用神经网络直接给出密度泛函哈密顿量，已用于扭转的层状材料。（3）原子运动：2020 年深度势能分子动力学在超级计算机上以第一性原理精度模拟一亿以上原子，每天可走一纳秒多。（4）形貌：2024 年用机器学习势和自动结构识别模拟了氧化锌纳米液滴的结晶，看到随过冷程度不同有几条成核路径互相竞争；2025 年的基准测试显示，通用势函数能较好找出氧化铝上铜纳米颗粒的低能结构，但效率仍限制大规模模拟。（5）还缺：对复杂体系的低能结构作可靠搜索，跨越实际生长的时间尺度，把非平衡生长与电子结构放进同一套可预言的计算。2025 年的综述说，以第一性原理精度做这类采样，除最简单的体系外代价仍高得不可行。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0911.3584",
+      "title": "Bowler, Miyazaki: Calculations on millions of atoms with DFT: Linear scaling shows its potential (J. Phys.: Condens. Matter 22, 074207)",
+      "year": 2009,
+      "quote": "We demonstrate that essentially perfect linear scaling and weak parallel scaling (with fixed atoms per processor core) can be achieved, and that DFT calculations on millions of atoms are now possible.",
+      "supports": "成书时的基线：线性标度方法已报告百万原子计算可行。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.13115",
+      "title": "Xu et al.: Extreme-Scale Linear-Scaling Kohn-Sham DFT at 100 Million Atoms（预印本）",
+      "year": 2026,
+      "quote": "yet cubic computational and quadratic memory scaling have confined calculations to a few hundred to thousands of atoms, spanning only nanometers, far below experimentally relevant length scales.",
+      "supports": "2026 年：常规密度泛函计算仍限于几百到几千个原子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.13115",
+      "title": "Xu et al.: Extreme-Scale Linear-Scaling Kohn-Sham DFT at 100 Million Atoms（预印本）",
+      "year": 2026,
+      "quote": "enabling unprecedented DFT scale: a 200-million-atom silicon crystal, twentyfold beyond the prior record.",
+      "supports": "规模纪录：两亿原子硅晶体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.00223",
+      "title": "Jia et al.: Pushing the limit of molecular dynamics with ab initio accuracy to 100 million atoms with machine learning",
+      "year": 2020,
+      "quote": "can simulate more than 1 nanosecond-long trajectory of over 100 million atoms per day, using a highly optimized code (GPU DeePMD-kit) on the Summit supercomputer.",
+      "supports": "机器学习势：一亿原子、每天一纳秒多。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.03786",
+      "title": "Li et al.: Deep-Learning Density Functional Theory Hamiltonian for Efficient ab initio Electronic-Structure Calculation (Nat. Comput. Sci. 2, 367)",
+      "year": 2021,
+      "quote": "The method provides a solution to the accuracy-efficiency dilemma of DFT and opens opportunities to explore large-scale material systems, as evidenced by a promising application to study twisted van der Waals materials.",
+      "supports": "用神经网络给出密度泛函哈密顿量，扩大可算的体系。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/3012745",
+      "title": "Chen, Mavrikakis: Modeling the impact of structure and coverage on the reactivity of realistic heterogeneous catalysts（综述性观点文章，Nature Chemical Engineering 2025，OSTI 作者稿）",
+      "year": 2025,
+      "quote": "However, the cost of applying these techniques with first-principles accuracy remains prohibitive for all but the simplest systems.",
+      "supports": "以第一性原理精度做结构采样，除最简单体系外仍不可行。"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/3012745",
+      "title": "Chen, Mavrikakis: Modeling the impact of structure and coverage on the reactivity of realistic heterogeneous catalysts（综述性观点文章，Nature Chemical Engineering 2025，OSTI 作者稿）",
+      "year": 2025,
+      "quote": "much remains to be improved in terms of their sampling ability. MD simulations are prone to being trapped in local states, requiring long simulations to overcome the barriers between different basins. Further, the space explored by KMC methods is typically limited by the user-defined lattice.",
+      "supports": "动力学模拟的采样能力仍有很大改进余地。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.05931",
+      "title": "Salazar et al.: Competing nucleation pathways in nanocrystal formation (npj Computational Materials 2024)",
+      "year": 2024,
+      "quote": "Despite numerous efforts from numerical approaches to complement experimental measurements, several fundamental challenges have still hindered one's ability to truly provide an atomistic picture of the nucleation process in nanocrystals.",
+      "supports": "纳米晶成核的原子图像仍有几道根本困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.05221",
+      "title": "Xu et al.: Benchmarking Universal Machine Learning Interatomic Potentials for Supported Nanoparticles（预印本）",
+      "year": 2025,
+      "quote": "We demonstrate that the uMLIPs can be very useful in simulating supported nanoparticles even without any fine-tuning, though their reduced efficiency remains a limiting factor for large-scale simulations.",
+      "supports": "通用机器学习势对负载纳米颗粒有用，但效率限制大规模模拟。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: linear scaling density functional theory million atoms（按日期）；deep learning DFT Hamiltonian large-scale electronic structure（按日期）；nanoparticle structure prediction global optimization machine learning（按日期）；machine learning potential nanoparticle growth shape prediction；Competing nucleation pathways in nanocrystal formation",
+    "lit.py fetch: osti.gov/servlets/purl/3012745、arxiv.org/pdf/2609.13115",
+    "tinyfish（research_paper，2022 年起）: review predicting nanoparticle shape and structure from first principles, machine learning potentials, growth kinetics",
+    "tinyfish（research_paper，2020 年起）: review large-scale first-principles DFT electronic structure nanostructures linear scaling 2024 2025",
+    "tinyfish（research_paper，2023 年起）: predicting nanocrystal morphology from first principles growth simulation remains a challenge",
+    "tinyfish（research_paper，2024 年起）: machine learning electronic structure nanoparticles quantum dots ab initio Hamiltonian 2025 2026",
+    "lit.py wiki: Linear scaling density functional theory（落到 Density functional theory）；--lang zh 密度泛函理论"
+  ],
+  "notes": "没有拆子问题：原文说还没解决的是「精确预言形貌和电子结构」这一整件事，「目前的 DFT 方法最多只能处理一两千个原子」和「生长不完全是平衡过程」是它为什么难的原因，属于同一问题的一步。规模这一步后来有大突破，但若单列成已解决，会把整篇抬成部分解决，所以只写进 frontier。这道关在成书时也并非空白：2009 年 11 月的 Conquest 论文已报告百万原子计算。XLSDFT 是未经评审的预印本，对象是硅晶体和电池界面，不是量子点或纳米线；两亿原子的数字是作者自报。专门针对半导体量子点形貌预言的近年综述没有找到，引用的 2025 年综述谈的是催化用纳米颗粒的结构，外推到一般纳米结构是核查者的推断，所以把握记中等。检索里看到、没读成的：Zhou–Fu–Yuan 2026 年的 Chem. Soc. Rev. 综述 Large-scale first-principles electronic structure methods、Grammatikopoulos 2026 年的 Advances in Physics: X 综述（都返回 403），Gromoff 2025 年博士论文（HAL 站返回反爬验证页，未引用）。"
+}

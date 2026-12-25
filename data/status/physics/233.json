@@ -1,0 +1,124 @@
+{
+  "id": "physics-233",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文问：有没有一个理论模型，能从最轻到最重、从稳定核到奇特核，统一而准确地描述所有原子核的结构。到 2026 年仍然没有。2024 年的论文（2025 年刊出）仍写着「建立描述所有原子核复杂行为的统一模型仍是公开的挑战」。变化很大的是各种方法的地盘：从核力出发的从头计算，成书时只能算很轻的核，2022 年算到铅-208，2026 年有预印本第一次算了变形的铀-238；密度泛函理论则做出了从氧到 120 号元素、同时考虑形变与连续谱的全核素质量表。但前者在重的变形核上刚起步，后者的有效相互作用仍是经验拟合的，两者还没有合成一个理论。",
+  "subproblems": [
+    {
+      "name": "少体到多体的统一：用一个框架描述从轻到重的原子核",
+      "statement": "原文：成书时从头计算只管核子数小于 12 的核，大规模壳模型管到 60 左右，重核靠密度泛函理论，各管一段；如何使从轻到重的原子核都能被统一描述是重要挑战。没有说准确到什么程度算统一。",
+      "status": "open_direction",
+      "progress": "还没有这样一个框架，但从头计算的范围大幅外推。2019 年的预印本用一套两体加三体核力算了从氦到铁近 700 个同位素的基态能量；2022 年发表了铅-208 的从头计算；2026 年 8 月的预印本给出铀-238 的第一次从头计算，结合能比实验值多约 3%。同一篇预印本说，占核素图最大部分的重变形核此前「完全够不着」。2026 年的综述说强变形核和形状共存的核仍是重大挑战。密度泛函方法能算全核素图，但有效哈密顿量至今是经验性的。2024 年的论文明说统一模型仍是公开的挑战。"
+    },
+    {
+      "name": "把由稳定核建立的模型推广到弱束缚的奇特核，做到统一描述",
+      "statement": "原文：如何把基于稳定核的理论模型推广到弱束缚、密度弥散的奇特核，实现两类核的统一描述。没有限定用哪类模型、描述到什么精度。",
+      "status": "open_direction",
+      "progress": "密度泛函一路进展最大：同时考虑形变、对关联和连续谱的相对论理论（DRHBc）2022 年发表偶偶核质量表，2026 年扩展到质子数 8 到 120 的全部核，预言 9495 个束缚核，对 2380 个实测质量的均方根偏差为 1.444 MeV。从头计算也预言了从氦到铁的滴线位置，在已有实验的地方与实验相符。"
+    },
+    {
+      "name": "找到唯象模型的微观基础，使唯象模型与微观理论统一",
+      "statement": "原文：宏观微观模型、推转模型、粒子-转子模型、相互作用玻色子模型、Nilsson 模型等都很成功，如何找到它们的微观基础。涉及的模型很多，没有说做到什么程度算完成。",
+      "status": "open_direction",
+      "progress": "相互作用玻色子模型的参数可以由平均场算出的形变能量面映射得到（主要由Nomura、Otsuka 等人发展，2010 年推广到强变形转动核），这条路线到 2026 年仍在用于具体核区。描述四极集体运动的玻尔哈密顿量也有多种微观推导，2015 年的综述作了评述并指出绝热近似的局限。壳模型的有效相互作用已能由从头计算给出；给密度泛函方法找同样的根基，2022 年的论文只提出了可能的路线。"
+    }
+  ],
+  "frontier": "（1）从头计算：成书时原文说核子数小于 12；2022 年到铅-208（球形双满壳核），2026 年 8 月有预印本算了变形的铀-238，结合能偏大约 3%，尚未见同行评议。（2）从氦到铁近 700 个同位素用同一套核力算出，并给出滴线预言。（3）DRHBc 质量表 2026 年覆盖质子数 8–120 的全部核，质量均方根偏差 1.444 MeV。（4）从头计算已能为壳模型提供有效相互作用，为密度泛函提供微观根基的工作还在探索阶段。没有查到任何人声称已经得到一个对所有原子核都准确的统一模型。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2404.11477",
+      "title": "Munoz, Udrescu, Garcia Ruiz: Discovering Nuclear Models from Symbolic Machine Learning (Commun. Phys. 8, 101 (2025))",
+      "year": 2024,
+      "quote": "Numerous phenomenological nuclear models have been proposed to describe specific observables within different regions of the nuclear chart. However, developing a unified model that describes the complex behavior of all nuclei remains an open challenge.",
+      "supports": "统一描述所有原子核的模型仍是公开的挑战。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.28091",
+      "title": "Scalesi, Duguet, Somà: The iconic 238U: ab initio nuclear structure theory towards the limit of the periodic table (arXiv:2608.28091)",
+      "year": 2026,
+      "quote": "The largest portion of the nuclear chart is however composed of heavy deformed doubly open-shell nuclei and has remained completely out of reach.",
+      "supports": "重的变形核此前从头计算完全够不着。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.28091",
+      "title": "Scalesi, Duguet, Somà: The iconic 238U: ab initio nuclear structure theory towards the limit of the periodic table (arXiv:2608.28091)",
+      "year": 2026,
+      "quote": "Presenting the first ab initio calculation of the iconic $^{238}$U nucleus, this work brings the upper-end of the nuclear chart within reach of theoretical predictions based on first principles.",
+      "supports": "2026 年第一次铀-238 从头计算（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.28091",
+      "title": "Scalesi, Duguet, Somà: The iconic 238U（正文）",
+      "year": 2026,
+      "quote": "overshoots the ex- perimental value (−1801.696 MeV) by 3%",
+      "supports": "铀-238 结合能的计算值比实验值多约 3%。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.21032",
+      "title": "Hu: Ab Initio Nuclear Theory for Heavy Nuclei and Its Application to Dark Matter-Nucleus Scattering（综述，arXiv:2606.21032）",
+      "year": 2026,
+      "quote": "By contrast, nuclei with strong static or collective correlations, such as strongly deformed nuclei or those exhibiting shape coexistence, remain a significant challenge [1].",
+      "supports": "强变形核、形状共存核对从头计算仍是重大挑战。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.01125",
+      "title": "Hu, Jiang, Miyagi, Sun, Ekström et al.: Ab initio predictions link the neutron skin of 208Pb to nuclear forces (Nature Phys. 18, 1196 (2022))",
+      "year": 2021,
+      "quote": "However, computing such a heavy nucleus has been out of reach for ab initio theory. By combining advances in quantum many-body methods, statistical tools, and emulator technology, we make quantitative predictions for the properties of ${}^{208}$Pb",
+      "supports": "铅-208 的从头计算首次给出定量预言。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.10475",
+      "title": "Stroberg, Holt, Schwenk, Simonis: Ab initio limits of atomic nuclei (arXiv:1905.10475)",
+      "year": 2019,
+      "quote": "we use the valence-space in-medium similarity renormalization group to calculate ground-state and separation energies from helium to iron, nearly 700 isotopes in total.",
+      "supports": "同一套核力算了氦到铁近 700 个同位素。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2209.03424",
+      "title": "Duguet, Ebran, Frosini, Hergert, Somà: Rooting the EDF method into the ab initio framework (arXiv:2209.03424)",
+      "year": 2022,
+      "quote": "has been accompanied so far by an empirical formulation of the effective Hamiltonian at play. The current ad hoc character of the EDF method thus makes impossible to systematically test and improve associated predictions.",
+      "supports": "密度泛函方法的有效哈密顿量仍是经验性的，还没有与从头计算合成一个理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.03424",
+      "title": "Duguet, Ebran, Frosini, Hergert, Somà: Rooting the EDF method into the ab initio framework (arXiv:2209.03424)",
+      "year": 2022,
+      "quote": "Recently, ab initio techniques have been successfully connected to the traditional valence-space shell model. In doing so, they can either explicitly provide ab initio shell-model effective Hamiltonians or constrain the construction of empirical ones.",
+      "supports": "从头计算已与壳模型接上。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.04886",
+      "title": "DRHBc Mass Table Collaboration: Nuclear mass table in deformed relativistic Hartree-Bogoliubov theory in continuum, III: nuclei with 8 ≤ Z ≤ 120 (arXiv:2610.04886)",
+      "year": 2026,
+      "quote": "A total of 9495 nuclei are predicted to be bound, with an rms deviation of 1.444 MeV from the 2380 mass data.",
+      "supports": "密度泛函一路：同时考虑形变与连续谱的全核素质量表。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.1056",
+      "title": "Nomura, Otsuka, Shimizu, Guo: Microscopic Formulation of Interacting Boson Model for Rotational Nuclei (Phys. Rev. C 83, 041302 (2011))",
+      "year": 2010,
+      "quote": "We propose a novel formulation of the Interacting Boson Model (IBM) for rotational nuclei with axially-symmetric strong deformation.",
+      "supports": "相互作用玻色子模型由微观能量面推出，推广到强变形转动核。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.06287",
+      "title": "Frauendorf: The Low-Energy Quadrupole Mode of Nuclei（综述，arXiv:1506.06287）",
+      "year": 2015,
+      "quote": "The recent success in calculating the model parameters by mapping the mean field deformation energy surface on the bosonic one is discussed and the applications listed. A critical assessment of the models is given with focus on the limitations due to the adiabatic approximation.",
+      "supports": "作者以外的综述承认玻色子模型参数映射的成功，并指出局限。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: unified theory of nuclear structure across nuclear chart remains challenge ab initio, shell model, energy density functional review",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 年进展）: bridging ab initio and nuclear energy density functional; no single unified model describes all nuclei; perspective 2024 2025 2026",
+    "lit.py arxiv: ab initio nuclear structure heavy nuclei review；energy density functional ab initio rooting many-body；interacting boson model microscopic energy density functional review；unified description nuclear chart（按日期）；deformed relativistic Hartree-Bogoliubov continuum mass table（按日期）；Nomura Shimizu Otsuka interacting boson",
+    "lit.py arxiv --id 与 fetch: 2608.28091、2606.21032、2404.11477、2209.03424、2112.01125、1905.10475、1506.06287",
+    "tinyfish 中文（research_paper，2019 年起）: 原子核结构 统一描述 从头计算 密度泛函 壳模型 挑战 综述（没有宣称统一模型已建成的）",
+    "lit.py wiki: Nuclear structure（没有写到统一模型的现状）"
+  ],
+  "notes": "判法：题目和开头「仍然没有找到一个能够统一描述原子核结构性质的理论模型」是总述，后面展开成三个「如何实现统一」，按规程总述不单列。三条都没有给出精度或完成标准：质量表已覆盖质子数 8–120，从头计算已到铀-238，算不算「统一、准确」原文无从判定，所以都记 open_direction，整篇为 direction。另一种判法：若认为「仍然没有找到」这句可判定，则是 question，整篇为 unsolved（2024 年论文明说仍是公开的挑战）；无论哪种都不是已解决。基线：玻色子模型的平均场映射法首篇在 2008 年（Phys. Rev. Lett. 101, 142501，凭记忆，未读到原文），早于成书。铀-238 一文是 2026 年 8 月的预印本，尚未见别的小组重复。Nature Reviews Physics 2025 年综述 Physics of exotic nuclei 返回 503，没读到。「统一模型」在核物理里也专指玻尔-莫特尔松把单粒子与集体运动合在一起的模型，原文问的不是那个。"
+}

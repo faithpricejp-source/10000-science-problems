@@ -1,0 +1,93 @@
+{
+  "id": "physics-240",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "summary": "原文问：把共振态转成束缚态来求解的「耦合常数解析延拓」（ACCC）方法，能否从球形核推广到形变核，推广中有什么困难、怎样解决。答案是能。非相对论框架下，Cattapan 与 Maglione 2000 年就把它用到形变核（154Sm、131Eu），原文没有提到；原文撰稿人所用的相对论框架下，2015 年 Xu、Zhang、Signoracci、Smith 和 Z. P. Li（应即撰稿人之一李志攀）在 Physical Review C 发表了带四极形变 Woods-Saxon 势的 Dirac 方程的 ACCC 方法，算出 37Mg 形变势中单中子共振态的能量和宽度；之后的论文把它列为形变体系的已有方法并拿来对照。适用范围有限制：2020 年 Sun 等用格林函数方法、取相同的势参数重算，ACCC 的结果在若干共振态上与格林函数和复动量表象两种方法差别明显，原因没有查清；2015 年的工作用的是给定的势，还不是自洽的形变模型。按规程，「方法能否用于某情形」而答案是「能，但有适用范围」的记已解决，范围限制写在进展里。",
+  "posed": "能否将 ACCC 方法推广到形变情况",
+  "solution": {
+    "result": "能。带形变势的耦合道方程上可以做耦合常数解析延拓。非相对论（Schrödinger 方程）框架下形变核的情形 2000 年已有，在成书之前，原文没有提到；原文撰稿人所用的相对论框架下，2015 年做成了四极形变 Woods-Saxon 势的 Dirac 方程版本。适用范围有限制：与别的方法对照，有的共振态相符，有的差别明显。",
+    "authors": "Xu-Dong Xu、Shi-Sheng Zhang、A. J. Signoracci、M. S. Smith、Z. P. Li（相对论版，Physical Review C 92, 024324）；G. Cattapan、E. Maglione（非相对论版，Physical Review C 61, 067301，2000 年）",
+    "year": 2015,
+    "method": "把形变势中的单粒子波函数按球 Dirac 旋量展开，得到径向的耦合道 Dirac 方程（只保留四极形变项）；在吸引势上乘一个耦合常数 λ，λ 加大到共振态变成束缚态，在坐标空间解出一串束缚态能量，再用第二类 Padé 近似把结果作为 λ 的函数解析延拓回 λ 的物理值，得到共振能量和宽度。推广中的关键处理是 λ 只乘在势的球对称部分（V0+S0）上，这样能级随形变参数 β 才能平滑延拓；Padé 阶数取 L=N=4 及以上收敛。势参数由 PC-PK1 密度泛函的球形相对论 Hartree-Bogoliubov 计算定出。"
+  },
+  "frontier": "更早的先例：非相对论的形变 ACCC（Cattapan–Maglione 2000），用于 154Sm、131Eu 的单粒子波函数。已做成的：轴对称四极形变 Woods-Saxon 势下 Dirac 方程的 ACCC 方法（Xu 等 2015，Physical Review C），之后被形变格林函数方法的论文（Sun 等 2020）列为形变体系的已有方法并用作对照。没有定论的是它可靠到什么程度。一是精度：Sun 等的表 II（β=0.47）里，格林函数与复动量表象两种方法对多数共振态给出相同的能量和宽度，ACCC 与它们差别明显，例如 1/2[440] 态的 E−iΓ/2，ACCC 为 1.50−i1.40 MeV，格林函数为 5.29−i2.25 MeV；窄的 7/2[303] 态则接近（3.11−i0.15 对 3.05−i0.15 MeV）。论文没有解释差别的来源。二是自洽性：2015 年的工作用给定的 Woods-Saxon 势，作者称之为走向自洽形变理论的第一步；该组 2025 年的综述里，以 ACCC 为基础的自洽模型（RMF+ACCC+BCS）仍是球形的，形变效应改用形变相对论连续谱 Hartree-Bogoliubov 理论（DRHBc）处理。2024–2026 年 ACCC 的新用途是与核格点有效场论结合提取共振宽度（2026），不涉及形变势；没有查到改进形变 ACCC 的新工作。各态的对照数字：（一）2020 年 Sun 等用格林函数（GF）方法在四极形变 Woods-Saxon 势（β=0.47，势参数取自 Xu 等 2015）上重算，表 II 里 GF 与复动量表象（CMR）对多数共振态给出相同的能量和宽度，ACCC 的结果与它们差别明显。E−iΓ/2（MeV）举例：宽的 1/2[440] 态，ACCC 为 1.50−i1.40，GF 为 5.29−i2.25；较窄的 3/2[301] 态，ACCC 为 2.55−i0.99，GF 为 2.97−i0.52；窄的 7/2[303] 态两者接近，ACCC 为 3.11−i0.15，GF 为 3.05−i0.15。论文只说差别明显，没有说明原因。（二）Xu 等 2015 年的计算用的是给定的 Woods-Saxon 势，只保留四极形变，文中称这是走向自洽形变理论的第一步；文中也写明，与散射相移法的符合在 E ≤ Γ 的宽共振上变差，作者的说法是散射相移法对宽共振失效。（三）该组 2025 年的综述里，以 ACCC 为基础的自洽模型（RMF+ACCC+BCS）仍是球形的，形变效应改用形变相对论连续谱 Hartree-Bogoliubov 理论（DRHBc）处理。2021 年以后和 2024–2026 年的检索没有查到改进形变 ACCC 的精度、或做出自洽形变 ACCC 模型的工作。",
+  "evidence": [
+    {
+      "url": "https://osti.gov/servlets/purl/1462914",
+      "title": "Xu, Zhang, Signoracci, Smith, Li: Analytical continuation from bound to resonant states in the Dirac equation with quadrupole-deformed potentials (Phys. Rev. C 92, 024324；OSTI 收录的作者稿)",
+      "year": 2015,
+      "quote": "Analytical continuation of the coupling constant (ACCC) method is developed on the basis of the Dirac equation with a deformed Woods-Saxon potential.",
+      "supports": "一手来源：ACCC 方法被推广到形变（四极形变 Woods-Saxon 势）的 Dirac 方程。"
+    },
+    {
+      "url": "https://osti.gov/servlets/purl/1462914",
+      "title": "Xu, Zhang, Signoracci, Smith, Li: Analytical continuation from bound to resonant states in the Dirac equation with quadrupole-deformed potentials (Phys. Rev. C 92, 024324；OSTI 收录的作者稿)",
+      "year": 2015,
+      "quote": "We compare the energies and widths of resonant orbitals in the recent halo nucleus candidate 37 Mg using the ACCC method based on the Dirac coupled-channel equations with those determined from the scattering phase shift (SPS) method. It is found that the results from the two methods agree well for narrow resonances, whereas the SPS method fails for broad resonances.",
+      "supports": "形变 ACCC 的结果与散射相移法对照：窄共振相符。"
+    },
+    {
+      "url": "https://doi.org/10.1103/physrevc.92.024324",
+      "title": "Xu, Zhang, Signoracci, Smith, Li: Analytical continuation from bound to resonant states in the Dirac equation with quadrupole-deformed potentials (Physical Review C 92, 024324)",
+      "year": 2015,
+      "quote": "Purpose: Develop a method to study single-particle resonant orbital structure in the Dirac equation with a quadrupole-deformed Woods-Saxon potential.",
+      "supports": "该结果已在同行评审刊物 Physical Review C 正式发表（OpenAlex 收录的期刊版摘要）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1710.02923",
+      "title": "Sun, Qian, Chen, Ring, Li: Green's function method for the single-particle resonances in a deformed Dirac equation (arXiv:1710.02923；Phys. Rev. C 101, 014321)",
+      "year": 2020,
+      "quote": "Especially, the SPS [35, 36], ACCC [24, 40, 47], CSM [62, 63], CMR [73], CGF [64, 65], and RSM [51] methods have been developed to investigate resonances in deformed systems.",
+      "supports": "后续论文把 ACCC 列为已推广到形变体系的方法之一（[47] 即 Xu 等 2015，[40] 是 Cattapan–Maglione 2000）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1710.02923",
+      "title": "Sun, Qian, Chen, Ring, Li: Green's function method for the single-particle resonances in a deformed Dirac equation (arXiv:1710.02923；Phys. Rev. C 101, 014321)",
+      "year": 2020,
+      "quote": "In Table II, it can be seen that obvious differences exist in the results of the GF, ACCC, and SPS methods although all of them solve the coupled channel Dirac equation in the coordinate space. Conversely, despite that GF and CSM solve the Dirac equation totally differently, exactly the same energies and widths are obtained for most of the resonant states.",
+      "supports": "适用范围的限制：同一形变势（β=0.47）下，ACCC 的结果与格林函数方法有明显差别，而格林函数与另一种独立方法几乎完全一致。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/CB5729CDDFE8489CB592018A9D60CADE",
+      "title": "张时声, 安嘉琳, 张开元, 孙向向: 从微观结构到反应可观测量描述单中子晕核新进展（科学通报 70(20): 3288–3297, 2025；2024-12-13 网络版）",
+      "year": 2025,
+      "quote": "Furthermore, we adopted the deformed relativistic Hartree-Bogoliubov theory in continuum (DRHBc) incorporated with the Glauber model to study the effects from the deformation, discretized continuum and pairing correlations on the reaction observables.",
+      "supports": "ACCC 一线作者 2025 年的综述：基于 ACCC 的自洽模型（RAB）用于球形计算，形变效应改由 DRHBc 理论处理。"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.physletb.2026.140823",
+      "title": "Niu, Zhang, Lu: Extracting resonance width from lattice quantum Monte Carlo simulations using analytical continuation method (Physics Letters B)",
+      "year": 2026,
+      "quote": "we present the first direct extraction of a nuclear resonance width within NLEFT, by combining a high-precision, sign-problem-free nuclear interaction with the analytical continuation in the coupling constant (ACCC) approach.",
+      "supports": "2026 年 ACCC 的新用途：与核格点有效场论结合，提取 5He 基态共振的宽度；与形变势无关（引自 OpenAlex 收录的摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0001037",
+      "title": "Cattapan, Maglione: From bound states to resonances: analytic continuation of the wave function (arXiv:nucl-th/0001037；Phys. Rev. C 61 (2000) 067301)",
+      "year": 2000,
+      "quote": "Single-particle resonance parameters and wave functions in spherical and deformed nuclei are determined through analytic continuation in the potential strength.",
+      "supports": "2000 年已把耦合强度的解析延拓用到形变核的单粒子共振态（非相对论）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0001037",
+      "title": "Cattapan, Maglione: From bound states to resonances: analytic continuation of the wave function (arXiv:nucl-th/0001037；Phys. Rev. C 61 (2000) 067301)",
+      "year": 2000,
+      "quote": "The method is here applied to single-particle wave functions of the $^{154}Sm$ and $^{131}Eu$ nuclei.",
+      "supports": "用于 154Sm、131Eu 两个形变核。"
+    }
+  ],
+  "searches": [
+    "lit.py search: analytic continuation in the coupling constant resonances deformed nuclei Dirac equation (2010+)",
+    "lit.py search: Cattapan Maglione analytic continuation …（两种写法，想读 2000 年那篇的摘要，OpenAlex 没有返回它）",
+    "lit.py search --from-year 2024 --sort date: analytical continuation coupling constant ACCC resonance deformed nuclei（2024–2026 专项，9 条）",
+    "lit.py arxiv: analytical continuation coupling constant deformed Dirac resonant states quadrupole；Pseudospin symmetry in resonant states in deformed nuclei",
+    "lit.py fetch: osti.gov/servlets/purl/1462914（Xu 等 2015 全文）；arxiv.org/pdf/1710.02923 与 ar5iv 版（Sun 等 2020 全文）；科学通报 2025 综述 PDF",
+    "tinyfish: \"analytical continuation\" \"coupling constant\" ACCC deformed nuclei resonances Dirac \"quadrupole-deformed\" Xu Zhang Signoracci Smith Li 37Mg full text",
+    "tinyfish (research_paper, 2021+): \"analytic continuation in the coupling constant\" OR \"analytical continuation of the coupling constant\" deformed nuclei single-particle resonances \"has been extended\" OR \"developed\" deformed",
+    "没有查维基百科：这个方法没有独立条目可查，改用上面的全文来源",
+    "lit.py fetch（2026-12-25 二审后补查）: arXiv:nucl-th/0001037 摘要"
+  ],
+  "notes": "1) 改判说明：首轮我判 solved。跨家族盲审判 partially_solved，协调方采纳，本记录照此改写：拆成两个子问题，（一）solved、（二）unsolved，整篇按规程的聚合规则（有子问题 solved、其余仍开放）记 partially_solved。规程步骤 3 讲「某方法能否用于某情形，答案是能但有适用范围」的那一条，用在子问题（一）上：主要情形（四极形变势）已经做成并被别的工作沿用，记 solved。若把整篇只当这一个问题，按那一条的字面仍会得到 solved，那是首轮的读法；现在的 partially_solved 来自把题名的「是否适用」单列为子问题（二）。作者里的 Z. P. Li 应即原文撰稿人李志攀：按姓名缩写、研究方向，以及他 2010 年与孟杰合作的形变 Dirac 方程共振态论文推定，没有见到中文署名。2) 子问题（二）记 unsolved 的依据和弱点。Sun 等 2020 的原话只是「差别明显」，没有说差别出在哪一方、原因是什么。把它读成「形变 ACCC 的结果不够可靠」是推断，依据是格林函数与复动量表象两种做法完全不同却互相一致。表 II 的十个态里，差别最大的是宽的 1/2[440] 态（ACCC 1.50−i1.40，GF 5.29−i2.25），这个态上散射相移法（1.70−i1.70）与 ACCC 相近，两者一起偏离 GF；但差别不只出现在宽共振上：较窄的 1/2[301]（ACCC 0.46−i0.10，GF 0.39−i0.17）和 3/2[301]（ACCC 2.55−i0.99，GF 2.97−i0.52）两个态上 ACCC 也与 GF 不同，而散射相移法在这两个态上与 GF 接近；其余三个宽态（3/2[431]、1/2[310]、3/2[312]）上 ACCC 与 GF 也有差别；5/2[422]、7/2[413]、5/2[303]、7/2[303] 四个态上几种方法接近，其中 5/2[303] 的宽度并不小（GF 8.34−i2.52，ACCC 8.28−i2.65）。所以二审的概括（形变 ACCC 只在窄共振上成立）比表里的数字说得整齐，实际是有的态相符、有的态不符。Sun 等写明势参数与 Xu 等 2015 相同，差别不是势不同造成的；全文读下来，他们只解释了格林函数与复动量表象之间的细微差别（归于数值细节），没有解释 ACCC 一侧的差别。没有来源直说形变 ACCC 的这些限制至今仍在；unsolved 靠的是 2021 年以后和 2024–2026 年的检索没查到改进，加上第 4 点的推断。confidence 因此记 medium，另一个原因是整篇状态首轮与二审判得不一样。Sun 等正文那一句把对照方法写作 CSM，表头写的是 CMR（复动量表象），这里按表头。3) 据 Xu 等 2015 的引言和 Sun 等 2020 的文献列表，非相对论（Schrödinger 方程）框架下形变势的 ACCC 早在 2000 年就有（Cattapan–Maglione, Phys. Rev. C 61, 067301，用于质子发射），原文没有提到；我没有读到这篇论文本身（OpenAlex 两次检索都没返回它）。原文撰稿人关心的应是他们所用的相对论平均场框架下的推广，这一点是我的推断。4) 「自洽的形变 ACCC 模型没有做出来」也是推断：依据是 2015 年论文把它列为今后的工作，而 2025 年综述里形变改用 DRHBc；没有查到明确说「放弃」的原话。5) 引用上述方法的作者多有重叠（张时声、李志攀出现在多篇里）；作者完全不重叠的郭建友组 2023 年 PLB 论文（形变核共振态的赝自旋对称性）页面被拦，没读到正文。 7) 2015 年的工作只做了轴对称四极形变（忽略更高阶形变）下的中子共振态；原文还提到质子发射，带库仑势的相对论形变 ACCC 计算没有查到。 8) 2026-12-25 再次改判，回到 solved。GPT 盲审判 solved，并指出 Cattapan–Maglione 2000 已把方法用到形变核（第 3 点提到而当时没读到，现在读了 arXiv 摘要，属实）。两家审稿意见不同（Gemini 判 partially_solved），没有按票数定，回到规程的两条：判的是原文说还没解决的那件事（「能否将 ACCC 方法推广到形变情况」），不是题名的字面；「能，但有适用范围」记 solved、范围限制写进 frontier。原来的子问题（二）是从题名字面立的，现并入 frontier，其中的数字和推断照旧有效。"
+}

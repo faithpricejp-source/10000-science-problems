@@ -1,0 +1,83 @@
+{
+  "id": "math-177",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "爱因斯坦的狭义相对论建立在平直的闵可夫斯基时空上。陆启铿、郭汉英等人主张，在带正或负曲率的德西特、反德西特时空上也能各建立一种狭义相对论，再由此得到三种引力理论，并认为真实宇宙应选德西特那一种，因为宇宙正在加速膨胀。原文介绍这套框架，列出一批待研究的课题（几何、超对称、量子场论、引力理论等），没有给出哪一条做到什么程度算完成，所以按研究方向记。成书后这一方向由郭汉英的合作者和巴西的 Pereira 小组等继续做，有了若干模型；原文依据的“暗能量就是宇宙常数”近两年因新的星系巡天数据受到讨论，还没有定论。",
+  "frontier": "（1）框架本身：郭汉英与 Hong-Tu Wu 2009 年 9 月起的预印本把三种狭义相对论扩充为“四重”结构，加入对偶庞加莱群。（2）局域化的引力理论：Jia-An Lu 与黄超光（Chao-Guang Huang）2013 年在德西特和庞加莱规范引力中构造了 Kaluza–Klein 型模型，在无自旋流、无挠的极限下回到带宇宙学项的广义相对论。Li-Feng Sun、Mu-Lin Yan 等 2013 年用贝尔特拉米惯性坐标重写了史瓦西–德西特解。Pereira 小组另有一条“德西特不变狭义相对论”路线，2017 年用它讨论暗能量，2023 年讨论黑洞。（3）超对称扩充：Anous、Freedman、Maloney 2014 年写出四维德西特时空上基本的 N=1 超共形场论，没有鬼态；N=1 的超共形对称在量子修正下破缺，他们预期 N=4 没有这个困难。（4）宇宙学依据：原文以宇宙常数为正作为选择德西特相对论的理由。2026 年的综述说，DESI 的重子声学振荡数据与微波背景、超新星数据合用时，显出偏离“宇宙常数加冷暗物质”模型的迹象，但强弱随参数化和数据组合而变，也可能受系统误差影响。（5）地位：百科条目仍称德西特不变的狭义相对论为“推测性的想法”，没有成为通行理论。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0909.5497",
+      "title": "Guo, Wu: Principle of Relativity, Dual Poincaré Group and Relativistic Quadruple (arXiv:0909.5497v3)",
+      "year": 2010,
+      "quote": "with other four doubles they form a relativistic quadruple for three kinds of SR on M/D_\\pm, respectively.",
+      "supports": "原文作者成书后对三种狭义相对论框架的扩充。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1306.3028",
+      "title": "Lu, Huang: Kaluza–Klein-type models of de Sitter and Poincaré gauge theories of gravity (arXiv:1306.3028)",
+      "year": 2013,
+      "quote": "the models in the spin-current-free and torsion-free limit will come back to general relativity with a corresponding cosmological term.",
+      "supports": "局域化引力理论方面的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1308.5222",
+      "title": "Sun, Yan, Deng, Huang, Hu: Schwarzschild-de Sitter Metric and Inertial Beltrami Coordinates (arXiv:1308.5222)",
+      "year": 2013,
+      "quote": "In this way we find S-BdS solution of dS-GR, written in inertial Beltrami coordinates.",
+      "supports": "德西特狭义相对论框架下的引力解；同一摘要含该框架的简短综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.02120",
+      "title": "Araujo, Lopez, Pereira: de Sitter-invariant special relativity and the dark energy problem (arXiv:1704.02120)",
+      "year": 2017,
+      "quote": "The replacement of the Poincaré-invariant Einstein special relativity by a de Sitter-invariant special relativity produces concomitant changes in all relativistic theories, including general relativity.",
+      "supports": "另一小组的德西特不变相对论路线，用于暗能量问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.08108",
+      "title": "López, Abarghouei Nejad, Pereira: De Sitter-Invariant Black Holes (arXiv:2307.08108)",
+      "year": 2023,
+      "quote": "In the de Sitter-invariant approach to gravitation, all solutions to the gravitational field equations are spacetimes that reduce locally to de Sitter.",
+      "supports": "同一路线 2023 年仍在推进。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1403.5038",
+      "title": "Anous, Freedman, Maloney: de Sitter Supersymmetry Revisited (arXiv:1403.5038)",
+      "year": 2014,
+      "quote": "The theories are ghost-free and the anti-commutator",
+      "supports": "德西特时空上的超对称（超共形）场论；摘要后文说 N=1 的对称被辐射修正破坏，N=4 预期没有这个困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.21826",
+      "title": "Li, Du, Wang, Li, Zhang, Zhang: Dark Energy in the DESI Era: A Brief Review (arXiv:2606.21826v2)",
+      "year": 2026,
+      "quote": "these measurements show an apparent departure from the",
+      "supports": "综述摘要：DESI 与微波背景、超新星合用时显出对 ΛCDM 的表观偏离；后文说偏好强弱取决于参数化与数据组合，并可能受系统误差影响。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05368",
+      "title": "Turyshev: Dark Energy After DESI DR2 (arXiv:2602.05368v2; Phys. Rev. D 113, 103540)",
+      "year": 2026,
+      "quote": "the preference is dataset-dependent and is particularly sensitive to redshift-dependent SN calibration/selection residuals",
+      "supports": "暗能量随时间变化的偏好依赖数据组合，尚无定论。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/De_Sitter_invariant_special_relativity",
+      "title": "Wikipedia: De Sitter invariant special relativity（2026 年 12 月 25 日读到）",
+      "year": 2026,
+      "quote": "de Sitter invariant special relativity is the speculative idea that the fundamental symmetry group of spacetime is the indefinite orthogonal group SO(4,1), that of de Sitter space.",
+      "supports": "百科仍把这一理论称为推测性的想法。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: De Sitter invariant special relativity",
+    "tinyfish（research_paper，2012 年起）: de Sitter special relativity three kinds of special relativity review Beltrami inertial frames developments",
+    "tinyfish（research_paper，2025 年起）: DESI DR2 dark energy evolving 2025 2026 cosmological constant evidence status",
+    "tinyfish（research_paper，2010 年起）: Poincaré, de Sitter and anti-de Sitter gauge theory of gravity torsion Chao-Guang Huang localization",
+    "tinyfish（research_paper，2022 年起）: de Sitter invariant special relativity Pereira 2024 2025（0 条）",
+    "lit.py arxiv: Guo Han-Ying principle of relativity（查成书前后）；supersymmetry de Sitter superconformal；Pereira de Sitter invariant（按日期）；de Sitter special relativity、de Sitter gauge theory gravity、de Sitter relativity cosmological（按日期，看 2026 年，无直接相关）"
+  ],
+  "notes": "不立子问题的理由：原文只有两句说到没做完的事。一句是“有许多重大数学与相对论物理课题有待进一步研究”，后面举例列题目；一句是“如何建立完善的局域化的引力理论，也需要……做进一步研究”。都没有限定对象和完成判据，按规程记研究方向。\n原文说真实宇宙“必然选择德西特相对论”，这是作者的论断，不是他说成未决的事，所以不立子问题，近年的观测争论只写进 frontier。\n基线：三种狭义相对论的三元结构（arXiv:0809.3562，2008 年 9 月；Phys. Lett. B 670, 2009）和运动学关系（arXiv:0812.0871，2008 年 12 月）都在 2009 年 5 月之前贴出，算基线，不写成进展。\n这一框架主要由提出者一方和少数小组使用；没有查到国际上的综述把它当作通行理论，也没有查到专门反驳它的综述。这是检索所见，没有清点全部文献。\n原文提到的 AdS/CFT 是一个大领域，与“三种狭义相对论”框架没有直接的完成判据，没有展开检索。各条论文依据都只读到摘要。\n原文说这一领域“是中国学者开创的”；维基百科则说德西特不变相对论由 Fantappiè 1954 年首先提出，Bacry 与 Lévy-Leblond 1968 年重新发现。优先权没有另查。"
+}

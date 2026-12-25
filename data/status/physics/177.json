@@ -1,0 +1,76 @@
+{
+  "id": "physics-177",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "posed": "总体而言，目前对二维电子系统中的金属-绝缘体转变还没有一个公认的结论性的理论，进一步的研究工作是迫切需要的。",
+  "summary": "原文问：零磁场下，低密度二维电子系统里观察到的金属-绝缘体转变是怎么回事，能不能有一个公认的理论。十几年后仍然没有。最早报告这一现象的 Kravchenko 及合作者在 2026 年 11 月的三十年回顾里把它看作强关联电子的真正转变，但自己承认关键问题是温度趋于绝对零度时金属导电能否保持，并说这个领域仍有待研究；Das Sarma 一派则认为它只是无序（带电杂质）造成的局域化或经典渗流的表观转变。两种说法直接相反，至今并存。",
+  "frontier": "（1）实验：超高迁移率 SiGe/Si/SiGe 量子阱里也看到了零磁场转变，2022 年的论文报告它在足以使自旋完全极化的平行磁场下仍然存在。绝缘一侧有电子固体（类似被钉扎的维格纳晶体）的输运证据，2021 年的综述还列出费米能级处能带变平的迹象。（2）理论，相互作用一派：2026 年的回顾用一整节介绍现有理论，包括两参数标度理论、动力学平均场理论和强关联二维系统的相分离。（3）理论，无序一派：Das Sarma 等 2013 年用长程库仑无序造成的经典渗流解释表观转变；2022 年底分析 9 种材料 11 个样品，主张绝缘相始终是无序引起的安德森局域态。2024 年对过渡金属硫族化合物单层的分析则说，转变很可能是无序与维格纳晶体物理共同作用的结果。（4）还缺什么：绝对零度下金属态是否存在没有定论，也没有一个两派都接受的理论。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2611.08677",
+      "title": "Kravchenko, Pudalov, Shashkin: Thirty years of 2D MIT (arXiv:2611.08677)",
+      "year": 2026,
+      "quote": "The key question is whether metallic conduction and delocalized states persist as the temperature approaches absolute zero and falls below all relevant relaxation rates, including spin relaxation. We conclude that the promising area of strongly correlated 2D electron systems remains open to future research.",
+      "supports": "2026 年 11 月的三十年回顾：零温下金属导电是否保持仍是关键问题，领域仍有待研究。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.08677",
+      "title": "Kravchenko, Pudalov, Shashkin: Thirty years of 2D MIT（目录）",
+      "year": 2026,
+      "quote": "Finally, Section 10 reviews modern theoretical approaches to the 2D MIT.",
+      "supports": "该回顾第 10 节介绍现有理论（目录列出两参数标度理论、动力学平均场理论、强关联二维系统的相分离）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.08677",
+      "title": "Kravchenko, Pudalov, Shashkin: Thirty years of 2D MIT（摘要）",
+      "year": 2026,
+      "quote": "Prior to this discovery, the occurrence of such a transition --- as well as the very existence of a metallic phase in two dimensions --- was regarded as forbidden within the framework of the one-parameter scaling theory of localization.",
+      "supports": "问题的来历：单参数标度理论原本不允许二维金属相。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.10673",
+      "title": "Ahn, Das Sarma: Density-tuned effective metal-insulator transitions in 2D semiconductor layers: Anderson localization or Wigner crystallization (Phys. Rev. B 107, 195435)",
+      "year": 2022,
+      "quote": "We believe that the insulating phase is always an effective Coulomb disorder-induced localized AI, which may have short-range WC-like correlations at low carrier densities.",
+      "supports": "对立一派：绝缘相始终是库仑无序引起的安德森局域态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1306.2621",
+      "title": "Das Sarma, Hwang, Li: Two-dimensional metal-insulator-transition as a potential fluctuation driven semiclassical transport phenomenon (Phys. Rev. B 88, 155310)",
+      "year": 2013,
+      "quote": "arising from a classical percolation phenomenon in the inhomogeneous density landscape created by the long-range potential fluctuations induced by random quenched charged impurities in the environment.",
+      "supports": "对立一派 2013 年的说法：表观转变来自长程势涨落造成的经典渗流。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.03488",
+      "title": "Huang, Das Sarma: Electronic transport, metal-insulator transition, and Wigner crystallization in transition metal dichalcogenide monolayers (Phys. Rev. B 109, 245431)",
+      "year": 2024,
+      "quote": "This suggests that the observed 2D low-density MIT behavior is likely a result of the complex interplay between disorder effects and interaction-driven WC physics",
+      "supports": "2024 年：在单层过渡金属硫族化合物里，转变很可能是无序与相互作用共同造成的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.05356",
+      "title": "Shashkin, Kravchenko: Spin and valley effects on the quantum phase transition in two dimensions (JETP 2022)",
+      "year": 2022,
+      "quote": "Using several independent methods, we find that the metal-insulator transition occurs in the strongly-interacting two-valley two-dimensional electron system in ultra-high mobility SiGe/Si/SiGe quantum wells in zero magnetic field.",
+      "supports": "超高迁移率 SiGe 量子阱里也观察到零磁场转变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.00114",
+      "title": "Shashkin, Kravchenko: Metal-insulator transition and low-density phases in a strongly-interacting two-dimensional electron system (Ann. Phys. 435, 168542)",
+      "year": 2021,
+      "quote": "Special attention is given to the metallic state in ultra-clean SiGe quantum wells and to the evidence for a flat band at the Fermi level and a quantum electron solid.",
+      "supports": "2021 年综述：超净 SiGe 里的金属态、费米能级处能带变平和量子电子固体的证据。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: two-dimensional metal-insulator transition zero magnetic field review theory no consensus strongly interacting electrons Kravchenko Shashkin Das Sarma（含 2024–2026 年结果）",
+    "tinyfish（research_paper，2013 年起）: Das Sarma two-dimensional metal-insulator transition crossover not quantum phase transition strong localization percolation",
+    "lit.py arxiv: Kravchenko Shashkin metal-insulator transition review（按日期排序，找到 2026 年 11 月的 Thirty years of 2D MIT）；Das Sarma two-dimensional metal-insulator transition percolation Anderson localization（按日期排序）",
+    "lit.py fetch: arxiv.org/pdf/2611.08677 全文，按 controvers、debat、remain、theor 等词翻查",
+    "lit.py wiki（中文）: 金属绝缘体转变（只命中「绝缘体」条目，没有本题内容）"
+  ],
+  "notes": "推断：2026 年回顾并列介绍几种理论而没有指定哪一个是定论，这是我翻查全文后的读法，不是它的原话。判法：原文自己说没有公认的结论性理论，这是解释性问题；近年两派专家的说法相反，按规程「综述说法不一」记 unsolved。开头「传统认为……绝对零度时不可能存在金属相」是引言，它背后的问题（零温金属态是否存在）与同一机制问题是一回事，不单列。成书时的基线：原文列到的 Finkelstein（1984）、Castellani（1998）、Si 与 Varma（1998）都是成书前的理论。2026 年回顾的作者就是 1994–1995 年实验的发现者（Kravchenko）及合作者，属于当事一方，所以同时引了对立的 Das Sarma 一派；两派各自的断言都没有当作结论。2025 年 Advances in Physics: X 上 Shashkin 与 Kravchenko 的维格纳固体综述（tandfonline.com）被站点拦截，没有读到。"
+}

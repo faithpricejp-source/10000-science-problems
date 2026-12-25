@@ -1,0 +1,198 @@
+{
+  "id": "physics-281",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问高温高密下 QCD 相图的几件事，到 2026 年都没有闭合。有限重子数密度时手征对称性恢复与退禁闭是否仍同时发生，没有定论：格点只能从零密度和虚化学势外推，2024 年的计算显示两类观测量随化学势的变化方式不同，但那仍是小密度区的平滑过渡。真实密度上的格点计算仍被符号问题挡住。核物质到色超导态之间有没有相变，理论上两种说法并存。处理强耦合夸克胶子等离子体，仍没有既通用又从 QCD 出发的办法。",
+  "subproblems": [
+    {
+      "name": "有限重子数密度时，手征对称性恢复与退禁闭是否仍同时发生（夸克禁闭而手征已恢复的 Quarkyonic 相是否存在）",
+      "statement": "原文：重子数密度为零时，格点计算表明手征恢复和退禁闭同时发生；有限密度时没有足够理由相信二者仍同时发生。McLerran 和 Pisarski 2007 年提出，大色数极限下高密度区可能有手征已恢复而仍禁闭的 Quarkyonic 相。",
+      "posed": "但是并没有足够的理由相信这两个相变也一定在有限重子数密度时同时发生。",
+      "status": "unsolved",
+      "progress": "没有定论。2024 年 Wuppertal–Budapest 组用零和虚化学势的格点计算发现：零密度时两种过渡温度几乎相同；化学势增大时退禁闭过渡变宽，手征过渡的宽度和强度大致不变。这是小密度区的平滑过渡，不能直接推到原文关心的高密度区。Quarkyonic 物质至今是模型图像，2025–2026 年仍在往里加手征恢复和色超导配对，用来描述中子星；没有查到它在三种颜色的真实 QCD 中被证实。"
+    },
+    {
+      "name": "格点 QCD 在有限重子数密度区取得方法上的突破",
+      "statement": "原文：格点 QCD 还没有在有限重子数密度区域取得方法上的突破，只能借助有效模型；整个相图的定量结果还非常少。",
+      "posed": "由于目前格点 QCD 还没有在有限重子数密度区域取得方法上的突破，我们只能借助于有效 QCD 模型对手征对称性破缺机制和色禁闭机制进行分析。",
+      "status": "unsolved",
+      "progress": "符号问题仍在：实重子化学势下费米子行列式是复数，不能直接做重要性抽样，2025 年的综述说高重子化学势处格点计算不可行。可用的仍是泰勒展开、虚化学势解析延拓等办法（成书前已有），近年加上李–杨边缘奇点分析。外推精度提高很多：2025 年的格点结果以 2σ 排除了重子化学势 450 MeV 以下存在临界点，但 2026 年有评论质疑这一推断方法。"
+    },
+    {
+      "name": "高重子数密度下核物质与色超导态如何衔接",
+      "statement": "原文：随密度降低，夸克配对由松散的库珀对变成束缚态，再与夸克结合成重子；从核物质到色超导态的转变涉及手征恢复与退禁闭的关系，也与核子结构有关。",
+      "posed": "与上面的问题密切相关的另一个问题是高重子数密度下核物质和色超导态的竞争关系。",
+      "status": "unsolved",
+      "progress": "两种说法并存。「夸克–强子连续性」（1998 年由 Schäfer 和 Wilczek 提出，成书前已有）认为二者可以没有相变地连起来，2018 年 Hirono 和 Tanizaki 从高阶形式对称性论证它仍然自洽；2023 年 Dumitrescu 和 Hsin 则论证高密度的色超导相带有非平凡的拓扑响应，由此提示相图中会有意料之外的相变。2025 年的综述说中子星核心若是夸克相，它是不是色超导态，格点 QCD 还不能定，也不排除根本没有相变。"
+    },
+    {
+      "name": "处理强耦合夸克胶子等离子体的理论方法",
+      "statement": "原文：RHIC 产生的是接近理想流体的强耦合夸克胶子等离子体，而目前没有很好的处理强耦合问题的理论方法；AdS/CFT 对偶成为研究热点。",
+      "posed": "可是目前并没有很好的处理强耦合问题的理论方法。",
+      "status": "open_direction",
+      "progress": "没有可判定的完成点。黏性流体力学加贝叶斯推断已能从实验数据提取剪切黏滞系数与熵密度之比；理论一侧仍分头用微扰论、全息对偶、格点和泛函重整化群。2024 年的综述说，从格点的虚时关联函数重建输运系数「困难甚至不可能」，强耦合体系的实时演化还得借助全息对偶。"
+    }
+  ],
+  "frontier": "（1）零密度基线：物理夸克质量下是平滑过渡（2006 年，成书前）。（2）临界点：原文没有提到，是成书后相图研究的中心。各种格点外推和泛函方法的估计大多落在温度 80–120 MeV、重子化学势 400–650 MeV；2025 年格点结果以 2σ 排除了 450 MeV 以下。RHIC 能量扫描测到了质子数涨落随能量的结构，但 2026 年综述说数据精度不足以对临界点下结论，要等 FAIR 的 CBM 实验。（3）相结构：零和虚化学势下手征与退禁闭观测量的行为已能分开看。（4）泛函方法（2026 年综述）给出高密度区新相开始出现位置的估计，也考虑了非均匀相。（5）核物质与色超导的衔接：连续过渡与存在相变两种论证都在。（6）强耦合物质：流体力学描述定量化，但从 QCD 直接算输运系数仍受实时重建问题限制。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2405.12320",
+      "title": "Borsanyi et al.: Chiral and deconfinement properties of the QCD crossover have a different volume and baryochemical potential dependence",
+      "year": 2024,
+      "quote": "At zero baryochemical potential, and infinite volume, the chiral and deconfinement crossover temperatures almost agree. However, chiral and deconfinement related observables have a qualitatively different chemical potential and volume dependence.",
+      "supports": "格点：零密度两种过渡温度几乎相同，但随化学势的变化方式不同。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.12320",
+      "title": "Borsanyi et al.: Chiral and deconfinement properties of the QCD crossover have a different volume and baryochemical potential dependence",
+      "year": 2024,
+      "quote": "the width as well as the strength of the chiral transition is approximately constant. Our results are based on simulations at zero and imaginary chemical potentials",
+      "supports": "手征过渡宽度大致不变；结果只来自零和虚化学势的模拟。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.2191",
+      "title": "McLerran, Pisarski: Phases of Dense Quarks at Large N_c (Nucl. Phys. A 796, 83)",
+      "year": 2007,
+      "quote": "In the limit of a large number of colors, N_c, we suggest that gauge theories can exhibit several distinct phases at nonzero temperature and quark density.",
+      "supports": "原文文献 [5]：Quarkyonic 相是大色数极限下的提议，成书前的基线。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.04288",
+      "title": "Koch, Vovchenko: Exploring the QCD phase diagram through correlations and fluctuations (Eur. Phys. J. Spec. Top.)",
+      "year": 2025,
+      "quote": "lattice QCD calculations are not feasible at high baryon chemical potential",
+      "supports": "2025 年综述：因符号问题，高重子化学势处格点计算不可行。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.04288",
+      "title": "Koch, Vovchenko: Exploring the QCD phase diagram through correlations and fluctuations (Eur. Phys. J. Spec. Top.)",
+      "year": 2025,
+      "quote": "Since the location of the QCD critical point is not known, the beam energy is varied",
+      "supports": "临界点位置未知。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.16230",
+      "title": "Ding: Lattice QCD at finite temperature and density（Lattice 2025 大会报告综述，预印本）",
+      "year": 2026,
+      "quote": "preventing straightforward importance sampling",
+      "supports": "实重子化学势下行列式为复数，无法直接重要性抽样（原句前半：lattice QCD is hampered by the sign problem）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.16230",
+      "title": "Ding: Lattice QCD at finite temperature and density（Lattice 2025 大会报告综述，预印本）",
+      "year": 2026,
+      "quote": "which indicates that existing CEP estimates broadly populate",
+      "supports": "现有临界点估计的分布范围（原句接着给出温度 80–120 MeV、重子化学势 400–650 MeV，引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.10267",
+      "title": "Borsanyi et al.: Lattice QCD constraints on the critical point from an improved precision equation of state",
+      "year": 2025,
+      "quote": "The current precision allows us to exclude, at the $2\\sigma$ level, the existence of a critical point at $\\mu_B < 450$~MeV.",
+      "supports": "格点对临界点位置的排除。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.29279",
+      "title": "Lacey: Comment on “Lattice QCD constraints on the critical point from an improved precision equation of state”（预印本）",
+      "year": 2026,
+      "quote": "the method used to infer constraints on the CEP is not directly sensitive to critical behavior",
+      "supports": "对上述排除方法的质疑。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.14799",
+      "title": "Andronic, Braun-Munzinger, Redlich 等: Experimental exploration of the QCD phase diagram（综述，预印本）",
+      "year": 2026,
+      "quote": "Unfortunately, the precision of the data is not sufficient to make conclusive statements regarding a possible critical endpoint in the QCD phase diagram.",
+      "supports": "2026 年综述：RHIC 能量扫描数据不足以对临界点下结论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.11135",
+      "title": "Fischer, Pawlowski: Phase structure and observables at high densities from first principles QCD（综述，预印本）",
+      "year": 2026,
+      "quote": "The onset of this regime may be signalled by a critical end point of the crossover line but may also involve a moat regime or the emergence of an instability that indicates an inhomogeneous phase.",
+      "supports": "高密度区新相的性质有几种可能，未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.10608",
+      "title": "Hirono, Tanizaki: Quark-hadron continuity beyond Ginzburg-Landau paradigm (Phys. Rev. Lett. 122, 212001)",
+      "year": 2018,
+      "quote": "indicating that quark-hadron continuity is still a consistent scenario",
+      "supports": "连续过渡一方的论证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.16898",
+      "title": "Dumitrescu, Hsin: Higgs-Confinement Transitions in QCD from Symmetry Protected Topological Phases (SciPost Phys. 17, 093)",
+      "year": 2023,
+      "quote": "We explain why this SPT motivates unexpected transitions in the QCD phase diagram",
+      "supports": "存在相变一方的论证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ph/9811473",
+      "title": "Schäfer, Wilczek: Continuity of Quark and Hadron Matter (Phys. Rev. Lett. 82, 3956)",
+      "year": 1998,
+      "quote": "match the expected features of hadronic matter at low density",
+      "supports": "连续过渡的提法早于成书。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.21108",
+      "title": "Gupta: The phases of QCD reached in terrestrial and cosmic colliders (Eur. Phys. J. Spec. Top.)",
+      "year": 2025,
+      "quote": "Whether this quark phase is CS is not yet determined by lattice QCD.",
+      "supports": "中子星核心的夸克相是否色超导，格点未定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.21108",
+      "title": "Gupta: The phases of QCD reached in terrestrial and cosmic colliders (Eur. Phys. J. Spec. Top.)",
+      "year": 2025,
+      "quote": "There is also a chance that there is no HQ coexistence line, and the whole phase diagram is trivial.",
+      "supports": "不排除强子相与夸克相之间没有相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.03517",
+      "title": "Gärtlein, Ivanytskyi, Sagun, Lopes: Color-superconducting quarkyonic matter (Phys. Rev. D)",
+      "year": 2026,
+      "quote": "phenomenological model of a smooth transition from hadron to quark matter",
+      "supports": "Quarkyonic 物质仍是唯象模型，近年才加入色超导配对。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.19393",
+      "title": "Heinz, Schenke: Hydrodynamic Description of the Quark-Gluon Plasma（综述）",
+      "year": 2024,
+      "quote": "is challenging if not impossible, as very distinct Minkowski functions can arise from nearly identical Euclidean continuations",
+      "supports": "从格点关联函数重建输运系数的根本困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/0205016",
+      "title": "de Forcrand, Philipsen: The QCD phase diagram for small densities from imaginary chemical potential (Nucl. Phys. B 642, 290)",
+      "year": 2002,
+      "quote": "Our simulations are performed with an imaginary chemical potential mu_I for which the fermion determinant is positive.",
+      "supports": "虚化学势办法成书前已有，只用于小密度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/0204010",
+      "title": "Allton et al.: The QCD thermal phase transition in the presence of a small chemical potential (Phys. Rev. D 66, 074507)",
+      "year": 2002,
+      "quote": "We propose a new method to investigate the thermal properties of QCD with a small quark chemical potential",
+      "supports": "在零密度作泰勒展开的办法成书前已有。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/0611014",
+      "title": "Aoki, Endrődi, Fodor, Katz, Szabó: The order of the QCD transition predicted by the standard model of particle physics (Nature 443, 675)",
+      "year": 2006,
+      "quote": "We determine the nature of the QCD transition using lattice calculations for physical quark masses.",
+      "supports": "零密度过渡性质的基线，早于成书。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起）: QCD phase diagram finite baryon density review critical point deconfinement chiral transition lattice status",
+    "tinyfish（research_paper，2024 年起）: quarkyonic matter chiral restoration deconfinement finite density nuclear matter to color superconductor transition continuity review",
+    "tinyfish（research_paper，2023 年起）: phases of dense matter neutron star cores hadron-quark transition crossover or first order color superconductivity",
+    "tinyfish（research_paper，2025 年起）: STAR BES-II net-proton cumulants critical point search result",
+    "lit.py arxiv: critical endpoint lattice QCD exclusion；QCD sign problem finite density；quark-hadron continuity color superconductivity / vortices；Higgs-confinement continuity；Fischer Pawlowski phase structure",
+    "lit.py arxiv --id: 0706.2191, hep-lat/0609068, hep-lat/0611014, hep-ph/9811473（成书前基线）, 2405.12320, 2502.10267",
+    "lit.py fetch: 2603.16230, 2606.14799, 2511.21108, 2512.04288, 2412.19393, 2603.11135, 2410.16649, 2509.03517 全文 PDF"
+  ],
+  "notes": "基线：零密度是平滑过渡（2006 年）、泰勒展开与虚化学势等小密度外推办法、夸克–强子连续性的提法（1998 年）都早于 2009 年 5 月，不算成书后进展；没有查到成书前已有人回答了原文四条中的哪一条。原文说零密度临界温度约 170 MeV，近年综述用的值约 155–157 MeV（2603.11135、2606.14799）；原文没有把它说成未知，只算数值更新。临界点原文没有提，只写进 frontier。「整个 QCD 相图定量的结果还非常少」是概括句，并入格点方法一条。原文说 GSI 和兰州的实验「将在一定程度上回答」是预言，不立子问题。McLerran–Pisarski 的句子与第一条是同一问题，并入。第二条若不单列而并入第一条，整篇不变；第三条若看成没有完成判据而记 open_direction，整篇也不变。Wuppertal–Budapest 2024 年的结果来自零和虚化学势，不能写成「已知高密度下不同时」。符号问题近年的方法（复朗之万、扩散模型等）只在综述里看到简述，没有逐篇核。"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "physics-106",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：超声振动为什么能改变（多数是减小）接触面的摩擦力，能不能用一套理论提前算出摩擦会变成多少。没有闭合。成书后最系统的进展是柏林工业大学的一组模型：只用接触处的弹性和经典摩擦定律，不加可调参数，就能算出摩擦系数随滑动速度、振幅变化的规律；但作者 2022 年自己写明，这套结果目前缺少实验验证。更基础的一层，即从材料表面的微观结构直接算出摩擦力，2026 年的综述仍说摩擦研究停留在唯象阶段，控制摩擦主要靠试验和经验。",
+  "subproblems": [
+    {
+      "name": "超声振动改变摩擦力的机理与定量预估",
+      "statement": "原文：超声减摩已被许多实验证实，但各家解释不同，缺少完善的理论指导和理论计算预估。频率、振幅、滑动速度等如何决定静、动摩擦系数？",
+      "posed": "但迄今为止依然缺少完善的理论指导和理论计算预估。",
+      "status": "unsolved",
+      "progress": "成书后的主要新进展是「接触刚度」模型（Popov 等，2017 年起）：把接触点当成有弹性的弹簧，摩擦定律本身不变，算出法向、切向、横向三种振动下的宏观摩擦系数。2017 年的论文说此前的理论模型与实验只达到定性相符；同一批工作得到共振情形的结果，也只说得到实验的定性支持。2022 年的博士论文总结这套模型时写明，最明显的缺口是缺少实验验证。没有找到作者以外的综述把它当作公认解释。"
+    },
+    {
+      "name": "从表面微观结构直接算出摩擦力",
+      "statement": "原文：国内外都在尝试从表面能、势能参数、晶格等微观量出发计算摩擦力，现有理论往往只能解释、不能准确预测，迫切需要理论和计算上的突破。",
+      "posed": "现有的理论往往只能解释，而不能准确预测其结果，迫切需要从理论和计算上有所突破，从而提高其对工程实际问题的指导作用。",
+      "status": "unsolved",
+      "progress": "第一性原理计算、分子动力学和单个微凸体的摩擦实验都有发展，但实际工况下的摩擦是多种机制耦合的结果，每种机制各占多少难以量化。2026 年出版的综述说当前摩擦研究仍处于唯象阶段；常用的单原子链模型里还有一个要靠拟合得到的阻尼系数，妨碍从第一性原理预测界面摩擦。"
+    }
+  ],
+  "frontier": "（1）宏观模型：2017 年起的「接触刚度」模型不用拟合参数，给出摩擦系数随滑动速度、振幅、刚度变化的完整规律，并指出当振动频率与系统共振时，任何滑动速度下摩擦都会减小（不再有「超过临界速度就不减摩」）。作者 2022 年称其最大缺口是缺少实验验证。（2）微观计算：2026 年的综述列出的待解决难题包括精确预测原子尺度的真实接触面积、定量区分各机制的贡献。（3）超声电机材料：2026 年有人用分子动力学加实验比较四种摩擦副，用来优选材料，属于具体体系的工作，不是通用预测理论。（4）应用走在理论前面：超声减摩已用于冲压成形和微型驱动器，近年又被用到机器人行走（2026 年预印本）和腔道医疗器械（2025 年预印本）上。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1611.07018",
+      "title": "Mao, Popov, Starcevic, Popov: Reduction of friction by normal oscillations. II. In-plane system dynamics (Friction 5(2), 194–206, 2017)",
+      "year": 2016,
+      "quote": "However, existing theoretical models have yet achieved only qualitative correspondence with experiment. Here we argue that this may be due to the system dynamics (mass and tangential stiffness) of the pin or other system components being neglected.",
+      "supports": "成书数年后，理论模型与实验仍只达到定性相符；新工作提出要计入系统动力学。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1611.07018",
+      "title": "Mao, Popov, Starcevic, Popov: Reduction of friction by normal oscillations. II. In-plane system dynamics (Friction 5(2), 194–206, 2017)",
+      "year": 2016,
+      "quote": "The resonant case is notable in that it lacks a critical sliding velocity, above which oscillations no longer reduce friction. Results obtained for the resonant case are qualitatively supported by experiments.",
+      "supports": "共振情形没有临界速度；结果得到实验的定性支持。"
+    },
+    {
+      "url": "https://depositonce.tu-berlin.de/bitstreams/f2310eed-25b9-4d7f-a7eb-b17e4bf79eca/download",
+      "title": "M. Popov: Contact mechanics and dynamics of frictional systems under oscillation（柏林工业大学博士论文）",
+      "year": 2022,
+      "quote": "the proposed model is simple, physical, free of fitting parameters and generalizes to a wide variety of situations.",
+      "supports": "接触刚度模型：不含拟合参数，可推广到多种情形。"
+    },
+    {
+      "url": "https://depositonce.tu-berlin.de/bitstreams/f2310eed-25b9-4d7f-a7eb-b17e4bf79eca/download",
+      "title": "M. Popov: Contact mechanics and dynamics of frictional systems under oscillation（柏林工业大学博士论文）",
+      "year": 2022,
+      "quote": "The most glaring omission of the present work is undoubtedly the current lack of experimental validation",
+      "supports": "作者自己写明这套模型目前缺少实验验证。"
+    },
+    {
+      "url": "https://depositonce.tu-berlin.de/bitstreams/f2310eed-25b9-4d7f-a7eb-b17e4bf79eca/download",
+      "title": "M. Popov: Contact mechanics and dynamics of frictional systems under oscillation（柏林工业大学博士论文）",
+      "year": 2022,
+      "quote": "Especially when it comes to physical interpretation and modeling, much work remains to be done.",
+      "supports": "摩擦动态效应（从微观蠕变到超声振动）的物理解释和建模还有大量工作要做。"
+    },
+    {
+      "url": "https://www.sciopen.com/article/10.26599/FRICT.2025.9441132",
+      "title": "Lv, He, Lu: Physical models of sliding friction: A review (Friction 14(4), 9441132)",
+      "year": 2026,
+      "quote": "Despite significant advancements, friction control remains heavily reliant on experimentation and empirical knowledge because current friction research is still at a phenomenological stage.",
+      "supports": "综述：摩擦控制仍主要靠试验和经验，研究处于唯象阶段。"
+    },
+    {
+      "url": "https://www.sciopen.com/article/10.26599/FRICT.2025.9441132",
+      "title": "Lv, He, Lu: Physical models of sliding friction: A review (Friction 14(4), 9441132)",
+      "year": 2026,
+      "quote": "The key challenge lies in the difficulty of quantifying the contribution of each influencing factor and mechanism to friction under actual working conditions",
+      "supports": "实际工况下难以量化各因素、各机制对摩擦的贡献。"
+    },
+    {
+      "url": "https://www.sciopen.com/local/article_pdf/10.26599/FRICT.2025.9441132.pdf",
+      "title": "Lv, He, Lu: Physical models of sliding friction: A review (Friction 14(4), 9441132)",
+      "year": 2026,
+      "quote": "there is a need for precise prediction of atomic-",
+      "supports": "综述所列难题之一：需要精确预测宏观接触中原子尺度的接触面积（PDF 双栏，引文截在换栏处）。"
+    },
+    {
+      "url": "https://www.sciopen.com/local/article_pdf/10.26599/FRICT.2025.9441132.pdf",
+      "title": "Lv, He, Lu: Physical models of sliding friction: A review (Friction 14(4), 9441132)",
+      "year": 2026,
+      "quote": "coefficient, which requires fitting. This limitation limits the ability",
+      "supports": "单原子链（Prandtl–Tomlinson）模型的阻尼系数要靠拟合，妨碍从第一性原理预测界面摩擦（PDF 双栏，引文截在一行之内）。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301679X26003725",
+      "title": "Zhang, Song, Ding, Zhao: Interaction mechanism study on the different friction pairs of ultrasonic motors (Tribology International 221, 112029)",
+      "year": 2026,
+      "quote": "To reveal the friction and wear mechanisms between different friction pairs in ultrasonic motors (USM), this study employed molecular dynamics (MD) simulation methods to systematically compare four typical friction pair models",
+      "supports": "2026 年仍在用分子动力学逐个体系研究超声电机摩擦副的机理。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.03379",
+      "title": "Popov, Li: Multi-mode active control of friction, dynamic ratchets and actuators (arXiv:1705.03379)",
+      "year": 2017,
+      "quote": "Active control of friction by ultrasonic vibration is a well-known effect with numerous technical applications ranging from press forming to micromechanical actuators.",
+      "supports": "超声减摩已有多种技术应用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.15608",
+      "title": "Atalla, van Bemmel, Cummings et al.: Grip as Needed, Glide on Demand: Ultrasonic Lubrication for Robotic Locomotion (arXiv:2602.15608)",
+      "year": 2026,
+      "quote": "we introduce ultrasonic lubrication as a method to actively control friction in robotic locomotion.",
+      "supports": "超声减摩用于机器人行走。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.07225",
+      "title": "Atalla, Nieuwenhuis, Martin et al.: Active Lubrication of Transluminal Medical Instruments (arXiv:2506.07225)",
+      "year": 2025,
+      "quote": "This paper presents an active lubrication sheath that controls friction on demand",
+      "supports": "超声减摩用于腔道医疗器械。"
+    }
+  ],
+  "searches": [
+    "tinyfish（中文）: 超声振动 减摩 机理 摩擦系数 理论模型 研究进展 综述（多为具体加工、超声电机、触觉显示的模型，没有看到宣称问题已解决的）",
+    "lit.py wiki: Ultrasonic lubrication（没有对应条目）、Friction；--lang zh 超声减摩（没有对应条目）",
+    "tinyfish（research_paper，2021 年起）: review ultrasonic vibration friction reduction mechanism models ultrasonic lubrication theory limitations prediction",
+    "tinyfish（research_paper，2016 年起）: Popov active control of friction by transverse oscillations contact stiffness model experiment agreement",
+    "tinyfish（research_paper，2024 年起）: ultrasonic vibration friction mechanism unclear controversy 2025 2026 sliding friction coefficient theoretical model experimental",
+    "tinyfish（research_paper，2020 年起）: predicting friction coefficient from first principles remains challenge review atomistic to macroscopic friction",
+    "tinyfish（research_paper，2019 年起）: ultrasonic friction reduction mechanism contact stiffness Popov model comparison experiments discrepancy review",
+    "lit.py arxiv: ultrasonic vibration friction；friction oscillation contact stiffness Popov；ultrasonic friction reduction（按日期）",
+    "lit.py search（2024 年起，按日期）: ultrasonic vibration friction reduction solid lubrication stick-slip inhibition（结果不相关）"
+  ],
+  "notes": "原文末段列的「频率和振幅对表面能、势能参数、静动摩擦系数的影响」是作者建议的研究内容，不单列；其中静、动摩擦系数并入第一条，表面能与势能参数并入第二条。接触刚度模型为什么不记 claimed：作者没有说问题已完整解决，反而写明缺少实验验证。成书时的基线：宏观振动减摩模型在 2000 年代初已有，原文所说的声悬浮等解释也在其中。没读到的：Tribology Letters 2025 年的「超声减摩与抑制粘滑」论文、《A review on ultrasonic-assisted forming》（2021）、《Friction》2019 年横向振动一文，Springer 全站 503。博士论文只有柏林工大机构库的下载网址，它收录的论文多已在《Friction》等刊物发表；「没有找到外部综述把模型当公认解释」是我的检索结果，不是文献的说法。"
+}

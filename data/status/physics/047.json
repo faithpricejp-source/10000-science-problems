@@ -1,0 +1,149 @@
+{
+  "id": "physics-047",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：膜宇宙模型里，膜与反膜湮没时会不会大量产生宇宙级长度的弦（宇宙超弦），概率多大，用什么工具能算出来。到 2026 年底没有人从弦理论第一性地算出产生概率，通行说法仍是借用相变产生缺陷的一般论证，认为「应当会产生」；近年还提出了不靠膜湮没的新产生机制。宇宙弦本身也仍未被观测到，2026 年的微波背景数据把它的张力上限又压低了；脉冲星计时阵的信号可以用宇宙超弦拟合，但作者明说不能当作新物理的证据。",
+  "subproblems": [
+    {
+      "name": "宇宙弦是否存在（有没有直接实验证据）",
+      "statement": "原文：至今仍然没有宇宙弦存在的直接实验证据。",
+      "posed": "不幸的是，至今我们仍然没有宇宙弦存在的直接实验证据。",
+      "status": "unsolved",
+      "progress": "仍然没有。2026 年用普朗克卫星加阿塔卡马望远镜第六批数据，给出普通宇宙弦张力 Gμ < 3.66×10⁻⁸、宇宙超弦基本弦张力 Gμ_F < 1.38×10⁻⁸（2σ 上限，明显依赖先验）。2023 年北美纳赫兹引力波天文台发现宇宙超弦是能较好拟合其信号的模型之一，但提醒结果强烈依赖对巨型双黑洞的假设，不应视为新物理的证据；2026 年的预印本换用更完整的双黑洞模型后，对相变模型的偏好从 2.8σ 降到 1.5σ，宇宙超弦等模型趋势相同。"
+    },
+    {
+      "name": "膜与反膜湮没时宇宙超弦能否大量产生，概率多大，用什么工具算",
+      "statement": "原文：宇宙超弦能大量产生吗，不能的话概率是多少？产生过程是快子凝聚，需要非微扰弦理论，而我们缺少定量或半定量的工具，也许弦场论可以帮忙。",
+      "posed": "可以说，我们缺少一个有力的工具来定量或者半定量地研究弦理论中宇宙弦的产生问题。",
+      "status": "unsolved",
+      "progress": "没有查到从弦理论直接算出产生概率或数密度的工作。文献的标准说法仍是定性的：D 弦是快子场的拓扑缺陷，按基布尔机制产生；基本弦借助对偶作同样推断，而综述自己承认两种对偶描述至多一种在定量上成立，耦合约为 1 时都不成立。Tye 2023 年重新整理了 D3—反 D3 膜对的完整势能（含快子），仍说大弦圈的确切产量「有待确定」。膜暴涨以外的模型里图像「更不清楚」；一个缓解办法是，只要产生一点点，网络就会演化到与初始数量无关的标度解。原文寄望的弦场论在静态问题上成熟了（快子真空的解析解、各类弦的场论都已建立），能把低维 D 膜描述为湮没中的拓扑解，但没有查到它给出宇宙膨胀背景下的产生率。2024 年起出现另一条路：弦张力随模量滚动而下降时，少量小圈可以长大、连成网络，不需要膜湮没；不过初始小圈的来源仍是假定。"
+    }
+  ],
+  "frontier": "（1）观测：微波背景给出的宇宙弦张力上限到 2026 年为 3.66×10⁻⁸，宇宙超弦为 1.38×10⁻⁸；脉冲星计时阵信号与宇宙超弦相容，但不构成证据；LISA 对超弦参数的分辨能力已有预测研究。（2）产生机制：膜湮没情形仍靠基布尔论证，产量仍有待确定（2023 年）；2024 年 Conlon 等提出基本弦小圈在动能主导期长大并连成网络的新机制，后续工作推广到多种弦。（3）工具：2024 年有了弦场论的全面综述，所有弦理论都有自洽的弦场论，快子凝聚的静态部分已能解析处理。",
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cosmic_string",
+      "title": "Wikipedia: Cosmic string",
+      "year": 2026,
+      "quote": "Cosmic strings are hypothetical 1-dimensional topological defects which may have formed during a symmetry-breaking phase transition in the early universe",
+      "supports": "宇宙弦至今仍是假想对象。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cosmic_string",
+      "title": "Wikipedia: Cosmic string",
+      "year": 2026,
+      "quote": "a 2013 analysis of data from the Planck mission failed to find any evidence of cosmic strings",
+      "supports": "普朗克卫星数据没有找到宇宙弦。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.18272",
+      "title": "Raidal, Avgoustidis, Copeland, Moss: CMB anisotropies from cosmic (super)strings in light of ACT DR6",
+      "year": 2026,
+      "quote": "we find significantly tighter bounds on the string tension compared to previous analyses, obtaining $2\\sigma$ upper limits of $G\\mu < 3.66\\times10^{-8}$ and $G\\mu_F < 1.38\\times10^{-8}$",
+      "supports": "2026 年微波背景给出的张力上限。"
+    },
+    {
+      "url": "https://arxiv.org/html/2306.16219",
+      "title": "NANOGrav: The NANOGrav 15-year Data Set: Search for Signals from New Physics (ApJ Letters 2023)",
+      "year": 2023,
+      "quote": "Cosmic superstrings, as predicted by string theory, are among the models that provide a good fit of the data",
+      "supports": "宇宙超弦能较好拟合信号。"
+    },
+    {
+      "url": "https://arxiv.org/html/2306.16219",
+      "title": "NANOGrav: The NANOGrav 15-year Data Set: Search for Signals from New Physics (ApJ Letters 2023)",
+      "year": 2023,
+      "quote": "these results strongly depend on modeling assumptions about the cosmic SMBHB population and, at this stage, should not be regarded as evidence for new physics",
+      "supports": "作者说明不应视为新物理的证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.23371",
+      "title": "Bringmann, Gordon, Tasillo: Seeing through the fog",
+      "year": 2026,
+      "quote": "the preference for a phase transition drops from $2.8σ$ to $1.5σ$. The other three models follow a similar pattern.",
+      "supports": "换用更完整的双黑洞模型后，包括宇宙超弦在内的新物理模型偏好下降。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1105.0207",
+      "title": "Copeland, Pogosian, Vachaspati: Seeking String Theory in the Cosmos (Class. Quantum Grav. 2011)",
+      "year": 2011,
+      "quote": "only one of the S-dual descriptions can be quantitatively valid, and if the string coupling is of order one then neither is. However, given that the Kibble argument depends only on causality it is probably valid for both kinds of string in all regimes.",
+      "supports": "产生论证是定性的，综述承认定量上不可靠。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1712.05060",
+      "title": "Chernoff, Tye: Detection of Low Tension Cosmic Superstrings (JCAP 2018)",
+      "year": 2018,
+      "quote": "the picture is less clear, though even a very small production of F -strings and D1-strings will eventually evolve to the scaling solution",
+      "supports": "膜暴涨以外产生情况更不清楚，但少量产生也会演化到标度解。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.07810",
+      "title": "Tye: The D3-anti-D3-Brane Inflation Model Revisited (JHEP 01 (2024) 171)",
+      "year": 2023,
+      "quote": "The precise amount of large string loops produced remains to be determined.",
+      "supports": "直接说明：膜—反膜湮没产生多少大弦圈仍有待确定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.07810",
+      "title": "Tye: The D3-anti-D3-Brane Inflation Model Revisited (JHEP 01 (2024) 171)",
+      "year": 2023,
+      "quote": "if too much is produced, they will chop themselves up quickly. As a result, they evolve to a scaling cosmic superstring network",
+      "supports": "产量多少都会演化到标度网络，所以最终网络对初始产量不敏感。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review",
+      "year": 2024,
+      "quote": "vortex solution on a brane-antibrane pair describing a BPS D-brane of two lower dimensions",
+      "supports": "弦场论中，膜—反膜对上的涡旋解描述低两维的 D 膜。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review",
+      "year": 2024,
+      "quote": "Since then different versions of the solution",
+      "supports": "2005 年起有快子真空的解析解，其后又有不同版本（静态问题）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review",
+      "year": 2024,
+      "quote": "As of today there exist consistent, gauge-invariant string field theories describing all string theories",
+      "supports": "各类弦理论都已有自洽的弦场论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.12637",
+      "title": "Conlon, Copeland, Hardy, Sánchez González: Percolating Cosmic String Networks from Kination",
+      "year": 2024,
+      "quote": "an initial population of isolated small loops (for example, produced by nucleation) can grow, percolate and form a network",
+      "supports": "新机制：小圈长大连成网络，初始小圈是假定的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16725",
+      "title": "Brunelli: Growth of Cosmic Strings with Field-Dependent Tension",
+      "year": 2025,
+      "quote": "A novel mechanism to produce a cosmic network of fundamental superstrings based on a time-varying string tension has been recently proposed.",
+      "supports": "2025 年的推广工作仍称之为新近提出的机制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.19406",
+      "title": "Datta, Samanta: Bayesian Forecasts on Cosmic Superstring Searches with LISA",
+      "year": 2026,
+      "quote": "We study whether LISA can reconstruct these parameters and distinguish different superstring signal models",
+      "supports": "LISA 分辨超弦参数的预测研究。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 起）: formation of cosmic superstrings at end of brane inflation tachyon condensation production probability F-strings D-strings (p,q) quantitative",
+    "tinyfish（research_paper，2024 起）: cosmic strings review 2024 2025 2026 observational status no detection constraints string tension pulsar timing cosmic superstrings",
+    "tinyfish（research_paper，2023 起）: brane-antibrane annihilation tachyon condensation dynamics string field theory ... cosmic superstrings density（0 条）",
+    "tinyfish（research_paper，2023 起）: cosmic superstrings nucleation production string theory early universe number density D3 anti-D3 annihilation Hagedorn（1 条）",
+    "lit.py arxiv（按日期）: cosmic superstrings；string field theory review tachyon；Cosmic superstrings in large volume compactifications；brane inflation cosmic string production tachyon condensation（arXiv 限流，没有结果）",
+    "lit.py wiki: Cosmic string；中文 宇宙弦（没有对应条目，落到「弦理論」）",
+    "lit.py arxiv: D3-anti-D3 brane inflation model revisited Tye（读了全文）；The Cosmological Dynamics of String Theory Axion Strings（只看了摘要，未采用）"
+  ],
+  "notes": "产量未定有 Tye 2023 年的原话为证；「没有从弦理论直接算出产生概率」这一更强的说法是检索没有找到，其中一次 arXiv 检索因限流没有结果，覆盖不算完整。不单列：「对此过程的准确描述需要非微扰弦理论的知识。而我们对此所知甚少」是同一问题的理由，并入第二条；宇宙弦能否充当星系结构的起源，原文说已被否定。基布尔机制的论证成书前就有，不算成书后的进展。原文第一条严格说是陈述现状，但它是后一问的前提，所以立为子问题。维基百科条目还提到类星体 Q0957+561 的亮度变化曾被解释为宇宙弦，属成书前的说法，没有采用。"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "physics-105",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：用超声波制备纳米材料时，超声在晶核生成这一步里到底起什么作用，频率、功率、溶液这些条件怎样决定颗粒的大小和形状。两件事都没有闭合。2025 年的专家综述说，超声为什么能把成核速率提高几个数量级仍有争议，目前较被看好的解释是流体剪切；超声的各种现象与固体生成结果之间的关系多半只是从实验结果定性推断，研究得不够。应用上能靠调功率等参数改变颗粒的尺寸和形状，但还停在逐个体系摸索，没有定量、可预测的理论。",
+  "subproblems": [
+    {
+      "name": "超声在成核和组装过程中的主要作用是什么（直接证据）",
+      "statement": "原文：对超声作用机理的认识停留在空化效应及其伴生效应的间接观测，缺乏直接的实验证据，成核与组装过程中超声起什么作用尤其缺少研究；文末问「超声波在纳米材料成核过程中的主要作用是什么」。",
+      "posed": "缺乏超声作用机理的直接的实验证据，尤其是超声波在纳米材料的成核过程及组装过程中的影响还缺乏深入的研究。",
+      "status": "unsolved",
+      "progress": "仍有几种假说并存：流体剪切增强溶质碰撞、空化冲击波、溶质与溶剂按密度分离（偏析假说）、气泡界面促进成核等。2025 年的综述认为「流动诱导成核」最有可能，依据之一是在不产生空化、只有声流的条件下，调节声功率就能控制扑热息痛从水溶液中的成核速率；但同一综述写明这仍有争议。这些对比实验用的多是有机小分子晶体，不是纳米颗粒。"
+    },
+    {
+      "name": "频率、功率、溶液等因素如何影响成核，如何据此控制尺寸和形貌",
+      "statement": "原文：改变超声频率、功率、作用时间或把水换成醇，产物的结构和形貌会变，定性描述解释不了；哪些声学因素影响成核、它们与反应溶液是什么关系、如何利用它们控制尺寸和形貌，都有待研究。",
+      "posed": "有哪些声学因素对纳米材料的成核过程有影响,这些因素和反应溶液有什么关系,如何有效地利用这些因素控制纳米材料的尺寸和形貌，这些都有待进一步的声学研究。",
+      "status": "unsolved",
+      "progress": "积累了更多「调参数、看产物」的实验：例如 2021 年用 20 kHz 超声的三档功率合成金纳米颗粒，得到 12–16 nm、形状不同的颗粒，作者把差别归于空化、温度、自由基和酸碱度的共同作用。2021 年针对纳米/微米无机材料的综述把产物性质的可控性列为今后要克服的难题，并说对空化现象的机理和实验认识不足。2025 年的综述说，对已生成颗粒做超声后处理时，事先很难预测哪种机制会占主导、占到什么程度；超声现象与固体生成之间的定量框架仍是「终极而雄心勃勃的目标」。"
+    }
+  ],
+  "frontier": "（1）机理：专讲纳米材料制备的 2021 年综述说通行的「热点」解释仍与不少现象不符。超声提高成核速率的事实清楚，原因仍有争议；流体剪切（流动诱导成核）在 2025 年的综述里被列为最可能的解释，在无空化的声流条件下调功率控制成核是支持它的新实验。（2）化学途径的分类已较清楚：非挥发性前驱体主要靠溶剂蒸气被超声分解后产生的自由基还原，产物多为结晶态，与挥发性有机金属前驱体得到的非晶产物不同；这属于定性分类，成书前已有基本图像。（3）控制：功率、频率对尺寸形貌的影响有大量个案，没有可预测的定量理论；综述呼吁用条件严格受控的超声场和材料体系做对照，并结合计算，把定性关系定量化。（4）2026 年《Nature Reviews Methods Primers》的声化学综述仍把可预测的反应器设计列为核心难题。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496938/",
+      "title": "Devos, Bampouli, Brozzi, Stefanidis et al.: Ultrasound mechanisms and their effect on solid synthesis and processing: a review (Chem. Soc. Rev. 54, 85)",
+      "year": 2025,
+      "quote": "Although it is still contested and subject of debate whether the enhanced fluid shear mechanism is the precise cause of ultrasonication increasing the primary nucleation kinetics with several orders of magnitude",
+      "supports": "超声为何大幅提高初级成核速率，仍有争议。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496938/",
+      "title": "Devos, Bampouli, Brozzi, Stefanidis et al.: Ultrasound mechanisms and their effect on solid synthesis and processing: a review (Chem. Soc. Rev. 54, 85)",
+      "year": 2025,
+      "quote": "This theory is further supported by recent findings from Devos et al., who demonstrated that the primary nucleation rate of paracetamol from aqueous solution could be precisely controlled in the acoustic streaming regime by adjusting the acoustic power.",
+      "supports": "支持流体剪切解释的新实验：声流条件下调声功率可控制扑热息痛的成核速率。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496938/",
+      "title": "Devos, Bampouli, Brozzi, Stefanidis et al.: Ultrasound mechanisms and their effect on solid synthesis and processing: a review (Chem. Soc. Rev. 54, 85)",
+      "year": 2025,
+      "quote": "However, the complex relationship between specific ultrasonic phenomena – namely, cavitation, streaming, and wave propagation – and their effects on the solids formation or post-processing remains inadequately explored. Often, such relationships are inferred qualitatively from experimental outcomes without being the core topic of the study, leading to a lack of clarity and sometimes ambiguity in observations seen in ultrasonic processing.",
+      "supports": "综述结论：超声现象与固体生成之间的关系研究不足，多为定性推断；与原文当年的描述一致。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496938/",
+      "title": "Devos, Bampouli, Brozzi, Stefanidis et al.: Ultrasound mechanisms and their effect on solid synthesis and processing: a review (Chem. Soc. Rev. 54, 85)",
+      "year": 2025,
+      "quote": "The ultimate and ambitious goal should be to obtain a quantitative ultrasound phenomenon–mechanism–effect framework which can be interpreted within the context of a specific system and setup.",
+      "supports": "定量的「现象—机制—效果」框架还是目标，没有建成。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496938/",
+      "title": "Devos, Bampouli, Brozzi, Stefanidis et al.: Ultrasound mechanisms and their effect on solid synthesis and processing: a review (Chem. Soc. Rev. 54, 85)",
+      "year": 2025,
+      "quote": "These examples illustrate the difficulty in predicting a priori which mechanism (e.g., erosion versus fragmentation) and to what extent (e.g., pitting erosion versus polishing) will dominate under specific conditions.",
+      "supports": "产物形状由哪种机制主导难以事先预测（这句话讲的是已生成颗粒的后处理阶段）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.06885",
+      "title": "Fuentes-García et al.: Effect of ultrasonic irradiation power on sonochemical synthesis of gold nanoparticles (Ultrason. Sonochem. 70, 105274)",
+      "year": 2021,
+      "quote": "The nucleation and growth of GNPs showed changes in shape and size distribution, which were associated with physical (cavitation, temperature) and chemical (radical generation, pH) conditions in the solution.",
+      "supports": "个案：改变超声功率改变金纳米颗粒的形状与尺寸分布，原因归于多种条件的共同作用。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9418832/",
+      "title": "Li, Dong, Zhang et al.: Sonochemical catalysis as a unique strategy for the fabrication of nano-/micro-structured inorganics (Nanoscale Adv. 3, 41)",
+      "year": 2021,
+      "quote": "the process of nonvolatile precursors forming metal nanostructures is mainly based on the mechanism of secondary sonochemistry, because the sonolysis of solvent vapor can produce some strong debris but does not need additional catalysts",
+      "supports": "化学途径的定性分类：非挥发性前驱体靠溶剂蒸气分解产生的活性碎片。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9418832/",
+      "title": "Li, Dong, Zhang et al.: Sonochemical catalysis as a unique strategy for the fabrication of nano-/micro-structured inorganics (Nanoscale Adv. 3, 41)",
+      "year": 2021,
+      "quote": "In the future, there are still some probable challenges to overcome in both the design of ultrasound-assisted approaches and the controllability of product properties. For instance, the indeterminacy of sonochemical catalysis may bring two-sidedness to the synthesis platforms as a result of the deficient mechanistic and experimental understanding of the cavitation phenomenon",
+      "supports": "专讲纳米/微米材料超声制备的综述：产物性质的可控性仍是难题，对空化现象的机理和实验认识不足。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9418832/",
+      "title": "Li, Dong, Zhang et al.: Sonochemical catalysis as a unique strategy for the fabrication of nano-/micro-structured inorganics (Nanoscale Adv. 3, 41)",
+      "year": 2021,
+      "quote": "the hotspot theory has been postulated to explain sonochemical events, though many phenomena reported by several researchers still contradict it",
+      "supports": "同一篇综述：通行的「热点」解释仍与不少实验现象不符。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s43586-026-00535-x",
+      "title": "Nikitenko, Hamdaoui, Amaniampong et al.: Sonochemistry (Nature Reviews Methods Primers)",
+      "year": 2026,
+      "quote": "Applications in synthesis, catalysis, environmental remediation and materials processing highlight opportunities, whereas standardization, energy efficiency, scale-up and predictive reactor design remain central challenges.",
+      "supports": "2026 年综述（只读到摘要）：可预测的反应器设计仍是核心难题。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起）: sonochemical synthesis of nanomaterials mechanism nucleation growth cavitation frequency power effect review",
+    "tinyfish（research_paper，2024 年起）: in situ X-ray or time-resolved observation of sonocrystallization nucleation near cavitation bubble nanoparticles（无相关结果）",
+    "tinyfish（research_paper，2022 年起）: sonocrystallization mechanism shock wave pressure segregation hypothesis still debated review",
+    "tinyfish（research_paper，2023 年起）: gold or metal nanoparticle sonochemical formation frequency effect size shape nucleation growth mechanism 2023–2026",
+    "lit.py search: sonochemical synthesis nanomaterials mechanism nucleation review（OpenAlex 限流，退到 Crossref）；Devos primary nucleation paracetamol acoustic streaming",
+    "tinyfish（中文）: 超声化学法 制备纳米材料 声空化 成核 机理 研究进展 综述（多为 2002–2011 年旧文，无新结果）",
+    "lit.py wiki: Sonochemistry（只有基本原理，不谈现状）；--lang zh 声化学（没有对应条目）",
+    "lit.py arxiv: sonochemical nanoparticles；ultrasonic nanoparticle nucleation；sonocrystallization（后者 0 条）",
+    "lit.py fetch: Devos 等 2025、Li 等 2021 的 PMC 全文；Nature Reviews Methods Primers 2026（摘要页）；经 Europe PMC 接口按 DOI 查 PMC 编号"
+  ],
+  "notes": "原文列的「高温高压分解、分散、剪切破碎、搅动、自由基还原」是它自己给出的已有定性描述，不立子问题。引出问题的那句「这些变化目前很难用上述的定性描述给予阐明」是第二条子问题的表现，并入该条。综述里关于成核机制的对比实验以有机小分子晶体为主，用来说明纳米颗粒成核机制同样未定，这一步是我的推断；专讲纳米材料的两篇综述里，Li 等 2021 年明说对空化的机理认识不足、「热点」解释与不少现象不符，但没有单独谈成核，Matyszczak 等 2024 年（PMC11595999）没有谈机理是否清楚。没有找到专门针对纳米颗粒、直接观测超声成核过程并给出公认结论的工作（搜过，见 searches），所以 confidence 记 medium。Devos 等的综述在 RSC 网站被拦，读的是 PMC 版；Nature Reviews 一篇只读到摘要；Li 等的姊妹篇（10.1039/d1na00038a）PMC 页被拦，没读到。声流控制成核的原始论文只见题录，结果按综述转述。"
+}

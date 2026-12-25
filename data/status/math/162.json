@@ -1,0 +1,90 @@
+{
+  "id": "math-162",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "细菌、细胞会朝着某种化学物质聚拢或散开，这叫趋化性，数学上用一组相互耦合的扩散方程描述。原文问：方程里的增殖率、趋化率、扩散率取哪些类型的函数、参数落在什么范围时，解会聚集（密度升高但有界）、爆破（密度在某时刻变成无穷大）或坍塌（密度降下来）。原文没有限定是哪一个模型、哪些函数，定不出哪一天算做完，所以记为研究方向。最基本的一类模型如今已有相当完整的「会不会爆破」分界线（其中多少是成书后才得到的，没有逐项核对）；成书以后，高维的有限时刻爆破得到证明，2026 年又推进到带增殖项的模型；变体模型的研究仍在继续。",
+  "frontier": "（1）高维爆破：Winkler 2011 年底贴出的论文证明，在三维及以上的球里，经典的全抛物型 Keller–Segel 模型对任意给定的总质量都有在有限时刻爆破的解。（2）扩散率、趋化率与爆破的关系（对应原文的两个问题）：密度很大时扩散率按 u 的 m−1 次方、趋化通量按 u 的 σ 次方变化的两方程模型，分界线是 σ=m−1+2/n（n 为空间维数）：低于它，任何初值都有整体有界解；高于它，有无界解。Tao 与 Winkler 2024 年的论文把这写成已知结果，并证明信号由中间物质间接产生时，三维及以上的分界线变成 σ=m−1+4/n。（3）增殖率：Fuest、Lankeit、Mizukami 2026 年 12 月 18 日的预印本称，对带 λu−μu^κ 这种增殖与衰减项的全抛物模型，在三维及以上、κ 小于 n/(n−1) 时可以有限时刻爆破；此前这类结果主要限于第二个方程为椭圆型的简化模型。（4）与血管生成有关的对数敏感型模型：Na 2022 年的预印本（2024 年修订）在没有扩散的情形给出有限时刻爆破。（5）聚集与图案：Wang 与 Winkler 2026 年 10 月的预印本在球里找出另一个临界质量，与均匀状态的稳定性有关；2026 年另有一篇综述整理多物种模型的聚集、爆破和图案。各类变体（多物种、耦合流体、空间不均匀系数）仍在逐类研究，没有覆盖所有函数类型的统一判据。",
+  "subproblems": [
+    {
+      "name": "问题 1：哪些类型的系数函数会引起聚集、爆破、坍塌",
+      "statement": "在一般趋化模型 (1) 中，刻画使解可能出现聚集、爆破、坍塌的增殖率 Q、趋化率 D1、扩散率 D2 的函数类型。",
+      "posed": "问题 1 增殖率 Q、趋化率  $D_{1}$  和扩散率  $D_{2}$  为哪些类型的函数时, 解可能会出现聚集、爆破和坍塌现象?",
+      "status": "open_direction",
+      "progress": "对幂型的扩散率和趋化率已有清楚的爆破分界；带增殖项的情形 2026 年刚有全抛物模型的爆破结果。没有限定函数类，定不出完成的标准。"
+    },
+    {
+      "name": "问题 2：参数的范围",
+      "statement": "函数类型确定后，参数在什么范围内解会聚集、爆破、坍塌。",
+      "posed": "问题 2 当这些函数类型确定后, 函数的参数在什么范围内, 解会出现聚集、爆破和坍塌行为?",
+      "status": "open_direction",
+      "progress": "幂型两方程模型的临界线 σ=m−1+2/n 已确定，间接产生信号的模型在三维及以上是 σ=m−1+4/n；其他模型逐个研究中。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1112.4156",
+      "title": "Winkler: Finite-time blow-up in the higher-dimensional parabolic-parabolic Keller-Segel system (arXiv:1112.4156)",
+      "year": 2011,
+      "quote": "such that the corresponding solution blows up in finite time",
+      "supports": "高维全抛物模型的有限时刻爆破。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.06475",
+      "title": "Tao, Winkler: A switch in dimension dependence of critical blow-up exponents (arXiv:2411.06475，引言)",
+      "year": 2024,
+      "quote": "associated initial-boundary value problems admit global bounded solutions for arbitrary initial data, while if σ",
+      "supports": "幂型两方程模型的临界线，作者当作已知结果叙述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.06475",
+      "title": "Tao, Winkler（同上，摘要）",
+      "year": 2024,
+      "quote": "is shown to determine a critical line for the occurrence of blow-up",
+      "supports": "间接产生信号的模型的新临界线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31231",
+      "title": "Fuest, Lankeit, Mizukami: Blow-up in the fully parabolic Keller-Segel system with logistic source (arXiv:2612.31231，2026-12-18)",
+      "year": 2026,
+      "quote": "we prove that finite-time blow-up may take place in the radially symmetric setting of the Keller--Segel type system",
+      "supports": "带增殖项的全抛物模型的爆破。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.31231",
+      "title": "Fuest, Lankeit, Mizukami（同上，引言）",
+      "year": 2026,
+      "quote": "It seems that neither of these techniques on its own can cope with fully parabolic Keller–Segel systems.",
+      "supports": "此前的方法依赖椭圆型的第二个方程。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.03758",
+      "title": "Na: Finite-time blow-up to hyperbolic Keller-Segel system of consumption type with logarithmic sensitivity (arXiv:2212.03758v4)",
+      "year": 2024,
+      "quote": "This system is closely related to tumor angiogenesis, an important example of chemotaxis.",
+      "supports": "与血管生成有关的对数敏感型模型的爆破。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.13559",
+      "title": "Wang, Winkler: Identifying secondary critical mass levels in two- and higher-dimensional Keller-Segel systems (arXiv:2610.13559)",
+      "year": 2026,
+      "quote": "The main results identify a mass level",
+      "supports": "球内均匀状态稳定性相关的另一临界质量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.04931",
+      "title": "Owolabi 等: Multi-Species Keller–Segel Systems（综述，arXiv:2603.04931）",
+      "year": 2026,
+      "quote": "the theory has evolved from the classical single-species model to increasingly sophisticated multi-species and multi-signal formulations",
+      "supports": "研究重心已扩展到多物种、多信号的模型。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: chemotaxis survey；Keller-Segel blow-up higher dimensional parabolic-parabolic；quasilinear Keller-Segel critical exponent blow-up；chemotaxis logistic source blow-up；logarithmic sensitivity chemotaxis blow-up（多数按日期排序，含 2024—2026 年）",
+    "tinyfish（research_paper，2024 年起）: review chemotaxis Keller-Segel blow-up versus boundedness open problems",
+    "tinyfish（research_paper，2012 年起）: quasilinear Keller-Segel critical exponent 2/n finite-time blow-up global boundedness survey",
+    "lit.py show: openai/math 的 CONTENTS.md（查 chemotaxis、Keller，没有条目）"
+  ],
+  "notes": "kind 记 direction：原文列了「问题 1」「问题 2」，但问的是「哪些类型的函数」「参数在什么范围」，不限定模型和函数类，定不出完成判据；原文末尾也说不同背景需要不同模型、「仍然还有许多问题值得去深入研究」。另一种读法是把两问当作 question 记 unsolved，结论同样是没有闭合。\n原文「对高维时的情形这方面的研究尚有许多空白」没有点名具体命题，不单列；高维爆破的结果写进进展。\n基线：幂型模型临界线的一部分（椭圆简化模型、二维临界质量）成书前已有，Tao–Winkler 2024 年的引言没有逐项写年份，我没有逐篇核对哪些在 2009 年 5 月之前，所以进展里只写「2024 年的论文当作已知结果」，不算作成书后新得的定理。\nFuest–Lankeit–Mizukami 的预印本贴出才 7 天，未经评审；Na、Wang–Winkler 只读了摘要。「坍塌」一词在成书后的文献里很少单独使用，没有查到专门的分类结果。"
+}

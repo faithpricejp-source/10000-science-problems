@@ -1,0 +1,104 @@
+{
+  "id": "physics-167",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "极小的普通金属环在磁场中会有一股不衰减的「持续电流」。原文问：为什么 1990–1991 年在铜环阵列和单个金环里测到的电流比理论值大一到两个数量级？成书后进展很大，但这个「为什么」没有公认答案。单个环里大小随机的那部分电流，用新方法（2009 年斯坦福、耶鲁两组）测出来与简单理论符合得很好，说明早年的巨大偏差没有重现；至于当年的金环为什么偏大，只有个别小组提出的可能解释。大量环取平均后剩下的那部分电流，实测仍比理论大、方向也与通常理论相反，2013 年的实验论文还称它对理论和实验都是挑战。",
+  "posed": "为什么在金属区，实验上观测到的持续电流比理论计算值大得多，仍是一个没有解决的问题。",
+  "frontier": "（1）随机的那部分电流（「典型电流」，对应原文说的单个金环实验）：耶鲁大学 2009 年 10 月发表的悬臂梁测量，在单环和环阵列上都与「电子互不作用」的理论相符；同组 2012 年又测了电流的完整分布，也与理论一致。2013 年一个法国小组说这部分「如今已比较清楚」。但 1991 年金环的大电流为什么出现仍无公认解释：Feilhauer 与 Moško（2012、2013 年）提出是环边缘粗糙使个别电子近乎直线穿行，自己在后一篇题目里只称「可能的来源」。（2）取平均后剩下的电流（对应原文说的铜环阵列实验）：排斥作用的理论给出的值比实测小，符号也相反；用吸引作用加微量磁性杂质的理论（Bary-Soroker 等，2008 年）能较合理地解释，但作者只说「可能」；2013 年用热容测量银环，幅度又比理论大两个数量级，作者说需要进一步实验和理论。（3）2025 年的理论论文引言里仍写着「没有完全的共识」，并把实验值远大于理论值列为持续的争议。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19815772/",
+      "title": "Bleszynski-Jayich et al.: Persistent currents in normal metal rings (Science 326, 272)",
+      "year": 2009,
+      "quote": "Measurements of both a single ring and arrays of rings agree well with calculations based on a model of non-interacting electrons.",
+      "supports": "耶鲁大学 2009 年 10 月：新测量与互不作用电子的理论相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0810.4384",
+      "title": "Bluhm et al.: Persistent currents in normal metal rings (Phys. Rev. Lett. 102, 136802; arXiv v2)",
+      "year": 2009,
+      "quote": "The amplitude distribution agrees well with predictions for the typical h/e current in diffusive rings.",
+      "supports": "斯坦福大学 33 个金环的测量与理论相符；2009 年 3–4 月发表，属成书时的基线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1204.3821",
+      "title": "Castellanos-Beltran et al.: Measurement of the full distribution of the persistent current in normal-metal rings (arXiv:1204.3821)",
+      "year": 2012,
+      "quote": "Our results are consistent with the theoretical prediction that this distribution should be nearly Gaussian",
+      "supports": "电流的完整分布也与理论一致。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1301.4401",
+      "title": "Souche et al.: Searching for thermal signatures of persistent currents in normal metal rings (Phys. Rev. B 87, 115120)",
+      "year": 2013,
+      "quote": "are nowadays relatively well understood. If early observations were somewhat contradictory [5, 7], more recent works have demonstrated an impressive agreement between experiment and the noninteracting electron theory [9, 10, 18].",
+      "supports": "别的小组：随机的那部分电流已比较清楚。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1301.4401",
+      "title": "Souche et al.: Searching for thermal signatures of persistent currents in normal metal rings (Phys. Rev. B 87, 115120)",
+      "year": 2013,
+      "quote": "on the contrary, still represents a challenge for both theory and experiment.",
+      "supports": "平均后剩下的那部分电流仍是理论和实验的挑战。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1301.4401",
+      "title": "Souche et al.: Searching for thermal signatures of persistent currents in normal metal rings (Phys. Rev. B 87, 115120)",
+      "year": 2013,
+      "quote": "The amplitude is two orders of magnitude larger than expected from the existing theories",
+      "supports": "热容实验的幅度比理论大两个数量级。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1203.6512",
+      "title": "Feilhauer, Moško: Ballistic persistent currents in disordered metallic rings: Origin of puzzling experimental values (arXiv:1203.6512 v3)",
+      "year": 2012,
+      "quote": "This huge discrepancy has not been explained yet (see the reviews [8, 9]).",
+      "supports": "到 2012 年，1991 年金环实验的巨大偏差仍没有解释；这篇提出边缘粗糙的解释。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1112.3395",
+      "title": "Shanks: Persistent Currents in Normal Metal Rings（耶鲁大学博士论文）",
+      "year": 2011,
+      "quote": "This large magnitude was not reproduced in later experiments",
+      "supports": "1991 年单个金环的大电流在后来的实验里没有重现。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1112.3395",
+      "title": "Shanks: Persistent Currents in Normal Metal Rings（耶鲁大学博士论文）",
+      "year": 2011,
+      "quote": "These results highlight the need for further study.",
+      "supports": "博士论文总结各次平均电流测量（符号与理论相反、幅度偏大）后说需要进一步研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0804.0702",
+      "title": "Bary-Soroker, Entin-Wohlman, Imry: Effect of pair-breaking on mesoscopic persistent currents well above the superconducting transition temperature (Phys. Rev. Lett. 101, 057001)",
+      "year": 2008,
+      "quote": "This may provide an explanation for the magnitude of the average PC's in the noble metals",
+      "supports": "吸引作用加磁性杂质的解释，作者只说「可能」；2008 年发表，属基线。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2512.04736",
+      "title": "Samanta, Maiti, Sil: Exact and mean-field analysis of the role of Hubbard interactions on flux driven circular current in a quantum ring (arXiv:2512.04736)",
+      "year": 2025,
+      "quote": "One persistent controversy concerns the magnitude of the persistent current: experiments consistently report currents much larger than those predicted theoretically.",
+      "supports": "2025 年的理论论文仍把实验值远大于理论值列为持续的争议。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2512.04736",
+      "title": "Samanta, Maiti, Sil: Exact and mean-field analysis of the role of Hubbard interactions on flux driven circular current in a quantum ring (arXiv:2512.04736)",
+      "year": 2025,
+      "quote": "a complete consensus has yet to emerge",
+      "supports": "2025 年：没有完全的共识。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2009 年起）: persistent currents in normal metal rings Bleszynski-Jayich agreement theory diffusive non-interacting electrons average current discrepancy resolved",
+    "tinyfish（research_paper，2019 年起，查 2024–2026 年进展）: persistent currents mesoscopic rings review experiment theory discrepancy status 2024 2025",
+    "tinyfish 另三次：平均电流与吸引作用（0 条）；Fomin《Physics of Quantum Rings》相关字句；2014 年起的后续工作（0 条）",
+    "lit.py arxiv: persistent current normal metal rings（相关度与日期两种排序）；Bary-Soroker Entin-Wohlman Imry；persistent currents magnetic impurities pair breaking；Maiti ring enhancement；diffusive rings disorder average",
+    "lit.py fetch: 0906.4780、0810.4384、1112.3395、1203.6512、1204.3821、1301.4401、1309.1580、2410.17318、2502.12805、2512.04736；维基 Persistent current；lit.py search（限流，退到 Crossref）"
+  ],
+  "notes": "判法：原文问的是「为什么」，属解释性问题。随机的那部分电流已由两个独立小组测得与理论相符，这一点写进进展，没有立成子问题：它说明偏差没有重现，但没有回答当年的实验为什么偏大，而且其中一组属成书时的基线。各家说法不一（2013 年法国小组说这部分已比较清楚，2025 年的理论论文仍说争议持续），按规程记 unsolved。基线年月：斯坦福组预印本 2008 年 10 月、2009 年 3 月修订；耶鲁组预印本 2009 年 6 月 25 日、2009 年 10 月 9 日正式发表，都在本书 2009 年 5 月出版前后。2019 年以后的来源只找到上面那篇理论论文的引言，它用的是「电子互不作用、一维环」的估计，没有讨论 2009 年以后的实验符合情况，分量有限；2410.17318 是冷原子持续电流综述，对金属环的偏差没有表态。没读到的：Fomin 的《Physics of Quantum Rings》第一章（2018、2025 年两版，Springer 返回 503，网页存档没有），检索摘录里有「Resolving the contradiction between experiment and theory in …」半句，口气可能更乐观，没有当证据；Birge 2009 年在 Science 上的短评只读到摘要。"
+}

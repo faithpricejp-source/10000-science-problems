@@ -1,0 +1,199 @@
+{
+  "id": "physics-172",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：能不能用高温超导薄膜做出合用的隧道结，也就是两层超导体夹一层极薄绝缘层的结。这件事进了一大步，但没有闭合。2014 年起，美国 Cybart 小组用聚焦到约 0.5 纳米的氦离子束在钇钡铜氧（YBCO）薄膜里直接「写」出势垒，剂量加大时可从金属型变到绝缘型，并报告看到了隧道结特有的能隙信号；别的几个小组随后也做出了这类结，不过有的更像金属型弱连接。低温超导里那种成熟的三层膜隧道结工艺在高温超导里仍不存在，2025 年的综述说在相干长度以内做一层薄绝缘层「不可能」，2026 年的综述仍把参数离散和可重复性列为要解决的关键问题。",
+  "posed": "但由于高温超导体非常小的相干长度和高的各向异性以及相关器件机理没有得到很好的理解等，使得高温超导薄膜型隧道结的制备至今尚未如愿，这给高温超导电子学应用推广和材料机理解明等造成了极大的障碍。",
+  "frontier": "（1）氦离子束直写结：Cybart 小组 2014 年贴出预印本（作者称「非常高质量」的隧道结，约瑟夫森隧穿和准粒子隧穿都看到），2019 年称 20 个结的串联阵列参数离散很小；同组 2026 年底把特征电压（临界电流乘电阻）提到 1.6 K 下 929 μV。同一篇文章也说明，好用的结的势垒正处在金属—绝缘体转变处，内部有分流，伏安曲线没有回滞；如果把势垒做成真正的绝缘体，热涨落就会压掉约瑟夫森电流。（2）别的小组：Müller 等 2019 年做出临界电流可由剂量调节的结和低噪声超导量子干涉器，用电阻—电容分流模型描述；Couëdo 等 2020 年报告噪声已到热噪声极限；北京大学小组 2022 年做的一个结（剂量 300 ions/nm）更像金属型弱连接；Misawa 等 2026 年用扩散型「超导—正常金属—超导」模型很好地描述了这类结；中科院物理所小组把 50 个结串联，微波响应台阶宽度是单结的 50 倍，说明均匀性良好。（3）三层膜路线：2019 年的论文明说可靠的三层膜结工艺还不存在；2026 年有预印本报告以 40 nm 厚铁电薄膜为势垒的 YBCO 三层结，没有查到同行重复。（4）不属于薄膜的路线：把铋系铜氧化物（Bi2Sr2CaCu2O8+x）薄片低温叠在一起的扭转结，界面达到原子级平整，临界电流可与晶体内的天然结相当（2021 年起）；但要在低温下逐个堆叠薄片，2025 年的论文仍说可重复性是主要难题。（5）应用：靠晶界弱连接（不是人工绝缘势垒）的旧工艺已能做出含两万个台阶结的器件；620 个双晶结串联的电压基准可稳定输出 0.1 V，更高电压所需的上千个均匀结还要等更好的制备技术。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/adeea1",
+      "title": "Du, Gao, Zhang, Zhu: High-Tc superconducting quantum devices for cutting-edge terahertz technology（综述，J. Phys. D 58, 313001）",
+      "year": 2025,
+      "quote": "The major technical challenge of developing HTS Josephson junction-based devices is to make reliable and reproducible junctions with desired junction parameters. The HTS materials have very short superconducting coherence length (in order of Å) and it is impossible to make a thin insulating layer within the coherence length between two superconductor pieces, as that in LTS superconductor–insulator–superconductor (SIS) junctions.",
+      "supports": "2025 年综述：高温超导里做不出低温超导那种薄绝缘层隧道结；可靠、可重复地做结仍是主要技术难题。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "For junction arrays, the statistical scatters in key parameters like critical current (Ic) and normal resistance (Rn) need further optimization for device stability and reproducibility.",
+      "supports": "2026 年综述：结阵列的参数离散和可重复性仍待改进。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "In particular, the emergence of focused helium ion beam (He-FIB) technology represents a breakthrough.",
+      "supports": "同一综述：聚焦氦离子束直写是突破性进展。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "为了实现伏特级的电压输出, 结阵列规模需达到千级乃至万级, 因此亟需大规模、高均匀性、可重复性的高温超导约瑟夫森结阵列制备技术.",
+      "supports": "电压基准应用仍缺大规模、均匀、可重复的制备技术。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "Shapiro台阶宽度为单结的50倍, 说明约瑟夫森结阵列具有良好的均匀性和相位相干性",
+      "supports": "中科院物理所小组（综述作者单位）50 个氦离子束结串联的均匀性。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "约瑟夫森结的关键参数也逐步接近台阶结和双晶结的水平. 这项技术有望帮助人们获得稳定可靠、可实现批量化生产的高温超导约瑟夫森结器件.",
+      "supports": "氦离子束结的参数接近旧工艺水平；稳定、可批量生产仍是「有望」。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "成功制备了包含多达20000个YBCO约瑟夫森结的SQIF器件",
+      "supports": "台阶结（晶界型弱连接）阵列已做到两万个结。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "高温超导电压基准芯片(620个双晶结串联)可实现0.1 V电压的稳定输出",
+      "supports": "双晶结电压基准的现有水平。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.1360/CSB-2025-5615",
+      "title": "Research progress on YBa2Cu3O7–δ thin films and Josephson junctions（综述，科学通报 71, 2387–2407）",
+      "year": 2026,
+      "quote": "分别制备出了具有金属性势垒和绝缘性势垒的YBCO约瑟夫森结",
+      "supports": "别人写的综述把 Cybart 小组 2015 年做出金属性和绝缘性两种势垒的结当作既成事实。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1901.08039",
+      "title": "Müller 等: Josephson junctions and SQUIDs created by focused helium ion beam irradiation of YBa2Cu3O7 (Phys. Rev. Applied 11, 044082)",
+      "year": 2019,
+      "quote": "a reliable trilayer JJ technology does not exist so far.",
+      "supports": "2019 年：铜氧化物可靠的三层膜约瑟夫森结工艺仍不存在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.08039",
+      "title": "Müller 等: Josephson junctions and SQUIDs created by focused helium ion beam irradiation of YBa2Cu3O7 (Phys. Rev. Applied 11, 044082)",
+      "year": 2019,
+      "quote": "The Josephson junctions exhibit current-voltage characteristics (IVCs) that are well described by the resistively and capacitively shunted junction model",
+      "supports": "Müller 等（不同于 Cybart 小组）做出氦离子束结，行为由电阻—电容分流模型描述。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1409.4876",
+      "title": "Cybart 等: Nano Josephson Superconducting Tunnel Junctions in Y-Ba-Cu-O Direct-Patterned with a Focused Helium Ion Beam (arXiv:1409.4876)",
+      "year": 2014,
+      "quote": "tunneling in an all-HTS junction is rare but has been observed in mechanical break junctions2, some grain boundary junctions3, and multi-layer c-axis sandwich junctions4-6.",
+      "supports": "成书前的基线：绝缘型隧穿此前已在少数结里见过（所引多层夹层结文献为 1990 年代），缺的是能重复的制备方法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.4876",
+      "title": "Cybart 等: Nano Josephson Superconducting Tunnel Junctions in Y-Ba-Cu-O Direct-Patterned with a Focused Helium Ion Beam (arXiv:1409.4876)",
+      "year": 2014,
+      "quote": "we demonstrate very high-quality all-HTS Josephson superconducting tunnel junctions (both Josephson and quasiparticle tunneling) created by using a 500 pm diameter focused beam of helium ions to direct-write tunnel barriers",
+      "supports": "Cybart 小组声称在 YBCO 薄膜里做出了隧道结。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.10328",
+      "title": "Cho, Li, Cybart: Direct-Write Ion Beam Irradiated Josephson Junctions (arXiv:1906.10328)",
+      "year": 2019,
+      "quote": "Electrical transport properties for these arrays reveal very uniform junctions with no appreciable spread in critical current or resistance.",
+      "supports": "同一小组称 20 个结的串联阵列参数离散很小。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.19718",
+      "title": "Qu 等: High Characteristic Voltage YBCO Josephson Junctions Written With a Focused Helium Ion Beam (IEEE Trans. Appl. Supercond.；arXiv:2611.19718)",
+      "year": 2026,
+      "quote": "We attribute this behavior to a barrier at the metal insulator transition, where hopping conduction through localized states is active at finite temperature and freezes out on cooling.",
+      "supports": "同一小组 2026 年：最好的结的势垒处在金属—绝缘体转变处，不是理想绝缘层。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2611.19718",
+      "title": "Qu 等: High Characteristic Voltage YBCO Josephson Junctions Written With a Focused Helium Ion Beam (IEEE Trans. Appl. Supercond.；arXiv:2611.19718)",
+      "year": 2026,
+      "quote": "The hopping channel also shunts the junction internally, which is why the",
+      "supports": "结内部有跳跃导电的分流，所以伏安曲线没有回滞（引文截在公式之前）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2611.19718",
+      "title": "Qu 等: High Characteristic Voltage YBCO Josephson Junctions Written With a Focused Helium Ion Beam (IEEE Trans. Appl. Supercond.；arXiv:2611.19718)",
+      "year": 2026,
+      "quote": "at these dimensions, and thermal fluctuations would then suppress the Josephson current. A barrier at the transition, with a resistance of a few ohms, is what gives both a measurable",
+      "supports": "势垒若做成真正的绝缘体，约瑟夫森电流会被热涨落压掉（上一句为「A barrier damaged far enough to be a band gap insulator would have a resistance of the order of 10 kΩ」）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.20109",
+      "title": "Misawa 等: Josephson transport in YBa2Cu3O7 weak links created by focused-helium-ion-beam irradiation: Analysis based on diffusive-SNS-junction model (arXiv:2608.20109)",
+      "year": 2026,
+      "quote": "are well described by diffusive SNS junction models over a wide temperature range.",
+      "supports": "这类结符合金属型弱连接模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.20109",
+      "title": "Misawa 等: Josephson transport in YBa2Cu3O7 weak links created by focused-helium-ion-beam irradiation: Analysis based on diffusive-SNS-junction model (arXiv:2608.20109)",
+      "year": 2026,
+      "quote": "Although empirical dose-characteristic relationships have been established, the underlying transport mechanisms remain unclear.",
+      "supports": "器件机理仍不清楚（原文把机理不明列为制备不如愿的原因之一）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.11163",
+      "title": "Couëdo 等: Dynamic properties of high-Tc superconducting nano-junctions made with a focused helium ion beam (Sci. Rep. 10, 10256)",
+      "year": 2019,
+      "quote": "the fabrication of reproducible and low-noise high-$T_{c}$ JJ is still a challenge to be taken up.",
+      "supports": "可重复、低噪声的高温超导结仍是待解决的难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.11163",
+      "title": "Couëdo 等: Dynamic properties of high-Tc superconducting nano-junctions made with a focused helium ion beam (Sci. Rep. 10, 10256)",
+      "year": 2019,
+      "quote": "We conclude that these Josephson nano-junctions present the lowest noise level possible",
+      "supports": "作者测得氦离子束结的噪声已到最低限度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.13455",
+      "title": "Zhao 等: Emergent Interfacial Superconductivity between Twisted Cuprate Superconductors (arXiv:2108.13455)",
+      "year": 2021,
+      "quote": "we fabricate Josephson junctions with an atomically sharp twisted interface between Bi2Sr2CaCu2O8+x crystals.",
+      "supports": "晶体薄片堆叠的扭转结，界面原子级平整（不是薄膜结）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.16241",
+      "title": "Confalone 等: Preserving the Josephson Coupling of Twisted Cuprate Junctions via Tailored Silicon Nitride Circuits Boards (Small, 2025)",
+      "year": 2025,
+      "quote": "However, achieving reproducibility remains a major challenge, particularly for air-sensitive materials such as",
+      "supports": "扭转结的可重复性仍是主要难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.12394",
+      "title": "Singh 等: Systematic modulation of superconducting gap dynamics in YBCO|BNT|YBCO Josephson Junctions (arXiv:2607.12394)",
+      "year": 2026,
+      "quote": "we demonstrate robust Josephson coupling in YBa2Cu3O7-x (YBCO)/Bi0.5Na0.5TiO3 (BNT)/YBCO trilayer junctions incorporating a 40 nm ferroelectric BNT barrier.",
+      "supports": "2026 年预印本：以 40 nm 厚铁电薄膜 BNT 为势垒的 YBCO 三层结。"
+    },
+    {
+      "url": "https://cpl.iphy.ac.cn/en/article/pdf/preview/10.1088/0256-307X/39/7/077402.pdf",
+      "title": "Chen 等: High-Temperature Superconducting YBa2Cu3O7–δ Josephson Junction Fabricated with a Focused Helium Ion Beam (Chin. Phys. Lett. 39, 077402)",
+      "year": 2022,
+      "quote": "SNS-like rather than SIS-like.",
+      "supports": "北京大学小组独立做出的氦离子束结（300 ions/nm）更像金属型弱连接，不像绝缘型隧道结。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: high-temperature superconductor Josephson junction fabrication review helium ion beam YBCO tunnel junction reproducibility",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026）: high-Tc cuprate thin film planar tunnel junction SIS trilayer still not achieved 2024 2025 2026",
+    "tinyfish（research_paper，2018 年起）: fabrication of reproducible high-Tc Josephson junctions remains a challenge no reliable SIS",
+    "tinyfish（research_paper，2016 年起）: YBCO helium ion beam junction energy gap tunneling independent group SIS",
+    "lit.py arxiv: focused helium ion beam Josephson YBCO；high-temperature superconductor Josephson tunnel junction；YBa2Cu3O7 tunnel junction insulating barrier；twisted cuprate Josephson junction；cuprate trilayer tunnel junction film（均按相关度和日期各查一次）",
+    "lit.py search: Jian Chen Nanjing high-Tc Josephson junction（2007 年起，查原文作者小组的基线；OpenAlex 限流，退到 Crossref）",
+    "lit.py wiki --lang zh: 约瑟夫森结",
+    "lit.py fetch: ieeexplore 11829117（Cybart 2026 年综述 Four Decades of Ion Irradiated Josephson Junctions，只得到页面框架，没读到摘要）；Wiley qute.202500595（2026 年高温超导量子干涉器综述，只读到摘要，未引用）",
+    "lit.py fetch: Chin. Phys. Lett. 39, 077402（北京大学小组 2022 年氦离子束结，全文）；pubs.aip.org LeFebvre 2023（面内隧道谱，被拦，没读到）"
+  ],
+  "notes": "「首次演示」还是「通用、实用的方案」：按后者判。依据是 posed 那句的后半「这给高温超导电子学应用推广和材料机理解明等造成了极大的障碍」，以及文末把课题定为薄膜生长、微加工、器件设计、制备工艺、检测技术和机理；原文要的是一套能用的制备技术。况且成书前就有零星的绝缘型结：Cybart 2014 年的文章自己列出此前在机械断裂结、部分晶界结和 c 轴多层夹层结中见过这种隧穿，只说「罕见」，所以「第一次做出」不是原文所问。若二审按「首次演示」判，结论会不同：2026 年《科学通报》综述（别人写的）把 Cybart 小组做出绝缘性势垒结当作既成事实，可以支持 solved；不过没有查到别的小组报告过准粒子隧穿的能隙信号，检索到的这类文章都出自 Cybart 小组；Müller、Couëdo、北京大学、Misawa 各组报告的是约瑟夫森行为。因此 confidence 记 medium。Cybart 2014 年文章读的是 arXiv 预印本；《科学通报》综述把这项工作记在 2015 年，正式版没有打开。基线：原文作者所在的南京大学小组 2009 年发表过双晶结混频器的论文（只见题录），双晶结、台阶结和铋系单晶的本征结成书前都已有，原文仍说薄膜隧道结「尚未如愿」。原文第二段的各国小组名单和文末的研究内容是背景与建议，不立子问题。综述提到日本研究组用斜边结把约 1000 个结的临界电流离散压到 8% 以内，没有写进 frontier，因为没有核实年份，可能早于成书。2026 年铁电势垒三层结的 40 nm 势垒远厚于相干长度，是否真是隧穿存疑（我的推断）。扭转结用的是单晶薄片，不算薄膜隧道结，只作里程碑。"
+}

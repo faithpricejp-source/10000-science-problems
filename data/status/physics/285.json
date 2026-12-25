@@ -1,0 +1,112 @@
+{
+  "id": "physics-285",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "CP 破坏指正、反粒子遵循的规律不完全相同。原文列出两大疑难：宇宙里物质远多于反物质，需要比标准模型所能提供的更强的 CP 破坏来源，这个来源是什么；自然界为什么会有 CP 破坏。到 2026 年底两条都没有答案。成书后，粲介子（2019 年）和重子（2025 年）衰变里也看到了 CP 破坏，但还没有认出标准模型之外的新来源；寻找新来源最灵敏的中子和电子电偶极矩实验都是零结果。",
+  "subproblems": [
+    {
+      "name": "解释宇宙正反物质不对称所需的、标准模型之外的 CP 破坏来源",
+      "statement": "原文：重子数产生机制要求更大的 CP 破坏来源，标准模型提供不了，需要新物理模型；新模型的 CP 破坏参数很多，怎样筛选出真实的那一个是严峻挑战。这个新来源是什么？",
+      "posed": "宇宙学的观测表明重子数产生机制要求更大的 CP 破坏来源，不是标准模型所能提供的，需要新物理模型。",
+      "status": "unsolved",
+      "progress": "没有找到。粒子数据组 2024 年的综述仍说，标准模型的 KM 机制解释不了观测到的不对称，这种差距强烈提示自然界另有 CP 破坏来源；2026 年 12 月的综述也说标准模型不能说明宇宙的重子不对称。候选机制有电弱重子生成、轻子生成等，没有哪一种得到证实。实验只在缩小范围：中子电偶极矩 2020 年测得 (0.0±1.1±0.2)×10⁻²⁶ e·cm，电子电偶极矩 2022 年的上限比此前最好的结果又收紧约 2.4 倍，都与零相容。"
+    },
+    {
+      "name": "CP 破坏的起源（自然为什么是 CP 破坏的）",
+      "statement": "原文：与「硬」CP 破坏的 KM 机制相对，还有自发 CP 破坏的理论模型（定律本身对称，是真空状态破坏了对称），但受到实验严格限制；自然为什么是 CP 破坏的，答案还很遥远。",
+      "posed": "坦率地讲，自然为什么是 CP 破坏的答案距离我们依然遥远。",
+      "status": "unsolved",
+      "progress": "没有公认答案。2024 年的一篇综述仍把弱相互作用中 CP 破坏来源的解释列为现代物理的基本问题之一。自发 CP 破坏仍是活跃的候选：2026 年的一篇综述讨论它如何在超对称框架里实现，同时解释强相互作用里 CP 破坏为何极小，并预言近期实验可以测到的中子电偶极矩，但还没有实验证据。"
+    }
+  ],
+  "frontier": "（1）新的观测：LHCb 2019 年首次在粲强子衰变里看到 CP 破坏（超过五个标准差），2025 年首次在重子衰变（Λ_b⁰→pK⁻π⁺π⁻）里看到。它们扩大了 CP 破坏的已知范围，没有给出所需的新来源。（2）轻子方面：T2K 2026 年在 90% 置信度下排除中微子振荡中的 CP 守恒，还不是确立的发现。（3）电偶极矩：中子 (0.0±1.1±0.2)×10⁻²⁶ e·cm（2020 年）；电子的结果与零相容，上限收紧约 2.4 倍，对很宽的一类新物理给出约 10¹³ 电子伏以上的限制（2022 年预印本，2023 年发表）。（4）理论：重子不对称的产生机制和 CP 破坏的起源各有多种模型，没有公认的一种。",
+  "evidence": [
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-cp-violation.pdf",
+      "title": "CP Violation in the Quark Sector (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "This discrepancy strongly suggests that nature provides additional sources of CP violation beyond the KM mechanism.",
+      "supports": "KM 机制差几个数量级解释不了宇宙的正反物质不对称（上一句），提示另有来源。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-cp-violation.pdf",
+      "title": "CP Violation in the Quark Sector (Review of Particle Physics 2024)",
+      "year": 2024,
+      "quote": "New sources might eventually reveal themselves as small deviations from the predictions of the KM mechanism, or else might not be observable in the quark sector at all, but observable with future probes such as neutrino oscillations or electric dipole moments.",
+      "supports": "新来源仍是有待发现的东西。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15585",
+      "title": "Aydemir: Scalar Fields in Baryogenesis: A Role-Based Survey",
+      "year": 2026,
+      "quote": "The baryon asymmetry of the Universe is not accounted for within the Standard Model (SM) of particle physics. A dynamical mechanism for generating this asymmetry, namely baryogenesis, therefore requires physics beyond the SM.",
+      "supports": "2026 年 12 月的综述：标准模型不能说明重子不对称，仍需新物理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.19123",
+      "title": "Popov, Briscoe, Strakovsky: CP Violation Problem (arXiv v3; Braz. J. Phys. 2025)",
+      "year": 2024,
+      "quote": "One of the fundamental problems of modern physics is the explanation of the source of CP violation in the weak interaction.",
+      "supports": "综述仍把 CP 破坏来源的解释列为基本问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.19123",
+      "title": "Popov, Briscoe, Strakovsky: CP Violation Problem (arXiv v3; Braz. J. Phys. 2025)",
+      "year": 2024,
+      "quote": "is insufficient to account for the huge excess of matter over antimatter in the Universe; new sources of CP violation are necessary to solve this problem.",
+      "supports": "夸克部分已知的 CP 破坏（CKM 矩阵）不足以解释正反物质不对称。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.04387",
+      "title": "Nakai: Landscape of Spontaneous CP Violation",
+      "year": 2026,
+      "quote": "Our framework predicts a nonzero neutron electric dipole moment which is within the reach of near-future experiments.",
+      "supports": "自发 CP 破坏仍是有待实验检验的理论方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.08726",
+      "title": "LHCb: Observation of CP violation in charm decays (Phys. Rev. Lett. 122, 211803)",
+      "year": 2019,
+      "quote": "The measured value differs from zero by more than five standard deviations. This is the first observation of $C\\!P$ violation in the decay of charm hadrons.",
+      "supports": "粲强子衰变中首次看到 CP 破坏。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.16954",
+      "title": "LHCb: Observation of charge-parity symmetry breaking in baryon decays (Nature 643, 1223)",
+      "year": 2025,
+      "quote": "providing, to our knowledge, the first observation of $CP$ violation in baryon decays and demonstrating the different behaviours of baryons and antibaryons.",
+      "supports": "重子衰变中首次看到 CP 破坏。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.11966",
+      "title": "Abel et al.: Measurement of the permanent electric dipole moment of the neutron (Phys. Rev. Lett. 124, 081803)",
+      "year": 2020,
+      "quote": "The measured value of the neutron EDM is $d_{\\rm n} = (0.0\\pm1.1_{\\rm stat}\\pm0.2_{\\rm sys})\\times10^{-26}e\\,{\\rm cm}$.",
+      "supports": "中子电偶极矩为零结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.11841",
+      "title": "Roussy et al.: A new bound on the electron's electric dipole moment (Science 381, 46)",
+      "year": 2022,
+      "quote": "Our result is consistent with zero and improves on the previous best upper bound by a factor $\\sim2.4$.",
+      "supports": "电子电偶极矩为零结果，上限收紧约 2.4 倍。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.32106",
+      "title": "T2K 合作组: Updated T2K measurement of neutrino oscillation parameters with the first data from the Gadolinium-loaded far detector (arXiv:2611.32106)",
+      "year": 2026,
+      "quote": "The CP conservation hypothesis is excluded by the frequentist confidence intervals at the 90% level",
+      "supports": "中微子振荡中 CP 守恒在 90% 置信度下被排除。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起）: origin of CP violation unknown baryon asymmetry review Standard Model CP violation insufficient new sources 2025",
+    "tinyfish（research_paper，2022 年起）: spontaneous CP violation origin of CP violation still unknown review Nelson-Barr two Higgs doublet constraints 2024 2025 2026",
+    "lit.py arxiv（按日期排序）: baryogenesis review；spontaneous CP violation review；electroweak baryogenesis status EDM constraints",
+    "lit.py arxiv --id: 1903.08726、2503.16954、2001.11966、2212.11841",
+    "lit.py fetch: 粒子数据组 2024 年 CP 破坏综述；arXiv 2404.19123 全文；lit.py wiki: Baryon asymmetry、CP violation"
+  ],
+  "notes": "原文「现今 CP 破坏的研究主要有两大疑难」，按这两条拆分。两条都是解释性问题，没有公认解释，对象具体，所以记 unsolved，不记 open_direction（与 physics-003 第二条「引力为什么这么弱」同样处理）。成书时的基线：标准模型的 CP 破坏不够用，原文自己已当作已知写出；成书前后没有查到有人给出公认的新来源或起源。粲强子和重子的 CP 破坏是新的观测，原文没有把它们说成未决问题，只写进 frontier；粲强子那项结果是不是全由标准模型产生，本次没有查证。没有单列的句子：「在量子色动力学的作用量中包含一个不可忽略的全导数项」（强 CP 问题的来源），原文只当作标准模型里的第二条途径介绍，没有说成未决；最小超对称标准模型的 41 个参数是第一条的例子。Nakai 的综述只读到摘要，「还没有实验证据」是核查者根据摘要写的是预言和电偶极矩零结果作的推断。粒子数据组综述用的是 2024 年版，没有查 2026 年版。T2K 一条取自同卷 physics-267 已缓存的页面，中微子混合的细节见该篇。第二条引的 Popov 等人的综述质量一般（摘要把 K 介子的 CP 破坏叫作 strong CP violation problem，与通常用法不同），这里只用它说明问题仍被列为未解。"
+}

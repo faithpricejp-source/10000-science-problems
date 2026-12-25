@@ -1,0 +1,149 @@
+{
+  "id": "physics-122",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲液体在微米、纳米通道里流动时与宏观理论不同的地方，明说还没做到的只有一件：没有实验去验证「液体在疏水壁面附近密度降低」。这件事的实验已有不少：X 射线反射率测量多次报告水与疏水面之间有一层不到一个水分子厚的低密度间隙，2013 年的论文称在分子膜排列较密的疏水面上，间隙明确存在。但间隙有多厚、成因是什么没有定论：2016 年的综述说很多测量的误差范围仍容得下「没有间隙」，2024 年的三维原子力显微镜实验却看到 1.2 纳米厚的低密度区，而且里面填的是烷烃分子，与此前的图像对不上。原文另提的连续介质假设适用范围，现在的通行看法是水在约 1 纳米以上仍可用流体力学方程描述。",
+  "subproblems": [
+    {
+      "name": "疏水壁面附近液体密度降低：实验验证",
+      "statement": "原文：分子动力学模拟显示，纳米宽度通道内疏水壁面附近液体密度明显降低，甚至在一定条件下形成气体薄层、减小流动阻力，但还没有实验去验证。实际情况是成书前已有实验（2006 年的 X 射线反射率测量称有清楚证据），只是各组结果互相矛盾。",
+      "posed": "但是目前仍然没有实验研究去验证液体在疏水壁面附近的密度降低的理论。",
+      "status": "unsolved",
+      "progress": "「有低密度层」得到越来越多的实验支持，但没有统一的定论。美国西北大学小组 2010 年用更疏水的表面使间隙宽度超过仪器分辨率，2013 年分析拟合的置信范围后称在单分子膜排列较密时间隙明确存在；另一小组 2010 年报告的亏损不到一个水分子层；2016 年的中子反射结果也可用亚分子厚度的低密度层解释，没有找到显著的纳米气泡。2016 年的综述一面说这些结果支持低密度层存在、厚度约 1.5 埃或更小，一面指出厚度仍有争论，不少测量计入误差后「没有间隙」也说得通。2024 年的三维原子力显微镜实验给出 1.2 纳米的低密度区，比反射率结果大得多，而且认为那里填着两三层烷烃；作者说此前的分子动力学模拟并不支持大于 0.2 纳米的间隙。原文所说通道内的气体薄层和由此减阻，也没有查到直接的实验证实。"
+    },
+    {
+      "name": "连续介质假设在微纳尺度的适用性",
+      "statement": "原文：在微米甚至纳米尺度下，特征尺度与分子平均自由程相近，连续介质假设的适用性成为一个需要深入研究的问题。没有给出判据。",
+      "posed": "使得连续介质假设的适用性成为一个需要深入研究的问题",
+      "status": "open_direction",
+      "progress": "对水这类简单液体，2009 年 9 月的综述预印本（与成书同时）已给出结论：流体力学的纳维—斯托克斯方程在常温常压的水中一直到 1–2 纳米的通道仍然成立；2021 年的综述沿用约 1 纳米这个下限。2023 年的分子模拟在石墨烯纳米孔里得到的失效孔径是 1.5 纳米。更小的尺度上要考虑分子排列、涨落和记忆效应，固液摩擦系数（决定壁面滑移）的预测大体上仍是开放问题。"
+    }
+  ],
+  "frontier": "（1）疏水壁面的低密度层：反射率实验多数给出不到一个水分子层的亏损（2010、2013、2016 年），综述的看法是约 1.5 埃或更小但仍有争论；2024 年的三维原子力显微镜实验给出 1.2 纳米、由烷烃填充的低密度区，间隙的厚度和成因没有统一。（2）与流动的联系：2025 年的综述说，壁面滑移与静态界面结构之间的联系仍不清楚。（3）连续介质描述：对水的通行下限约 1 纳米，这个结论在成书时已经提出；1 纳米以下的输运、固液摩擦系数的预测仍在研究。",
+  "evidence": [
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.0608827103",
+      "title": "Mezger et al.: High-resolution in situ x-ray study of the hydrophobic gap at the water–octadecyl-trichlorosilane interface (PNAS 103, 18401)",
+      "year": 2006,
+      "quote": "The experimental data provide clear evidence for the existence of a hydrophobic gap on the molecular scale",
+      "supports": "成书前的基线：2006 年已有实验报告疏水间隙存在，原文「没有实验研究」的说法在成书时已不准确。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1006.4620",
+      "title": "Chattopadhyay et al.: How water meets a very hydrophobic surface (Phys. Rev. Lett. 105, 037803)",
+      "year": 2010,
+      "quote": "Previous X-ray/neutron reflectivity results have been inconsistent because the effect (if any) is sub-resolution for the surfaces studied.",
+      "supports": "成书前后的实验结果互相矛盾，原因是效应小于仪器分辨率。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1006.4620",
+      "title": "Chattopadhyay et al. 2010 (arXiv:1006.4620)",
+      "year": 2010,
+      "quote": "The depleted region width increases with contact angle and becomes larger than the resolution, allowing definitive measurements.",
+      "supports": "用更疏水的表面使间隙宽度超过分辨率，作者称得到确定的测量。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20411942/",
+      "title": "Mezger et al.: On the origin of the hydrophobic water gap: An X-ray reflectivity and MD simulation study (J. Am. Chem. Soc. 132, 6735)",
+      "year": 2010,
+      "quote": "Recent experiments give values for the interfacial depletion that consistently correspond to less than a monolayer of water.",
+      "supports": "另一小组：各实验给出的亏损都不到一个水分子层。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.88.035431",
+      "title": "Uysal et al.: What x rays can tell us about the interfacial profile of water near hydrophobic surfaces (Phys. Rev. B 88, 035431)",
+      "year": 2013,
+      "quote": "We conclude that there are unambiguous gaps at water-hydrophobic interfaces when the hydrophobic monolayer is more densely packed.",
+      "supports": "2013 年：单分子膜排列较密时，间隙明确存在。"
+    },
+    {
+      "url": "https://escholarship.org/content/qt8mn7b4zf/qt8mn7b4zf.pdf",
+      "title": "Björneholm et al.: Water at Interfaces (Chem. Rev. 2016，作者手稿)",
+      "year": 2016,
+      "quote": "One important result that has emerged from these studies is evidence supporting the presence of a density depletion layer next to the hydrophobic surface.",
+      "supports": "2016 年综述：实验证据支持疏水面旁有低密度层。"
+    },
+    {
+      "url": "https://escholarship.org/content/qt8mn7b4zf/qt8mn7b4zf.pdf",
+      "title": "Björneholm et al. 2016 (Chem. Rev.，作者手稿)",
+      "year": 2016,
+      "quote": "note that when considering error bars the possibility of having no gap at all is also an option in many studies",
+      "supports": "同一篇综述的保留：许多研究计入误差后，没有间隙也说得通。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27516185/",
+      "title": "Gutfreund et al.: The Search for Nanobubbles by Using Specular and Off-Specular Neutron Reflectometry (Langmuir 2016)",
+      "year": 2016,
+      "quote": "Our specular reflectometry results can be interpreted by assuming a submolecular sized depletion layer",
+      "supports": "中子反射结果可用亚分子厚度的低密度层解释。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11256893/",
+      "title": "Arvelo, Comer, Schmit, Garcia: Interfacial Water Is Separated from a Hydrophobic Silica Surface by a Gap of 1.2 nm (ACS Nano)",
+      "year": 2024,
+      "quote": "Yet, the molecular structure of interfacial liquid water on these surfaces is not known.",
+      "supports": "2024 年的论文以「疏水面上水的分子结构不清楚」立题，说明此前的反射率实验没有被当作定论；作者随后给出自己的图像。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11256893/",
+      "title": "Arvelo et al. 2024 (ACS Nano)",
+      "year": 2024,
+      "quote": "The gap observed on hydrophobic silica surfaces is filled with two-to-three layers of straight-chain alkanes.",
+      "supports": "三维原子力显微镜看到的 1.2 nm 低密度区由烷烃填充，与反射率实验的图像不同。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11256893/",
+      "title": "Arvelo et al. 2024 (ACS Nano)",
+      "year": 2024,
+      "quote": "However, molecular dynamics (MD) simulations did not support the existence of a gap larger than 0.2 nm.",
+      "supports": "分子动力学模拟不支持大于 0.2 nm 的间隙，实验与理论没有对上。"
+    },
+    {
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2025/nr/d4nr03697b",
+      "title": "Shuvo et al.: Hydrodynamic slip in nanoconfined flows: a review of experimental, computational, and theoretical progress (Nanoscale 17, 635)",
+      "year": 2025,
+      "quote": "since these techniques work for the static condition, the link between the dynamic slip and the static interfacial structure remains elusive",
+      "supports": "壁面滑移与静态界面结构（含低密度层）之间的联系仍不清楚。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/0909.0628",
+      "title": "Bocquet, Charlaix: Nanofluidics, from bulk to interfaces (arXiv:0909.0628v1；Chem. Soc. Rev. 2010)",
+      "year": 2009,
+      "quote": "For water under normal conditions, the Navier-Stokes equation remains valid in nano-channels down to typically 1-2 nanometers.",
+      "supports": "与成书同时（2009 年 9 月）的基线：常态的水在约 1–2 nm 以上的通道里，流体力学方程仍适用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2011.14111",
+      "title": "Kavokine, Netz, Bocquet: Fluids at the Nanoscale: from continuum to sub-continuum transport (Annu. Rev. Fluid Mech. 2021)",
+      "year": 2020,
+      "quote": "The two-centuries-old Navier-Stokes equation is remarkably robust at describing fluid flow down to the smallest scale",
+      "supports": "连续介质的流体方程一直适用到极小尺度，原文接着写明对水约为 1 nm（引文截在符号之前）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2011.14111",
+      "title": "Kavokine, Netz, Bocquet (arXiv:2011.14111)",
+      "year": 2020,
+      "quote": "However, predicting the solid-liquid friction coefficient remains to large extents an open problem.",
+      "supports": "固液摩擦系数的预测大体上仍是开放问题。"
+    },
+    {
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2023/cp/d3cp02488a",
+      "title": "Hossain, Kim: The validity of the continuum modeling limit in a single pore flows to the molecular scale (Phys. Chem. Chem. Phys. 25, 24919)",
+      "year": 2023,
+      "quote": "Consequently, the continuum assumptions break down at 1.5 nm pore diameter due to neglecting the dominant local properties.",
+      "supports": "分子模拟：石墨烯纳米孔中连续介质描述在 1.5 nm 孔径失效。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2009 年起）: experimental measurement water density depletion at hydrophobic surface X-ray neutron reflectivity depletion layer controversy resolved",
+    "tinyfish（research_paper，2019 年起）: nanofluidics review validity of continuum hydrodynamics Navier-Stokes water down to 1 nm confinement subcontinuum open questions slip",
+    "tinyfish（research_paper，2019 年起）: hydrophobic gap density depletion water interface experiment consensus dangling OH X-ray reflectivity thickness review",
+    "tinyfish（research_paper，2021 年起；另有 2024 年起的一次返回 0 条）: electroviscous effect streaming potential nanochannel",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 进展）: water density depletion hydrophobic interface graphene X-ray reflectivity measurement hydrophobic gap slip",
+    "lit.py arxiv（按日期）: hydrophobic water interface depletion reflectivity；hydrophobic gap water X-ray；lit.py wiki --lang zh: 微流控（无现状信息）",
+    "Europe PMC 接口（只用来查 PubMed 编号）: 10.1021/acsnano.4c05689、10.1021/ja910624j、10.1021/acs.langmuir.6b02087"
+  ],
+  "notes": "拿不准的一处：第一个子问题按字面只要求「有实验去验证」，若只问低密度层是否存在，2010–2016 年的独立测量加上 2016 年综述可以支持记 solved。这里记 unsolved 的理由：（a）原文说没有实验，其实 2005–2008 年已有多组实验（2006 年 PNAS 称证据清楚，也有结果相反的），成书前已有的答案不算成书后的进展；（b）2016 年综述保留「没有间隙」的可能；（c）2024 年的实验给出的厚度大约 8 倍，并把它归因于烷烃，与反射率实验的亚分子层图像、模拟不超过 0.2 nm 的结果都对不上；（d）原文理论里的气体薄层与减阻没有直接验证。「大约 8 倍」由 1.2 nm 与 1.5 埃相除，是我算的。PRL 2010 的预印本日期是 2010-06-23，与成书时间接近。连续介质一条原文只说「需要深入研究」，没有判据，记方向；约 1 nm 的结论见 2009 年 9 月的预印本，算基线，不算成书后的突破。没有单列：开头「依然存在一些有争议的结论和一些尚未很好解释以及尚未认识的现象」是总起的背景句；双电层与流动电势一段只介绍现象，没有说哪里未决。没读到原文、只读到摘要的：Mezger 2010、Uysal 2013、Gutfreund 2016、Hossain 2023。2023 年 Wolff 等的掠入射中子散射综述（于利希研究中心）全文抓不到，检索摘录里有 controversial 字样，没有引用。Kavokine 等的引文出自 2020 年 11 月的预印本。"
+}

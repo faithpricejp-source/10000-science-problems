@@ -1,0 +1,91 @@
+{
+  "id": "physics-266",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：电弱对称性破缺的能标（约 100 GeV）为什么比大统一能标（约 10^15 GeV）和普朗克能标（10^19 GeV）低这么多，也就是「规范等级问题」。到 2026 年底仍没有公认答案。原文认为最有希望的超对称，在 LHC 上一直没有找到伙伴粒子，在常用的简化模型下胶微子质量下限已推到约 2.3–2.4 TeV；另一条路「额外维度」同样没有信号。2012 年发现了质量约 125 GeV 的希格斯粒子，但它的质量为什么这么小仍没有解释。2026 年 12 月的《现代物理评论》综述由两位看法截然相反的理论家合写，学界连这个问题该怎么提都没有共识。",
+  "posed": "物理学家提出了一些方案试图去理解这个迷惑不解的问题，但最终答案仍然不清楚。",
+  "frontier": "（1）超对称：粒子数据组 2026 年版综述说，至今的搜寻都没有显著超出标准模型的信号；简化模型下胶微子质量下限约 2.3–2.4 TeV，但中性伴子较重时（约 1.2–1.6 TeV 以上）给不出限制，所以没有排除全部超对称。（2）额外维度：两个平坦额外维的半径被短程引力实验限制到 30 μm 以下（对应基本能标高于 4.0 TeV）；卷曲额外维模型预言的引力子激发态，在一组常用参数下质量下限约 4.5 TeV。都没有看到信号。（3）大统一：三个耦合常数在最小超对称模型里能精确汇合，在标准模型里不能，这一点与成书时相同；质子衰变仍未看到，p→π⁰e⁺ 的部分寿命下限为 2.4×10³⁴ 年。（4）新思路：LHC 没有找到新粒子之后，理论家转向人择原理、早期宇宙的动力学机制、量子引力中紫外与红外的关联等方案，都还只是候选。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/rmp/abstract/10.1103/h7xp-2h5l",
+      "title": "Dvali, Shaposhnikov: Naturalness and the hierarchy problems (Rev. Mod. Phys. 98, 045005，2026 年 12 月 22 日)",
+      "year": 2026,
+      "quote": "This review is written by two researchers with drastically different views on naturalness. The review presents both of their views and discusses their implications for fundamental physics and observations while stressing the importance of gravity for the hierarchy problems.",
+      "supports": "2026 年 12 月的权威综述：两位作者对自然性的看法截然相反，说明没有公认答案（只读到摘要）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2505.00694",
+      "title": "Peskin: What is the Hierarchy Problem? (arXiv:2505.00694)",
+      "year": 2025,
+      "quote": "Today, the “Hierarchy Problem” is the question in particle physics about which there is the least consensus.",
+      "supports": "2025 年：等级问题是粒子物理里共识最少的问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2505.00694",
+      "title": "Peskin: What is the Hierarchy Problem? (arXiv:2505.00694)",
+      "year": 2025,
+      "quote": "The failure of the LHC experiments to discover new particles has been discouraging for many theorists. This has led to a search for a solution to the Hierarchy Problem outside of the realm of particle physics model-building. Suggestions include the use of the Anthropic Principle, mechanisms in the physics of the early universe, and possible UV/IR connections in the quantum theory of gravity.",
+      "supports": "LHC 没有找到新粒子，理论家转向人择原理、早期宇宙机制、紫外—红外关联等新思路，仍在找解。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "Since none of the searches performed so far have shown significant excess above the SM back- ground prediction, the interpretations of the presented results are exclusion limits on SUSY pa- rameter space.",
+      "supports": "至今的超对称搜寻都没有显著信号，结果只是排除限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "For gluino masses rather similar limits of about 2.3−2.4 TeV are obtained from different model assumptions, indicating that the LHC is indeed probing direct gluino production at the TeV scale and beyond. However, for neutralino masses above approximately 1.2 to 1.6 TeV, even in the best case scenarios, ATLAS and CMS searches do not place any limits on the gluino mass.",
+      "supports": "胶微子质量下限约 2.3–2.4 TeV，以及它的适用范围。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-extra-dimensions.pdf",
+      "title": "Demiragli, Pomarol: Extra Dimensions（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "From Ref. [23] we have the constraint R < 30µm at 95% CL for δ = 2, corresponding to MD > 4.0 TeV.",
+      "supports": "两个平坦额外维的半径上限与基本能标下限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-extra-dimensions.pdf",
+      "title": "Demiragli, Pomarol: Extra Dimensions（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "provides a lower limit on the KK graviton mass of 4.5 TeV for the coupling parameter 0.1.",
+      "supports": "卷曲额外维（Randall-Sundrum）模型的引力子激发态质量下限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-guts.pdf",
+      "title": "Nagata, Hebecker, Hisano: Grand Unified Theories（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "gauge coupling unification is achieved with remarkable precision in the MSSM [162–168], whereas it fails in the SM, as illustrated in Fig. 92.1.",
+      "supports": "耦合常数在最小超对称模型里汇合、在标准模型里不汇合，与原文所述一致。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-guts.pdf",
+      "title": "Nagata, Hebecker, Hisano: Grand Unified Theories（粒子数据组 2026 年版综述，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "With 450 kton-years of data they find τp /Br(p → π 0 e+ ) > 2.4 × 1034 years at 90% CL [233].",
+      "supports": "质子衰变仍未看到，部分寿命下限 2.4×10³⁴ 年（缓存文本把上标读平了）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.06348",
+      "title": "Quigg: Perspectives and Questions: Toward an Expansive Agenda for Particle Physics (arXiv:2510.06348)",
+      "year": 2025,
+      "quote": "The discovery of the Higgs boson by the ATLAS [1] and CMS [19] Collaborations working at the LHC is a landmark for our understanding of Nature",
+      "supports": "ATLAS 和 CMS 发现希格斯粒子（同段给出质量 125.20 ± 0.11 GeV）；同文的问题清单仍列着「What separates the electroweak scale from higher scales?」。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Hierarchy problem",
+    "lit.py arxiv: hierarchy problem naturalness review；gauge hierarchy problem（都被限流 HTTP 429，没有结果，改用下面几路）",
+    "lit.py fetch: Snowmass 白皮书 Naturalness（arXiv:2205.05708，ar5iv）；粒子数据组 2024、2026 年版 Supersymmetry Part II、Grand Unified Theories、Extra Dimensions",
+    "tinyfish（research_paper，2024 年起）: electroweak hierarchy problem status review no supersymmetry at LHC remains unsolved naturalness 2025",
+    "tinyfish（专查 2025–2026）: gauge hierarchy problem solution proposed 2025 2026 \"hierarchy problem\" remains open question particle physics European Strategy superpartners LHC Run 3 limits",
+    "lit.py fetch: Wells 2026（Foundations of Physics，Springer 返回 503，没读到）；Dvali–Shaposhnikov 2026（RMP，只读到摘要）；Peskin 2025；Quigg 2025；Dimopoulos 2026"
+  ],
+  "notes": "判法：题名和正文都围绕一个具体问题（两个能标为什么相差这么大），原文明说「最终答案仍然不清楚」，记 question / unsolved。原文另有两句未决的话：「到目前为止我们还没有观测到已知粒子的超对称伙伴粒子」「如何检验额外维度的存在仍然是一个挑战」。它们分别是两个候选答案（超对称、额外维度）还没有得到实验支持的表现，按规程「同一个问题没解决的表现或证据」并进整篇判断，不单列；若单列，两条也都是 unsolved，整篇不变。原文转述温伯格的四条「缺陷」（引力没有纳入、强力不像同一幅图画、弱电区别的根源没有完全认识、参数和粒子表不由原理决定）是要超越标准模型的动机，不单列；其中弱电区别的来源，2012 年发现希格斯粒子后机制得到证实，是里程碑，不等于回答了等级问题。原文末尾「也许只能有一个囊括 4 种相互作用的真正的大统一理论」是作者的猜测。近年有 relaxion 等不少「解法」（见 2022 年的 Snowmass 白皮书 arXiv:2205.05708），综述里都当作候选机制，不够 claimed。"
+}

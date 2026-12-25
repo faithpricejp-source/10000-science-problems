@@ -1,0 +1,159 @@
+{
+  "id": "physics-010",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "题名很宽，但正文只展开了两个「机制是什么」的问题：一是玻璃转变的本质（只是过冷液体动力学连续变慢，还是背后有一个理想的热力学玻璃转变），二是玻璃的脆性断裂机制（名义上完全脆性的玻璃，裂纹尖端在纳米尺度有没有塑性变形）。两个都是解释性问题，到 2026 年都还在几种解释之间争论，没有专家综述写明已有公认答案。玻璃转变方面，成书后有无穷维平均场精确解和交换蒙特卡罗算法两项重要进展，但 2026 年的综述仍称之为凝聚态物理的核心未解问题，并且热力学长度派与局域激发派仍然对立。断裂方面，原文作者所在的课题组 2021 年报告在金属玻璃、聚合物玻璃和石英玻璃断口上都看到空化留下的纳米条纹，认为证实了纳米尺度塑性；2022 年另一组的大规模分子动力学模拟则得出纯石英玻璃是近乎完全脆性、裂尖前方不形成空洞，富钠玻璃才有纳米空洞。",
+  "subproblems": [
+    {
+      "name": "玻璃转变的本质",
+      "statement": "玻璃转变是过冷液体动力学随温度降低连续变慢的纯动力学现象，还是存在一个理想的热力学玻璃转变、实验上的玻璃转变只是它受动力学调制的结果？有没有令人信服的统一理论框架？",
+      "posed": "玻璃转变一直是实验和理论关注的对象，解释和研究玻璃转变的观点很多，但至今还没有一个令人信服的理论框架，能够解决玻璃转变中的众多问题。",
+      "status": "unsolved",
+      "progress": "成书后的主要进展：（1）无穷维硬球体系的平均场理论被精确解出（Charbonneau、Kurchan、Parisi、Urbani、Zamponi，2017 年综述），给了随机一级相变（RFOT）图像一个坚实起点；（2）交换蒙特卡罗算法把模型液体的平衡化时间尺度推进了十个数量级以上（Ninarello、Berthier、Coslovich，2017），可以在实验温区检验热力学量。2023 年的综述认为二维、三维模拟的热力学行为与 RFOT 相符，但通向 Kauzmann 转变的证据仍靠外推，而且不能保证弛豫动力学真由热力学决定；2026 年 Ciamarra、Dyre、Lerner、Wyart 的综述则主张脆度由局域激发谱的演化决定，而不是热力学长度的增长。两派并存，没有公认答案。"
+    },
+    {
+      "name": "脆性玻璃的断裂机制：裂纹尖端是否有纳米尺度塑性变形",
+      "statement": "氧化硅玻璃、脆性块体金属玻璃这类名义上完全脆性的玻璃，裂纹尖端开裂时是纯粹的逐键断开，还是在纳米尺度上出现塑性变形（空洞形核、长大、合并）？",
+      "posed": "然而,迄今为止对于脆性玻璃材料,其裂纹尖端开裂瞬间是否出现塑性变形依然存在争议。比如,有的研究者认为玻璃材料在裂纹尖端,在纳米尺度呈现出塑性开裂模式,而其他人则发现玻璃在裂纹尖端是纯粹的脆性断裂。",
+      "status": "unsolved",
+      "progress": "2021 年 L. Q. Shen、汪卫华等（原文作者所在课题组）用尖锐压头加载法在多种金属玻璃、聚碳酸酯和石英玻璃的断口上观察到空化形成的周期纳米条纹，称这证实了名义脆性玻璃断裂时存在纳米尺度塑性、澄清了长期争议。2022 年 Zhang、Ispas、Kob 约 230 万原子的分子动力学模拟得到相反的结论：纯石英玻璃以近乎完全脆性的方式逐键断裂，裂尖前方不形成空洞，与 Guin–Wiederhorn 的实验一致；只有富钠的硅酸盐玻璃在裂尖前形成 3–4 纳米的空洞。该文引用了 2021 年那篇论文，仍把裂尖前是否形成空洞称作激烈争论、此前没有定论的问题。只有一个课题组声称已解决、另一组的结果与之不一致，不构成公认解释。"
+    }
+  ],
+  "frontier": "玻璃转变：理论上有了无穷维的精确平均场解（2017 年综述），数值上交换蒙特卡罗把可平衡的温区推到实验玻璃转变附近（2017 起），测到的热力学涨落与 RFOT 的描述大体相符，但 Kauzmann 转变是否存在仍靠外推；另一派（2026 年综述）认为模拟结果难以用增长的热力学或结构长度解释，改用局域激发及其弹性相互作用来解释变慢和脆度。维基百科条目也写着「是否存在背后的二级相变」是长期争论。脆性断裂：实验一侧，2021 年有在三类玻璃断口上直接看到空化纳米条纹的报告；模拟一侧，2022 年的结果是成分依赖的——纯石英脆、富钠玻璃有纳米空洞，并指出模拟（真空、高速动态断裂）与以往原子力显微镜实验（应力腐蚀、慢速亚临界扩展）条件差别很大，不能直接比较。2026 年有一篇综述专门讨论氧化物玻璃断裂的原子模拟，开篇就说断裂动力学的实验探测极其困难。两个问题都没有闭合。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2603.05209",
+      "title": "Ciamarra, Dyre, Lerner, Wyart: Theories of the Glass Transition Based on Local Excitations (arXiv:2603.05209)",
+      "year": 2026,
+      "quote": "The dramatic slowdown of dynamics in supercooled liquids approaching the glass transition remains one of the central unresolved problems in condensed matter physics. We review approaches that attribute this slowdown to growing thermodynamic or structural length scales and discuss their difficulties in accounting for recent numerical results.",
+      "supports": "2026 年的专家综述：玻璃转变仍是核心未解问题；热力学长度一派的解释遇到困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.05209",
+      "title": "Ciamarra, Dyre, Lerner, Wyart: Theories of the Glass Transition Based on Local Excitations (arXiv:2603.05209)",
+      "year": 2026,
+      "quote": "Synthesized together, these results lead to a framework where the evolution of the excitation spectrum, rather than the growth of a thermodynamic length scale, governs fragility in simple glass-forming liquids",
+      "supports": "局域激发一派的主张：决定脆度的不是热力学长度的增长。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2208.02206",
+      "title": "Berthier, Reichman: Modern computational studies of the glass transition (arXiv:2208.02206; Nature Reviews Physics 5, 102, 2023)",
+      "year": 2023,
+      "quote": "Although measured thermodynamic fluctuations tend to agree with the RFOT theory description, this gives no guarantee that relaxation dynamics directly follows from the thermodynamics in the manner envisioned by theory",
+      "supports": "2023 年的综述：模拟的热力学与 RFOT 相符，但动力学是否由热力学决定没有保证。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2208.02206",
+      "title": "Berthier, Reichman: Modern computational studies of the glass transition (arXiv:2208.02206)",
+      "year": 2023,
+      "quote": "However, the strong hints of an underlying Kauzmann transition remain subject to a temperature extrapolation",
+      "supports": "理想（Kauzmann）玻璃转变是否存在仍靠外推，没有直接观测。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.03008",
+      "title": "Charbonneau, Kurchan, Parisi, Urbani, Zamponi: Glass and Jamming Transitions: From Exact Results to Finite-Dimensional Descriptions (arXiv:1605.03008v2; Annu. Rev. Condens. Matter Phys. 8, 265, 2017)",
+      "year": 2017,
+      "quote": "However, recent theoretical breakthroughs have led to the formulation of an exact solution in the mean-field limit of infinite spatial dimension, and numerical simulations have remarkably confirmed the dimensional robustness of some of the predictions.",
+      "supports": "成书后的里程碑：无穷维平均场极限下的精确解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.08864",
+      "title": "Ninarello, Berthier, Coslovich: Models and algorithms for the next generation of glass transition studies (arXiv:1704.08864; Phys. Rev. X 7, 021039, 2017)",
+      "year": 2017,
+      "quote": "For such models, we achieve over ten orders of magnitude gain in the equilibration timescale using the swap Monte Carlo algorithm, thus paving the way to computational studies of static and thermodynamic properties under experimental conditions.",
+      "supports": "成书后的里程碑：交换蒙特卡罗把平衡化时间尺度推进十个数量级以上。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Glass_transition",
+      "title": "Wikipedia: Glass transition",
+      "year": 2026,
+      "quote": "However, there is a longstanding debate whether there is an underlying second-order phase transition in the hypothetical limit of infinitely long relaxation times.",
+      "supports": "是否存在背后的热力学相变是长期争论（条目现状，只作旁证）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011974",
+      "title": "Shen, Yu, Tang, Sun, Liu, Bai, Wang: Observation of cavitation governing fracture in glasses (Science Advances 7, eabf7293, 2021)",
+      "year": 2021,
+      "quote": "The revealed cavitation-induced nanostructured fracture morphologies thus confirm the presence of nanoscale ductility in the fracture of nominally brittle glasses, which has been debated for decades.",
+      "supports": "原文作者所在课题组 2021 年的声称：断口纳米形貌证实名义脆性玻璃断裂中存在纳米尺度塑性。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011974",
+      "title": "Shen et al.: Observation of cavitation governing fracture in glasses (Science Advances, 2021)",
+      "year": 2021,
+      "quote": "we study the fracture behavior of a wide range of glasses, including various MGs, polycarbonate (PC) glass, and silica glass (SiO2), and demonstrate that glassy materials could share a common mechanism of fracture via cavitation.",
+      "supports": "该实验的范围：多种金属玻璃、聚碳酸酯玻璃和石英玻璃，主张三类玻璃共有空化断裂机制。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8011974",
+      "title": "Shen et al.: Observation of cavitation governing fracture in glasses (Science Advances, 2021)",
+      "year": 2021,
+      "quote": "Nonetheless, some experiments and simulations suggested the existence of nanoscale ductility during crack propagation in silicate glasses (17, 18), while some others claimed a completely brittle fracture behavior (19, 20).",
+      "supports": "争论的两方：一些实验和模拟支持硅酸盐玻璃裂纹扩展有纳米塑性，另一些主张完全脆性。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses: Micro-cavities and correlations between atomic-level properties (arXiv:2205.02461; Phys. Rev. Materials 6, 085601, 2022)",
+      "year": 2022,
+      "quote": "Hence one can conclude that silica glass breaks in a nearly perfect brittle manner by sequential bond breaking at the crack tip, i.e., no cavities are formed ahead of the crack tip. This finding agrees with the experimental results by Guin and Wiederhorn [16] and a recent simulation study using reactive force field [32].",
+      "supports": "独立课题组 2022 年的模拟：纯石英玻璃近乎完全脆性，裂尖前方不形成空洞，与 2021 年的空化说不一致。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses: Micro-cavities and correlations between atomic-level properties (arXiv:2205.02461), introduction",
+      "year": 2022,
+      "quote": "One of the questions that is highly debated is whether or not the fracture of oxide glasses is accompanied by the formation, growth and coalescence of microscopic cavities in front of the crack tip [14–23], features that are usually associated with ductile fracture.",
+      "supports": "2022 年独立课题组的表述：裂尖前是否有微空洞形核、长大、合并仍是激烈争论的问题；所引文献 [14–23] 包含 2021 年的空化说论文（见下一条）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses (arXiv:2205.02461), reference list",
+      "year": 2022,
+      "quote": "[23] L.-Q. Shen, J.-H. Yu, X.-C. Tang, B.-A. Sun, Y.-H. Liu, H.-Y. Bai, and W.-H. Wang. “Observation of cavitation governing fracture in glasses.” Sci. Adv., 7, eabf7293, 2021.",
+      "supports": "确认该文在引用了 2021 年空化说论文之后仍称问题有争议、没有定论。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses: Micro-cavities and correlations between atomic-level properties (arXiv:2205.02461)",
+      "year": 2022,
+      "quote": "In particular we focus on the possible presence of nanoscale cavities during fracture, a question which has been debated intensively in the past but for which so far no conclusive answer has been obtained.",
+      "supports": "2022 年仍被表述为没有定论的问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses: Micro-cavities and correlations between atomic-level properties (arXiv:2205.02461), abstract",
+      "year": 2022,
+      "quote": "We find that during the fracture of Na-rich glasses very irregular cavities as large as 3-4 nm form ahead of the crack front, indicating the presence of nanoductility in these glasses.",
+      "supports": "同一模拟里富钠硅酸盐玻璃在裂尖前形成 3–4 纳米空洞：结论依赖成分。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2205.02461",
+      "title": "Zhang, Ispas, Kob: Fracture of silicate glasses: Micro-cavities and correlations between atomic-level properties (arXiv:2205.02461), introduction",
+      "year": 2022,
+      "quote": "However, the comparison between such simulations and the experimental studies of stress-corrosive fracture has to be done with caution, since these two techniques differ strongly in the relevant parameters such as crack velocities, chemical conditions, strain rates, etc. Hence at the end our microscopic understanding of the fracture dynamics in oxide glasses is not at all in a satisfying state.",
+      "supports": "模拟与应力腐蚀实验条件差别很大，不能直接比较；氧化物玻璃断裂的微观理解在 2022 年仍不令人满意。"
+    },
+    {
+      "url": "https://doi.org/10.1111/jace.70853",
+      "title": "Huang, Li, Wang, Zheng, Ali et al.: Atomistic Simulation on Fracture Mechanics of Oxide Glasses and Glass-Ceramics (J. Am. Ceram. Soc., 2026)",
+      "year": 2026,
+      "quote": "Experimental probing of fracture dynamics in oxide glasses and glass‐ceramics is remarkably challenging.",
+      "supports": "2026 年的综述：氧化物玻璃断裂动力学的实验探测仍然极其困难，原子尺度机制主要靠分子动力学模拟补充（只读到摘要）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Glass transition",
+    "lit.py fetch: ar5iv 2208.02206（Berthier–Reichman 综述）、arXiv 1605.03008、1704.08864、2603.05209",
+    "tinyfish (research_paper, 2024+): nature of the glass transition thermodynamic versus kinetic \"remains\" unresolved OR \"open question\" OR \"no consensus\" review 2025 supercooled liquids",
+    "tinyfish (research_paper, 2019+): crack tip silica glass nanoscale ductility versus brittle fracture debate \"damage cavities\" OR \"nano-ductile\" OR \"nanoductility\" still controversial review",
+    "tinyfish (research_paper, 2024+): oxide glass fracture crack tip cavitation nanoscale plasticity experiment OR simulation \"brittle\" silica \"nanoductility\" OR \"nanocavities\" 2024 2025 2026",
+    "tinyfish (research_paper, 2023+): brittle metallic glass fracture mechanism cavitation crack tip plastic zone nanoscale periodic corrugation \"still\" debated OR \"remains unclear\" OR \"not fully understood\" review",
+    "tinyfish: \"Observation of cavitation governing fracture in glasses\" Shen Wang Science Advances 2021 pmc OR europepmc（找可读全文）",
+    "tinyfish (research_paper, 2011+): silicate glass fracture surfaces \"no evidence\" cavities crack tip brittle Wiederhorn Guin Ciccotti Pallares（找「完全脆性」一方的综述；Wiederhorn 等 2013 年综述全文没读到）",
+    "lit.py arxiv --sort date: glass fracture nanoscale cavitation crack（只返回 2006 年一篇）",
+    "lit.py wiki --lang zh: 玻璃化转变（落到「玻璃转化」条目，写着是否存在潜在的二级相变是长期存在的争论，与英文条目一致，未另作证据）"
+  ],
+  "notes": "正文点名的问题就是玻璃转变本质和脆性断裂机制两个，所以拆成两个子问题；开头顺带列的「为什么玻璃会形成」「玻璃为什么很脆」未展开，不单列。断裂子问题置信度较低：2024–2026 年专门检索只找到一篇以模拟为主的综述（Huang 等 2026，只读到摘要），没有找到 2023 年以后明确评述「空化说是否已被接受」的独立综述；判 unsolved 依据的是 2021 年的解决声称来自原文作者自己的课题组，而 2022 年独立模拟对纯石英玻璃得到相反结论。2022 年那篇把 2021 年的论文列为参考文献 [23]，放在「激烈争论」一句的引文组里，但正文没有逐条评论它；两者条件不同（实验是金属玻璃为主加石英玻璃的压痕断裂，模拟是真空中钠硅酸盐玻璃的动态断裂），「结论不一致」是我对两篇结论的比较。「完全脆性」一方的代表性综述（Wiederhorn、Fett、Guin、Ciccotti 2013，Griffith cracks at the nanoscale）全文未能读到，只见到摘要，没有引用。"
+}

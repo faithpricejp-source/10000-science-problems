@@ -1,0 +1,109 @@
+{
+  "id": "math-032",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "undetermined",
+  "confidence": "low",
+  "summary": "原文沿 Prodinger 1980 年的思路推广半群上的主右同余：把「x、y 对所有右乘因子 u 都同进同出子集 T」放宽成「使它们同进同出的 u 的集合属于某个左除性滤子（或半滤子）L」，得到右同余 R(T,L)；指数有限的那些 T 构成的类记作 R_L。Prodinger 问：在有限字母表的自由幺半群上取 L 为余有限滤子，R_L 是否仍恰好是正则语言类？这在成书前已由郭聿琦等 1983 年肯定回答（原文的事实 1），不算成书后的进展。原文留下四个问题：再找别的 L 也刻画正则语言类（问题 2）；给出 R_L1 = R_L2 的充要条件（问题 3）；把这些搬到一般半群（问题 4）；对主同余和 S¹×S¹ 上的除性滤子做同样的研究（问题 5）。成书之后没有查到任何一篇明说回答了或仍未回答这四个问题的文献；最相关的三份材料（撰稿人 2011 年、2017 年的论文和 2024 年的专著）正文都读不到，所以记「未能判定」。",
+  "subproblems": [
+    {
+      "name": "问题 2：寻找另外的滤子刻画正则语言类",
+      "statement": "在有限集 X 生成的自由幺半群 X* 上，除了 {X*} 和余有限滤子以外，寻找别的左除性滤子（或半滤子）L，使得 R_L 恰好是正则语言类。",
+      "status": "undetermined",
+      "progress": "没有查到按原文的滤子框架给出新的 L 的论文。相邻的一条线索：撰稿人王守峰、郭聿琦与 Shao-Xian Xu 2011 年的论文（PS-regular languages）按王守峰 2012 年论文的转述，是用前缀—后缀无关子集（以及前缀无关语言、后缀无关语言）推广主同余、主右同余、主左同余，并得到了正则语言的若干刻画。这些广义同余能不能写成某个左除性（半）滤子 L 的 R(T,L)、从而算不算问题 2 的答案，2011 年论文的正文和摘要都没有读到，无法判断。"
+    },
+    {
+      "name": "问题 3：R_L1 = R_L2 的充要条件",
+      "statement": "对 X* 上的两个左除性滤子（或半滤子）L1、L2，给出 R_L1 = R_L2 的一个充分必要条件。",
+      "status": "undetermined",
+      "progress": "没有查到讨论这个问题的文献，也没有查到谈它现状的来源。"
+    },
+    {
+      "name": "问题 4：在一般半群中研究问题 1、2、3",
+      "statement": "把上述关于自由幺半群的问题放到一般半群 S 上研究。",
+      "status": "open_direction",
+      "progress": "没有完成判据，只能记进展；没有查到进展。2017 年撰稿人的论文在一般的有限生成半群上证明了一个有限性判据（强挠性质等价于有限），并说由此回答了 Prodinger 1980 年论文里提的一个问题；该文只读到摘要，摘要没有说它涉及一般半群上由滤子确定的同余。"
+    },
+    {
+      "name": "问题 5：对主同余和除性滤子研究问题 1、2、3",
+      "statement": "把主右同余换成主同余 P(T)，把 S¹ 上的左除性滤子换成 S¹×S¹ 上的除性滤子（半滤子），在自由半群和一般半群中分别研究相应的问题 1、2、3。",
+      "status": "open_direction",
+      "progress": "没有完成判据，只能记进展；没有查到用除性滤子做的工作。相邻的是上面提到的 2011 年论文：它推广的对象包括主同余（用前缀—后缀无关子集），与问题 5 的方向相近，但是否属于原文的除性滤子框架没有读到。"
+    }
+  ],
+  "frontier": "能确认的只有三点。（1）原文问题 1 的来历：Prodinger 1980 年的论文末尾举了一个未解决的问题，原文说它已被 1983 年的工作肯定回答。（2）撰稿人之后在相邻方向上发表过两篇论文：2011 年用前缀—后缀无关子集推广主同余并得到正则语言的刻画（据 2012 年论文转述）；2017 年用有限生成半群的「强挠性质」回答了 Prodinger 论文里的一个问题（据摘要）。（3）没有查到任何来源说问题 2–5 中哪一个已经解决，也没有查到说它们仍然开放的来源。缺的是这三份材料的正文：2011 年和 2017 年两篇论文，以及撰稿人 2024 年专著里讲正则语言的一章。",
+  "evidence": [
+    {
+      "url": "https://helmut-prodinger.de/pdffiles/Congruences%20and%20Filters.pdf",
+      "title": "Prodinger: Congruences Defined by Languages and Filters（Information and Control 44 (1980) 36–46，作者主页的扫描件；原文的文献 [1]）",
+      "year": 1980,
+      "quote": "Assuming the (right) congruences to have finite index yields a generalization of the regular sets.",
+      "supports": "原文推广模式的出处：让（右）同余的指数有限，就得到正则集的一种推广。"
+    },
+    {
+      "url": "https://helmut-prodinger.de/pdffiles/Congruences%20and%20Filters.pdf",
+      "title": "Prodinger: Congruences Defined by Languages and Filters（Information and Control 44 (1980) 36–46，作者主页的扫描件；原文的文献 [1]）",
+      "year": 1980,
+      "quote": "The results discussed in this paper seem to be only a small part of problems which can be considered in this context. To give only one example the following open question is cited:",
+      "supports": "Prodinger 在文末只举了一个未解决的问题（扫描件里问题的符号已无法辨认；按原文的问题 1，它问的是余有限滤子给出的类是否等于正则语言类）。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s1793557117500450",
+      "title": "Guo, Wang, Shum: Restricted Burnside problem for semigroups and its application to language theory（Asian-European Journal of Mathematics, 2017；Crossref 收录的摘要）",
+      "year": 2017,
+      "quote": "Finally, we give an application of our main result to language theory. A question proposed in [H. Prodinger, Congruences defined by languages and filters, Inf. Control 44 (1980) 36–46] is consequently answered.",
+      "supports": "撰稿人 2017 年的论文：把半群有限性的结果用到语言理论上，回答了 Prodinger 1980 年论文里提出的一个问题。摘要没有说是哪一个问题，也没有提问题 2–5。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s1793557117500450",
+      "title": "Guo, Wang, Shum: Restricted Burnside problem for semigroups and its application to language theory（Asian-European Journal of Mathematics, 2017；Crossref 收录的摘要）",
+      "year": 2017,
+      "quote": "Then we prove that the strongly torsion property of a semigroup is a necessary and sufficient condition for a finitely generated semigroup to be finite",
+      "supports": "该文的主结果是有限生成半群的有限性判据（强挠性质），不是关于滤子确定的同余的分类。"
+    },
+    {
+      "url": "https://projecteuclid.org/journalArticle/Download?urlId=10.1155/2012/804623",
+      "title": "Wang Shou-feng: A Remark on Myhill-Nerode Theorem for Fuzzy Languages（Journal of Applied Mathematics 2012, Article ID 804623）",
+      "year": 2012,
+      "quote": "generalized the usual principal congruences",
+      "supports": "王守峰 2012 年转述：Wang 等（文献 [10]）推广了通常的主同余（以及主右同余、主左同余）。这句话在缓存里夹着控制字符，所以分段引用。"
+    },
+    {
+      "url": "https://projecteuclid.org/journalArticle/Download?urlId=10.1155/2012/804623",
+      "title": "Wang Shou-feng: A Remark on Myhill-Nerode Theorem for Fuzzy Languages（Journal of Applied Mathematics 2012, Article ID 804623）",
+      "year": 2012,
+      "quote": "by using prefix-su ffi x-free subsets",
+      "supports": "同一句：推广用的是前缀—后缀无关子集（缓存里 suffix 的连字被拆成了「su ffi x」）。"
+    },
+    {
+      "url": "https://projecteuclid.org/journalArticle/Download?urlId=10.1155/2012/804623",
+      "title": "Wang Shou-feng: A Remark on Myhill-Nerode Theorem for Fuzzy Languages（Journal of Applied Mathematics 2012, Article ID 804623）",
+      "year": 2012,
+      "quote": "and obtained some characterizations of regular crisp languages. In this note, we will realize the idea of the text",
+      "supports": "同一句的结尾：由此得到了正则语言的若干刻画。"
+    },
+    {
+      "url": "https://projecteuclid.org/journalArticle/Download?urlId=10.1155/2012/804623",
+      "title": "Wang Shou-feng: A Remark on Myhill-Nerode Theorem for Fuzzy Languages（Journal of Applied Mathematics 2012, Article ID 804623）",
+      "year": 2012,
+      "quote": "S. F. Wang, Y. Q. Guo, and S. X. Xu, “ PS -regular languages,” International Journal of Computer Mathematics , vol. 88, no. 12, pp. 2464–2484, 2011.",
+      "supports": "文献 [10] 就是 Wang–Guo–Xu 2011 年的 PS-regular languages（Int. J. Comput. Math. 88(12)）。"
+    }
+  ],
+  "searches": [
+    "tinyfish: \"左除性滤子\" OR \"左除性半滤子\" OR \"除性滤子\" OR \"Prodinger 问题\" 半群 同余 正则语言（只命中原书本身）",
+    "tinyfish: Prodinger \"Congruences defined by languages and filters\" filter \"regular languages\" congruence \"finite index\" generalization semigroup \"left divisible\" OR \"cofinite\" OR \"semifilter\"（命中 Prodinger 主页上的原文和 Guo–Wang–Shum 2017）",
+    "lit.py fetch: Prodinger 1980 原文（作者主页扫描件）",
+    "lit.py fetch: Guo–Wang–Shum 2017 的 DOI 页（World Scientific，被 Cloudflare 拦）；lit.py search 同题名（OpenAlex 限流，Crossref 给出摘要）；zbMATH 检索页（被拦）",
+    "tinyfish: \"Restricted Burnside problem for semigroups and its application to language theory\" Guo Wang Shum \"strongly torsion\" Prodinger regular languages cofinite（命中 2024 年专著第 3 章 Regular Languages 的参考文献，Springer 页面被拦）",
+    "lit.py fetch: Semantic Scholar 上引用 Prodinger 1980 的文献列表（8 篇，最晚 2020 年；按题名看与本题可能有关的只有 Zhang 1990、Wang–Guo–Xu 2011、Guo–Wang–Shum 2017）；再取 2011 年论文的记录时被限流（429）",
+    "lit.py search: PS-regular languages Wang Guo Xu（Crossref 有题录无摘要）；lit.py fetch tandfonline 摘要页（被拦）",
+    "tinyfish: \"PS-regular languages\" OR \"𝒫𝒮-regular languages\" Wang Guo Xu International Journal of Computer Mathematics 2011 abstract semifilter principal congruence（命中王守峰 2012 年的论文和 2024 年专著的目录）",
+    "lit.py fetch: 王守峰 2012 年论文（Project Euclid 开放获取）",
+    "tinyfish（research_paper，2024 年起，专搜近年进展）: congruences defined by languages and filters Prodinger generalized principal right congruence finite index characterization of regular languages semigroup（0 条）",
+    "lit.py arxiv: Prodinger congruences filters regular languages（0 条）；principal congruence filter regular languages free monoid（2024 年起，按日期，0 条）",
+    "tinyfish（research_paper，2024 年起，换短检索式再搜）: Prodinger filter congruence \"regular languages\" \"PS-regular\" OR \"generalized principal congruence\" OR \"semifilter\"（0 条）",
+    "lit.py fetch: Semantic Scholar 按 DOI 取 2024 年专著第 3 章的摘要（404，没有）；Springer 章节页和 PDF、springerprofessional 的书页（均 503，被拦）"
+  ],
+  "notes": "1) 为什么记未能判定而不是未解决：四个问题成书后的状态没有任何来源直接说到；而最可能说到的三份材料我都没读到正文：Wang–Guo–Xu 2011（Taylor & Francis 页面被拦，Crossref 无摘要）、Guo–Wang–Shum 2017（只有摘要）、Guo–Liu–Wang 2024 年的专著 Topics on Combinatorial Semigroups（Springer 被拦；据检索摘要，它有 Regular Languages 和 PS-Regular Languages 两章，前一章引了 1983 年和 2017 年两篇）。OpenAlex 全程限流，被引检索只用了 Semantic Scholar 的一次返回。检索面不完整，「没查到」不能当作「没有」。2) 推断（非来源原话）：我的估计是问题 3、4、5 很可能仍然没有人做，理由是引用 Prodinger 1980 的文献总共只查到 8 篇，其中 2010 年以后按题名看与本题相关的只有撰稿人自己的两篇；问题 2 则可能已被 2011 年的论文部分触及。这只是估计，没有来源支持，所以没有写进状态。3) 推断（非来源原话）：Guo–Wang–Shum 2017 回答的「Prodinger 的问题」，按 Prodinger 原文只举了一个未解决问题来看，应当就是原文的问题 1，即 1983 年中文论文已回答的那个；2017 年的论文可能是用新方法（强挠性质）重证或推广，没有读到正文，不能确认。4) 整篇 kind 按 021 的先例记 question：问题 2、3 有完成判据（给出一个新的 L、给出一个充要条件），问题 4、5 是方向。规程的合并规则没有写「可判的子问题全是未能判定、其余是开放方向」时整篇取什么；我取了未能判定，没有套「否则未解决」。第 78 页 (3) 里 C_{S¹} 的定义两次出现，一次写 A ⊆ S¹、一次写 A ∈ S¹，原书就是这样印的。文献 [1] 的卷期「1(44)」、文献 [2] 的「Macmillian」是原书的写法。"
+}

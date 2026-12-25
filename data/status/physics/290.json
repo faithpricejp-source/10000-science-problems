@@ -1,0 +1,119 @@
+{
+  "id": "physics-290",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "流体一边做湍流运动一边发生化学反应，燃烧就是典型例子。要在计算机上模拟它，大涡模拟只直接算大尺度，网格以下的化学反应速率却由小尺度的混合决定，方程因此「不封闭」，必须另外补模型。原文说大涡模拟仍然不能克服这个问题。到 2026 年它还是没有一般解：反应项本身可以用概率密度类方法精确写出来（成书前就会），但代价是小尺度分子混合又成了要靠模型补的一项；2026 年的综述仍把这个封闭问题列为各种燃烧模型要对付的核心。成书后进展在于直接数值模拟做到极强湍流、为氢火焰专门建模，以及机器学习封闭。原文另外提到的反应与湍流相互作用、小尺度结构的时空特性，是研究方向。",
+  "subproblems": [
+    {
+      "name": "湍流反应流大涡模拟中化学反应的封闭问题",
+      "statement": "原文：大涡模拟能准确算出大尺度混合，也能捕捉可分辨尺度上反应面的瞬态，但对化学反应的不封闭问题仍无能为力；原文提到映射封闭给出了一个解析的自洽方法。",
+      "posed": "但是大涡模拟仍然不能克服化学反应的不封闭问题。",
+      "status": "unsolved",
+      "progress": "没有闭合。2026 年的综述写道，滤波后的反应速率不封闭，直接用滤波后的量去算可以差几个数量级，每个湍流燃烧模型本质上都是封闭它的一种假设。滤波密度函数方法里反应源项自动封闭，但分子混合一项仍不封闭，要靠模型；小火焰、混合控制等模型各有适用前提，超出就变差。近年的做法是针对具体燃料和工况建模：2025 年 Berger、Pitsch 等为贫燃预混氢火焰提出一个假定概率密度函数的亚滤波封闭，与直接数值模拟比，火焰长度等预测明显改善，但只验证了一种射流火焰。机器学习封闭即使离线与真值吻合得好，放进求解器后也不一定稳定。"
+    },
+    {
+      "name": "化学反应与湍流的相互作用、小尺度反应结构的时空特性、湍流非定常特性的模拟",
+      "statement": "原文列的三个「尚需完善的问题」，并把后两项称为湍流反应流大涡模拟进一步发展的核心问题。原文没有给出做到哪一步算完成。",
+      "status": "open_direction",
+      "progress": "直接数值模拟提供了成书时没有的细节：Aspden 等 2019 年把卡洛维茨数（衡量小涡扰动火焰的强弱）做到 8767，只在氢火焰里得到反应区被湍流展宽约一个量级的「分布式燃烧」，甲烷火焰没有做到；2026 年 Gauding 等汇总 91 个直接数值模拟算例，给出贫燃氢火焰局部反应增强的标度关系。在时空特性上，原文作者何国威等 2017 年综述了时空关联模型以及由它发展的时间准确的亚格子模型，用于湍流噪声和含颗粒湍流；反应流不在那篇综述的主题里。"
+    }
+  ],
+  "frontier": "（1）封闭问题本身仍开放：2026 年的综述把滤波反应速率不能由滤波量算出，当作湍流与化学相互作用封闭问题的简明表述，说预测性模拟仍有难度。滤波密度函数方法避开了反应项，却把困难转到分子混合模型上。（2）直接数值模拟：卡洛维茨数做到 8767，在氢火焰里得到了分布式燃烧；2026 年有 91 个算例的数据库用来检验氢火焰的标度律。（3）新燃料提出新要求：氢火焰有热扩散不稳定性，而且与湍流相互加强，2025 年才有带亚滤波封闭的专门模型，并在同一构型的大涡模拟里检验。（4）机器学习：2026 年的综述称，离线与真值相关性好不保证放进求解器后稳健。还缺：不依赖燃烧类型和工况、能预测而不只是事后吻合的反应速率封闭，以及一般的分子混合模型。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2608.29033",
+      "title": "Bansude, Patel: Physics-Guided Machine Learning for Predictive Turbulent Combustion Simulation (综述, arXiv:2608.29033)",
+      "year": 2026,
+      "quote": "Predictive simulation of turbulent combustion remains challenging because stiff chemical kinetics, turbulent transport, molecular mixing, and heat release interact nonlinearly across unresolved scales. In the filtered or averaged formulations, reaction rate is unclosed",
+      "supports": "2026 年综述：反应速率在滤波形式里仍不封闭，预测性模拟仍困难。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.29033",
+      "title": "Bansude, Patel: Physics-Guided Machine Learning for Predictive Turbulent Combustion Simulation (综述, arXiv:2608.29033)",
+      "year": 2026,
+      "quote": "evaluating the source term at filtered quantities can be in error by orders of magnitude",
+      "supports": "封闭问题的严重程度。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.29033",
+      "title": "Bansude, Patel: Physics-Guided Machine Learning for Predictive Turbulent Combustion Simulation (综述, arXiv:2608.29033)",
+      "year": 2026,
+      "quote": "turbulent combustion model is, at heart, a hypothesis for closing",
+      "supports": "现有各种燃烧模型都只是封闭反应项的假设。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.29033",
+      "title": "Bansude, Patel: Physics-Guided Machine Learning for Predictive Turbulent Combustion Simulation (综述, arXiv:2608.29033)",
+      "year": 2026,
+      "quote": "Their main advantage is that the chemical source term appears in closed form; therefore, no additional closure is required for the reaction term itself. However, molecular mixing remains unclosed and must be modeled.",
+      "supports": "概率密度函数方法封闭了反应项，但分子混合仍不封闭。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.29033",
+      "title": "Bansude, Patel: Physics-Guided Machine Learning for Predictive Turbulent Combustion Simulation (综述, arXiv:2608.29033)",
+      "year": 2026,
+      "quote": "good a priori correlation does not guarantee a posteriori robustness",
+      "supports": "机器学习封闭的主要缺陷：离线好不等于放进求解器后稳健。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/les-combustion-model-for-premixed-turbulent-hydrogen-flames-with-thermodiffusive-instabilities-a-priori-and-a-posteriori-analysis/523769F919012B8F1E50FABD7BE12C70",
+      "title": "Berger, Attili, Gauding, Pitsch: LES combustion model for premixed turbulent hydrogen flames with thermodiffusive instabilities (J. Fluid Mech. 1003)",
+      "year": 2025,
+      "quote": "Modelling of the subfilter interactions is particularly challenging as instabilities synergistically interact with turbulence",
+      "supports": "氢火焰的亚滤波相互作用特别难建模。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/les-combustion-model-for-premixed-turbulent-hydrogen-flames-with-thermodiffusive-instabilities-a-priori-and-a-posteriori-analysis/523769F919012B8F1E50FABD7BE12C70",
+      "title": "Berger, Attili, Gauding, Pitsch: LES combustion model for premixed turbulent hydrogen flames with thermodiffusive instabilities (J. Fluid Mech. 1003)",
+      "year": 2025,
+      "quote": "The presented combustion model shows significant improvements in predicting the flame length and local phenomena, such as super-adiabatic temperature, compared with combustion models that either neglect differential diffusion effects or consider these effects but neglect the subfilter closure.",
+      "supports": "针对氢火焰的亚滤波封闭模型及其效果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.09865",
+      "title": "Aspden, Day, Bell: Towards the Distributed Burning Regime in Turbulent Premixed Flames (J. Fluid Mech. 2019, arXiv v4 摘要)",
+      "year": 2019,
+      "quote": "even at the extreme levels of turbulence studied (up to a Karlovitz number of 8767) distributed burning was only achieved in the hydrogen case. In this case, turbulence was found to broaden the reaction zone visually by around an order of magnitude",
+      "supports": "里程碑：极强湍流下小尺度反应结构的直接数值模拟。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.26607",
+      "title": "Gauding, Lehmann, Howarth, Berger et al.: Scaling Laws for Thermodiffusively Unstable Lean Premixed Turbulent Hydrogen-Air Flames (arXiv 摘要)",
+      "year": 2026,
+      "quote": "Using a comprehensive set of 91 direct numerical simulation (DNS) cases spanning a wide range of pressures, equivalence ratios, turbulence intensities, and flow configurations, both formulations are systematically evaluated and an adapted formulation is proposed.",
+      "supports": "里程碑：91 个直接数值模拟算例上的氢火焰标度关系。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-fluid-010816-060309?crawler=true&mimetype=application/pdf",
+      "title": "He, Jin, Yang: Space-Time Correlations and Dynamic Coupling in Turbulent Flows (Annu. Rev. Fluid Mech. 49, 51)",
+      "year": 2017,
+      "quote": "time-accurate subgrid-scale (SGS) models for LES of turbulence-generated noise and particle-laden turbulence",
+      "supports": "原文作者的后续：时空关联与时间准确的亚格子模型，对象是噪声和含颗粒湍流。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20040027967/downloads/20040027967.pdf",
+      "title": "He, Zhang: A self-contained mapping closure approximation for scalar mixing (CTR Annual Research Briefs 2003)",
+      "year": 2003,
+      "quote": "The evolution rate has to be modeled. Therefore, the mapping closure approach is not closed. In this Letter, we will address this problem.",
+      "supports": "成书前基线：原文说的「映射封闭」由原文作者之一参与发展，针对的是标量混合的时间尺度。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.fluid.38.050304.092133",
+      "title": "Pitsch: Large-eddy simulation of turbulent combustion (Annu. Rev. Fluid Mech. 38, 453，摘要；原文参考文献 [4])",
+      "year": 2006,
+      "quote": "to realize the full predictive potential of combustion LES, many fundamental questions still have to be addressed",
+      "supports": "成书前基线：2006 年的综述。"
+    }
+  ],
+  "searches": [
+    "tinyfish（论文，2023 年起，专查 2024–2026）: review large eddy simulation turbulent combustion turbulence-chemistry interaction closure subgrid remaining challenges",
+    "tinyfish（论文，不限年）: mapping closure approximation reacting flow subgrid scalar probability density function He Guowei turbulent mixing（成书前基线和原文作者的后续）",
+    "tinyfish（论文，2018 年起）: direct numerical simulation turbulent premixed flames small-scale structure high Karlovitz review",
+    "tinyfish（论文，2022 年起）: Pitsch transition to sustainable combustion hydrogen turbulent flame modeling challenges thermodiffusive instabilities LES 2024",
+    "tinyfish（论文，2020 年起）: subgrid-scale turbulence-chemistry interaction modelling LES combustion perspective no universal / open question closure",
+    "lit.py arxiv（按日期）: turbulent combustion modeling review；large eddy simulation filtered reaction rate closure（0 条）；lit.py wiki: Turbulent combustion（只命中一般条目 Combustion，没有用）"
+  ],
+  "notes": "判法：原文明说没做到的只有「大涡模拟仍然不能克服化学反应的不封闭问题」一句，对象具体，与 physics-023「湍流封闭问题」同口径记未解决；最容易被反对的一点是，封闭模型没有唯一的完成判据，也可以把整篇判成研究方向，因此置信度记中等。「几个主要的尚需完善的问题」三条和末句「核心问题」说的是同几件事，没有完成判据，合成一条方向。成书前基线：概率密度函数方法（Pope 1985 年）和滤波密度函数方法（Colucci 等 1998 年）让反应项自动封闭，成书前已有（年份见 2026 年综述的文献表）；映射封闭在 1990 年前后由 Kraichnan、Pope 等提出（见 2003 年何国威和张子范文中的引用），何国威等 2003 年给出自洽版本；原文知道这些仍说不能克服，所以不算成书前已有答案。没有单列的几句：「解决微观分子物理复杂性问题，仍然有相当长的路要走」是背景；湍流是「目前最难解决的非线性问题之一」是背景，见 physics-023。主要综述 arXiv:2608.29033 是未经评审的预印本，作者之一用自己的工作作例子；它关于封闭问题的陈述与 2025 年 JFM 论文一致。来源问题：Péquin 等 2022 年（Physics of Fluids，综述部分搅拌反应器封闭和未决问题）被站点拦截，只见检索摘录，没有引用；Springer 上 Zhang、Gao、Jin、He 2014 年（原文作者的后续：亚格子标量混合的条件统计）返回 503，没有读到。推断：Berger 模型「只验证了一种射流火焰」是就该文摘要和引言说的，没有查它后来的应用。"
+}

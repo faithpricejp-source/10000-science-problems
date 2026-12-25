@@ -1,0 +1,93 @@
+{
+  "id": "physics-086",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "母配分系数把一两个粒子从全同粒子的总波函数里「抽」出来，有了它，多粒子矩阵元就好算；难处是它一般没有解析公式，只能从少粒子数逐步递推。原文问能否把递推关系解开，得到适用于各种自旋的解析表示；成书时只有自旋为 1 的玻色子等个别情况做到了。至今没有查到一般自旋的解析公式：2026 年的论文仍用递推算法计算这些系数，并说计算量随粒子数增加；原文作者小组近年的精确计算，用的也还是自旋 1 的那组公式。成书后的新进展是局部的，例如 2026 年有人给出三个粒子在谐振子基里的闭式构造。",
+  "posed": "目前只在个别情况下(如玻色系的Fock态，以及自旋为1的玻色子系统的总自旋本征态 $^{[5]}$ )其母配分系数有解析表达式，其他各种情况下的递推关系的破解是很难的",
+  "frontier": "（1）自旋 1 的公式被用起来了：原文作者小组用它精确求解两组分自旋 1 冷原子系统（2025 年；正文说粒子数 8 到 500，arXiv 摘要页写的是 8 到 60），2026 年又推广到含杂质的多组分系统，正是原文设想的「介体系统」用途。（2）任意整数自旋：同一小组 2021 年对只有单态配对力的情形解析求出全部本征态和能量，但推导里只形式地写出母配分系数，说其细节与后文无关，没有给出公式；其他相互作用仍靠小粒子数的数值计算。（3）三粒子：2026 年 Stepšys 等给出谐振子雅可比基中三个全同粒子轨道部分系数的闭式构造，省掉数值对角化；粒子数只有三个。（4）一般情形仍是递推：Van Isacker 2026 年的论文写出适用于费米子和玻色子的递推步骤，原则上不限粒子数，但计算量随粒子数和相互作用阶数增加；他还指出相应的角动量分支规则对一般角动量没有简单闭式。还缺：自旋 2、3/2 及更高自旋下，任意粒子数的解析表示。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2112.07885",
+      "title": "He, Liu, Li, Bao: The band structure of the whole spectrum of an N-body cold system containing atoms with arbitrary integer spin (Phys. Scr. 2022)",
+      "year": 2021,
+      "quote": "S ′ are irrelevant in the follows",
+      "supports": "引文因公式只截到句尾；全句说母配分系数 β 和 φ 的细节在后文用不到，即没有给出高自旋的公式。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-8994/18/2/348",
+      "title": "Van Isacker: Boson Models with Interactions of Arbitrary Order (Symmetry 18, 348)",
+      "year": 2026,
+      "quote": "The above formulas define a recursive procedure to determine the ( n − 1 ) × 1 → n CFPs",
+      "supports": "一般角动量下，系数仍由递推步骤求得。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-8994/18/2/348",
+      "title": "Van Isacker: Boson Models with Interactions of Arbitrary Order (Symmetry 18, 348)",
+      "year": 2026,
+      "quote": "the computational cost for calculating the k × r → n CFPs increases with k and N since these are obtained recursively",
+      "supports": "递推带来的计算量随粒子数增加，即原文所说的困难。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-8994/18/2/348",
+      "title": "Van Isacker: Boson Models with Interactions of Arbitrary Order (Symmetry 18, 348)",
+      "year": 2026,
+      "quote": "for which no simple, closed formula exists for general ℓ but which can be obtained with group-theoretical methods",
+      "supports": "总角动量的允许值（SO(2ℓ+1)⊃SO(3) 约化）对一般 ℓ 没有简单闭式。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.21385",
+      "title": "Stepšys, Mickevičius, Germanas: Algebraic coefficients of fractional parentage for three particles in the oscillator Jacobi basis (Nucl. Phys. A 1077, 123535)",
+      "year": 2026,
+      "quote": "We present a closed-form construction of the orbital coefficients of fractional parentage (CFP) of three identical particles in the translationally invariant harmonic oscillator (HO) Jacobi basis. These are usually obtained by numerically diagonalizing a permutation operator in every energy-angular-momentum block.",
+      "supports": "三粒子特例的闭式构造；通常做法仍是数值对角化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.20556",
+      "title": "He, Liu, Bao: Effect of the odd-channel of a pair of different bosons emerging in multi-species systems (arXiv:2507.20556)",
+      "year": 2025,
+      "quote": "For this purpose, 2-species medium-body systems (with particle numbers ranged from 8 to 500) are chosen as the object of study.",
+      "supports": "原文作者小组把自旋 1 的系数用于介体系统，粒子数 8 到 500。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.20556",
+      "title": "He, Liu, Bao: Effect of the odd-channel of a pair of different bosons emerging in multi-species systems (arXiv:2507.20556)",
+      "year": 2025,
+      "quote": "Nonetheless, the introduction of the fractional parentage coefficients facilitate greatly the calculation of the matrix elements of the whole Hamiltonian.",
+      "supports": "母配分系数在介体系统计算中的作用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.36131",
+      "title": "Bao, He: Effect of impurity in multi-species medium-body boson systems at ultracold temperatures (arXiv:2611.36131)",
+      "year": 2026,
+      "quote": "An approach is proposed for exactly solving multi-species medium-body systems with spin-1 atoms at ultracold temperature.",
+      "supports": "原文作者 2026 年的工作仍限于自旋 1。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.07885",
+      "title": "He, Liu, Li, Bao: The band structure of the whole spectrum of an N-body cold system containing atoms with arbitrary integer spin (Phys. Scr. 2022)",
+      "year": 2021,
+      "quote": "Firstly, only the singlet pairing interaction is considered, a set of eigenstates together with the eigenenergies are analytically obtained.",
+      "supports": "任意自旋下只有单态配对力时可解析求解。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2112.07885",
+      "title": "He, Liu, Li, Bao: The band structure of the whole spectrum of an N-body cold system containing atoms with arbitrary integer spin (Phys. Scr. 2022)",
+      "year": 2021,
+      "quote": "Secondly, the effect of other interactions is evaluated via exact numerical calculations on the systems with a smaller N .",
+      "supports": "其他相互作用仍靠小粒子数的数值计算。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: coefficients of fractional parentage（只有定义，没有提到一般解析公式）",
+    "tinyfish（论文，2005 年起）: analytical fractional parentage coefficients spinor bosons arbitrary spin total spin states closed form expression Bao",
+    "tinyfish（论文，2019 年起，专查近年进展）: coefficients of fractional parentage new algorithm explicit formula many particles recursion 2024 2025",
+    "tinyfish（论文，2010 年起）: Bao fractional parentage coefficients spin-2 OR spin-3 OR spin-3/2 condensate small N total spin eigenstates",
+    "tinyfish（论文，2012 年起）: \"coefficients of fractional parentage\" no general closed formula computed numerically large number of particles",
+    "tinyfish（论文，2008 年起）: closed analytic formulas isoscalar factors SO(5) SO(3) d-boson fractional parentage coefficients（0 条）",
+    "tinyfish（中文）: 母配分系数 解析表达式 递推关系 自旋 玻色子 鲍诚光",
+    "lit.py arxiv（按日期）: fractional parentage coefficients；coefficients of fractional parentage algorithm；fractional parentage spin-2；fractional parentage spinor condensate 等十组"
+  ],
+  "notes": "判法：原文只有一个问题，即自旋 1 玻色子等个别情况之外的递推关系能否解开、得到解析表示，没有拆子问题；「介体系统理论有待发展」是动机。没有查到综述明说「一般解析表示仍未得到」，未解决的依据是 2026 年的专业论文仍把递推当作计算办法，加上针对解析公式的几次检索没有结果，这一步是我的推断，所以置信度记中等。三粒子谐振子基的闭式结果（2026 年）说的是轨道部分、三个粒子，不是原文要的任意粒子数的自旋态，按「对某类对象成立」记为里程碑，不记部分解决。旁证：检索到的一篇 2019 年论文（Pain，arXiv:1904.09499）提到自旋 1 玻色子的系数 1980 年已由 Marić 和 Popović-Božić 发表，早于原文引用的 2004–2005 年的工作；1995 年 Deveikis 和 Kamuntavičius 给出过不用数值对角化的计算步骤，只看了摘要。这些都在成书前。中文检索只找到本书目录和原文作者 2004 年论文的条目，没有成书后的中文进展。"
+}

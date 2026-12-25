@@ -1,0 +1,156 @@
+{
+  "id": "physics-267",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文要回答的几件事里一件有了答案（最小的混合角 θ13 不是零，已测准），其余没有闭合：轻子有没有 CP 破坏，2026 年 T2K 单独的数据在 90% 置信度下排除 CP 守恒，但各实验合起来还下不了结论；轻子的混合角为什么和夸克差别这么大，没有公认解释；能把轻子和夸克的混合一起说清楚的统一理论，也没有公认的一种。θ13 的情况：成书时最佳拟合值是 0，2012 年由中国大亚湾和韩国 RENO 两个反应堆中微子实验先后测出不为零，现在约为 8.5°，这是寻找 CP 破坏的前提。原文倚重的「三双最大」混合模式预言 θ13 等于 0，已被测量否定，只能当近似出发点。整篇因此记部分解决。",
+  "subproblems": [
+    {
+      "name": "最小的轻子味混合角 θ13 是不是零、多大",
+      "statement": "成书时反应堆实验给出的 θ13 最佳拟合值是 0，只有上限；它不为零是轻子有 CP 破坏的前提，原文把精确测量它列为未来实验的主要目标。",
+      "posed": "而通过核反应堆中微子实验得到的最小轻子味混合角的最佳拟合值是0。",
+      "status": "solved",
+      "progress": "不是零，已测准。2012 年 3 月大亚湾合作组以 5.2 倍标准差测到 θ13 不为零，4 月韩国 RENO 以 4.9 倍标准差独立证实；大亚湾用 3158 天的全部数据给出 sin²2θ13 = 0.0851 ± 0.0024，粒子数据组 2026 年版综述把 θ13 列为各家分析一致、已知得较好的参数，全球拟合值约 8.5°。"
+    },
+    {
+      "name": "测到轻子味混合中的 CP 破坏",
+      "statement": "中微子振荡中有没有 CP 破坏，也就是 Dirac 相位 δCP 是否偏离 0 和 180°？原文说要分两步走：先精确测量最小的混合角 θ13（它不为零，CP 破坏才可能看到），再测 CP 破坏效应。",
+      "posed": "精确测量最小的轻子味混合角，进而测量轻子味混合中的CP破坏效应是未来中微子实验的主要目标。",
+      "status": "unsolved",
+      "progress": "第一步已经做成，第二步没有。第一步：2012 年 3 月大亚湾合作组以 5.2 倍标准差测到 θ13 不为零，4 月韩国 RENO 以 4.9 倍标准差独立证实；大亚湾用 3158 天的全部数据给出 sin²2θ13 = 0.0851 ± 0.0024，粒子数据组 2026 年版综述列出的全球拟合值约 8.5°。第二步：有倾向，没有定论。2025 年 T2K 与 NOvA 的联合分析（Nature）说，只有假定质量顺序是倒序，结果才构成 CP 破坏的证据，而数据对两种顺序没有明显偏好。2026 年 11 月 T2K 单独的更新结果在 90% 置信度下排除 CP 守恒，但 19 组检验用模拟数据里有两组以微弱差距未能排除。粒子数据组 2026 年版综述：若为正序，全球拟合的最佳值很接近 CP 守恒的 180°；若为倒序，则接近最大 CP 破坏。T2K 与 NOvA 在正序下还有约 2 倍标准差的张力。"
+    },
+    {
+      "name": "轻子味混合模式为什么与夸克如此不同、接近「三双最大」",
+      "statement": "轻子的混合角大、夸克的混合角小，轻子的混合又接近「三双最大」模式（约 35.3°、45°、0），背后的动力学是什么？",
+      "posed": "为什么轻子味混合模式与夸克味混合模式非常不同，如此接近“三双最大”的模式？目前还没有令人信服的答案。",
+      "status": "unsolved",
+      "progress": "仍没有公认答案。θ13 测出不为零之后，「三双最大」对两个大角还像样，对 θ13 则「错得很远」，模型都要加修正。离散味对称性模型做了很多，2023 年的综述说这条路还没有给出完整而令人信服的图像；近年兴起的模对称性减少了一部分人为选择，但仍是候选。2025 年的综述说，这类模型没有一个比别的更令人信服，也不知道其中有没有哪个要素最终会进入基本理论。"
+    },
+    {
+      "name": "在统一理论框架内同时解释轻子和夸克的混合",
+      "statement": "有没有一种合理的模型，能在（大）统一理论的框架内同时解释轻子和夸克的味混合？",
+      "posed": "但目前却没有一种非常合理的模型可以在统一理论的框架内同时解释夸克味混合。",
+      "status": "unsolved",
+      "progress": "能拟合数据的大统一加味对称性模型有不少，但没有公认的一种。2025 年的综述说：最简单的大统一模型约束太强，难以准确重现观测到的费米子质量谱；加参数可以凑出来，代价是失去预言能力，代与代之间的等级结构仍要靠精细调节。"
+    }
+  ],
+  "frontier": "（1）θ13：2012 年由大亚湾和 RENO 测出不为零，大亚湾最终精度 sin²2θ13 = 0.0851 ± 0.0024。（2）CP 相位：T2K 2026 年在 90% 置信度下排除 CP 守恒；T2K–NOvA 2025 年联合分析与 2026 年全球拟合都表明结论取决于还没有定下来的质量顺序。（3）其他混合参数：江门中微子实验 2025 年用 59.1 天数据把 θ12 和太阳中微子质量平方差的精度提高到此前全部测量合并值的 1.6 倍；θ23 在 45° 哪一侧仍未定。（4）理论：「三双最大」已不能精确成立；离散对称性、模对称性、大统一各有模型，没有哪一种得到公认，也没有被实验挑出来。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1203.1669",
+      "title": "An et al.（大亚湾合作组）: Observation of electron-antineutrino disappearance at Daya Bay (Phys. Rev. Lett. 108, 171803)",
+      "year": 2012,
+      "quote": "The Daya Bay Reactor Neutrino Experiment has measured a non-zero value for the neutrino mixing angle $θ_{13}$ with a significance of 5.2 standard deviations.",
+      "supports": "首次以超过 5 倍标准差测到 θ13 不为零。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1204.0626",
+      "title": "Ahn et al.（RENO 合作组）: Observation of Reactor Electron Antineutrino Disappearance in the RENO Experiment (Phys. Rev. Lett. 108, 191802)",
+      "year": 2012,
+      "quote": "The RENO experiment has observed the disappearance of reactor electron antineutrinos, consistent with neutrino oscillations, with a significance of 4.9 standard deviations.",
+      "supports": "另一个小组用另一座核电站独立证实。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.14988",
+      "title": "An et al.（大亚湾合作组）: Precision measurement of reactor antineutrino oscillation at kilometer-scale baselines by Daya Bay (Phys. Rev. Lett. 130, 161802)",
+      "year": 2022,
+      "quote": "The resulting oscillation parameters are ${\\rm sin}^{2}2θ_{13} = 0.0851 \\pm 0.0024$",
+      "supports": "大亚湾全部数据的精确值，相对误差约 2.8%。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-neutrino-mixing.pdf",
+      "title": "Gonzalez-Garcia, Wendell: Neutrino Masses, Mixing, and Oscillations（粒子数据组 2026 年版综述，2026 年 3 月修订）",
+      "year": 2026,
+      "quote": "All three reactor neutrino experiments published their first results in 2012.",
+      "supports": "独立综述把三个反应堆实验测得 θ13 当作既成事实叙述（同段给出各家显著性）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-neutrino-mixing.pdf",
+      "title": "Gonzalez-Garcia, Wendell: Neutrino Masses, Mixing, and Oscillations（粒子数据组 2026 年版综述，2026 年 3 月修订）",
+      "year": 2026,
+      "quote": "Altogether the different analyses find consistent results, in particular on the better-known pa- rameters, θ12 , θ13 and ∆m221 and |∆m232 |. The issues which still require clarification are the mass ordering discrimination, the determination of θ23 and the leptonic CP phase δCP",
+      "supports": "综述：θ13 属于已测得较准的参数；CP 相位、质量顺序、θ23 仍待澄清。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-neutrino-mixing.pdf",
+      "title": "Gonzalez-Garcia, Wendell: Neutrino Masses, Mixing, and Oscillations（粒子数据组 2026 年版综述，2026 年 3 月修订）",
+      "year": 2026,
+      "quote": "The determination of the leptonic CP phase strongly depends on the mass ordering. For normal ordering the best-fit point is very close to the CP-conserving value of 180◦ (with ∆χ2 < 1) while for inverted ordering, the best fit points for both data variants are close to maximal CP viol",
+      "supports": "CP 相位的结论取决于质量顺序，尚未定论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.32106",
+      "title": "T2K 合作组: Updated T2K measurement of neutrino oscillation parameters with the first data from the Gadolinium-loaded far detector (arXiv:2611.32106)",
+      "year": 2026,
+      "quote": "The CP conservation hypothesis is excluded by the frequentist confidence intervals at the 90% level and lies outside the Bayesian corresponding 90% credible intervals.",
+      "supports": "2026 年 11 月 T2K 更新结果：CP 守恒在 90% 置信度下被排除。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.32106",
+      "title": "T2K 合作组: Updated T2K measurement of neutrino oscillation parameters with the first data from the Gadolinium-loaded far detector (arXiv:2611.32106)",
+      "year": 2026,
+      "quote": "Out of the 19, two fail to exclude CP conservation at",
+      "supports": "T2K 自己说明的稳健性检验：19 组模拟数据里两组未能排除。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.19888",
+      "title": "NOvA、T2K 合作组: Joint neutrino oscillation analysis from the T2K and NOvA experiments (Nature 646, 818–824)",
+      "year": 2025,
+      "quote": "The data show no strong preference for either mass ordering, but notably if inverted ordering were assumed true within the three-flavor mixing paradigm, then our results would provide evidence of CP symmetry violation in the lepton sector.",
+      "supports": "联合分析：只有假定倒序才构成 CP 破坏的证据。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2501.08374",
+      "title": "Denton: Neutrino Oscillations in the Three Flavor Paradigm (arXiv:2501.08374; Encyclopedia of Particle Physics 3, 194)",
+      "year": 2025,
+      "quote": "The prediction was very successful for the two larger mixing angles, but is quite wrong for",
+      "supports": "「三双最大」模式对两个大角很成功，对 θ13 则错得很远（引文截在公式 θ13 之前）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses (arXiv:2506.20755)",
+      "year": 2025,
+      "quote": "Many such models have been built, each with intriguingly interesting aspects, but none emerging as more convincing than the others.",
+      "supports": "离散味对称性模型很多，没有一个更令人信服。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses (arXiv:2506.20755)",
+      "year": 2025,
+      "quote": "We do not know whether one or more of these elements will eventually be incorporated into a fundamental theory, or whether Nature will surprise us by opening up entirely unexpected directions.",
+      "supports": "综述结论：味混合的来源仍不知道。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.20755",
+      "title": "Feruglio, Ramos-Sanchez: Quark and lepton masses (arXiv:2506.20755)",
+      "year": 2025,
+      "quote": "minimal GUT models are typically too constrained to accurately reproduce the observed fermion mass spectrum. While the masses of charged fermions can be accommodated by introducing additional parameters, this comes at the cost of reducing the model’s predictive power.",
+      "supports": "大统一框架内还没有既简洁又合数据的模型。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/9/12/512",
+      "title": "Almumin et al.: Neutrino Flavor Model Building and the Origins of Flavor and CP Violation (Universe 9, 512)",
+      "year": 2023,
+      "quote": "Despite major efforts over many years, it is probably fair to say that this approach has not yet provided us with a complete and compelling picture.",
+      "supports": "2023 年综述：非阿贝尔离散对称性这条路还没有给出完整、令人信服的图像。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.14593",
+      "title": "JUNO 合作组: First measurement of reactor neutrino oscillations at JUNO (arXiv:2511.14593)",
+      "year": 2025,
+      "quote": "improving the precision by a factor of 1.6 relative to the combination of all previous measurements.",
+      "supports": "江门实验 59.1 天数据对 θ12 和 Δm²21 的精度提升。"
+    }
+  ],
+  "searches": [
+    "lit.py fetch: 粒子数据组 2026 年版 Neutrino Masses, Mixing, and Oscillations 综述",
+    "lit.py arxiv --id: 1203.1669（大亚湾）、1204.0626（RENO）、2211.14988（大亚湾最终）、1112.6353（Double Chooz）、2511.14593（JUNO）、2611.32106（T2K 2026）、2510.19888（T2K–NOvA）、2501.08374（Denton）",
+    "lit.py arxiv: T2K NOvA joint oscillation analysis（2025 年起）；leptonic CP violation measurement（2026 年起）",
+    "tinyfish（research_paper，2025 年起）: neutrino oscillation global fit 2025 2026 theta13 delta CP JUNO first results NuFIT leptonic CP violation status",
+    "tinyfish（research_paper，2023 年起）: flavour puzzle lepton mixing versus quark mixing origin no compelling theory review modular flavour symmetry grand unified quarks and leptons",
+    "tinyfish（2026 年起，专查最新）: 2026 T2K NOvA delta CP latest result leptonic CP violation evidence sigma Neutrino 2026 conference NuFIT 6.1",
+    "tinyfish（research_paper，2019 年起）: tri-bimaximal mixing excluded by nonzero theta13 review lepton flavour symmetry status discrete symmetry origin of lepton mixing unknown"
+  ],
+  "notes": "主会话回收时的改动（2026-12-25，看二审之前）：把 θ13 单列为已解决的子问题，整篇由未解决改部分解决。起草的子代理把它并进 CP 破坏一条，并写明了这另一种读法。单列的理由：原文说反应堆实验给出的最佳拟合值是 0，接着说「如果最小的轻子味混合角与 Dirac 相位都不为零」，等于说当时不知道它是不是零；它是一个有名字、有完成判据的量，成书后由两个互相独立的实验测出并进了粒子数据组的综述，与 physics-238（元素确认）、216（指标达到）同一把尺。它同时是测 CP 破坏的前一步，这是最容易被反对的一点：按「同一问题的一步不单列」读，整篇仍是未解决。整篇的部分解决只靠这一条。判法：θ13 没有单列成子问题。原文对它只有一句「精确测量最小的轻子味混合角，进而测量轻子味混合中的CP破坏效应是未来中微子实验的主要目标」，这是计划句，没有给精度数字，θ13 又是测 CP 破坏的前一步；按规程「计划后来有了结果的是里程碑」「同一问题的一步不单列」，它并进 CP 破坏一条，写在 progress 和 frontier 里。另一种读法：原文说反应堆实验给出的最佳拟合值是 0，等于说当时不知道它是不是零；若据此把 θ13 单列，它是 solved（大亚湾 2012、RENO 独立证实、粒子数据组综述当既成事实），整篇会变成 partially_solved。成书时的基线：成书前全球拟合已有 θ13 大于零的微弱倾向，2011 年 T2K 有迹象，这两点是凭记忆写的，没有核对。CP 破坏没有记 claimed：T2K 自己只报 90% 置信度。原文没有单列的话：「中微子的质量起源」是引言里的大背景；Majorana 相位和无中微子双β衰变是带「如果」的说明；「这一问题的最终解决还有赖于未来的精确实验和基本理论上的重大突破」是总结，落在后两条上。原文「三双最大」即 tri-bimaximal。"
+}

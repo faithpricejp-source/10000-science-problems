@@ -1,0 +1,111 @@
+{
+  "id": "physics-183",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文讲：把三种内态的费米原子放进光格子，理论预言弱吸引时两种原子配对成「色超流」，强吸引时三个原子束缚成类似重子的三体态；这套相图对不对没有公认结论，实验也还没做。到 2026 年，没有查到观测到色超流的实验。三组分费米气体和三组分光格子系统都做出来了，也看到了选择性配对的迹象，但温度还不够低；最新的数值计算仍把「二维情形下色超流相是否存在」列为未决问题。",
+  "subproblems": [
+    {
+      "name": "三组分吸引费米气体的相结构：色超流与三体「重子」态",
+      "statement": "原文图景：互相吸引的三组分费米原子在光格子里（SU(3) 哈伯德模型），弱耦合时是色超流，强耦合时变成三个原子束缚的「重子」态。这个相图有没有公认的结论？",
+      "posed": "目前关于这个问题的理论研究还处于起步阶段，还没有被人们共同接受的结论，而实验方面研究更没有开始；",
+      "status": "unsolved",
+      "progress": "多种近似方法都得到「弱耦合色超流、强耦合三体态」的图景：自能泛函方法（2009–2010 年）给出二级相变进入色超流、一级相变进入三体态，动力学平均场与变分蒙特卡罗（2010 年）也得到两相之间的转变。2025 年预印、2026 年发表的行列式量子蒙特卡罗计算了二维方格子的有限温度情形，看到费米液体、三体液体和电荷密度波三个区，没有给出色超流相；作者把二维情形下色超流相是否存在、三体态是否需要有限的临界相互作用都列为未决问题。"
+    },
+    {
+      "name": "在冷原子实验中实现并判定色超流",
+      "statement": "原文：实验研究还没有开始，探测手段和对色超流性的判定是一个基本的困难。能不能在三组分费米原子气中做出色超流并确认它？",
+      "posed": "原因有多方面，但探测手段及对色超流性的判定是一个基本的困难。",
+      "status": "unsolved",
+      "progress": "没有查到声称观测到色超流的实验。准备工作有进展：三组分锂 6 简并费米气体 2008 年做成；2026 年发表的量子气体显微镜实验能在光格子里逐格点、分内态地成像，看到选择性局域和选择性配对的迹象，但温度只到隧穿能量的量级，作者说要进一步提高相空间密度，才是走向色超流研究的路。把相互作用调到 SU(3) 对称点一直很难；微波屏蔽的极性分子被提出作新平台。"
+    }
+  ],
+  "frontier": "（1）实验：2008 年Ottenstein 等做成三组分锂 6 简并气体（温度约 0.37 倍费米温度）；2026 年《科学》发表的量子气体显微镜实验把三组分光格子系统做到隧穿能量量级的温度，看到选择性配对和三原子同格点占据，仍未到超流温区。（2）理论：2026 年《物理评论快报》的行列式量子蒙特卡罗给出二维方格子上费米液体、三体液体、电荷密度波三个区，色超流相是否存在未决。（3）2026 年 8 月的预印本在三种吸引强度不等的模型里算出电荷密度波与色超流共存的「超固态」，并称现有技术有望探测，属于理论预言。（4）文献点名的障碍：三体损失、锂 6 难以调到 SU(3) 对称点；现有实验的相空间密度也还要提高。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.12300",
+      "title": "Stepp, Ibarra-García-Padilla, Scalettar, Hazzard: Trion formation and ordering in the attractive SU(3) Fermi-Hubbard model（2025 年 arXiv 版；发表于 Phys. Rev. Lett. 136, 250402）",
+      "year": 2025,
+      "quote": "whether the CSF phase exists in two dimensions",
+      "supports": "作者把「二维情形下色超流（CSF）相是否存在」列在未决问题里（原句为 In all of these questions 引出的第一项）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.12300",
+      "title": "Stepp, Ibarra-García-Padilla, Scalettar, Hazzard: Trion formation and ordering in the attractive SU(3) Fermi-Hubbard model（2025 年 arXiv 版；发表于 Phys. Rev. Lett. 136, 250402）",
+      "year": 2025,
+      "quote": "There are many open questions concerning the finite temperature behavior of these phases and other ordered phases for the attractive",
+      "supports": "吸引型 SU(N) 费米–哈伯德模型的有限温度相行为仍有许多未决问题（引文截在公式之前）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/vnbs-r69s",
+      "title": "Stepp, Ibarra-García-Padilla, Scalettar, Hazzard: Trion formation and ordering in the attractive SU(3) Fermi-Hubbard model (Phys. Rev. Lett. 136, 250402)",
+      "year": 2026,
+      "quote": "we explore the finite temperature phase diagram and provide evidence for three distinct regions—a three-component Fermi liquid (FL) region, a “trion” liquid (TL) region, and an ordered charge density wave (CDW) phase.",
+      "supports": "量子蒙特卡罗给出的三个区里没有色超流相。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.05687",
+      "title": "Mongkolkiattichai, Liu, Dasgupta, Hazzard, Schauss: Quantum gas microscopy of three-flavor Hubbard systems (Science 394, 665 (2026))",
+      "year": 2025,
+      "quote": "we study the phase diagram of the three-flavor Hubbard model and find signatures of flavor-selective localization and selective pairing at temperatures down to the tunneling energy scale.",
+      "supports": "三组分光格子实验目前看到的是选择性局域与选择性配对的迹象，温度在隧穿能量量级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.05687",
+      "title": "Mongkolkiattichai, Liu, Dasgupta, Hazzard, Schauss: Quantum gas microscopy of three-flavor Hubbard systems (Science 394, 665 (2026))",
+      "year": 2025,
+      "quote": "shows a path towards the study of color superfluidity and other aspects of quantum chromodynamics",
+      "supports": "作者把色超流说成以后要走的路，不是已观测到的结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0910.0648",
+      "title": "Inaba, Suga: Finite-Temperature Properties of Attractive Three-Component Fermionic Atoms in Optical Lattices (Phys. Rev. A 80, 041602)",
+      "year": 2009,
+      "quote": "In the strong attractive region, we observe a first-order transition from a CSF to a trionic state, where three atoms with different colors form singlet bound states.",
+      "supports": "成书后不久的近似计算支持原文的相图图景。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1012.4499",
+      "title": "Titvinidze, Privitera, Chang, Diehl, Baranov et al.: Magnetism and domain formation in SU(3)-symmetric multi-species Fermi mixtures (New J. Phys. 13, 035013)",
+      "year": 2010,
+      "quote": "In the absence of the three-body constraint (no losses), the system undergoes a phase transition from a color superfluid phase to a trionic phase",
+      "supports": "动力学平均场与变分蒙特卡罗得到同样的两相图景。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0806.0587",
+      "title": "Ottenstein, Lompe, Kohnen, Wenz, Jochim: Collisional stability of a three-component degenerate Fermi gas (Phys. Rev. Lett. 101, 203202)",
+      "year": 2008,
+      "quote": "We report on the creation of a degenerate Fermi gas consisting of a balanced mixture of atoms in three different hyperfine states of",
+      "supports": "成书时的基线：三组分锂 6 简并费米气体 2008 年已做成（引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.08178",
+      "title": "Xiang Li, Yu Wang: Fermionic Lattice Supersolidity in the Attractive Three-Color Fermi-Hubbard Model (arXiv:2608.08178)",
+      "year": 2026,
+      "quote": "characterized by the coexistence of charge-density-wave and color-superfluid orders, is highly promising for experimental detection with current techniques.",
+      "supports": "2026 年理论预言色超流与电荷密度波共存，尚待实验。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.12300",
+      "title": "Stepp, Ibarra-García-Padilla, Scalettar, Hazzard: Trion formation and ordering in the attractive SU(3) Fermi-Hubbard model（2025 年 arXiv 版；发表于 Phys. Rev. Lett. 136, 250402）",
+      "year": 2025,
+      "quote": "symmetric point has been a persistent challenge",
+      "supports": "用锂 6 三个超精细态时，把相互作用调到 SU(3) 对称点一直是难题（引文从公式之后截起）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.08178",
+      "title": "Xiang Li, Yu Wang: Fermionic Lattice Supersolidity in the Attractive Three-Color Fermi-Hubbard Model (arXiv:2608.08178)",
+      "year": 2026,
+      "quote": "three-body loss poses the primary constraint on the sta-",
+      "supports": "三色费米气体里，三体损失是多体态稳定性的主要限制（双栏 PDF，只能引到换行处，后文为 bility of many-body states）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: color superfluidity three-component Fermi gas；SU(3) attractive Hubbard model；three-component Fermi gas lithium quantum degenerate SU(3)；attractive three-component fermions lattice trion superfluid（2024 年起）（第二条 arXiv 限流后只返回一部分，第三条 0 条，第四条只返回 2022 年和 2009 年的旧条目）",
+    "tinyfish（research_paper，2022 年起）: three-component Fermi gas color superfluidity experimental observation trions ultracold atoms not yet observed 2024 2025",
+    "lit.py arxiv --id: 0806.0587、0810.3288；lit.py fetch: 2506.12300、2503.05687、2608.08178、PRL 136, 250402 摘要页",
+    "lit.py wiki: Color superconductivity；中文「费米凝聚」（内容太短，无可用信息）"
+  ],
+  "notes": "成书时的基线：原文说「实验方面研究更没有开始」，但三组分锂 6 简并气体在 2008 年 6 月（Ottenstein 等）和 10 月（Huckans 等）已有预印本，前者 2008 年发表；都只研究碰撞稳定性和损失，没有碰色超流，所以不影响判定。「选择性配对的迹象」是隧穿能量量级温度下的局域关联，不等于色超流（推断），按规程只算进展。「没有查到观测到色超流的实验」是检索范围内的结论；最新的几篇论文把它当作将来的目标，与此一致。第一条子问题也可以看成「理论研究起步」这样的方向性说法而记 open_direction；我记 unsolved，因为原文点了具体的相图命题，且 2025 年文献把其中的色超流相是否存在单列为问题；两种记法整篇都是 unsolved。关于「类似夸克物质」的比拟只是动机，没有单列。《科学》一文读的是 arXiv 版。"
+}

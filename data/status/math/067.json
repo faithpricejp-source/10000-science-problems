@@ -1,0 +1,114 @@
+{
+  "id": "math-067",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "claimed",
+  "confidence": "medium",
+  "posed": "Griffiths 问题在曲线情形已由 Umemura 在 1973 年解决, 而一般情形则显得非常难.",
+  "summary": "紧复流形上的向量丛有两种「正」：一种是代数的，叫丰富；一种是微分几何的，要求能配上一个处处正弯曲的度量（Griffiths 正定）。后者推出前者早就知道，Griffiths 1969 年猜想反过来也对。曲线（一维）情形 1973 年已证。2026 年 9 月，Du 与 Xie 的预印本声称给出反例：在一个二维阿贝尔曲面上有秩 2 的丰富向量丛，配不出这样的度量，也就是猜想从二维起就不成立。此后 OpenAI 的模型用另一种方法、Liu 与 Wan 沿用 Du–Xie 的思路，又各给出反例，别的学者已在预印本里写「猜想已被推翻」；但到 2026 年 12 月没有查到哪一份经过期刊评审，所以记为「有解决声称」。",
+  "solution": {
+    "result": "否定解决（声称）：存在阿贝尔曲面 X=C×C（C 是椭圆曲线 y²=x³−x）上的秩 2 丰富全纯向量丛，它不容许任何光滑的 Griffiths 半正定 Hermite 度量，因而更没有 Griffiths 正定度量。",
+    "authors": "Yun-Heng Du, Song-Yan Xie",
+    "year": 2026,
+    "method": "先在两个线丛的直和附近找出一个积分形式的曲率障碍，它排除半正度量，并且在小形变下保持；再在同样陈类的稳定层模空间里找到一个丰富的丛（由射影平面上的丛拉回）。模空间不可约，「丰富」又是开条件，所以丰富的丛处处稠密，其中必有落在障碍邻域里的，就是反例。"
+  },
+  "frontier": "声称与确认：（1）Du–Xie 的预印本 arXiv:2609.26504（2026 年 9 月 22 日）给出完整证明；两位作者说明探索和打磨部分构造与证明时用过生成式 AI，最终论证由他们自己核对并负责。（2）OpenAI 一个未公开的内部模型在 9 月 24 日的稿件里用另一种方法，在二次曲面 P¹×P¹ 上给出一族反例，附 Lean 形式化；来源是公司公开的稿件库，不是经评审的论文，库的说明自称是「原始研究数据」。（3）Kefeng Liu 与 Xueyuan Wan 9 月底的预印本借用 Du–Xie 的思路，在每个 Hirzebruch 曲面上造出更强的反例，连更宽的 Finsler 型度量也排除。（4）Pingali（此前多年研究这一猜想的正面路线）参与的一篇 2026 年 11 月预印本（他写附录）写明猜想「最近已被推翻」，引的就是 Du–Xie。还缺：期刊评审，或专家综述写明已解决。Du–Xie 或其中任何一份正式发表，或在经评审的论文里被当作定理引用，就应改记已解决（否定）。\n反例不影响的部分：曲线情形仍是定理，Murakami 又给出一个用 Demailly 方程组的新证明（2026 年发表于 Mathematische Annalen）；E⊗det E 的正定性（Berndtsson）仍然成立。反例之后的新问题是哪些自然的丰富丛（例如丰富的余切丛）有正定度量。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2609.26504",
+      "title": "Du, Xie: Ample vector bundles without Griffiths-semipositive metrics (arXiv:2609.26504v1)",
+      "year": 2026,
+      "quote": "We construct a rank-two ample holomorphic vector bundle on an abelian surface that admits no smooth Griffiths-semipositive Hermitian metric, thereby giving a counterexample to the Griffiths conjecture.",
+      "supports": "一手来源：猜想的反例（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.26504",
+      "title": "Du, Xie（arXiv 全文 v1）",
+      "year": 2026,
+      "quote": "Theorem 1.1. There exists an ample holomorphic vector bundle E of rank two on X which admits no smooth Griffiths-semipositive Hermitian metric. In particular, E admits no smooth Griffiths-positive Hermitian metric.",
+      "supports": "主定理的准确陈述。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.26504",
+      "title": "Du, Xie（arXiv 全文 v1）",
+      "year": 2026,
+      "quote": "The authors independently verified the final arguments and take full responsibility for the paper.",
+      "supports": "作者用过生成式 AI，但全文由作者核对并负责。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.37945",
+      "title": "Damase, Khare（附录 Vamsi P. Pingali）: Strong Bessis-Moussa-Villani property, commutation of operators, and applications (arXiv:2611.37945)",
+      "year": 2026,
+      "quote": "Unfortunately, the Griffiths conjecture has been disproven recently [23].",
+      "supports": "别的作者把反例当既成事实；文献 [23] 就是 Du–Xie 的 arXiv:2609.26504。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.37309",
+      "title": "Liu, Wan: Stable ample vector bundles without semipositive Kobayashi curvature (arXiv:2609.37309)",
+      "year": 2026,
+      "quote": "Recently, Du–Xie [4] constructed a counterexample to the Griffiths conjecture: an ample rank-two vector bundle on an abelian surface admitting no Griffiths-semipositive Hermitian metric.",
+      "supports": "别的作者复述反例。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.37309",
+      "title": "Liu, Wan（arXiv 全文）",
+      "year": 2026,
+      "quote": "This also excludes positive Kobayashi curvature and Griffiths-semipositive Hermitian metrics, as noted in Remark 3.6.",
+      "supports": "他们自己的例子（Hirzebruch 曲面上）同样排除 Griffiths 半正定度量，是另一份反例。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/ample-rank-two-bundles-on-the-quadric-surface-without-griffiths-positive-metrics-September-24-2026/paper.pdf",
+      "title": "OpenAI: Ample rank-two bundles on the quadric surface without Griffiths-positive metrics（公司稿件库，2026 年 9 月 24 日）",
+      "year": 2026,
+      "quote": "but admit no smooth strictly Griffiths-positive Hermitian metric for all sufficiently large powers.",
+      "supports": "AI 系统给出的另一份反例，在 P¹×P¹ 上。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/050.md",
+      "title": "openai/math 稿件库：第 050 号的 Lean 形式化说明",
+      "year": 2026,
+      "quote": "are ample for every positive power but admit no such metric for all sufficiently large powers.",
+      "supports": "形式化的范围包括这族丛的丰富性和没有正定度量。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "openai/math 稿件库说明",
+      "year": 2026,
+      "quote": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers.",
+      "supports": "该稿件库自己的定性：不是经评审的论文。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00326",
+      "title": "On a construction of hermitian metrics on holomorphic vector bundles (arXiv:2609.00326)",
+      "year": 2026,
+      "quote": "Proofs have been attempted repeatedly, but for dim S ≥ 2 the conjecture is still open.",
+      "supports": "反例出现前三周，文献仍称二维以上开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.23201",
+      "title": "Murakami: An analytic proof of Griffiths' conjecture on compact Riemann surfaces (arXiv:2509.23201)",
+      "year": 2025,
+      "quote": "In this paper, we present a new proof of this conjecture on compact Riemann surfaces using a system of PDEs introduced by Demailly.",
+      "supports": "曲线情形是定理，近年又有新证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0511225",
+      "title": "Berndtsson: Curvature of vector bundles associated to holomorphic fibrations (Ann. of Math. 169 (2009), 531–560)",
+      "year": 2005,
+      "quote": "among them a partial result on a conjecture of Griffiths on the positivity of ample bu",
+      "supports": "成书时的基线：原文说的「实质性突破」。"
+    }
+  ],
+  "searches": [
+    "lit.py search（2010 年起）: 中文「Griffiths 猜想 丰富向量丛」（无相关）",
+    "lit.py arxiv: Griffiths conjecture ample vector bundles；ample vector bundle Griffiths positive；Griffiths conjecture positivity ample counterexample（均按日期排序，看到 2026 年 12 月）；按编号取 math/0511225",
+    "lit.py search（2026 年起）: Ample vector bundles without Griffiths-semipositive metrics",
+    "lit.py wiki: Ample vector bundle Griffiths conjecture（没有对应条目）",
+    "tinyfish（research_paper，2024 年起）: Griffiths conjecture ample vector bundle Griffiths positive metric proof or counterexample 2025 2026",
+    "tinyfish（2025 年起）: Griffiths' conjecture ampleness equivalent Griffiths positivity proved OR disproved OR remains open",
+    "tinyfish（2026-09-23 起）: Du Xie counterexample to the Griffiths conjecture abelian surface",
+    "tinyfish（2026-09-23 起）: Domingo Toledo verification counterexample Griffiths conjecture P1 x P1; published journal Du Xie",
+    "lit.py fetch 全文: 2609.26504、2609.37309、2611.37945、2609.00326、OpenAI 第 050 号稿件及 Lean 说明、MathWorld「Griffiths' Conjecture」"
+  ],
+  "notes": "原文的命题「丰富的向量丛必定是 Griffiths 正定的」按通行说法理解为「容许一个 Griffiths 正定的 Hermite 度量」。预印本贴出已三个月，不属于「近几周」；满足 claimed 门槛的 (a)（具名作者断言已证并核对过全文）和 (c)（作者以外的学者复述、沿用）。没有记 solved 的理由：没有查到期刊发表，复述它的也都是预印本。我读了 Du–Xie 的定理、构造和最后一步的论证，没有逐步核对计算。\nMathWorld 条目（2026 年 10 月）写 Toledo（2026）独立验证了 OpenAI 那份的形式化定理，我没有找到 Toledo 的原文，只当线索。OpenAI 稿件是否由人核对过全文，稿件没有说明；它附有 Lean 形式化，形式化的命题与猜想是否一致，我没有打开代码核对。Du–Xie 没有写明用的是哪家的模型，无法排除 Claude；核查者自己是 Claude，特此说明。Liu–Wan 写明用过 ChatGPT 辅助。\n有没有经评审的论文引用反例：查了 Ballal–Pingali（J. Geom. Phys. 2026，doi 10.1016/j.geomphys.2026.105934），期刊页返回验证码页，读不到正文；它的 arXiv 版 2409.00321 没有提到反例。若期刊版或别的经评审论文把反例当作既成结果引用，就应改记 solved。\n成书前没有反例或证明：2026 年 9 月初的论文仍称二维以上开放。Griffiths 同一时期还猜想过正定丛的陈形式的正性（另一问题，2026 年 10 月 Du 也有反例声称），原文没有提，不列。springer.com 上 Murakami 论文的页面返回 503，发表信息（Math. Ann. 394 (2026), article 36）取自 Du–Xie 的文献表。"
+}

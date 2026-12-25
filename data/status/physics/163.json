@@ -1,0 +1,47 @@
+{
+  "id": "physics-163",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文讲的是一个研究方向：把金属薄膜做到几个到几十个原子层厚，电子被限制成「量子阱态」，表面的吸附和反应活性会随厚度一层一层地振荡，希望用它来定量研究并调控催化。原文没有给出可判定的完成标准。成书后确实有进展：原文作者小组 2010 年在铅膜上看到表面金属化反应产量随厚度逐层振荡；但活性究竟由费米能级处的态密度、波函数在真空中的衰减长度还是表面电场决定，不同体系给出不同说法。检索中没有查到近年有人在薄膜上做出实际的多相催化应用。",
+  "frontier": "（1）从氧化推广到别的化学反应：2010 年 Song、马旭村、薛其坤等在 2–5 nm 厚的 Pb(111) 膜上预铺酞菁分子再蒸铁原子，生成铁酞菁的数量随膜厚每差一个原子层就明显变化，呈振荡，作者称这是用量子限制调控表面化学反应的直接证明。（2）控制因素之争延续：2011 年 Mouketo、Binggeli 等对 CO/Cu(001) 薄膜的第一性原理计算认为，吸附能的振荡来自费米能级处量子阱态在真空侧衰减长度的振荡，而不是此前所说的费米能级态密度；这正是原文回顾 2004、2006 年工作时提到的分歧。（3）第三种因素：2014 年 Liu、Tringides 等的计算认为楔形 Pb(111) 膜表面存在随厚度交替的电场，使带不同电荷的吸附原子偏好奇数层或偶数层，与镁在奇数层覆盖更高的实验一致。（4）2023 年关于 Pt(111) 上超薄金膜的计算论文把「化学活性」列为受量子阱态影响、随厚度振荡的性质之一；该文自己算的是电子结构和功函数，没有算反应。",
+  "evidence": [
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/ja908040g",
+      "title": "Song, Wang, Ning, Jia, Chen, Sun, Zhang, Xue, Ma: Tailoring Phthalocyanine Metalation Reaction by Quantum Size Effect (J. Am. Chem. Soc. 132, 1456)",
+      "year": 2010,
+      "quote": "The amount of the FePc products was found to change prominently whenever the film thickness varies by one atomic layer and exhibits thickness-dependent oscillatory behavior. We show that the oscillation can be well-understood by the quantum size effect in the Pb thin films. The present study gives direct proof for tailoring a surface chemical reaction by quantum confinement.",
+      "supports": "原文作者小组 2010 年：表面化学反应产量随铅膜厚度逐层振荡。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.84.205452",
+      "title": "Mouketo, Binggeli, M'Passi-Mabiala: Quantum size effects on chemisorption properties: CO on ultrathin Cu films from first principles (Phys. Rev. B 84, 205452)",
+      "year": 2011,
+      "quote": "Contrary to previous suggestions, we find that the actual oscillations with film thickness of the density of states per atom of the film at the Fermi energy cannot account for the observed trend in the chemisorption energy.",
+      "supports": "计算认为 CO/Cu 薄膜的吸附振荡不能用费米能级态密度解释，机制说法不一。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.89.041401",
+      "title": "Liu, Wang, Hupalo, Lin, Ho, Tringides: Quantum confinement induced oscillatory electric field on a stepped Pb(111) film and its influence on surface reactivity (Phys. Rev. B 89, 041401(R))",
+      "year": 2014,
+      "quote": "The alternating electric field has significant influence on surface reactivity, leading to selective even- or odd-layer adsorption preference depending on the charge state of the adatoms",
+      "supports": "计算提出表面交替电场是影响吸附的另一因素。"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1944/17/1/63",
+      "title": "Koroteev, Silkin, Silkin, Chulkov: Quantum-Size Effects in Ultra-Thin Gold Films on Pt(111) Surface (Materials 17, 63)",
+      "year": 2023,
+      "quote": "Among them are the electron-phonon coupling [16,17,18], interlayer distances [19], preferred island heights [20], binding energies [21,22], quasiparticle lifetimes [23,24,25], work functions [26,27,28,29,30], energetic stability of metal thin films [3,28,31,32], surface energies [33], plasmonic modes in thin metallic films [34,35,36,37,38], chemical activity [39,40], etc.",
+      "supports": "2023 年论文引言：受量子阱态影响、随厚度振荡的性质中列有化学活性（chemical activity）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: quantum size effect metal thin film surface reactivity catalysis quantum well states thickness oscillation review",
+    "2024–2026 专项，tinyfish（research_paper，2022 年起）: quantum well states ultrathin Pb film catalytic reaction adsorption thickness-dependent reactivity 2024 2025（结果是钙钛矿、量子点等，不相干）",
+    "tinyfish（research_paper，2019 年起）: quantum size effects surface chemistry metal films on semiconductor: density of states at Fermi level versus decay length, oxidation of Pb(111) films, catalysis",
+    "tinyfish（research_paper，2015 年起）: quantum well states control chemical reaction ultrathin metal film CO adsorption oxidation experiment …；（2019 年起）Pb(111) island quantum size effect hydrogen evolution OR oxidation OR adsorption reactivity …；（2021 年起）quantum confinement in metal thin film catalyst tunes binding energy …",
+    "lit.py arxiv: quantum size effect surface reactivity metal film；quantum well states chemical reactivity thin film；Pb films oxidation quantum size；另有三组关键词返回 0 条"
+  ],
+  "notes": "判为研究方向的理由：全文唯一的未决表述是「量子阱态如何影响化学性质的研究目前仍然处于起始阶段，很多基本问题有待澄清」，没有点名哪个基本问题，也没有完成判据；末段「继续开展……研究」「更容易得到定量的结果」是展望。态密度与衰减长度之争见于原文，但原文把它当作 2007 年铅膜实验之前的回顾，并说 2007 年的工作已「证明了」态密度的决定作用，没有说成未决，所以不立子问题，只写进进展；按成书后的计算看，这一结论不能推广到所有体系（这句是推断）。JACS 论文 2009-09-22 投稿、2010-01-15 上线，在 2009 年 5 月出书之后，但属原文作者自己小组的延续工作，当里程碑写。2023 年论文把化学活性随厚度变化列为已知现象，看来这一效应已被普遍接受（推断）。近五年没有查到直接沿这条路线做薄膜催化的论文，检索面有限，不能断言没有，信心因此记 medium。没读到的：Jia、Özer、Weitering、Zhang 2010 年综述（Springer 503），RSC Adv. 6, 78755（2016，氧原子在 Pb(111) 膜上的扩散，被拦截）。"
+}

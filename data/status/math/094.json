@@ -1,0 +1,99 @@
+{
+  "id": "math-094",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "四维空间（四维流形）里的二维曲面怎样彼此相交，可以记成一个整数矩阵，叫相交型。原文问：哪些矩阵能来自光滑的四维流形？11/8 猜想说，在“偶”的情形，矩阵的阶数至少是符号差绝对值的 11/8 倍。成书时最好的结果是 Furuta 的 10/8 多一点。2018 年 Hopkins、林剑锋、石晓林、徐宙里把它推进到“10/8+4”，并说明只用原来那一类障碍最多到此为止；2026 年 12 月下旬的一份预印本又在一部分情形前进一格。2026 年的综述仍写明猜想未解决。原文另一问（哪些保持相交型的自同构来自微分同胚）只是研究方向，也没有一般答案。",
+  "subproblems": [
+    {
+      "name": "11/8 猜想",
+      "statement": "设 M 是单连通的闭光滑四维流形，相交型为偶型，写成 aE₈⊕bH（H 是二阶双曲型，a 为偶数），则 |b| ≥ 3|a|/2；等价地，b₂(M) ≥ (11/8)|σ(M)|，σ 是符号差。",
+      "posed": "一般情况如何仍是一个重要的公开问题.",
+      "status": "unsolved",
+      "progress": "Hopkins–Lin–Shi–Xu（2018 年预印本，2022 年发表）：写 |a| = 2p，p ≥ 2 时 |b| 至少是 2p+2、2p+3 或 2p+4（按 p 除以 8 的余数定），推出 b₂ ≥ (10/8)|σ|+4（S⁴、S²×S²、K3 除外）；同时完全定出 Furuta 提出的等变映射存在问题，说明只靠这类映射的存在性不能再改进。Liu–Qin（2026 年 12 月 24 日预印本）加用刚贴出的 Seiberg–Witten 单型定理，在 p 除以 8 余 4 时把下界再加一，并称 b₁ = 0 且 |σ| ≤ 64 时猜想成立。没有声称解决整个猜想的稿件或形式化。一般情形仍未证。"
+    },
+    {
+      "name": "哪些保持相交型的自同构能由微分同胚实现",
+      "statement": "对单连通闭光滑四维流形 M，确定 H₂(M) 的保持相交型的自同构中哪些由 M 的自微分同胚诱导。",
+      "posed": "四维流形理论中与相交型有关的另一个重要问题是哪些保持相交型的自同构可以被微分同胚实现.",
+      "status": "open_direction",
+      "progress": "成书前已有：Wall 1964 年证明，M 的相交型不定或秩不超过 8 时，与 S²×S² 作连通和之后全部自同构都能实现；规范场论则给出不能实现的例子（Friedman–Morgan 的 Dolgachev 曲面、Donaldson 的 K3 曲面、原文所引的 Loenne）。成书后：Ruberman–Strle（2023 年）把 Wall 的结果推广到在 S²×S² 部分的同调上作用平凡的自同胚。没有查到对一般流形的判别法。"
+    }
+  ],
+  "frontier": "（1）最好的一般下界从 Furuta 的 b₂ ≥ (10/8)|σ|+2 提高到 Hopkins–Lin–Shi–Xu 的 (10/8)|σ|+4。他们证明这是只用 Bauer–Furuta 型等变映射存在性能得到的极限，要再进一步必须用到 Seiberg–Witten 映射更细的性质。（2）2026 年 12 月，He–Li–Wang 的预印本声称证明了 Seiberg–Witten 单型猜想；Liu–Qin 随即用它越过上述极限，在无穷多个符号差上把 b₂ 的下界再加 2，并得到 |σ| ≤ 64（b₁ = 0）时 11/8 猜想成立。两份都是近几周的预印本，未经评审，后一份依赖前一份。（3）背景：带 Einstein 度量的单连通自旋四维流形满足 11/8 不等式，LeBrun 的综述由早有的定理直接推出，不算成书后的里程碑。（4）自同构实现问题只有分类别的结果，没有一般答案。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2609.03033",
+      "title": "LeBrun: An overview of Einstein 4-manifolds (arXiv:2609.03033)",
+      "year": 2026,
+      "quote": "However, as of 2026, this conjecture is still open, and the strongest theorem known in this direction",
+      "supports": "2026 年的专家综述写明仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.03033",
+      "title": "LeBrun（同上）",
+      "year": 2026,
+      "quote": "we will see in Corollary 5.2 below that the 11/8 conjecture does in-\ndeed hold for simply-connected spin 4-manifolds that admit Einstein metrics.",
+      "supports": "带 Einstein 度量的特殊情形成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.04052",
+      "title": "Hopkins, Lin, Shi, Xu: Intersection Forms of Spin 4-Manifolds and the Pin(2)-Equivariant Mahowald Invariant（Comm. Amer. Math. Soc. 2 (2022), 22–132）",
+      "year": 2018,
+      "quote": "As a geometric application of our result, we prove a \"10/8+4\"-Theorem.",
+      "supports": "成书后最主要的进展。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1812.04052",
+      "title": "Hopkins, Lin, Shi, Xu（全文），v3",
+      "year": 2019,
+      "quote": "the best result one can achieve in proving Conjecture 1.9, using the existence of Furuta–Mahowald classes",
+      "supports": "说明这条路线的极限；猜想 1.9 就是 11/8 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40427",
+      "title": "Liu, Qin: Seiberg-Witten simple type and the geography of spin four-manifolds (arXiv:2612.40427v1)",
+      "year": 2026,
+      "quote": "This strengthens the Hopkins-Lin-Shi-Xu bound by one hyperbolic summand for infinitely many values of",
+      "supports": "2026 年 12 月 24 日的预印本：部分符号差上改进下界。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.40427",
+      "title": "Liu, Qin（全文）",
+      "year": 2026,
+      "quote": "Remaining unresolved cases",
+      "supports": "图 1 标出仍未解决的情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19395",
+      "title": "He, Li, Wang: The Seiberg–Witten Simple Type Conjecture (arXiv:2612.19395)",
+      "year": 2026,
+      "quote": "As an application, we prove the Seiberg--Witten simple type conjecture.",
+      "supports": "Liu–Qin 所依赖的预印本。"
+    },
+    {
+      "url": "https://theses.gla.ac.uk/84595/1/2024GalvinPhD.pdf",
+      "title": "Galvin: Non-smoothable homeomorphisms of 4-manifolds（Glasgow 大学博士论文，2024）",
+      "year": 2024,
+      "quote": "understanding the smoothability of a given homeomorphism amounts to obstructing certain isometries of a smooth manifold’s intersection form from being induced by a diffeomorphism.",
+      "supports": "第二个问题的现代表述。"
+    },
+    {
+      "url": "https://theses.gla.ac.uk/84595/1/2024GalvinPhD.pdf",
+      "title": "Galvin（同上）",
+      "year": 2024,
+      "quote": "Ruberman and Strle [RS23] extended this result to show that any self-homeomorphism of X#(S 2 ×S 2 ) that acts trivially on the homology of the S 2 ×S 2 - summand is smoothable.",
+      "supports": "第二个问题成书后的一步推广。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: 11/8 conjecture（落到 4-manifold 条目）",
+    "lit.py arxiv（按日期）: 11/8 conjecture；10/8 inequality spin 4-manifolds；Hopkins Lin Shi Xu；Seiberg-Witten simple type conjecture（2026 年起）；自同构与微分同胚两组（0 条）",
+    "tinyfish（2025-09 之后）: 11/8 conjecture spin 4-manifolds proof OR counterexample 2026",
+    "tinyfish（2026-06 之后）: 11/8 conjecture proved OR disproved OR remains open",
+    "tinyfish（research_paper，2015 年起）: which isometries of the intersection form are induced by diffeomorphisms",
+    "openai/math 稿件库 CONTENTS（按 11/8、intersection form、spin four-manifold 查，没有）"
+  ],
+  "notes": "“什么样的偶数型对称矩阵可以作为闭光滑四维流形的相交型”不单列：K3 曲面与 S²×S² 的连通和已实现满足 |b| ≥ 3|a|/2 的所有情形，所以在单连通情形它和 11/8 猜想是同一问。第二问是原文最后两段明说的“另一个重要问题”，没有限定流形，也给不出完成的标准，记研究方向；若改记未解决，整篇状态不变。\n|σ| ≤ 64 的结果不单列：来自核查前一天才贴出的预印本，原文也未点名。Hopkins–Lin–Shi–Xu 完全解决的是 Furuta 的等变映射问题，不是原文点名的命题，按规程算界的改进，不记部分解决。\n成书时的基线：Furuta 2001 年的结果，加上 Furuta–Kametani 的小幅改进（Hopkins 等人的论文引作当时最好的结果，具体年月未查）。\nLeBrun 的综述把 Furuta 的结果称为这一方向最强的定理，没有提 Hopkins–Lin–Shi–Xu，不影响“仍未解决”的判断。hexagonmath.org 上几份 AI 辅助稿件提到 11/8 猜想，从检索摘要看没有声称证明，没有逐份打开。largemath.org 只当线索。"
+}

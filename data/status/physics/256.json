@@ -1,0 +1,148 @@
+{
+  "id": "physics-256",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问基本粒子的质量从哪里来，并把它归结为：使电弱对称性破缺的到底是不是希格斯机制，希格斯粒子存不存在。这个核心问题在成书后有了答案：2012 年大型强子对撞机（LHC）的两个实验发现了质量约 125 GeV 的希格斯粒子，性质与预言相符，传递弱作用的 W、Z 粒子由此得到质量已是公认的结论。组成物质的夸克和轻子只确认了一部分：最重的顶夸克、底夸克、τ 轻子确实靠与希格斯场的耦合得到质量，μ 子有了强证据，更轻的还没有验证；各种粒子质量为什么相差如此悬殊，仍没有解释。",
+  "subproblems": [
+    {
+      "name": "电弱对称性由什么机制破缺（W、Z 玻色子的质量来源，希格斯粒子是否存在）",
+      "statement": "已提出的各种电弱对称性破缺机制中，希格斯机制对不对？它预言的自旋为 0 的粒子存在吗？",
+      "posed": "人类在多年的研究中已经提出了各种各样可能的电弱对称性破缺机制,随着实验的发展，人类现在已经达到可通过实验来检验这些猜想的机制是否正确的地步。",
+      "status": "solved",
+      "progress": "2012 年 7 月 ATLAS（5.9σ）和 CMS（5.0σ）各自独立观测到质量约 125–126 GeV 的新玻色子。十年后的合并分析确认它与 W、Z 的相互作用符合预言，CMS 称已确定其自旋和宇称。粒子数据组的综述写明：随着希格斯粒子的发现，标准模型被确认为自发破缺的规范理论。没有闭合的是更深一层的问题：希格斯势的形状（自耦合）还只有很宽的限制，综述称之为该领域最重要的未决问题之一；希格斯粒子是基本的还是复合的，也没有定论。"
+    },
+    {
+      "name": "费米子（夸克和轻子）的质量来源",
+      "statement": "弱作用的规范不变性不允许夸克和轻子直接带质量，那么它们的质量从哪里来？是不是来自与希格斯场的汤川耦合？",
+      "posed": "这就是目前组成物质基本单元的费米子(夸克和轻子)的质量来源问题。",
+      "status": "partially_solved",
+      "progress": "做成的一块是「第三代费米子」：希格斯粒子与顶夸克（2018 年）、底夸克（2018 年）和 τ 轻子的耦合都已测到，与质量成比例的关系核到约 10% 的精度。第二代：μ 子 2020 年 CMS 首见证据（3.0σ），2026 年 12 月 ATLAS 用全部数据得到 4.3σ，仍未到通行的 5σ；粲夸克很难测。构成普通物质的上、下夸克，耦合还没有测到：2026 年高能所的介绍称这项测量「长期缺失」，理论上才提出用未来的正负电子对撞机去测；电子的情况没有查到来源。中微子质量的来源也未知（见 physics-254）。为什么各费米子质量相差悬殊，粒子数据组的综述仍称「无法解释」：耦合常数只是实验输入的参数。"
+    }
+  ],
+  "frontier": "（1）2012 年发现希格斯粒子，W、Z 的质量来源就此确认。（2）2018 年观测到希格斯粒子与顶夸克、底夸克的耦合，第三代费米子的质量来源得到确认。（3）2026 年 12 月 ATLAS 报告希格斯粒子衰变成一对 μ 子的 4.3σ 证据，信号强度是标准模型预言的 1.45 倍，误差约 0.36，与预言相容。（4）希格斯自耦合：ATLAS 用部分第三轮数据得到的限制是标准模型值的 −1.7 到 6.6 倍，离测准还远。（5）仍开放：第一代费米子的验证、中微子质量、各费米子质量悬殊的原因，以及希格斯粒子自身质量为何这么小（自然性问题）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1207.7214",
+      "title": "ATLAS Collaboration: Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+      "year": 2012,
+      "quote": "This observation, which has a significance of 5.9 standard deviations, corresponding to a background fluctuation probability of 1.7x10^-9, is compatible with the production and decay of the Standard Model Higgs boson.",
+      "supports": "ATLAS 2012 年的发现，5.9σ。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.7235",
+      "title": "CMS Collaboration: Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+      "year": 2012,
+      "quote": "with a local significance of 5.0 standard deviations, at a mass near 125 GeV, signalling the production of a new particle",
+      "supports": "CMS 2012 年的独立发现，5.0σ。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+      "title": "Particle Data Group（Cepeda, Reina, Savard）: Status of Higgs Boson Physics（2026 年版，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "With the discovery of the Higgs boson, the SM is confirmed to be a spontaneously broken gauge theory",
+      "supports": "综述把希格斯机制当作已确认的事实。"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.ppnp.2024.104105",
+      "title": "Ferber, Grohsjean, Kahlhoefer: Dark Higgs bosons at colliders (Prog. Part. Nucl. Phys.)",
+      "year": 2024,
+      "quote": "The Large Hadron Collider (LHC) has confirmed the Higgs mechanism to generate mass in the Standard Model (SM)",
+      "supports": "经评审的综述把「LHC 已证实希格斯机制产生质量」当既成事实使用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.00043",
+      "title": "CMS Collaboration: A portrait of the Higgs boson by the CMS experiment ten years after the discovery",
+      "year": 2022,
+      "quote": "The CMS experiment has observed the Higgs boson in numerous fermionic and bosonic decay channels, established its spin-parity quantum numbers",
+      "supports": "发现十年后：在多种衰变道看到，自旋宇称已确定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.00092",
+      "title": "ATLAS Collaboration: A detailed map of Higgs boson interactions by the ATLAS experiment ten years after the discovery",
+      "year": 2022,
+      "quote": "are well measured and indications of interactions with a second-generation particle (muons, $μ$) are emerging",
+      "supports": "与第三代费米子（顶、底夸克和 τ）的相互作用已测得较准，与 μ 子的正在显现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.00425",
+      "title": "ATLAS Collaboration: Observation of Higgs boson production in association with a top quark pair",
+      "year": 2018,
+      "quote": "the observed (expected) significance is 6.3 (5.1) standard deviations",
+      "supports": "希格斯粒子与顶夸克的耦合被直接观测到（6.3σ）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.08242",
+      "title": "CMS Collaboration: Observation of Higgs boson decay to bottom quarks",
+      "year": 2018,
+      "quote": "yields an observed (expected) significance of 5.6 (5.5) standard deviations",
+      "supports": "希格斯粒子衰变成底夸克被观测到（5.6σ）。"
+    },
+    {
+      "url": "https://atlas.cern/updates/briefing/higgs-dimuon-run3/",
+      "title": "ATLAS Collaboration: ATLAS finds strongest evidence yet for Higgs decay to second-generation particles（2026 年 12 月 8 日）",
+      "year": 2026,
+      "quote": "Physicists have confirmed this relationship for the heaviest, third-generation fermions – the top quark, bottom quark and tau lepton – to a precision of about 10%.",
+      "supports": "第三代费米子的质量—耦合关系已确认，精度约 10%；第二代难得多。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11444",
+      "title": "ATLAS Collaboration: Measurement of the H → μ⁺μ⁻ decay in pp collisions with the ATLAS detector（预印本）",
+      "year": 2026,
+      "quote": "an excess of events over the background is observed with a significance of $4.3 σ$ ($3.0 σ$ expected in the Standard Model)",
+      "supports": "2026 年 12 月：希格斯粒子衰变成 μ 子对的 4.3σ 证据。"
+    },
+    {
+      "url": "https://ep-news.web.cern.ch/atlas-traces-the-higgs-bosons-interaction-with-the-muon",
+      "title": "CERN EP Newsletter: ATLAS traces the Higgs boson's interaction with the muon",
+      "year": 2026,
+      "quote": "CMS found an excess of 3.0 standard deviations, with 2.5 expected for a Standard Model Higgs boson",
+      "supports": "μ 子道的首个证据来自 CMS 2020 年（3.0σ）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+      "title": "Particle Data Group（Cepeda, Reina, Savard）: Status of Higgs Boson Physics（2026 年版，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "The significant experimental challenges in isolating Higgs decays to charm at the LHC limit the LHC sensitivity.",
+      "supports": "与粲夸克的耦合在 LHC 上很难测。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+      "title": "Particle Data Group（Cepeda, Reina, Savard）: Status of Higgs Boson Physics（2026 年版，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "proportional to the corresponding fermion mass and therefore displaying a huge and unexplained",
+      "supports": "各费米子耦合（即质量）相差悬殊且没有解释（原句接着是「scale hierarchy」，中间夹页眉，引文截到页末）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+      "title": "Particle Data Group（Cepeda, Reina, Savard）: Status of Higgs Boson Physics（2026 年版，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "One of the most important open questions in the field is the precise mapping of the Higgs potential and the exploration of the inner workings of the EWSB mechanism.",
+      "supports": "希格斯势的形状和破缺机制的内部细节仍是重要未决问题。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf",
+      "title": "Particle Data Group（Cepeda, Reina, Savard）: Status of Higgs Boson Physics（2026 年版，2025 年 8 月修订）",
+      "year": 2026,
+      "quote": "This search sets a 95% CL upper limit on the signal strength of",
+      "supports": "ATLAS 的双希格斯搜寻；同句给出自耦合限制 −1.7 < κ3 < 6.6（以标准模型值为 1）。"
+    },
+    {
+      "url": "https://ihep.cas.cn/xwdt2022/gnxw/hotnews/2026/202606/t20260616_8229224.html",
+      "title": "中国科学院高能物理研究所: 寻找质量起源的新线索：轻夸克希格斯相互作用研究取得新进展",
+      "year": 2026,
+      "quote": "轻夸克汤川耦合的测量始终是标准模型精确检验中长期缺失的重要一环",
+      "supports": "上、下夸克与希格斯粒子的耦合还没有测到，长期认为超出现有和可预见对撞机的能力。"
+    }
+  ],
+  "searches": [
+    "tinyfish: Higgs boson decay to muons observation 2025 2026 ATLAS CMS second-generation fermion Yukawa coupling 5 sigma（找到 2026 年 12 月 ATLAS 结果）",
+    "tinyfish（research_paper，2024 年起）: origin of mass Higgs mechanism electroweak symmetry breaking confirmed review Higgs self-coupling 2026 origin of fermion masses unknown flavour puzzle",
+    "lit.py arxiv 按编号取 1207.7214、1207.7235、2207.00092、2207.00043、1806.00425、1808.08242、2612.11444；关键词 Higgs decay muons evidence ATLAS、fermion mass hierarchy flavour puzzle review（按日期）",
+    "lit.py fetch: 粒子数据组 2026 年版 Status of Higgs Boson Physics；ATLAS 简报与 CERN EP 通讯（2026 年 12 月）",
+    "tinyfish（中文）: 质量起源 希格斯粒子 汤川耦合 第一代费米子 未测量 综述 2025 2026（找到高能所 2026 年 6 月的介绍）",
+    "lit.py wiki: Higgs mechanism、中文维基「希格斯机制」；lit.py search（2022 年起）: Higgs boson couplings fermion mass origin review（OpenAlex，找到 2024、2026 年综述摘要）；sciengine.com 上《ATLAS 实验上希格斯粒子汤川耦合的研究进展》打不开，没有读到"
+  ],
+  "notes": "取舍：开头的总问「这些质量是怎么产生的？可以理解质量的起源吗？」由原文自己归结为电弱对称性破缺机制，没有单列。原文分别点出「费米子的质量来源问题」和「传递弱相互作用的玻色子的质量来源问题」，后者与破缺机制、希格斯粒子是否存在是同一件事，并成第一条。质子质量的九成来自强相互作用，原文说是已有的计算结果，是背景。整篇「部分解决」由第一条（已解决）和第二条（部分解决）撑着。第一条为什么算未决问题而不是计划：原文说破缺机制还是「猜想」、刚到可以检验的地步，破缺机制就是它所说的质量起源问题；「LHC 将检验希格斯粒子是否存在」一句单看是计划，所以 posed 没有抄它。solved 的依据：两个实验各自独立发现，粒子数据组和另一篇经评审的综述都当既成事实用。最容易被反对的一点：希格斯势和自耦合没有测准，破缺机制的「内部细节」综述仍称未决；我按原文问的那一句（希格斯机制对不对、粒子在不在）判，细节写在 progress 里。第二条的具名命题是「第三代费米子的质量来自汤川耦合」；「质量分布没有明显规律」是原文的陈述，没有说成要解决的问题，所以没有单列，但放进这一条的未闭合部分。若二审认为费米子来源也可算已解决（机制相同），要注意第一代没有验证、中微子不适用；上、下夸克没有测到有来源，电子的情况没有查到直接的原话。physics-073 把希格斯粒子的发现只当里程碑，是因为那篇里它是背景里的类比；本篇中破缺机制就是题目本身，所以立为子问题。成书时的基线：希格斯粒子 2009 年尚未发现，两条的关键进展都在成书后。τ 轻子的耦合只引了 ATLAS 2022 年的总结和 2026 年简报，没有另查首次观测论文。"
+}

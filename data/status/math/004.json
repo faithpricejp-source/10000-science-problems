@@ -1,0 +1,93 @@
+{
+  "id": "math-004",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文的两个问题在一般情形下都还没有解决（原文的「高层有限」即 hyperfinite，「单纯」即 amenable）。第一个是并问题：一列递增的 hyperfinite Borel 等价关系，并起来是否仍 hyperfinite；它仍然开放，只在附加几何条件下有肯定结果。第二个是 amenable 是否推出 hyperfinite；它也仍然开放，但文献主要研究的群作用形式（Weiss 问题：可数 amenable 群的 Borel 作用，其轨道等价关系是否 hyperfinite）有了成书后的重要特例：已解决的群类从交换群扩大到局部幂零群、多循环群和一大类可解群的自由作用（首次包含指数增长的群），2026 年又有预印本覆盖一类增长较慢的 amenable 群。2026 年 12 月的预印本仍把这两个问题称为该领域的中心问题。成书后新增的都是「对更多的群类成立」，没有哪个陈述出来的问题闭合，整篇记未解决。",
+  "subproblems": [
+    {
+      "name": "单增极限问题（Union Problem，并问题）",
+      "statement": "标准 Borel 空间上一列递增的 hyperfinite Borel 等价关系 E_1 ⊆ E_2 ⊆ …，它们的并是否一定 hyperfinite？",
+      "status": "unsolved",
+      "progress": "仍然开放。成书后的结果都带附加条件：Conley–Jackson–Marks–Seward–Tucker-Drob（2020 年预印本，2023 年发表）用 Borel 渐近维数解决了一个特例（各层有有限 Borel 渐近维数并满足一个相容条件时，并是 hyperfinite 的）；Grebík–Marks–Rozhoň–Shinko 2026 年 8 月的预印本证明，逐点体积增长不超过 exp(O(r^γ))（γ≈0.1523）的 Borel 图的递增并是 hyperfinite 的；Frisch–Shinko–Vidnyánszky（2024）证明，如果并问题的答案是否定的，那么「hyperfinite 的可数 Borel 等价关系」全体就是 Σ^1_2-完全集。Conley 等人的论文说它一般被认为比 Weiss 问题更难。"
+    },
+    {
+      "name": "单纯（amenable）等价关系问题",
+      "statement": "是否每个 amenable 的 Borel 等价关系都是 hyperfinite 的？文献里最常讨论的是它的群作用形式（Weiss 问题）：可数 amenable 群在标准 Borel 空间上的 Borel 作用，轨道等价关系是否一定 hyperfinite。",
+      "status": "unsolved",
+      "progress": "一般情形仍然开放，但群作用形式下已解决的群类明显扩大。成书时只到可数交换群（Gao–Jackson）。之后：局部幂零群（Schneider–Seward，2013 年预印本，2024 年发表于 Mathematical Research Letters）；多循环群的全部 Borel 作用，以及包括 lamplighter 群和有限 Prüfer 秩的 virtually 可解群在内的一大类群的自由作用（Conley–Jackson–Marks–Seward–Tucker-Drob，Duke Math. J. 2023，首次覆盖指数增长的群）；轨道等价关系 treeable 的情形（Naryshkin–Vaccaro，Forum of Mathematics, Sigma 2026）；局部体积增长不超过 exp(O(r^γ)) 的可数 amenable 群（Grebík–Marks–Rozhoň–Shinko，2026 年 8 月预印本）。等价关系形式（Borel amenable 是否推出 hyperfinite）同样没有解决：2026 年 12 月一篇由 AI 生成、未经评审的 Hexagon 预印本声称 Borel amenable 与 measure-hyperfinite 等价，并写明它是否推出 hyperfinite 仍然开放。"
+    }
+  ],
+  "frontier": "两个问题都没有闭合。Weiss 问题上，已知成立的范围按时间是：交换群（成书时）→ 局部幂零群 → 多循环群及一大类可解群的自由作用（2020–2023，第一次包含指数增长的群）→ 局部增长不超过 exp(O(r^γ)) 的 amenable 群和 treeable 情形（2025–2026）。对一般的可数 amenable 群仍然未知，2025 年的论文称一般情形 remains beyond reach；2026 年 8 月的预印本以两个猜想收尾，说它们若成立可推出 Weiss 问题的肯定答案。并问题只有附加条件下的结果，没有对一般递增并的结论，也没有反例。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2612.23502",
+      "title": "Kang, Jackson: Continuous Hyperfiniteness（arXiv:2612.23502，2026-12-15，预印本）",
+      "year": 2026,
+      "quote": "Two of the central problems in the theory of countable equivalence relations are the Union Problem, whether the increasing union of hyperfinite equivalence relations are always hyperfinite, and the question of whether every orbit equivalence relation of a Borel action of a countable amenable group is hyperfinite.",
+      "supports": "两个问题（并问题；群作用形式的 amenable 问题）在 2026 年 12 月仍被表述为该领域的中心问题；同文摘要称后者是 Weiss 1984 年提出的 long-standing problem。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2409.16445",
+      "title": "Frisch, Shinko, Vidnyánszky: Hyper-hyperfiniteness and complexity（arXiv:2409.16445，2024 年；缓存的是 2026 年 9 月的 v2）",
+      "year": 2024,
+      "quote": "A seemingly unrelated major open problem in the theory of CBERs is whether hyper- hyperfinite equivalence relations are hyperfinite",
+      "supports": "并问题（hyper-hyperfinite 是否推出 hyperfinite）仍是 major open problem。引文里 hyper- 后面的空格来自 PDF 断行。"
+    },
+    {
+      "url": "https://doi.org/10.1215/00127094-2022-0100",
+      "title": "Conley, Jackson, Marks, Seward, Tucker-Drob: Borel asymptotic dimension and hyperfinite equivalence relations（Duke Mathematical Journal，2023）",
+      "year": 2023,
+      "quote": "In this paper, we prove that this question always has a positive answer when the acting group is polycyclic, and we obtain a positive answer for all free actions of a large class of groups including the lamplighter group Z2≀Z and all virtually solvable groups having finite Prüfer rank. This marks the first time that a group of exponential volume-growth has been verified to have this property.",
+      "supports": "群作用形式的 amenable 问题：多循环群和一大类可解群自由作用的特例已解决（正式发表）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.06721",
+      "title": "Conley, Jackson, Marks, Seward, Tucker-Drob（同一论文的 arXiv 全文，arXiv:2009.06721）",
+      "year": 2020,
+      "quote": "Using the notion of Borel asymptotic dimension, we solve a special case of the Union Problem.",
+      "supports": "并问题：只解决了一个特例；同一段说并问题一般被认为比 Weiss 问题更难。"
+    },
+    {
+      "url": "https://doi.org/10.4310/mrl.241024235042",
+      "title": "Schneider, Seward: Locally nilpotent groups and hyperfinite equivalence relations（Mathematical Research Letters，2024）",
+      "year": 2024,
+      "quote": "In this paper we show that this question has a positive answer when the acting group is locally nilpotent. This extends previous results obtained by Gao-Jackson for abelian groups and by Jackson-Kechris-Louveau for finitely generated nilpotent-by-finite groups.",
+      "supports": "群作用形式的 amenable 问题：局部幂零群的特例已解决（正式发表），是对原文所引 Gao–Jackson 交换群结果的推广。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.07891",
+      "title": "Naryshkin, Vaccaro: Hyper-u-amenability and Hyperfiniteness of Treeable Equivalence Relations（arXiv:2507.07891；2026 年发表于 Forum of Mathematics, Sigma）",
+      "year": 2025,
+      "quote": "Our second application relates to a special case of the problem whether amenability implies hyperfiniteness, formulated in a famous question by Weiss in [Wei84], asking if all actions of countable amenable groups induce hyperfinite orbit equivalence relations. Although the general case remains beyond reach, this question has been",
+      "supports": "「amenable 是否推出 hyperfinite」与 Weiss 问题的关系，以及一般情形仍未解决；该文解决了 treeable 的情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.22565",
+      "title": "Grebík, Marks, Rozhoň, Shinko: Borel dimension growth and hyperfiniteness（arXiv:2608.22565，2026-08-23，预印本）",
+      "year": 2026,
+      "quote": "We end with a pair of conjectures relating Borel amenability, Borel subexponential dimension growth, and hyperfiniteness, which would imply a positive answer to Weiss's question.",
+      "supports": "群作用形式的 amenable 问题在 2026 年 8 月仍未解决；同一摘要给出增长不超过 exp(O(r^γ)) 的群这一新特例，以及相应的递增并结果。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00062v1",
+      "title": "Measure-hyperfiniteness and Borel amenability of countable Borel equivalence relations（Hexagon 2612.00062v1，2026 年 12 月；文中声明结果与行文由 AI 生成，Konstantin Slutsky 组织，未经评审）",
+      "year": 2026,
+      "quote": "The stronger question in Problem 9.12, whether Fréchet amenability implies hyperfiniteness, remains open.",
+      "supports": "等价关系形式的 amenable 问题（Fréchet/Borel amenable 是否推出 hyperfinite）仍然开放。这是 AI 生成的未评审预印本，这里只用它对「什么仍开放」的陈述。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: hyperfinite Borel equivalence relation（按日期排序，看 2024–2026）",
+    "lit.py arxiv: hyperfinite union problem（按日期排序）",
+    "lit.py wiki: Hyperfinite equivalence relation（条目把 Weiss 猜想和 union problem 都列为 open problems；无日期，未作引文）",
+    "lit.py search: hyperfinite equivalence relations amenable group (2010+)",
+    "lit.py arxiv: Borel dimension growth hyperfiniteness",
+    "lit.py search: 超有限 Borel 等价关系 顺从群作用（只命中高速 2023 年《中国科学：数学》的综述「可数交换群作用的描述组合学」，摘要未谈这两个问题的现状）；lit.py wiki --lang zh: 超有限等价关系（命中无关条目）",
+    "tinyfish: Kechris \"The theory of countable Borel equivalence relations\" amenable equivalence relation hyperfinite open problem \"Fréchet amenable\" union problem Weiss question",
+    "tinyfish: Kechris \"countable Borel equivalence relations\" survey pdf \"Is every amenable\" hyperfinite Problem \"increasing union\" hyperfinite open（限定 caltech.edu、arxiv.org、cambridge.org）",
+    "tinyfish: hyperfinite \"union problem\" OR \"Weiss's question\" amenable group Borel action hyperfinite solved OR resolved OR counterexample OR \"answer\" 2026（2025-06-01 之后；没有搜到声称解决任一问题的文献）"
+  ],
+  "notes": "2026-12-25 改记：原记 partially_solved（第二个问题在群作用形式下有成类的特例落定）。跨家族盲审（Gemini，2026-12-25）判 unsolved，理由是成书前就已有若干群类（交换群、有限生成虚幂零群），2020–2024 年的结果是把已知群类的边界继续外推。采纳：规程的检验是：要指得出一个原文点名或文献里有自己名字的命题成了定理；「又对几类对象成立」是进展，不算部分解决。以下是原来的说明。判定口径：以原文写到的结果（交换群）为基线，只看成书之后的进展。第二个问题在群作用形式下有成类的特例落定并已正式发表，记 partially_solved；第一个问题只有附加条件下的结果，记 unsolved；整篇按规程取 partially_solved。把握记 high 指的是「两者一般情形仍开放、且有上述特例」这些事实；partially_solved 与 unsolved 之间的分界本身有弹性。原文把「amenable 等价关系」和「amenable 群作用诱导的等价关系」放在一起说；检索到的文献把前者（Kechris 书中的问题，据 Hexagon 预印本转述）和后者（Weiss 问题）作为相关但不同的表述，上面每条来源都标了它说的是哪一个。以下是我的推断，来源没有逐字这样说：群作用形式是等价关系形式的特例，所以后者解决会带出前者。想引 Kechris 的专著原文核对问题编号，但两个 pma.caltech.edu 地址都已失效（返回 Page Not Found），没有读到。Jackson–Kang 文中把 Schneider–Seward 写作「Schneider and Steward」，是该文笔误。"
+}

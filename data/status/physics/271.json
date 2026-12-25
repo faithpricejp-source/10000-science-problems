@@ -1,0 +1,120 @@
+{
+  "id": "physics-271",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：脉冲星这类致密星究竟是普通中子星，还是主要由夸克物质构成的夸克星，观测上能不能认出来。到 2026 年仍没有答案。2026 年的综述明说，目前没有夸克星的确定证据，但它们的存在仍有可能。成书后质量、半径和潮汐形变的测量大为改进，把中子星物态约束得更紧，也出现了 HESS J1731-347 这样的候选体，但有人主张它是夸克星，也有人比较后认为混合星最符合全部观测。",
+  "subproblems": [
+    {
+      "name": "观测上证认脉冲星类天体是常规中子星还是夸克星（夸克星是否存在）",
+      "statement": "原文：两类星的结构有显著区别，观测上证认常规中子星或夸克星尤为重要；由于观测和理论上的困难，这一目标至今还没有实现，尚未彻底肯定或否定夸克星的存在。",
+      "posed": "很遗憾，由于观测和理论上的困难，这一目标至今还没有实现。",
+      "status": "unsolved",
+      "progress": "仍没有证认。2026 年综述：没有确定证据，但不能排除。最受注意的候选体是超新星遗迹 HESS J1731-347 中心的致密天体（质量约 0.77 个太阳质量、半径约 10.4 千米）：有论文支持它是夸克星，也有论文把它和其他观测一起比较后认为混合星物态最受偏好。原文作者一方的「奇子星」（固态夸克团星）模型仍在发展，2026 年的论文自己说星体内部是流体还是固体基本没有受到检验。"
+    },
+    {
+      "name": "中子星的内部结构和物态",
+      "statement": "原文：几倍于原子核密度的物质状态属于非微扰量子色动力学问题，中子星内部结构或物态一直没有定论。",
+      "posed": "故至今关于中子星内部结构或物态一直没有定论[4]。",
+      "status": "unsolved",
+      "progress": "约束收紧但没有定论。2010 年测到约 1.97 个太阳质量的脉冲星，排除了一批过软的物态；2023 年的贝叶斯分析说，最大质量的星核心处物态与夸克物质相符，但作者也写明目前不知道这种转变是否真的发生在某些中子星里。2026 年综述：低温下夸克在什么密度解禁闭、是哪一类相变，仍然未知。"
+    }
+  ],
+  "frontier": "（1）质量：2010 年用夏皮罗延迟测出 PSR J1614-2230 约 1.97 个太阳质量，物态必须足够硬。（2）夸克物质核心：2023 年 Annala 等把观测与第一性原理计算结合，认为最重的中子星核心表现出解禁闭特征；2025 年另有贝叶斯分析偏好含夸克核心的混合星。这些说的是中子星里有夸克核心，不等于整颗星是夸克星。（3）夸克星候选体：HESS J1731-347 的小质量让一些作者主张它是夸克星，另一些作者的模型比较更偏好混合星。（4）总体：2026 年综述仍写「没有夸克星的确定证据，但存在仍有可能」。（5）固态：原文作者小组 2026 年计算了固态星与流体星潮汐形变的差别（约 40%），给出将来用引力波检验的办法，尚无观测结果。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars（arXiv:2607.17006，综述，ar5iv 版）",
+      "year": 2026,
+      "quote": "Although there is currently no definitive evidence for quark stars, their existence remains a possibility.",
+      "supports": "2026 年综述：没有确定证据，也未排除。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.17006",
+      "title": "Dexheimer: The equation of state for neutron stars（arXiv:2607.17006，综述，ar5iv 版）",
+      "year": 2026,
+      "quote": "is still unknown, as well as what kind of phase transition it corresponds to",
+      "supports": "低温下夸克解禁闭的密度和相变类型仍未知（引文截在公式之后）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quark_star",
+      "title": "Wikipedia: Quark star",
+      "year": 2026,
+      "quote": "Their existence has not been confirmed.",
+      "supports": "夸克星的存在没有得到证实。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.11356",
+      "title": "Annala, Gorda, Hirvonen, Komoltsev, Kurkela et al.: Strongly interacting matter exhibits deconfined behavior in massive neutron stars (Nat. Commun. 14, 8451)",
+      "year": 2023,
+      "quote": "it is currently unknown whether the transition takes place inside at least some physical neutron stars",
+      "supports": "中子星内是否发生向夸克物质的转变，当时仍未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.11356",
+      "title": "Annala, Gorda, Hirvonen, Komoltsev, Kurkela et al.: Strongly interacting matter exhibits deconfined behavior in massive neutron stars (Nat. Commun. 14, 8451)",
+      "year": 2023,
+      "quote": "we demonstrate that in the cores of maximally massive stars, the EoS is consistent with quark matter",
+      "supports": "最大质量星核心的物态与夸克物质相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.02554",
+      "title": "Ayriyan, Ivanytskyi, Blaschke: Bayesian inference favors quark matter in neutron star interiors (Phys. Rev. D 113, 114045, 2026)",
+      "year": 2025,
+      "quote": "Our findings indicate that the most probable hybrid EOSs are statistically preferred over the purely hadronic baseline.",
+      "supports": "2025 年贝叶斯分析偏好带夸克核心的混合星，而不是整颗夸克星。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14775",
+      "title": "Ju, Chu, Wu, Liu: HESS J1731-347 is likely a Quark Star Based on the Density-Dependent vMIT Bag Model",
+      "year": 2024,
+      "quote": "Our results support the hypothesis that HESS J1731-347 is a quark star.",
+      "supports": "主张该候选体是夸克星的一方。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.20355",
+      "title": "Tewari, Chatterjee, Kumar, Mallick: Analyzing the dense matter equation of states in the light of the compact object HESS J1731-347 (Phys. Rev. D 111, 103009, 2025)",
+      "year": 2024,
+      "quote": "it was found that the current astrophysical constraints prefer the hybrid equation of states the most",
+      "supports": "把该候选体纳入比较后，另一组作者认为混合星最受偏好。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.17234",
+      "title": "Kourmpetis, Laskos-Patkos, Moustakidis: Constraints on color-flavor locked quark matter in view of the HESS J1731-347 measurement",
+      "year": 2024,
+      "quote": "raising the question of whether this object is a typical neutron star or possibly an \"exotic\" star",
+      "supports": "该天体的性质仍是未定的问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1010.5788",
+      "title": "Demorest, Pennucci, Ransom, Roberts, Hessels: Shapiro delay measurement of a two solar mass neutron star (Nature 467, 1081)",
+      "year": 2010,
+      "quote": "The implied pulsar mass of 1.97 +/- 0.04 M_sun is by far the highest yet measured with such certainty",
+      "supports": "约两倍太阳质量的脉冲星。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.11780",
+      "title": "Shen, Gao, Li, Xu: Tidal deformation and strain accumulation of solid compact stars",
+      "year": 2026,
+      "quote": "Yet whether the interior of pulsar-like compact stars is fluid or solid remains largely untested",
+      "supports": "原文作者小组 2026 年自己的说法：流体还是固体基本没有受到检验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.11780",
+      "title": "Shen, Gao, Li, Xu: Tidal deformation and strain accumulation of solid compact stars",
+      "year": 2026,
+      "quote": "in tidal deformability between solid and fluid strangeon stars of",
+      "supports": "固态与流体奇子星潮汐形变的差别（摘要写约 40%，引文截去了公式）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Quark star",
+    "lit.py arxiv --sort date: strange star review；quark star candidate HESS J1731-347；strangeon star review；dense matter equation of state neutron star review quark；pulsar strangeon star test observation（查 2024–2026 年的进展）",
+    "tinyfish（research_paper，2024 年起）: quark stars strange stars observational evidence review 2025 2026 not confirmed neutron star equation of state quark matter",
+    "tinyfish（research_paper，2023 年起）: HESS J1731-347 strange quark star interpretation challenged mass radius measurement uncertain distance",
+    "lit.py fetch: ar5iv 2607.17006（2026 年中子星物态综述）、2210.01501（原文作者等的综述）；nature.com/articles/s41550-022-01800-1（503，没读到）",
+    "lit.py wiki --lang zh: 夸克星"
+  ],
+  "notes": "判法：原文自己说「尚未彻底肯定或否定夸克星的存在」，2026 年综述的说法几乎相同，记 unsolved。混合星（中子星里有夸克物质核心）不是原文的夸克星（主要组分为夸克物质），所以「夸克核心的证据」只写成进展，不抬高档位。第二条「中子星物态没有定论」与第一条紧密相关，单列与否都不改变整篇状态。HESS J1731-347 的原始测量论文（Nature Astronomy 2022）网站返回 503，没有读到，质量和半径取自后来论文的摘要。Demorest 等 2010 年摘要自称在核饱和密度附近「排除」了自由夸克，后来的分析表明含夸克物质的模型仍能达到两倍太阳质量，所以没有当作否定夸克星的证据；这一句是核查者的归纳。没有单列的句子：色超导、固态夸克物质等「看法」是候选图像，原文没有说成待回答的问题；「若能证明脉冲星为夸克星……第 3 次诺贝尔奖」和 FAST 是展望；非微扰 QCD 的挑战是背景。第二条「没有定论」记 unsolved，是因为中子星物态是具体对象，有可测的判据（压强与密度的关系）；physics-272 第一条同样写「没有定论」，但「如何构成」没有判据，所以记 open_direction。"
+}

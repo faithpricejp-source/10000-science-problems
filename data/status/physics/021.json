@@ -1,0 +1,163 @@
+{
+  "id": "physics-021",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍的是一个研究领域：用放射性核束去探索核素图上远离稳定线的几千个核，讲了晕与集团结构、滴线、新幻数和新集体运动、天体核反应四块。没有给出可以判定「做成了」的目标，只说远离稳定线处的观测「还很缺乏」、较重核的研究「才刚刚开始」，所以记研究方向。成书后最具体的进展是中子滴线：原文说只确定到氧，2019 年日本理化学研究所的实验确认了氟和氖的滴线核是 ³¹F 和 ³⁴Ne，2026 年的综述仍说中子滴线只确认到氖（10 号元素）；再往重走只知道 ³⁹Na 等是束缚的，不知道边界在哪。已发现的核素到 2022 年底有 3338 个，2020 年的一项理论估计是 7759 个核（119 号元素以内）的存在概率不低于 0.5。",
+  "subproblems": [
+    {
+      "name": "在远离稳定线的区域系统观测幻数的变化",
+      "statement": "原文：观察偶偶核 0⁺ 到 2⁺ 态的跃迁能量和跃迁概率是研究幻数的重要方法，在 β 稳定线附近已经比较完整，在远离稳定线的区域还很缺乏。原文列举的线索是 N=20 可能移到 16 或 14，N=28 可能移到 32。",
+      "posed": "这种观测已经比较完整，但在远离稳定线的区域则还很缺乏。",
+      "status": "open_direction",
+      "progress": "轻核到中等质量核的数据多了很多。2026 年的综述把 N=8、20、28 传统幻数的减弱和 N=16、32、34 新的次壳层列为已看到的现象，N=20 和 28 附近的丰中子核连成一片形变区；理化学研究所用高强度束流和 MINOS 装置首次测了 ⁵²Ar，支持 N=34 次壳层在 20 号元素以下仍存在。没做完的也写得明白：背后的驱动机制还没有完全弄懂，³⁰,³²Ne、³⁴,³⁶,³⁸Mg 里关键的第二个 0⁺ 态位置仍不知道，⁴⁰Mg 的双中子分离能误差很大。"
+    },
+    {
+      "name": "较重的远离稳定线核的集体运动、形变和相变（含软偶极共振）",
+      "statement": "原文：非稳定核里发现了软偶极共振等新的集体运动模式，形变、相变和对称性也有丰富表现，但牵涉较重的原子核，产生这样的放射性束还很困难，研究才刚刚开始。",
+      "posed": "由于涉及比较重的原子核，放射性束的产生还十分困难，所以这些研究才刚刚开始。",
+      "status": "open_direction",
+      "progress": "以原文点名的软偶极共振（文献多称 pygmy 偶极共振）为例：低能端的偶极强度在很多核里测到了，但它是不是价中子相对核芯的集体振动仍无定论。2025 年的综述说弄清它的本质仍是未决问题，数据反倒更支持把它看成环形（toroidal）模式的低能部分；2026 年的理论论文也把它的同位旋性质和集体性列为长期未决的问题。"
+    }
+  ],
+  "frontier": "（1）中子滴线：原文说只确定到氧；2019 年在理化学研究所用强流 ⁴⁸Ca 束做的搜寻没有看到 ³²,³³F 和 ³⁵,³⁶Ne，确认 ³¹F、³⁴Ne 是氟和氖最重的束缚同位素；2022 年又以 9 个事例确立了 ³⁹Na 束缚。2026 年的综述仍写中子滴线只确认到 10 号元素。原文说未来强流装置会把丰中子滴线核推进到镍附近，这一步还远没有到：钙区的实验边界在 2018 年推到 ⁶⁰Ca（之后有没有更重的没有查），理论认为钙的偶数同位素至少束缚到 ⁷⁰Ca。（2）质子一侧：2026 年的综述写质子滴线已被越过到大约 83 号元素；原文列的双质子发射体有 ⁴⁵Fe、⁴⁸Ni、⁵⁴Zn，2016 年加上了 ⁶⁷Kr。（3）版图大小：「核素发现」项目统计到 2022 年底共发现 3338 个核素（口径是所有发现过的核素，和原文「约 2000 个可在实验室产生和研究的核素」不是同一口径，不能直接相减）；2020 年用多个密度泛函加贝叶斯模型平均估计，119 号元素以内有 7759 个核的存在概率不低于 0.5。（4）理论预言在滴线附近的分歧：2019 年起用贝叶斯方法把各质量模型校准后合并，给出每个核束缚的概率，钙区外推在各模型间变得一致，但原始预言之间仍差别很大。（5）幻数：N=16、32、34 等新的次壳层有了多种实验证据，N=20、28 的消失连成一片，驱动机制仍未完全弄懂。（6）软偶极共振的本质到 2025–2026 年仍是未决问题。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.212501",
+      "title": "Ahn, Fukuda, Geissel, Inabe, Iwasa, Kubo et al.: Location of the Neutron Dripline at Fluorine and Neon (Phys. Rev. Lett. 123, 212501)",
+      "year": 2019,
+      "quote": "The present work indicates that F31 and Ne34 are the heaviest bound isotopes of fluorine and neon, respectively. The neutron dripline has thus been experimentally confirmed up to neon for the first time since O24 was confirmed to be the dripline nucleus nearly 20 years ago.",
+      "supports": "中子滴线从氧推进到氟、氖（³¹F、³⁴Ne）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.212502",
+      "title": "Ahn, Amano, Baba, Fukuda, Geissel, Inabe et al.: Discovery of ³⁹Na (Phys. Rev. Lett. 129, 212502)",
+      "year": 2022,
+      "quote": "Nine Na39 events have been unambiguously observed in this work and clearly establish the particle stability of Na39. Furthermore, the lack of observation of Ne35,36 isotopes in this experiment significantly improves the overall confidence that Ne34 is the neutron dripline nucleus of neon.",
+      "supports": "³⁹Na 束缚得到确立；³⁴Ne 是氖的滴线核的把握更大。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/pdf",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "whereas the neutron dripline is confirmed only up to Z = 10 [7]",
+      "supports": "2026 年的综述：中子滴线只确认到 Z=10（文献 [7] 就是 2019 年那篇 PRL）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/pdf",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "To date, the proton dripline has been crossed up to Z ∼ 83 [6]",
+      "supports": "质子滴线已被越过到 Z 约 83。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/full",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "These observations greatly stimulate the development of nuclear structure theories, although the underlying driving mechanism remains not fully understood.",
+      "supports": "传统幻数减弱（N=8、20、28）和新次壳层（N=16、32、34）是已观测到的现象，驱动机制还没有完全弄懂（前一句列出这些 N 值，缓存里丢了符号 N）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/full",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "Over the past two decades, studies of the migration of magic numbers have been significantly extended to extremely neutron-rich systems, primarily through the in-beam",
+      "supports": "二十年来幻数迁移的研究扩展到极丰中子核，主要靠敲出反应后的在束 γ 谱学（引文截在 γ 符号之前）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/full",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "Neutron-rich N = 20 and 28 nuclei are flagship cases of the disappearance of canonical magic numbers in the Segré chart, forming an extended region of deformation by merging two IOIs.",
+      "supports": "N=20 与 28 的幻数消失区连成一片形变区。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/pdf",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "the locations of the 0+2 states remain unknown. This is primarily because these low-lying 0+2 states often do not",
+      "supports": "³⁰,³²Ne、³⁴,³⁶,³⁸Mg 等核（引文前半句所列）里第二个 0⁺ 态的位置仍不知道；后半句解释原因是这些低位态往往不经 γ 跃迁衰变（双栏 PDF，下一行在别处）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/full",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "has a large uncertainty [6], leaving its weak binding effects poorly constrained.",
+      "supports": "⁴⁰Mg 的双中子分离能 670(710) keV，误差很大，弱束缚效应约束不住（引文从公式之后开始）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1778872/full",
+      "title": "Hongna Liu: Exploring the migration of magic numbers in neutron-rich systems via knockout reactions (Frontiers in Physics 14, 1778872，小型综述)",
+      "year": 2026,
+      "quote": "Thanks to the intense beams and the MINOS setup at the RIBF, the first in-beam",
+      "supports": "理化学研究所用高强度束流和 MINOS 装置首次做了 ⁵²Ar 的在束 γ 谱学；下文说第一激发 2⁺ 态能量 1656(18) keV，支持 N=34 次壳层在 Z=20 以下仍存在（引文截在 γ 符号之前）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.121.022501",
+      "title": "Tarasov, Ahn, Bazin, Fukuda, Gade, Hausmann et al.: Discovery of ⁶⁰Ca and Implications For the Stability of ⁷⁰Ca (Phys. Rev. Lett. 121, 022501)",
+      "year": 2018,
+      "quote": "The results are compared with the drip lines predicted by a variety of mass models and it is found that the models in best agreement with the observed limits of existence in the explored region tend to predict the even-mass Ca isotopes to be bound out to at least Ca70.",
+      "supports": "2018 年发现 ⁶⁰Ca；与实验边界符合最好的质量模型倾向于认为钙的偶数同位素至少束缚到 ⁷⁰Ca。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.117.162501",
+      "title": "Goigoux, Ascher, Blank et al.: Two-Proton Radioactivity of ⁶⁷Kr (Phys. Rev. Lett. 117, 162501)",
+      "year": 2016,
+      "quote": "Kr67 is only the fourth 2p ground-state emitter to be observed with a half-life of the order of a few milliseconds.",
+      "supports": "双质子发射体在原文列的 ⁴⁵Fe、⁴⁸Ni、⁵⁴Zn 之外新增 ⁶⁷Kr。"
+    },
+    {
+      "url": "https://people.nscl.msu.edu/~thoennes/isotopes/",
+      "title": "Michael Thoennessen: Discovery of Nuclides Project（旧版网站，2024 年 3 月起停止更新）",
+      "year": 2024,
+      "quote": "Thus, until the end of 2022, a total of 3338 nuclides have been discovered.",
+      "supports": "到 2022 年底已发现的核素总数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.05924",
+      "title": "Neufcourt, Cao, Giuliani, Nazarewicz, Olsen: Quantified limits of the nuclear landscape (Phys. Rev. C 101, 044307)",
+      "year": 2020,
+      "quote": "Predicting the range of particle-bound isotopes poses an appreciable challenge for nuclear theory as it involves extreme extrapolations of nuclear masses beyond the regions where experimental information is available.",
+      "supports": "滴线位置的理论预言要靠远距离外推，仍是难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.05924",
+      "title": "Neufcourt, Cao, Giuliani, Nazarewicz, Olsen: Quantified limits of the nuclear landscape (Phys. Rev. C 101, 044307)",
+      "year": 2020,
+      "quote": "According to our Bayesian model averaging analysis, 7759 nuclei with $Z\\leq 119$ have a probability of existence $\\geq 0.5$.",
+      "supports": "贝叶斯模型平均：Z≤119 范围内 7759 个核的存在概率不低于 0.5。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.07632",
+      "title": "Neufcourt, Cao, Nazarewicz, Olsen, Viens: Neutron drip line in the Ca region from Bayesian model averaging (Phys. Rev. Lett. 122, 062502)",
+      "year": 2019,
+      "quote": "We find that extrapolations for drip-line locations, at which the nuclear binding ends, are consistent across the global mass models used, in spite of significant variations between their raw predictions.",
+      "supports": "钙区滴线：统计校准后各模型外推一致，原始预言仍有明显差别。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1629987/full",
+      "title": "von Neumann-Cosel, Tamii: Electric dipole polarizability constraints on neutron skin and symmetry energy (Frontiers in Physics 2025，综述)",
+      "year": 2025,
+      "quote": "These findings rather point to an interpretation of the PDR as a low-energy part of a toroidal mode [102, 103]. At present, understanding the nature of the PDR remains an open problem.",
+      "supports": "软偶极（pygmy 偶极）共振的本质到 2025 年仍是未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.19052",
+      "title": "Lv, Niu, Colò: Probing the structure of pygmy dipole resonance with its gamma decay (arXiv:2602.19052)",
+      "year": 2026,
+      "quote": "The isospin properties and the collectivity of the pygmy dipole resonance (PDR) are long-standing open questions in nuclear structure studies.",
+      "supports": "2026 年：软偶极共振的同位旋性质和集体性仍是长期未决的问题。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Nuclear drip line",
+    "tinyfish（research_paper，2019 年起）: location of the neutron dripline at fluorine and neon; discovery of 39Na; how many bound nuclides known; review of new isotope discoveries 2024 2025",
+    "tinyfish（research_paper，2024 年起，2024–2026 专项）: neutron dripline magnesium 2025 2026 new isotopes RIBF FRIB frontiers of nuclear landscape drip line review（只返回 1 条，即 2026 年 Frontiers 综述）",
+    "tinyfish: Thoennessen \"discovery of nuclides\" update total number of nuclides discovered 2024 2025 new isotopes this year",
+    "tinyfish（research_paper，2019 年起）: pygmy dipole resonance neutron-rich nuclei nature of low-energy dipole strength review open questions collective",
+    "lit.py arxiv: neutron dripline fluorine neon（0 条）；39Na neutron dripline（0 条）；neutron drip line Bayesian model averaging；nuclear landscape quantified limits",
+    "lit.py fetch: APS 摘要页五篇（³¹F/³⁴Ne、³⁹Na、⁴⁰Mg、⁶⁰Ca、⁶⁷Kr）；nature.com 和 link.springer.com 的几篇都是 503，没有读到"
+  ],
+  "notes": "1) 判法：全文没有带可判定终点的「还没做到」，明说还没做到的只有「在远离稳定线的区域则还很缺乏」「这些研究才刚刚开始」两句，都是方向性的，所以整篇记 direction / open_direction，两句各列一条方向性子问题。2) 「目前中子滴线已经确定到氧同位素……未来每核子几百 MeV 的强流装置将把丰中子滴线核的产生推进到 Ni 附近区域」是当时的现状加预言，按规程不立子问题；后来推进到氖，写进 frontier 当里程碑。如果复审认为「氧以上的中子滴线在哪」应算原文提出的问题，那它目前只做到氟和氖，仍没有闭合。3) 「各种理论模型对滴线核结构的预言有很大的偏差」「非稳定核结构和反应的理论上也面临许多新问题」是对研究动机的说明，没有单列，进展写在 frontier（4）。4) 「由于产生放射性束的能力的限制，目前研究还比较集中在轻核和部分中重核区」是总括句，和第二条子问题同一意思，没有再列。5) 双中子关联（文献 [4]）、分子状集团结构、天体核过程几处，原文没有说哪件事还没做到，只作背景，没有逐项查进展；晕核的问题见 physics-022。6) 作者本人一方 2025 年的综述（Ye, Yang, Sakurai, Hu: Physics of exotic nuclei, Nature Reviews Physics）最对题，但 nature.com 返回 503，没有读到，只在检索结果里看到题名。7) ⁴⁰Mg 没有写成成书后的进展：引用的综述只说它在滴线以内，它的发现年份没有核。"
+}

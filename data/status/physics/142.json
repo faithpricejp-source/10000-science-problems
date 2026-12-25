@@ -1,0 +1,109 @@
+{
+  "id": "physics-142",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：电子波函数的退相位率在温度趋于绝对零度时，是降到零，还是停在一个有限值（低温饱和）；如果饱和，机制是什么。至今没有公认的定论。多数理论（包括成书前后重新核算的结果）认为，正常的电子—电子相互作用造成的退相位率在零温为零，实验里看到的饱和来自极少量磁性杂质等外来因素；但 Golubev 和 Zaikin 一派坚持电子相互作用本身就会造成零温退相位，2010 年仍称证据「压倒性」。2020 年的理论论文把磁性杂质称为「看似合理的解释」，并又提出一种可能的附加机制。成书后没有查到能一锤定音的实验；2025 年还有论文把薄膜中几乎不随温度变化的退相位归因于表面磁性无序。",
+  "subproblems": [
+    {
+      "name": "退相位率是否一直到绝对零度都饱和",
+      "statement": "实验上测到的退相位率低温饱和，是否真的一直延续到绝对零度（即存在零温退相位）。",
+      "posed": "如何确认退相位率确实在低温下一直到绝对零度都是饱和的",
+      "status": "unsolved",
+      "progress": "没有实验能直接外推到零温，两派仍各执一词。Niimi 等人（2010 年发表）在砷化镓二维电子气制成的细线里用离子注入调节无序度，扩散区内没有看到任何低温饱和；同年 Golubev、Semenov、Zaikin 的理论文章则称所有情形下零温退相干时间都趋于有限值。2020 年的论文回顾说，测到的反常饱和引起了十年争论。"
+    },
+    {
+      "name": "造成退相位（及其低温饱和）的物理机制",
+      "statement": "低温下退相位、特别是它的饱和，由什么物理过程造成。",
+      "posed": "退相位过程的物理机制到底是什么?",
+      "status": "unsolved",
+      "progress": "候选机制有几种，没有一种被公认为唯一答案。磁性杂质的近藤散射对含杂质的金、银细线已能定量计算并与实验对照（Hanl 等，2013 年）；但 2007 年的实验综述指出，对最干净的样品，要把饱和归给磁性杂质就必须假定极低的近藤温度和不到 0.08 ppm 的杂质浓度。电子相互作用的零点涨落说仍由 Golubev、Zaikin 一方主张，被 von Delft 等人的计算否定。2020 年 Brooks 和 Foster 又提出自旋交换相互作用在低温下增强退相位，作为可能的附加来源。2025 年 Lomakin 等人在 TiN 薄膜中测到几乎不随温度变化的退相位率（测量在超导转变温度到其 4 倍之间），归因于表面磁性无序；文中并引用前人结果说，做过表面钝化的铌膜、铜膜退相位时间更长且随温度按幂律变化，未钝化的则在低温饱和，偏向「外来因素」一说。"
+    }
+  ],
+  "frontier": "（1）理论：成书前夕，Marquardt、von Delft 等人把泡利原理纳入计算，得出的退相位率在零温为零，支持传统理论（2005 年预印本，2007 年发表）；对立一方 2010 年仍发表文章，主张电子相互作用是零温退相干的普遍机制。（2）实验：砷化镓细线在扩散区没有低温饱和的迹象（2010 年）；含铁杂质的金、银细线的退相干率与近藤模型的数值重正化群计算可以逐项比较（2013 年）。（3）2020 年：提出自旋交换相互作用（非马尔可夫的扩散噪声）会在低温下增强量子线中的退相位，可能对实验看到的饱和有贡献。（4）2025 年：TiN 薄膜的退相位率几乎不随温度变化，被归因于表面磁性无序。没有查到专门了结零温退相位争论的工作。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2004.07245",
+      "title": "Brooks, Foster: Non-Markovian dephasing of disordered, quasi-one-dimensional fermion systems (Phys. Rev. B 102, 155101)",
+      "year": 2020,
+      "quote": "sparked a decade of controversy",
+      "supports": "引言回顾：测到的反常低温饱和引发了十年争论（原句含重复渲染的公式，只截取这一段）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2004.07245",
+      "title": "Brooks, Foster: Non-Markovian dephasing of disordered, quasi-one-dimensional fermion systems (Phys. Rev. B 102, 155101)",
+      "year": 2020,
+      "quote": "Plausible explanations for the saturation include additional phase-breaking due to Kondo impurities",
+      "supports": "近藤杂质只被称为「看似合理的解释」，不是定论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.07245",
+      "title": "Brooks, Foster: Non-Markovian dephasing of disordered, quasi-one-dimensional fermion systems (Phys. Rev. B 102, 155101)",
+      "year": 2020,
+      "quote": "The enhancement is possible due to the amplification of the triplet-channel interaction strength, and provides an additional mechanism that could contribute to the experimentally observed low-temperature saturation of the dephasing time.",
+      "supports": "2020 年仍在提出新的可能机制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.4409",
+      "title": "Golubev, Semenov, Zaikin: Weak localization, Aharonov-Bohm oscillations and decoherence in arrays of quantum dots (Fiz. Nizk. Temp. 36, 1163)",
+      "year": 2010,
+      "quote": "Our analysis provides overwhelming evidence in favor of electron-electron interactions as a universal mechanism for zero temperature electron decoherence in disordered conductors.",
+      "supports": "一派主张：零温退相干存在，机制是电子—电子相互作用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0510556",
+      "title": "Marquardt, von Delft, Smith, Ambegaokar: Decoherence in weak localization I: Pauli principle in influence functional (Phys. Rev. B 76, 195331, 2007)",
+      "year": 2005,
+      "quote": "we demonstrate how the Pauli principle serves to suppress the decohering effects of quantum fluctuations of the environment, and essentially confirm the classic result of Altshuler, Aronov and Khmelnitskii for the energy-averaged decoherence rate, which vanishes at zero temperature.",
+      "supports": "对立一派（成书前的基线）：退相位率在零温为零。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0911.3201",
+      "title": "Niimi et al.: Quantum Coherence at Low Temperatures in Mesoscopic Systems: Effect of Disorder (Phys. Rev. B 81, 245306, 2010)",
+      "year": 2009,
+      "quote": "In the diffusive regime, the phase coherence time follows a power law as a function of diffusion coefficient as expected in the Fermi liquid theory, without any sign of low temperature saturation.",
+      "supports": "砷化镓二维电子气样品中没有看到低温饱和。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0709.4663",
+      "title": "Saminadayar, Mohanty, Webb, Degiovanni, Bäuerle: Electron coherence at low temperatures: The role of magnetic impurities（实验综述）",
+      "year": 2007,
+      "quote": "For the cleanest samples, Kondo temperatures below 1 mK and extremely-small magnetic-impurity concentration levels of less than 0.08 ppm have to be assumed to attribute the observed saturation to the presence of magnetic impurities.",
+      "supports": "成书前的基线：用磁性杂质解释最干净样品的饱和，需要很强的假定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1305.3551",
+      "title": "Hanl et al.: Iron impurities in gold and silver: Comparison of transport measurements to numerical renormalization group calculations exploiting non-Abelian symmetries (Phys. Rev. B 88, 075146)",
+      "year": 2013,
+      "quote": "We consider iron impurities in the noble metals gold and silver and compare experimental data for the resistivity and decoherence rate to numerical renormalization group results.",
+      "supports": "磁性杂质造成的退相干已可与定量计算对照。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.20576",
+      "title": "Lomakin et al.: Low-temperature electron dephasing rates indicate magnetic disorder in superconducting TiN films (Applied Physics Letters 127, 173501)",
+      "year": 2025,
+      "quote": "We propose spin-flip scattering as a possible additional phase-breaking mechanism.",
+      "supports": "2025 年：把几乎不随温度变化的退相位归因于磁性无序，措辞是「可能」。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.20576",
+      "title": "Lomakin et al.: Low-temperature electron dephasing rates indicate magnetic disorder in superconducting TiN films (Applied Physics Letters 127, 173501)",
+      "year": 2025,
+      "quote": "passivated Nb and Cu films exhibit longer dephasing times, with a power-law dependence on temperature",
+      "supports": "引述前人：表面钝化后退相位按幂律变化，后文说未钝化的薄膜低温饱和（含公式，未截入）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序）: electron dephasing saturation；phase coherence time saturation low temperature wires magnetic impurities；Golubev Zaikin dephasing；dephasing rate saturation weak localization；zero-temperature dephasing weak localization；anomalous dephasing low temperature disordered；weak antilocalization phase coherence length saturates low temperature；macroscopic electron quantum coherence solid-state circuit",
+    "lit.py search（2011 年起；OpenAlex 限流，退到 Crossref）: intrinsic electron dephasing saturation zero temperature disordered metals",
+    "tinyfish（research_paper，2011 年起）: low temperature dephasing saturation electron phase coherence time review resolved magnetic impurities Kondo zero temperature decoherence",
+    "tinyfish（research_paper，2019 年起）: electron dephasing time saturation zero temperature intrinsic or extrinsic weak localization still debated 2D materials topological insulator 2023 2024 2025",
+    "tinyfish（research_paper，2012 年起）: Lin Bird electron dephasing saturation of dephasing time disordered metals nonmagnetic origin two-level systems",
+    "tinyfish（research_paper，2018 年起，0 条）: weak localization phase coherence time mK zero temperature dephasing electron-electron Altshuler Aronov Golubev Zaikin controversy",
+    "tinyfish（research_paper，2021 年起，0 条）: saturation of the dephasing low temperature weak antilocalization thin film origin unclear 2024 2025",
+    "tinyfish（research_paper，2020 年起）: low temperature dephasing saturation disordered conductors magnetic impurities explains saturation electron decoherence time",
+    "lit.py arxiv: benchmarking noise dephasing；Islam Shamim Ghosh dephasing（想找 2023 年综述的预印本，没有找到）；--id 2510.20576"
+  ],
+  "notes": "判法：原文列的两个难点各立一条。解释性问题没有查到综述写明已有公认解释，按规程记 unsolved。我的推断：争论更像是降温了而不是了结了，后来的实验论文多把饱和当作外因（磁性杂质等）处理，但我没有读到成书后有综述明说「已解决」，所以不升档；confidence 记 medium。2024–2026 年专门搜过，只查到 TiN 薄膜一篇相关实验，没有直接针对零温争论的新工作（另有两次 tinyfish 返回 0 条），这只说明没搜到，不等于没有。2022 年 Cd₃As₂ 薄片的相位相干长度在约 3 K 以下饱和，摘要没有把它和这场争论联系起来，不列作证据。2023 年 Advanced Materials 上关于噪声与退相位的综述（Islam、Shamim、Ghosh）可能谈到饱和，但只能读到摘要，没有据此下结论。Golubev、Zaikin 2019 年的专著也有弱局域化与退相位两章，只见到出版社简介。"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "math-059",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文讲三件没解决的事：BSD 猜想的秩部分（BSD1：有理点群的秩等于 L 函数在 s=1 的零点阶）、L(E,1)≠0 时的精确公式（BSD2），以及同余数问题。到 2026-12-25 没有一件被同行确认完全解决，但局面在核查前六天刚变：2026 年 12 月 19 日 OpenAI 公布了秩猜想对有理数域上全部椭圆曲线的证明稿（896 页，由内部模型生成）和 Lean 形式化，形式化已被 MIT 的 Andrew Sutherland 等人独立检查通过；稿件未经同行评审，专家还没来得及读懂证明。按规程，BSD1 记「有解决声称」；同余数问题也随之有了声称（该稿写明 Tunnell 判别法的充分性由它的定理推出）。BSD2 在复乘曲线的情形已是定理（Burungale–Flach，去掉了原文所说 Rubin 结果里的因子 2^a 3^b），记部分解决；一般曲线没有够格的声称：12 月的稿件明说一般不确定首项系数，OpenAI 10 月另一份稿件声称在 Selmer 余秩 0、1 时证明完整公式，但没有形式化，也没有查到别人沿用公式本身。三个子问题是两条有解决声称、一条部分解决，整篇按规则记部分解决。",
+  "subproblems": [
+    {
+      "name": "BSD1：秩猜想 r(E) = R(E)",
+      "statement": "对有理数域 Q 上每条椭圆曲线 E，有理点群 E(Q) 的秩等于 L 函数 L(E,s) 在 s=1 处的零点阶数。这也是克雷数学研究所千禧年大奖问题采用的表述。成书时已知：秩 ≥ 1 则 L(E,1)=0（Coates–Wiles 1977，限于有复乘的曲线）；零点阶为 1 则秩 ≥ 1（Gross–Zagier 1986）。",
+      "posed": "这个猜想至今未能解决, 被认为是 21 世纪的七大数学难题之一.",
+      "status": "claimed",
+      "progress": "有带机器检查的完整证明声称，尚未经同行评审。声称的内容：OpenAI 2026 年 12 月 19 日在公开仓库发布稿件《On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ》，定理 1.1 称对每条 E/Q 都有 rank E(Q) = ord_{s=1} L(E,s)，两个方向的不等式分别证明，依赖同批发布的另两份稿件（Tate–Shafarevich 群有限性、椭圆曲线 L 函数的黎曼猜想）；仓库同时给出 Lean 形式化，对照命题在 BSD.lean。已有的确认：Quanta 12 月 21 日报道，稿件 896 页、Lean 代码近 210 万行，形式化证明已由 MIT 的 Andrew Sutherland 等人独立验证；同一报道说专家还没来得及细读证明。仓库自述这些稿件由一个未具名的内部模型生成，应看作「原始研究数据」。还缺什么：数论学者读懂并确认自然语言证明，确认 Lean 里陈述的命题就是秩猜想（没有查到领域学者对此的书面确认），以及同行评审发表；维基百科条目写的是「尚未经同行评审」，克雷研究所的问题页面没有任何关于解决的说明。此前被确认的人工进展：Bhargava–Shankar 证明平均秩有界（至多 7/6），并由此得到正比例的曲线满足 BSD；Bhargava–Skinner–Zhang 2014 年的预印本证明按高度排序超过 66% 的曲线满足秩猜想。若该证明在同行评审刊物发表，或被数论学者在评审论文、综述、问题列表中当作已成立的结果，应改记「已解决」。"
+    },
+    {
+      "name": "BSD2：L(E,1)≠0 时的精确公式",
+      "statement": "原文的表述：若 L(E,1)≠0，则 L(E,1) 除以实周期等于 M·|SH(E)| / |E(Q)_t|²，其中 SH(E) 是 Tate–Shafarevich 群，M 是玉河数。成书时 Rubin（1987）对有复乘的曲线证明了两边至多差一个 2^a·3^b 因子。",
+      "posed": "这个猜想至今未能解决",
+      "status": "partially_solved",
+      "progress": "复乘曲线的情形已是定理，一般曲线没有被确认的证明。Burungale 与 Flach（预印本 2022，《Cambridge Journal of Mathematics》接受）对有复乘的椭圆曲线在 L(E,1)≠0 时证明了完整的 BSD 公式，去掉了原文所说 Rubin 1987 年结果里剩下的因子 2^a 3^b；论文写明有理数域上任何 L(E,1)≠0 的复乘椭圆曲线都满足其推论 2 的条件（限于复乘环是虚二次域的整数环的曲线）。一般曲线方面：没有被确认的证明，也没有达到「有解决声称」门槛的稿件。（1）OpenAI 2026 年 12 月证明秩猜想的稿件自己写明：秩等式一般不确定首项系数。（2）OpenAI 2026 年 10 月的稿件《Exact Birch–Swinnerton-Dyer Formula from Low Selmer Corank》声称：只要某个素数 q 的 q 幂 Selmer 群余秩为 0 或 1，完整的首项公式就成立（含所有素因子、Tate–Shafarevich 群有限）；若成立将覆盖原文的 BSD2。但这份稿件在仓库的形式化目录里没有对应的 Lean 证明，仓库自述未形式化的结果可能有问题。（3）Colliot-Thélène 与 Skorobogatov 2026 年 12 月的预印本沿用了 OpenAI 10 月两份相关稿件（2 进公式、各素数的 Selmer 逆定理）里「Selmer 余秩至多 1 时 Tate–Shafarevich 群有限、秩等于余秩」的结论，把一批 Hasse 原理的条件结果变成无条件；他们用到的不是完整公式本身。（4）人工证明的部分结果：Burungale–Castella–Skinner（预印本 2024，2025 年修订，IMRN 已接受）在 p 为好的寻常素数、E[p] 不可约时证明岩泽主猜想，推出零点阶 ≤ 1 时 BSD 公式的 p 部分；Smith 2016 年的预印本对同余数曲线 y² = x³ − n²x 证明至少 41.9% 的无平方因子 n ≡ 1, 2, 3 (mod 8) 满足完整的 BSD 猜想。原文的 BSD2 要求对所有曲线、所有素因子的精确等式，这些都没有闭合它。"
+    },
+    {
+      "name": "同余数问题：决定出全部同余数",
+      "statement": "正整数 n 是同余数，指它是三边均为有理数的直角三角形的面积；等价于椭圆曲线 E_n: y² = x³ − n²x 的秩 ≥ 1。问题是决定全部同余数。Tunnell（1983）给出只需数两个三元二次型表示数的判别法：n 是同余数则两个解数满足一个简单关系；反方向在 BSD 猜想对 E_n 成立时也对。原文还提到猜想：n ≡ 5, 6, 7 (mod 8) 时一定是同余数。",
+      "posed": "至今已决定出许多同余数和非同余数, 但是整个问题没有完全解决.",
+      "status": "claimed",
+      "progress": "随 BSD1 的声称而有了声称，同样未经同行评审。OpenAI 2026 年 12 月 19 日的稿件在应用部分写明：Tunnell 判别法的必要性来自 Coates–Wiles，充分性原先以秩猜想为条件，现在由该稿的定理 1.3（零点阶不超过秩）推出。若成立，Tunnell 判别法就是同余数的完整判据，n ≡ 5, 6, 7 (mod 8) 必为同余数也随之成立（这一步推理见原文）。这条应用写在自然语言稿件里，仓库的 Lean 说明只列了秩猜想本身；它成立与否取决于 BSD1 那份证明是否被确认。此前被确认的人工进展：Smith 2016 年的预印本（完成了 Tian、Yuan、Zhang 开始的论证）证明至少 55.9% 的无平方因子 n ≡ 5, 6, 7 (mod 8) 是同余数。维基百科 2026 年的条目仍写 Tunnell 判别法的正确性依赖 BSD 猜想，并把「n ≡ 5, 6, 7 (mod 8) 都是同余数」列为尚未无条件证明的命题。"
+    }
+  ],
+  "frontier": "（1）成书后被确认的人工进展：Bhargava–Shankar 证明椭圆曲线的平均秩至多 7/6，结合 Skinner–Urban 的岩泽主猜想等得出正比例的曲线满足 BSD；Bhargava–Skinner–Zhang（2014 年预印本）把满足秩猜想的比例提到 66% 以上；Burungale–Castella–Skinner（2024–2025）在好的寻常素数处得到零点阶 ≤ 1 时公式的 p 部分；Smith（2016 年预印本）证明至少 55.9% 的无平方因子 n ≡ 5, 6, 7 (mod 8) 是同余数。（2）2026 年 10 月：OpenAI 发布 Selmer 余秩 0、1 情形的一组稿件（秩等于余秩、Tate–Shafarevich 群有限、完整公式），未形式化；Colliot-Thélène 与 Skorobogatov 12 月的预印本沿用了其中的有限性结论。（3）2026 年 12 月 19 日：OpenAI 发布秩猜想对全部 E/Q 的证明稿和 Lean 形式化，同批还有 Tate–Shafarevich 群有限性等稿件；Lean 证明已被 Sutherland 等人独立检查通过。（4）还缺什么：自然语言证明没有经同行评审，专家尚未读完；没有查到领域学者书面确认 Lean 命题与猜想一致；首项系数公式（BSD2）在一般情形连声称都没有，低余秩情形只有未形式化的稿件。秩猜想的证明一旦在评审刊物发表或被数论学者的综述、问题列表写明已解决，BSD1 和同余数问题应改记已解决，整篇改记部分解决。",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+      "title": "OpenAI: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ（OpenAI Math Release 预印本说明页，2026-12-19 版）",
+      "year": 2026,
+      "quote": "For every elliptic curve $E$ over ℚ, the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$. The paper proves both inequalities separately",
+      "supports": "一手来源：OpenAI 稿件声称对每条 E/Q 证明了秩等于零点阶，两个不等式分别证明。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+      "title": "OpenAI: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ（OpenAI Math Release 预印本说明页，2026-12-19 版）",
+      "year": 2026,
+      "quote": "The rank equality leaves the leading coefficient undetermined in general.",
+      "supports": "该稿不确定首项系数：BSD2 的一般情形不在声称之内。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "title": "OpenAI: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ（稿件全文，2026-12-19）",
+      "year": 2026,
+      "quote": "For congruent numbers, Tunnell [55, pp. 324–325] deduced the necessity of his criterion from the work of Coates and Wiles. Its sufficiency, conditional there on the rank conjecture, follows from Theorem 1.3.",
+      "supports": "稿件声称 Tunnell 判别法的充分性由其定理 1.3 推出，即同余数问题随之解决。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/386.md",
+      "title": "OpenAI math 仓库：Lean 形式化范围说明（family 386，BSD 秩猜想与 Tate–Shafarevich 群）",
+      "year": 2026,
+      "quote": "| Birch and Swinnerton-Dyer rank conjecture for elliptic curves over ℚ | [BSD.lean](../ComparatorChallenges/BSD.lean#L53-L56) |",
+      "supports": "秩猜想有 Lean 形式化，对照命题在 BSD.lean。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "OpenAI math 仓库 README（2026 年 12 月）",
+      "year": 2026,
+      "quote": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.",
+      "supports": "稿件由未具名的内部模型生成。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "OpenAI math 仓库 README（2026 年 12 月）",
+      "year": 2026,
+      "quote": "Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly.",
+      "supports": "仓库自述：未形式化的结果可能有问题（适用于 10 月的低 Selmer 余秩公式稿）。"
+    },
+    {
+      "url": "https://quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem",
+      "title": "Konstantin Kakaes: OpenAI claims another Millennium Prize Problem (Quanta Magazine, 2026-12-21)",
+      "year": 2026,
+      "quote": "OpenAI’s manuscript is 896 pages long; it was accompanied by a formal proof in the programming language Lean totaling nearly 2.1 million lines. (That formal proof has been independently verified by Andrew Sutherland of the Massachusetts Institute of Technology, among others.) Needless to say, experts have not yet had time to unpack the proof in detail.",
+      "supports": "Lean 形式化证明已被 Sutherland 等人独立验证；专家尚未细读证明。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture",
+      "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+      "year": 2026,
+      "quote": "On 19 December 2026, OpenAI published on GitHub both a successful Lean formalization, as well as a yet to be peer-reviewed natural language proof, of the weak version of the Birch and Swinnerton-Dyer conjecture",
+      "supports": "自然语言证明尚未经同行评审。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture",
+      "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+      "year": 2026,
+      "quote": "Bhargava and Shankar proved that the average rank of the Mordell–Weil group of an elliptic curve over ℚ is bounded above by 7/6.",
+      "supports": "Bhargava–Shankar：平均秩至多 7/6（条目接着说由此得到正比例的曲线满足 BSD）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture",
+      "title": "Wikipedia: Birch and Swinnerton-Dyer conjecture",
+      "year": 2026,
+      "quote": "This leads to many explicit arithmetic phenomena which are yet to be proved unconditionally. For instance:",
+      "supports": "条目把「n ≡ 5, 6, 7 (mod 8) 都是同余数」列在尚未无条件证明的命题里（紧接这句之后的第一条）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1407.1826",
+      "title": "Bhargava, Skinner, Zhang: A majority of elliptic curves over Q satisfy the Birch and Swinnerton-Dyer conjecture (arXiv:1407.1826v2)",
+      "year": 2014,
+      "quote": "We prove that a majority (in fact, $>66\\%$) of all elliptic curves over $\\mathbb Q$, when ordered by height, satisfy the Birch and Swinnerton-Dyer rank conjecture.",
+      "supports": "按高度排序超过 66% 的椭圆曲线满足秩猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.08479",
+      "title": "Alexander Smith: The congruent numbers have positive natural density (arXiv:1603.08479v2)",
+      "year": 2016,
+      "quote": "In particular, at least 55.9% of positive squarefree integers equal to 5, 6, or 7 mod 8 are congruent numbers.",
+      "supports": "至少 55.9% 的无平方因子 n ≡ 5, 6, 7 (mod 8) 是同余数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.08479",
+      "title": "Alexander Smith: The congruent numbers have positive natural density (arXiv:1603.08479v2)",
+      "year": 2016,
+      "quote": "satisfies the full Birch and Swinnerton-Dyer conjecture for at least 41.9% of positive squarefree integers n equal to 1, 2, or 3 mod 8",
+      "supports": "同余数曲线对至少 41.9% 的 n ≡ 1, 2, 3 (mod 8) 满足完整的 BSD 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.00270",
+      "title": "Burungale, Castella, Skinner: Base change and Iwasawa Main Conjectures for GL_2 (arXiv:2405.00270v2, 2025-03-18；IMRN 已接受)",
+      "year": 2025,
+      "quote": "The aforementioned one-variable main conjectures imply the $p$-part of the conjectural Birch and Swinnerton-Dyer formula for $E$ if ${\\rm ord}_{s=1}L(E,s)\\leq 1$.",
+      "supports": "人工证明的进展：好的寻常素数 p（E[p] 不可约）处，零点阶 ≤ 1 时 BSD 公式的 p 部分。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "OpenAI math 仓库 CONTENTS.md（稿件目录，family 002，2026）",
+      "year": 2026,
+      "quote": "Proves the full Birch–Swinnerton-Dyer leading-term formula for every elliptic curve over ℚ whose full q-power Selmer group has corank zero or one for some prime q, including finiteness of the Tate–Shafarevich group.",
+      "supports": "OpenAI 10 月稿件声称在 Selmer 余秩 0、1 时证明完整的 BSD 首项公式（目录中该条没有 Lean 链接）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02859",
+      "title": "Colliot-Thélène, Skorobogatov: Hasse principles from BSD for small Selmer corank (arXiv:2612.02859v1)",
+      "year": 2026,
+      "quote": "We discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1.",
+      "supports": "OpenAI 以外的数论学者在自己的预印本里沿用了低 Selmer 余秩情形的结论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.02859",
+      "title": "Colliot-Thélène, Skorobogatov: Hasse principles from BSD for small Selmer corank (arXiv:2612.02859v1), 全文",
+      "year": 2026,
+      "quote": "Then the theorem follows from [OA1, Theorem 1.1] for p = 2 and from [OA2, Theorem 1.1] for an arbitrary prime p.",
+      "supports": "他们实际用到的是 Tate–Shafarevich 群有限性（引 OpenAI 两份稿件的定理 1.1），不是完整公式。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Congruent_number",
+      "title": "Wikipedia: Congruent number",
+      "year": 2026,
+      "quote": "Tunnell's theorem provides an easily testable criterion for determining whether a number is congruent, the correctness of which relies on the Birch and Swinnerton-Dyer conjecture.",
+      "supports": "2026 年的条目仍写 Tunnell 判别法的正确性依赖 BSD 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.09874",
+      "title": "Burungale, Flach. The conjecture of Birch and Swinnerton-Dyer for certain elliptic curves with complex multiplication（arXiv 2206.09874，Cambridge J. Math. 接受）",
+      "year": 2022,
+      "quote": "We give a complete proof of the conjecture of Birch and Swinnerton-Dyer for $E/F$, as well as its equivariant refinement formulated by Gross, under the assumption that $L(E/F,1)\\neq 0$ and that $F(E_{tors})/K$ is abelian.",
+      "supports": "复乘椭圆曲线在 L(E/F,1)≠0 时的完整 BSD 公式已被证明。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2206.09874",
+      "title": "Burungale, Flach. 同上（ar5iv 全文）",
+      "year": 2022,
+      "quote": "satisfies the assumptions of Corollary 2. In particular we obtain the following.",
+      "supports": "论文正文：有理数域上任何 L(E/Q,1)≠0 的复乘椭圆曲线都满足推论 2 的条件，即原文 Rubin 结果的情形已无 2^a3^b 的余量。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Birch and Swinnerton-Dyer conjecture；Congruent number",
+    "tinyfish（web，2026-12-01 起，2024–2026 专项）: OpenAI Lean formalized proof Birch and Swinnerton-Dyer conjecture December 2026 arithmetic tensor geometry",
+    "tinyfish（news，2026-12-19 起）: OpenAI Birch Swinnerton-Dyer rank conjecture proof Lean statement audit mathematicians reaction gap peer review Clay",
+    "lit.py arxiv: Birch Swinnerton-Dyer conjecture --sort date（2026 年 9–12 月的预印本）",
+    "lit.py fetch: github.com/openai/math 的 history.md、README.md、CONTENTS.md、lean/docs/386.md、lean/formalization.yaml、BSD 稿件 README 与 paper.pdf、低 Selmer 余秩公式稿 README；api.github.com 的 preprints 目录列表",
+    "lit.py fetch: quantamagazine.org 2026-12-21 的报道；claymath.org 的 BSD 页面；arxiv.org/abs/1407.1826、1603.08479、2405.00270；arxiv.org/pdf/2612.02859"
+  ],
+  "notes": "二审后改判（2026-12-25）：BSD2 由未解决改部分解决，整篇由未解决改部分解决。GPT、Kimi 各自盲审都把 BSD2 判部分解决；GPT 举的 Burungale–Flach 定理（复乘曲线、L(E,1)≠0 时的完整公式）已回 arXiv 摘要和全文核过，正是原文点名的 Rubin 结果的完成，属于「猜想在一类情形下已是发表的定理」。这一条靠的是人工证明的定理，与 OpenAI 的稿件无关；GPT 审 OpenAI 的证明有利益关系，BSD1 和同余数两条的档位没有因它的意见而动。Gemini、GLM 把 BSD2 判有解决声称的理由（Colliot-Thélène–Skorobogatov 沿用）此前已核过不成立，维持。1) 这条记录的结论对时间很敏感：核心声称发布于 2026-12-19，核查时只过了六天。建议一两个月后复查 BSD1 和同余数两个子问题。2) 档位怎么套的：BSD1 按规程 claimed 的门槛 (b)（完整形式化并通过机器检查；Quanta 报道 Sutherland 等人独立验证）；稿件由模型生成、没有具名的人为全文负责，所以不靠 (a)。同余数子问题记 claimed 是因为稿件明文声称 Tunnell 充分性由其定理推出，而这一步在原文里本来就是「BSD 成立则反过来也对」；但这句话在自然语言稿里，Lean 范围说明只列秩猜想，这一点拿不准，若认为必须有单独的形式化或他人沿用才算，应改记 unsolved。BSD2 记 unsolved：10 月的完整公式稿没有形式化（formalization.yaml 里按 Selmer、Birch、BSD 检索只有 12 月的秩猜想和函数域两项），Colliot-Thélène–Skorobogatov 沿用的是有限性与秩的结论而非公式，所以三条门槛都不占；他们摘要里有一句「proof by OpenAI of the BSD conjecture … of Selmer corank at most 1」，Gemini 盲审（2026-12-25，带判法全文的材料）据此按门槛 (c) 把 BSD2 判为 claimed。回到他们的论文核对：文中引的 [OA1]、[OA2] 是《The two-primary Birch–Swinnerton-Dyer formula in Selmer corank at most one》和《The Selmer converse for elliptic curves at every prime》，前者只是公式的 2 部分，后者只有秩与有限性；给出全部素因子公式的那份稿件（《Exact Birch–Swinnerton-Dyer Formula from Low Selmer Corank》）他们没有引。所以被复述和沿用的不是 BSD2 要的完整公式，(c) 不成立，维持 unsolved。利益关系：这是 OpenAI 的证明，GPT 的意见要打折，这一条以一手来源为准。3) 推断（非来源原话）：原文 BSD2 的条件 L(E,1)≠0 推出秩为 0 且 Tate–Shafarevich 群有限（Kolyvagin 定理），从而 Selmer 余秩为 0，所以 OpenAI 的低余秩公式若成立就覆盖原文的 BSD2；这是标准事实，不是引自上面的来源。4) 没有查到指出 12 月稿件有错或被撤回的来源；仓库 history.md 说被撤回的稿件会在 README 里说明，这份稿件的 README 没有这类说明。克雷研究所页面（版权年 2026）列有 2025–2026 年的讲座，没有任何关于解决的文字。检索结果里的若干聚合站和 AI 撰写的解读页（readtheupside、redreamality、i10x、hol.org、pith.science、hexagonmath 等）只当线索，没有引用。5) Bhargava–Skinner–Zhang 和 Smith 的两篇只查了 arXiv 页面，是否已正式发表没有核对，所以写作「预印本」。6) 同批发布的还有「椭圆曲线 L 函数的黎曼猜想」「数域上阿贝尔簇的 Tate–Shafarevich 群有限」「函数域上完整 BSD 公式」，以及更早的 abc 猜想、扩展黎曼猜想等稿件，与本篇无直接关系的没有展开。"
+}

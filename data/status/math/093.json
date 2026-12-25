@@ -1,0 +1,120 @@
+{
+  "id": "math-093",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "posed": "不难预见, Borel 猜想的完全解决将使人们对几何拓扑的认识跃上一个新台阶.",
+  "summary": "有一类封闭空间（非球面性闭流形，例如环面），它的“洞”的信息全部包含在基本群里。原文问：两个这样的空间如果只在较粗的意义上相同（同伦等价），是否一定在较细的意义上也相同（同胚），而且那个粗的对应能连续变形成细的对应。一、二、三维（三维限可定向）的情形是定理；五维以上，对基本群满足 Farrell–Jones 猜想的一大类流形也已证明，成书后这一类扩大了很多，但一般情形没有证明。2026 年 10 月 OpenAI 公开了一份 AI 生成的稿件，声称造出四维反例；它没有具名的人声明核对过，没有形式化验证，专家对它依赖的同批结果仍写“有待核实”，所以按现行规程仍记未解决。",
+  "frontier": "（1）五维以上：Bartels 与 Lück 证明基本群属于一个很大的群类（含双曲群和 CAT(0) 群）时猜想成立，预印本 2009 年 1 月，正式发表于 2012 年。此后做法固定下来：维数不小于 5 且基本群满足 Farrell–Jones 猜想，就有 Borel 猜想；这类群又加进了虚连通李群的任意格（Kammeyer–Lück–Rüping，2016 年发表）和曲面的映射类群（Bartels–Bestvina，2016 年预印本）等。一般的群仍不知道。（2）四维：正面结果要求基本群是 Freedman 意义下的“好群”；Davis–Hillman 2026 年 6 月的修订版写，对任何不是好群的群都还不知道，连环面乘亏格 2 曲面都不知道。2024 年 Davis、Hayden、Huang、Ruberman、Sunukjian 造出同胚而不微分同胚的四维例子，只否定光滑版本，不影响原文的同胚版本。（3）未获确认的反例：OpenAI 2026 年 10 月 4 日的稿件声称有两个闭的非球面四维拓扑流形，同伦等价而不同胚，公共基本群是双曲群；另有一个流形的自同伦等价不同伦于任何同胚。若成立，原文的一般命题被否定（只在四维）。稿件把决定性的障碍引自同批另外两份稿件，都没有 Lean 形式化；OpenAI 自己说未形式化的结果可能有问题。Krushkal 12 月 15 日称同批关于自由群的证明“有待核实”。还缺：具名专家核对全文、形式化或评审发表；有了其中之一，本条应改记有解决声称，评审刊物当作定理引用后改记已解决（否定）。（4）稳定 Borel 猜想（乘上欧氏空间后同胚）：原文提到的 Guentner–Tessera–郁国樑的结果 2010 年贴出，对任意域上一般线性群的可数子群成立。",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/paper.pdf",
+      "title": "OpenAI: Nonhomeomorphic closed aspherical four-manifolds with the same homotopy type（公司稿件库，2026-10-04）",
+      "year": 2026,
+      "quote": "Theorem 1.1. There exist closed connected aspherical topological four-manifolds M and N\nthat are homotopy equivalent but not homeomorphic.",
+      "supports": "声称的四维反例（未经确认）。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/paper.pdf",
+      "title": "OpenAI（同上）",
+      "year": 2026,
+      "quote": "The proof uses two companion constructions.",
+      "supports": "证明依赖同批的另外两份稿件。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "title": "openai/math 稿件库说明",
+      "year": 2026,
+      "quote": "Some of the unformalized results could have issues.",
+      "supports": "稿件库自己说未形式化的结果可能有问题；这一份没有附 Lean。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.25285",
+      "title": "Krushkal: 4-manifold topology: amenable groups (arXiv:2612.25285v1)",
+      "year": 2026,
+      "quote": "A proposed proof, pending verification, that nonabelian free groups are not good has recently been announced by OpenAI [O26].",
+      "supports": "四维拓扑专家 2026 年 12 月对同批障碍结果的说法：有待核实。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.21083",
+      "title": "Exotic diffeomorphisms on closed aspherical 4-manifolds (arXiv:2610.21083)",
+      "year": 2026,
+      "quote": "this is the Borel Conjecture. In contrast, examples are known of exotic pairs",
+      "supports": "稿件公开十天后的预印本仍把它当作猜想叙述。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12509",
+      "title": "Davis, Hillman: Aspherical manifolds with boundary (arXiv:2501.12509v2，2026-06-29)",
+      "year": 2026,
+      "quote": "The Borel Conjecture has been proven for a wide class of manifolds M ; it is possible, even likely, that it holds in general.",
+      "supports": "2026 年 6 月的现状：一般情形没有证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12509",
+      "title": "Davis, Hillman（同上）",
+      "year": 2026,
+      "quote": "The Borel Conjecture is not known in dimension 4 for any group that is not good.",
+      "supports": "四维的现状。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12509",
+      "title": "Davis, Hillman（同上）",
+      "year": 2026,
+      "quote": "If dim M = 3 and M is orientable, the Borel Conjecture is a consequence of Perleman’s Geometrization Theorem",
+      "supports": "三维可定向情形由几何化定理得到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12509",
+      "title": "Davis, Hillman（同上）",
+      "year": 2026,
+      "quote": "If n ≥ 5 and the Farrell-Jones Conjecture (FJC) holds in K- and L-theory for π, then the Borel Conjecture holds for M .",
+      "supports": "五维以上归结为 Farrell–Jones 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0901.0442",
+      "title": "Bartels, Lück: The Borel Conjecture for hyperbolic and CAT(0)-groups (arXiv:0901.0442；Ann. of Math. 175 (2012), 631–689)",
+      "year": 2009,
+      "quote": "We prove the Borel Conjecture for a class of groups containing word-hyperbolic groups and groups acting properly, isometrically and cocompactly on a finite dimensional CAT(0)-space.",
+      "supports": "最大的一步正面进展；预印本早于成书四个月。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.0876",
+      "title": "Kammeyer, Lück, Rüping: The Farrell-Jones conjecture for arbitrary lattices in virtually connected Lie groups (Geom. Topol. 20 (2016))",
+      "year": 2014,
+      "quote": "for arbitrary lattices in virtually connected Lie groups.",
+      "supports": "成书后群类的扩大：任意格。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.02844",
+      "title": "Bartels, Bestvina: The Farrell-Jones Conjecture for mapping class groups (arXiv:1606.02844)",
+      "year": 2016,
+      "quote": "We prove the Farrell-Jones Conjecture for mapping class groups.",
+      "supports": "成书后群类的扩大：映射类群。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.19400",
+      "title": "Davis, Hayden, Huang, Ruberman, Sunukjian: Exotic aspherical 4-manifolds (arXiv:2411.19400)",
+      "year": 2024,
+      "quote": "These provide counterexamples to a smooth analog of the Borel conjecture in dimension four.",
+      "supports": "只否定光滑版本。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1008.0884",
+      "title": "Guentner, Tessera, Yu: A notion of geometric complexity and its application to topological rigidity (arXiv:1008.0884)",
+      "year": 2010,
+      "quote": "This statement is known as the stable Borel conjecture. On the other hand, we show that the class of FDC groups includes all countable subgroups of GL(n,K), for any field K",
+      "supports": "原文提到的稳定 Borel 猜想结果。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Borel conjecture（条目没有提反例）",
+    "lit.py arxiv（按日期）: Borel conjecture aspherical manifolds（有效，看到 2026 年 11 月，没有反例或证明的论文）；2026 年起的三条多词检索返回 0 条，是全词匹配太严，不当作反面证据；Farrell-Jones Conjecture mapping class groups / arbitrary lattices；按编号取 0901.0442、2604.15462、2501.12509",
+    "tinyfish（2025-06 之后）: Borel conjecture closed aspherical manifolds topological rigidity counterexample OR proof 2026",
+    "tinyfish（2026-10-05 之后）: OpenAI counterexample Borel conjecture dimension four verified by topologists",
+    "tinyfish（2026-11-15 之后）: Krushkal amenable groups are good, OpenAI free group pending verification",
+    "tinyfish（research_paper，2023 年起）: Borel conjecture topological rigidity aspherical manifolds still open survey",
+    "lit.py fetch: openai/math 的 CONTENTS、README、history、lean/docs/320（404，没有这个文件）"
+  ],
+  "notes": "只立一个命题，不拆子问题。整数 Novikov 猜想、稳定 Borel 猜想在原文里只作为 Borel 猜想的推论和已有进展提到，原文没有说它们尚未证明，不单列。原文没有逐字写“尚未证明”，posed 取的是“完全解决将……”那一句，它表明作者认为还没有完全解决。\nOpenAI 反例不记 claimed 的理由，逐条对照三条门槛：(a) 稿件只署公司名，没有具名的人声明核对过全文；(b) CONTENTS 的第 320 族没有 Lean 链接，lean/docs/320.md 不存在；(c) 没有查到作者以外的论文复述或沿用这一条定理。Goel 2026-12-14 的稿件（hexagonmath.org 2612.02018）沿用的是同批另外的稿件，讲的是四维手术猜想，自述主要由 AI 完成，而且只有十来天，不算。若认为公司署名就算“有人负责”，本条会变成 claimed（否定）；这是最可能被反对的一点。稿件我读了引言、定理和证明策略，没有逐步核对。来源是公司公开的论文形式稿件，不是公告。Goel 的稿件写明用过 Claude，核查者自己也是 Claude，特此说明。\n成书时的基线：Bartels–Lück 的预印本 2009 年 1 月已贴出，比原书早四个月，原文没有提到，不算成书后的首次进展。\npostcutoff.com、aiproofwatch.com、whataifound.org 只当线索，没有引用；其中 postcutoff 写到 2026-12-24 为止没有公开的专家核对。"
+}

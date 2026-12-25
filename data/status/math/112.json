@@ -1,0 +1,98 @@
+{
+  "id": "math-112",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "李群描述连续的对称性，它的「酉表示」是把这种对称性实现为保持长度的线性变换的方式，量子力学和数论都要用。原文问：对每个约化实李群，能不能把所有不可约的酉表示完整地列出来？至今没有做到。成书后有几项大进展：2012 年有了一套判断表示是否为酉表示、并能写成软件的有限算法；2024 年的预印本证明了把搜索范围压到一个有限区域的 FPP 猜想；2026 年的预印本声称证明 Arthur 预言的一大批表示确实是酉的。但这一领域的带头人 Vogan 2026 年 6 月仍说，还没有令人满意的完整描述。",
+  "posed": "约化实李群的不可约酉表示分类是当今数学研究中一个尚未完全解决的重要课题.",
+  "frontier": "（1）算法：Adams、van Leeuwen、Trapa、Vogan（2012 年预印本，Astérisque 2020）给出计算约化实李群不可约酉表示集合的有限算法，由 Atlas 软件实现。（2）缩小范围：Davis 与 Mason-Brown（2024 年预印本，检索结果显示已在 Duke Math. J. 网站登出）证明 FPP 猜想，酉表示的判定归结到有限个紧多面体上的计算；Vogan 2024 年的讲稿列出了多个中小秩群的计算时间，并估计分裂 E8 要算出数百万个面。（3）新的理论工具：Davis 与 Vilonen（2023）证明，对实无穷小特征的表示，是否为酉表示可以从 Hodge 滤过读出；Davis 与 Mason-Brown（2025）由此证明几类幂单表示的酉性，与轨道方法的预言一致。（4）Barbasch、Ma、Sun、Zhu 对实典型群构造并分类特殊幂单表示，证明它们都是酉表示；Adams、Ionov、Mason-Brown、Vogan（2026 年 6 月预印本）声称证明所有 Arthur 包都由酉表示组成。（5）还缺什么：对所有约化群都适用的、概念清楚的完整分类。Miller 2026 年 8 月的文章称它是李群表示论中最后一个重大的未解决问题。",
+  "evidence": [
+    {
+      "url": "https://math.mit.edu/~dav/seville26HO.pdf",
+      "title": "Vogan: Unitary representations of (real) reductive groups（塞维利亚讲稿，2026 年 6 月 22–26 日）",
+      "year": 2026,
+      "quote": "Still no satisfactory complete description of this set.",
+      "supports": "上一句说的是约化实李群的 unitary dual：至今没有令人满意的完整描述。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.11355",
+      "title": "Miller: Non-unitarity outside the fundamental parallelepiped（arXiv:2608.11355v1，2026-08-11）",
+      "year": 2026,
+      "quote": "The unitary dual problem is the last major unsolved problem in the repre- sentation theory of Lie groups.",
+      "supports": "领域学者写明问题仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.2192",
+      "title": "Adams, van Leeuwen, Trapa, Vogan: Unitary representations of real reductive groups (arXiv:1212.2192; Astérisque, 2020)",
+      "year": 2012,
+      "quote": "We present a finite algorithm for computing the set of irreducible unitary representations of a real reductive group G.",
+      "supports": "成书后的里程碑：有限算法。"
+    },
+    {
+      "url": "https://liegroups.org/talks/seville.pdf",
+      "title": "Adams: The Hard Parts of the Atlas Algorithm（塞维利亚讲稿，2026 年 6 月）",
+      "year": 2026,
+      "quote": "If π is an irreducible representation there is a finite algorithm to determine if π is unitary.",
+      "supports": "上文注明定理归 Adams-van Leeuwen-Trapa-Vogan 2020；同一讲稿把「给出计算 unitary dual 的算法」仍列为目标。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.01372",
+      "title": "Davis, Mason-Brown: The FPP Conjecture for Real Reductive Groups (arXiv:2411.01372; Duke Math. J.)",
+      "year": 2024,
+      "quote": "we prove the FPP conjecture, giving a strong upper bound on the unitary dual of a real reductive group",
+      "supports": "给出酉表示范围的强上界。"
+    },
+    {
+      "url": "https://math.mit.edu/~dav/lusztig24HO.pdf",
+      "title": "Vogan: The FPP conjecture and computing the unitary dual（讲稿，2024 年 11 月 9–11 日）",
+      "year": 2024,
+      "quote": "First, expect several million FPP unitary faces.",
+      "supports": "上文说的是分裂 E8：计算规模的估计，当时还没有算完。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.13215",
+      "title": "Davis, Vilonen: Unitary representations of real groups and localization theory for Hodge modules (arXiv:2309.13215)",
+      "year": 2023,
+      "quote": "can be read off from a canonical filtration, the Hodge filtration",
+      "supports": "酉性的 Hodge 判据（实无穷小特征）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14794",
+      "title": "Davis, Mason-Brown: Hodge theory, intertwining functors, and the Orbit Method for real reductive groups (arXiv:2503.14794)",
+      "year": 2025,
+      "quote": "the Hodge filtration coincides with the quantization filtration predicted by the Orbit Method",
+      "supports": "原文第 (7) 节讲的轨道方法与幂单表示：几类幂单表示上的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.05552",
+      "title": "Barbasch, Ma, Sun, Zhu: Special unipotent representations of real classical groups: construction and unitarity (arXiv:1712.05552)",
+      "year": 2017,
+      "quote": "We classify all special unipotent representations of $G$ attached to",
+      "supports": "实典型群的特殊幂单表示：构造、分类与酉性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.01609",
+      "title": "Adams, Ionov, Mason-Brown, Vogan: The Unitarity of Arthur Packets for Real Reductive Groups (arXiv:2606.01609)",
+      "year": 2026,
+      "quote": "In this paper, we prove this conjecture in general.",
+      "supports": "声称证明所有 Arthur 包都由酉表示组成（预印本）。"
+    },
+    {
+      "url": "https://liegroups.org/papers/montreal/montreal.pdf",
+      "title": "Vogan 讲、Adams 记录：计算 unitary dual 的讲义（蒙特利尔，2002 年 8 月 18 日稿）",
+      "year": 2002,
+      "quote": "In the absence of the conjecture there is still a finite algorithm to compute",
+      "supports": "成书前的基线：原则上的有限算法 2002 年已写出，而原文仍称分类尚未完全解决。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Unitary representation（条目仍称 unitary dual 的描述是重要的未解决问题）；中文 酉表示（没有对应条目）",
+    "tinyfish（中文）: 约化李群 不可约酉表示 分类 酉对偶 进展 Arthur 幂单表示",
+    "lit.py arxiv: unitary dual real reductive groups；FPP conjecture unitary；Hodge theory unitary representations real groups；unipotent representations orbit method real reductive；unitary dual exceptional group（均按日期排序）；--id 1212.2192、2411.01372",
+    "tinyfish（2024-01-01 之后）: unitary dual of real reductive groups classification solved OR complete OR remains open Atlas FPP conjecture E8",
+    "tinyfish（2025-01-01 之后）: unitary dual real reductive group problem still open 2026 algorithm exceptional E8 F4 E7 determined atlas",
+    "lit.py fetch: Vogan 2024、2026 年讲稿，Adams 2026 年讲稿，Atlas 网站上的蒙特利尔讲义，arXiv 2608.11355"
+  ],
+  "notes": "原文写明没有解决的只有开头一句（完整分类），所以整篇只有一个问题，不拆子问题。\n最容易有不同意见的一点：原文第 (4) 节说「进一步确定这些 Hermite 型是否正定是不可约酉表示分类的关键，也是最困难的地方」。有了有限算法之后，对给定的一个表示，这件事原则上可以判定。若把它单列并记已解决，整篇会变成部分解决。这里没有单列，因为它是同一个分类问题的一步；领域学者在有了算法之后仍称整个问题未解决；而且原则上可算这一点成书前就有：Vogan 2002 年 6 月的蒙特利尔讲座（Adams 记录，2002 年 8 月稿）已写到，不靠猜想也有计算 unitary dual 的有限算法。成书后新的是 2012 年那套可以实际实现的算法。\n个别群的完整分类（如 Vogan 1986 年对 GL(n)）是成书前的结果。原文没有点名任何具体的群，所以不立子问题。原文第 (7) 节关于幂单表示和轨道方法只是说「提供了一个有力工具」，没有说哪件事没做到，进展写进 frontier。\n有的百科类网站称 Atlas 软件已算到 E7，E8 仍在算；没有在一手来源里核到，没有写进判定。Duke Math. J. 的发表信息和 Astérisque 的卷号、年份：前者来自检索结果中的期刊页，后者见 Adams 讲稿和检索结果，都没有打开期刊页。"
+}

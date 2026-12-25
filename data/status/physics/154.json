@@ -1,0 +1,191 @@
+{
+  "id": "physics-154",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文列了氮化铟（InN）的六个疑难：高浓度电子从哪来、带隙为何差别那么大、掺铟的氮化镓为何发光特别亮、超导、巨大磁阻和金属性电导的机理。其中带隙一项现在已有通行答案（本征带隙约 0.65 eV，旧值 1.9 eV 主要是电子太多造成的表观偏高），但主流答案在成书前后就已形成，不算成书后的突破。其余几项仍有分歧：2026 年的论文仍说氢在其中的作用没有弄清，电子来源列着好几种候选；超导是材料本身的还是铟杂相带来的，两种说法都有。",
+  "subproblems": [
+    {
+      "name": "未掺杂 InN 高浓度电子的来源",
+      "statement": "未掺杂 InN 薄膜都呈 n 型、电子浓度很高（10^17～10^21 每立方厘米），是什么施主缺陷提供了这些电子。",
+      "posed": "人们自然会问这些高浓度电子是从哪里来的？是什么施主缺陷提供了这些电子？关于该问题，理论预言与实验测量矛盾、不同的实验给出不同的甚至相互冲突的结果，引起学术界目前的广泛争议。",
+      "status": "unsolved",
+      "progress": "候选仍有好几种。2016 年在高质量样品上看到体内电子密度只由掺杂决定、解理面没有电子积累，说明高电子浓度不是 InN 的本性，而是杂质、缺陷和表面偏离化学配比造成的。但到底是哪一种：2026 年的论文仍列出氮空位及复合体、氢和氧杂质、穿透位错几类，并称氢的作用没有弄清；它的硬 X 射线光电子谱显示施主型和受主型的氢同时存在。2019 年还有计算专门研究螺位错的贡献。"
+    },
+    {
+      "name": "InN 带隙为何在 0.6～2.3 eV 之间变化",
+      "statement": "不同样品测出的 InN 带隙从 0.6 到 2.3 eV 不等，真正原因是什么，是不是缺陷造成的。",
+      "posed": "目前，InN 带隙变化的真正物理原因仍然是不清楚的，引起强烈争议。",
+      "status": "unsolved",
+      "progress": "数值上已有定论：本征带隙约 0.65 eV，旧值 1.9 eV 被当作错误值。通行解释是莫斯—伯斯坦效应：电子太多、把导带底填满，吸收边就向高能移。2020 年的论文直接说早期劣质样品被氧大量无意掺杂，带隙因此长期被高估；2014 年的博士论文在自己的样品上也得到同样结论。但这个答案的主体在 2002—2009 年已经提出（见 notes），原文引的是当时持异议的一方，所以按规程不算成书后的解决。细节仍有说法不一：2014 年的论文称氧化物说是有争议的理由之一，并在自己的样品上排除了它；早年低电子浓度、高带隙的溅射样品则一直没有被重复出来。"
+    },
+    {
+      "name": "掺入少量铟为何极大提高氮化镓的发光效率",
+      "statement": "是富铟团簇、In-N-In 原子链，还是量子阱厚度涨落等造成激子局域化，从而提高发光效率。",
+      "posed": "关于该问题，目前仍然是在强烈争论当中 $^{[3,4]}$ 。",
+      "status": "unsolved",
+      "progress": "各家都同意「载流子被局域住」是关键，但局域的具体来源没有统一。2019 年的论文回顾说，解释从 V 形坑、铟团簇、铟锯齿链到单个铟原子的电子环境都有。2017 年有计算以合金成分的随机涨落作为局域来源，说明它能同时影响辐射和俄歇复合。2019 年的论文说，铟镓氮在技术上的成功一开始就伴随着「高发光效率的确切物理来源是什么」这个基本问题，它自己找到了与铟有关的原子组合使载流子局域的光学信号，称这是在为一般理解铺路。"
+    },
+    {
+      "name": "InN 超导电性的起因",
+      "statement": "某些 InN 样品在 3 K 以下超导，机理是什么；原文认为 Inushima 的 In-In 链模型不能令人信服。",
+      "posed": "因此，Inushima 的 2u 参数模型是不能令人信服的。",
+      "status": "unsolved",
+      "progress": "连「是不是 InN 本身的性质」都没有统一。成书前（2008 年）的工作认为超导只见于带氧杂质的样品，不是本征的；2019 年 Song 等用盐酸腐蚀去掉铟和氧化铟杂相后仍看到超导相变；同年 Pal 等发现超导电子很可能局限在比膜薄得多的一层里；2024 年栅压实验认为决定转变温度的主要是载流子浓度而不是无序。"
+    },
+    {
+      "name": "InN 巨大正磁阻的机理",
+      "statement": "约 0.15 T 磁场、4 K 以下，InN 出现高达 10^6 % 的正磁阻，机理是什么。",
+      "posed": "与传统的巨磁阻材料不同，它的机理是不清楚的。",
+      "status": "unsolved",
+      "progress": "2010 年俄罗斯约飞研究所等单位的论文声称证明了 InN 外延膜的大横向磁阻来自自发形成的金属铟纳米颗粒，并给出金属—半导体复合材料模型。但它讲的是不饱和的横向磁阻，只读到摘要，无法确认与原文引用的低场、10^6 % 的效应是同一个现象；也没有查到别的小组确认。"
+    },
+    {
+      "name": "一些 InN 样品金属性电导的机理",
+      "statement": "一些 InN 样品表现出金属性电导，机理是什么。",
+      "posed": "(6) 一些 InN 样品表现出金属性电导 $^{[9]}$ ，其机理目前也是不清楚的。",
+      "status": "undetermined",
+      "progress": "没有查到成书后专门回答这一问题的文章。相关线索有两条：InN 通常是电子浓度很高的简并半导体；样品里会析出金属铟颗粒，影响输运。两者能否解释原文所指的样品，没有找到明确说法。"
+    }
+  ],
+  "frontier": "（1）2016 年在当时质量最高的 InN 上证明解理面和体内都没有电子积累，作者认为 InN 与其他 III-V 族半导体并无两样，以前报告的奇特现象来自结晶差、表面分解、偏离化学配比或铟覆盖层。（2）带隙约 0.65 eV 已是既成知识，表观高带隙主要归因于莫斯—伯斯坦效应。（3）电子的具体施主仍未分清，2026 年的新实验提示氢同时以施主和受主两种形态存在。（4）超导：本征与否两说并存，2024 年已能用栅压把转变温度调动约 10%。（5）磁阻：2010 年提出铟纳米颗粒解释，未见独立确认。（6）铟镓氮发光：载流子局域化是常用解释，近年有计算以随机合金涨落作为局域来源，具体来源仍在研究。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.94.245201",
+      "title": "Eisele et al.: Intrinsic electronic properties of high-quality wurtzite InN (Phys. Rev. B 94, 245201，摘要页)",
+      "year": 2016,
+      "quote": "The bulk electron density is governed solely by dopants. Hence, we conclude that InN acts similarly to the other III-V semiconductors and previously reported intriguing effects are related to low crystallinity, surface decomposition, nonstoichiometry, and/or In adlayers.",
+      "supports": "高质量样品没有奇特性质，以前的反常来自缺陷、偏离化学配比等。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.17401",
+      "title": "Kobayashi et al.: Coexistence of Donor and Acceptor Hydrogen States in n-Type InN (arXiv:2606.17401v2)",
+      "year": 2026,
+      "quote": "its role is in n-type InN remains unresolved",
+      "supports": "2026 年：氢在 n 型 InN 中的作用仍未弄清。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.17401",
+      "title": "Kobayashi et al.: Coexistence of Donor and Acceptor Hydrogen States in n-Type InN (arXiv:2606.17401，PDF)",
+      "year": 2026,
+      "quote": "Possible origins of the residual n include point defects [N vacancy (VN) and dopant complexes] [21, 22, 23], extrinsic impurities (H, O, etc) [24, 25, 26, 27], and threading dislocations [28, 29].",
+      "supports": "残余电子的来源仍列为几种「可能」。"
+    },
+    {
+      "url": "https://doi.org/10.1039/c9cp02062d",
+      "title": "Belabbas et al.: Core properties and the role of screw dislocations in the bulk n-type conductivity in InN (Phys. Chem. Chem. Phys.，题录摘要)",
+      "year": 2019,
+      "quote": "have been carried out to investigate the role of screw dislocations in the bulk n-type conductivity which is usually observed in indium nitride.",
+      "supports": "2019 年仍在研究螺位错对 n 型电导的贡献。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530746/",
+      "title": "Alam et al.: Bandgap and refractive index estimates of InAlN and related nitrides across their full composition ranges (Scientific Reports 10, 16205)",
+      "year": 2020,
+      "quote": "This for a long while was overestimated due to a strong blueshift of the apparent bandgap due to the Moss–Burstein effect in early poor-quality InN layers. These samples were heavily unintentionally doped with oxygen",
+      "supports": "1.9 eV 的旧值被当作错误值，原因归为氧掺杂造成的莫斯—伯斯坦效应。"
+    },
+    {
+      "url": "https://doi.org/10.1063/1.3155798",
+      "title": "Wu: When group-III nitrides go infrared: New properties and perspectives (J. Appl. Phys., 2009, 综述摘要)",
+      "year": 2009,
+      "quote": "A major breakthrough in 2002, stemming from much improved quality of InN films grown using molecular beam epitaxy, resulted in the bandgap of InN being revised from 1.9 eV to a much narrower value of 0.64 eV.",
+      "supports": "成书时的基线：带隙修正为 0.64 eV 在成书前后已写进综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0401306",
+      "title": "Wei, Carrier: Band structure parameters of the nitrides: The origin of the small band gap of InN",
+      "year": 2004,
+      "quote": "predict that the band gap for InN is 0.8 +/- 0.1 eV, which is much smaller than previous experimental value of approx. 1.9 eV",
+      "supports": "成书前（2004 年）理论已给出窄带隙，并把 1.9 eV 称作以前的实验值。"
+    },
+    {
+      "url": "https://libjncir.jncasr.ac.in/xmlui/bitstream/handle/10572/2970/8903.pdf?sequence=1&isAllowed=y",
+      "title": "Tangi: Kinetically controlled growth of InN thin films by MBE and their structural, optical and electronic properties (JNCASR 博士论文)",
+      "year": 2014,
+      "quote": "proposed that the band gap is much higher than the recently accepted value of ≈0.64eV",
+      "supports": "Butcher 等人是主张带隙更高的异议方，主流接受的值是约 0.64 eV。"
+    },
+    {
+      "url": "https://libjncir.jncasr.ac.in/xmlui/bitstream/handle/10572/2970/8903.pdf?sequence=1&isAllowed=y",
+      "title": "Tangi: Kinetically controlled growth of InN thin films by MBE and their structural, optical and electronic properties (JNCASR 博士论文)",
+      "year": 2014,
+      "quote": "One of the contentious reasons given in the literature, for the observed high band gap, is the formation of indium oxide or indium oxynitride which have higher band gap values.",
+      "supports": "2014 年：氧化物造成高带隙的说法仍被称为有争议。"
+    },
+    {
+      "url": "https://link.aps.org/pdf/10.1103/PhysRevX.9.031030",
+      "title": "Callsen, Butté, Grandjean: Probing alloy formation using different excitonic species: the particular case of InGaN (Phys. Rev. X 9, 031030)",
+      "year": 2019,
+      "quote": "All explanations share the common idea",
+      "supports": "引言回顾：对铟镓氮高效率的几种解释都归到载流子局域化（PDF 双栏交错，只截取这一段）。"
+    },
+    {
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.9.031030",
+      "title": "Callsen, Butté, Grandjean: Probing alloy formation using different excitonic species: the particular case of InGaN (Phys. Rev. X 9, 031030)，文章页通俗摘要",
+      "year": 2019,
+      "quote": "Charge-carrier localization, in which charges become immobilized, is commonly invoked to explain this phenomenon.",
+      "supports": "载流子局域化是对铟镓氮高发光效率的常用解释。"
+    },
+    {
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.9.031030",
+      "title": "Callsen, Butté, Grandjean: Probing alloy formation using different excitonic species: the particular case of InGaN (Phys. Rev. X 9, 031030)，文章页通俗摘要",
+      "year": 2019,
+      "quote": "In particular, we identify the optical signatures of indium-related atomic assemblies in InGaN that lead to charge-carrier localization, hence paving the way to a general understanding of alloys on the nanoscale.",
+      "supports": "2019 年：找到与铟有关的原子组合造成局域化的光学信号，但只称在为一般理解铺路。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.06009",
+      "title": "Jones et al.: Impact of carrier localization on recombination in InGaN quantum wells (Appl. Phys. Lett. 111, 113501)",
+      "year": 2017,
+      "quote": "We examine the effect of carrier localization due to random alloy fluctuations on the radiative and Auger recombination rates in InGaN quantum wells",
+      "supports": "近年的模拟以随机合金涨落作为局域化来源。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0802.2126",
+      "title": "Kadir et al.: Non-intrinsic superconductivity in InN epilayers: role of Indium Oxide (Solid State Commun. 146, 361)",
+      "year": 2008,
+      "quote": "superconductivity is not intrinsic to InN and is seen only in samples that show traces of oxygen impurity",
+      "supports": "成书前的一方：InN 超导不是本征的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.02253",
+      "title": "Song et al.: Observation of superconducting phase transition in InN (arXiv:1903.02253)",
+      "year": 2019,
+      "quote": "The possible connection with those chemical-unstable phase separated inclusions, like metallic indium or In2O3, was removed by HCl acid etching.",
+      "supports": "2019 年的另一方：去掉铟和氧化铟杂相后仍测到超导相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.09607",
+      "title": "Barik et al.: Gate voltage modulation of the superconducting state in a degenerate semiconductor (arXiv:2406.09607)",
+      "year": 2024,
+      "quote": "suggesting that the primary determinant of the transition temperature in InN is carrier density, rather than",
+      "supports": "2024 年：转变温度主要由载流子浓度决定。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6668/aaed8f/meta",
+      "title": "Pal et al.: Experimental evidence of a very thin superconducting layer in epitaxial indium nitride (Supercond. Sci. Technol. 32, 015009)",
+      "year": 2019,
+      "quote": "This indicates that the superconducting electrons are most likely confined to a layer much thinner than the thickness of the InN film.",
+      "supports": "超导电子很可能局限在很薄的一层。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.82.245204",
+      "title": "Komissarova et al.: Large magnetoresistance effect in InN epilayers (Phys. Rev. B 82, 245204，摘要页)",
+      "year": 2010,
+      "quote": "It is proved that the origin of the TMR effect in InN epilayers is the presence of spontaneously formed In nanoparticles.",
+      "supports": "2010 年：作者称大横向磁阻来自铟纳米颗粒。"
+    }
+  ],
+  "searches": [
+    "tinyfish（论文，2012 年起）: InN review unintentional n-type conductivity origin hydrogen nitrogen vacancy dislocations band gap",
+    "tinyfish（论文，2010 年起）: superconductivity in InN origin intrinsic or indium inclusions",
+    "tinyfish（论文，2015 年起）: origin of high efficiency InGaN quantum wells carrier localization random alloy fluctuations indium clusters",
+    "tinyfish（论文，2008 年起）: InN thin film large positive magnetoresistance low temperature mechanism",
+    "tinyfish 两条关于带隙争议的检索：一条返回 0 条，一条返回 JNCASR 博士论文等 5 条",
+    "lit.py arxiv（按日期排序，专查 2024–2026 年）: InN band gap（得 2606.17401）；InN superconductivity indium（得 2406.09607）；indium nitride；InN electron accumulation surface；InGaN quantum wells carrier localization",
+    "lit.py arxiv: InN metallic conductivity（无相关结果）；InN magnetoresistance（0 条）"
+  ],
+  "notes": "（1）题名「缺陷支配氮化铟的基本性质吗」，原文结尾自己答了「实验和理论都表明缺陷支配」，不单列。（2）带隙一条最拿不准：答案现在通行，但基线在成书前——2002 年把带隙修正到约 0.65 eV，2004 年的理论论文已预言约 0.8 eV，J. Wu 的长篇综述 2009 年发表（月份没有核实），莫斯—伯斯坦解释 2014 年的论文已称为「普遍接受」；原文文献 [2] 的作者 Butcher 是当时主张带隙更高的一方。按规程「成书前已有的答案不算成书后的进展」，不记已解决，也不拿它把整篇抬成部分解决；若复审认为应记已解决，整篇会变成部分解决。（3）磁阻一条：Komissarova 等人自称「证明」，但讲的是不饱和横向磁阻，原文引的 Liang 2007 只读到摘要：0.15 T 低磁场下的巨大正磁阻，强烈依赖温度，没有给出机理；两篇摘要都不足以断定是同一现象，所以不记声称。（4）「超导体到绝缘体转变」是现象，不单列。（5）没读到的：2026 年 Nature Reviews Physics 的氮化镓发光二极管综述（503，网页存档也没有），检索摘录里说到「没有完全共识」，因为没读到上下文不作证据；Ivanov 等 2014 年 InN 综述（被拦）；Song 2019 的 Scientific Reports 正式版（503，用的是 arXiv 版）；Belabbas 2019 只读到题录里的一句摘要。（6）推断：2016 年 Eisele 等人的结论（反常现象来自低结晶质量、偏离化学配比等）与原文「缺陷支配」的判断方向一致，这是核查者的看法，不是文献原话。（7）铟镓氮一条证据偏薄，近年综述没有读到，依据是 2019 年论文的回顾和 2017 年的计算。"
+}

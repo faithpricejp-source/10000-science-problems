@@ -1,0 +1,118 @@
+{
+  "id": "physics-179",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：给氧化物薄膜加电脉冲，电阻会可逆地大幅改变、断电后还能保持，这是什么机制造成的；并说材料制备和稳定性还没过关。今天的大框架是：电场推动氧空位（氧离子）迁移，从而改变电阻，这个想法成书前就已提出。但氧空位到底怎样改变电子输运，仍没有定论：2025 年关于原文主角镨钙锰氧（PCMO）的综述说这一点「仍不清楚」，2026 年关于掺铌钛酸锶的综述说物理起源「仍有争议」。应用方面，电阻存储器已有英飞凌、台积电等厂商提供产品技术，但基于 PCMO 这种界面型机制的器件还没有大规模进入商品。",
+  "subproblems": [
+    {
+      "name": "巨电致电阻效应的物理机制",
+      "statement": "原文列出强关联、空间电荷限流、界面能带弯曲引起的金属-绝缘体相变、界面缺陷等多种设想，说没有令人满意的实验结果和统一模型。究竟是什么机制？",
+      "posed": "CER 效应的物理机制目前尚不清楚。",
+      "status": "unsolved",
+      "progress": "大框架今天已有通行答案，但主要工作在成书前：氧离子（空位）扩散模型 2006 年贴出、2007 年发表于 PRL，做的正是原文说的 PCMO 薄膜；2025 年的 PCMO 综述讨论的各种开关机制都以氧空位移动（价态变化机制）为基础。框架之内仍未闭合：氧空位进出之后怎样改变输运，文献里有多种机制，综述的结论是起作用的机制取决于材料搭配，几种机制还可能并行，并说氧空位怎样改变电子输运和能带结构仍不清楚。原文点名的另一种材料掺铌钛酸锶，2026 年的综述说物理起源仍有争议（电荷俘获、氧空位迁移、隧穿、界面氧化还原、导电细丝等），作者自己提出以界面层为中心的统一框架，还没有查到别人的确认。"
+    },
+    {
+      "name": "纳米尺度材料与结构的制备和稳定性",
+      "statement": "原文：纳米尺度 CER 材料和结构的制备技术还处于探索阶段，稳定性问题有待解决。没有给出达到什么稳定程度算解决。",
+      "posed": "目前的研究还处于探索阶段，尤其是稳定性问题有待解决。",
+      "status": "open_direction",
+      "progress": "电阻存储器总体上已从探索走到成熟工艺：2025 年的综述称它是已在 CMOS 兼容芯片上广泛演示的成熟稳固的技术，英飞凌、台积电、Weebit Nano 等提供面向边缘设备的产品技术。这主要是细丝型器件。PCMO 这类界面型器件尚未在商品中大规模使用，可靠性分析缺少统计基础，保持性较差、读扰动较明显；电阻的随机涨落仍是存算一体应用的主要限制之一。"
+    }
+  ],
+  "frontier": "（1）机制：氧空位迁移的框架已成为 PCMO 器件讨论的共同基础，但氧空位如何改变隧穿势垒、能带和迁移率仍无定论；掺铌钛酸锶的机制仍有争议。2026 年 8 月的预印本综述提出以非本征界面层的形成和演化来统一各种说法，是作者一方的主张。（2）应用：电阻存储器在独立式和嵌入式非易失存储上都有芯片级演示，并有厂商提供产品技术；以 PCMO 等氧空位界面型机制工作的器件还没有大规模商用。（3）还缺什么：能覆盖不同材料的统一定量模型，以及 PCMO 器件大样本的可靠性统计。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "It is still not clear how oxygen vacancies change the electronic transport and how they change the band structure in detail.",
+      "supports": "2025 年综述：氧空位怎样改变电子输运和能带结构仍不清楚。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "We must conclude that the relevant switching mechanism depends on the material selection in the MOP stacks. Further, different mechanisms can work in parallel; thus one does not necessarily have to dominate.",
+      "supports": "没有单一机制：取决于材料搭配，且可并行。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "are based on the valence change mechanism (VCM), which is caused by the movement of oxygen vacancies from the PCMO into the tunnel oxide during the SET and vice versa for the RESET",
+      "supports": "综述讨论的开关机制都以氧空位移动为基础（大框架）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.23430",
+      "title": "Broyles, Krenkel, Barrows, Kunwar, Chen et al.: Resistive Switching and Neuromorphic Computing in Metal/Nb:SrTiO3 (arXiv:2608.23430)",
+      "year": 2026,
+      "quote": "Despite more than two decades of research, the physical origin of RS remains controversial, with proposed mechanisms including charge trapping and detrapping, oxygen vacancy migration, tunneling, interfacial redox reactions, and conductive filament formation.",
+      "supports": "2026 年综述：掺铌钛酸锶电阻开关的物理起源仍有争议。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.23430",
+      "title": "Broyles, Krenkel, Barrows, Kunwar, Chen et al.: Resistive Switching and Neuromorphic Computing in Metal/Nb:SrTiO3 (arXiv:2608.23430)",
+      "year": 2026,
+      "quote": "many experimental observations can be understood within a unified framework centered on the formation and evolution of an extrinsic interfacial layer at the metal/Nb:STO interface",
+      "supports": "同一综述作者自己提出的统一框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0602507",
+      "title": "Nian, Strozier, Wu, Chen, Ignatiev: Evidance for an Oxygen Diffusion Model for the Electric Pulse Induced Resistance Change Effect in Oxides (Phys. Rev. Lett. 98, 146403, 2007)",
+      "year": 2006,
+      "quote": "An oxygen diffusion model with the oxygen ions (vacancies) as the active agent is proposed for the non-volatile resistance switching effect in PCMO.",
+      "supports": "成书前的基线：氧扩散模型 2006 年已提出。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "Today, companies such as Infineon, TSMC and Weebit Nano are offering their ReRAM technology for the edge device market",
+      "supports": "电阻存储器已有厂商提供产品技术。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "devices with area-dependent switching mechanisms based on oxygen vacancies, such as PCMO-based devices, have not yet been used on a large scale in commercial products.",
+      "supports": "PCMO 等界面型器件尚未大规模商用。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "Today, any analysis of the reliability criteria of PCMO-based devices lacks a statistical basis.",
+      "supports": "PCMO 器件的可靠性分析缺少统计基础。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257465/",
+      "title": "Buczek, Moos, Gutsche, Menzel et al.: Pr1–xCaxMnO3-Based Memristive Heterostructures: Basic Mechanisms and Applications (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "the lack of Joule heating, which enables gradual switching, is accompanied by reduced switching speed, poorer retention and more pronounced read disturbance.",
+      "supports": "多数 PCMO 器件保持性较差、读扰动较明显。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12203480/",
+      "title": "Ielmini, Pedretti: Resistive Switching Random-Access Memory (RRAM): Applications and Requirements for Memory and Computing (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "RRAM is today a consolidated technology that has been extensively demonstrated in CMOS-compatible chips, for both stand-alone and embedded NVM",
+      "supports": "电阻存储器总体已是成熟稳固的技术。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12203480/",
+      "title": "Ielmini, Pedretti: Resistive Switching Random-Access Memory (RRAM): Applications and Requirements for Memory and Computing (Chemical Reviews 2025)",
+      "year": 2025,
+      "quote": "a key RRAM limitation for DNN inference accelerators is the stochastic variation and fluctuation of resistance",
+      "supports": "电阻的随机涨落仍是存算一体应用的主要限制。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2017 年起）: resistive switching mechanism Pr1-xCaxMnO3 oxygen vacancy migration interface review consensus valence change memory",
+    "tinyfish（research_paper，2023 年起，查 2024–2026 年进展）: resistive random access memory review reliability variability retention remaining challenges switching mechanism not fully understood commercial embedded RRAM",
+    "lit.py arxiv: resistive switching mechanism oxide review（按日期排序）；RRAM variability retention review（按日期排序）；resistance switching perovskite oxide oxygen vacancy diffusion（找成书前的基线）",
+    "lit.py fetch: PMC12257465、PMC12203480、arxiv.org/pdf/2608.23430；lit.py wiki（中文）可变电阻式内存（未命中相关条目）"
+  ],
+  "notes": "判法：机制一条，大框架（氧空位迁移）的关键工作在 2006–2007 年，早于成书，不算成书后的进展；原文没有列出这一设想，只写了「界面缺陷」等。若按今天有没有公认答案判，这条是 solved，整篇会变成 partially_solved（另一条是 open_direction）。保留意见：上面一句只对大框架成立；原文要的是能解释这一效应的「统一模型」，近年两篇综述分别说「仍不清楚」「仍有争议」，按规程「综述说法不一」这条仍应记 unsolved，没有套用「细节未决不影响 solved」那句。confidence 记 medium 就是因为这一点。稳定性一条原文没有给完成判据，记 open_direction；电阻存储器商用是里程碑，而且主要是细丝型器件（「主要是细丝型」是我的归纳：综述把 PCMO 界面型与商用产品对举），不等于原文说的 PCMO 效应的稳定性已解决。原文列举的各种简单二元氧化物没有逐一查。Dittmann、Menzel、Waser 2021 年的价态变化机制长综述（Advances in Physics，tandfonline.com）和 Lanza 等 2023 年的 Nature Electronics 文章被站点拦截或返回 503，没有读到。PMC12257465 的作者名单只按检索结果写了前几位。"
+}

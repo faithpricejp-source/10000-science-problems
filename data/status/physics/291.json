@@ -1,0 +1,103 @@
+{
+  "id": "physics-291",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "这篇概述湍流的模型和计算：怎样用理论和数值方法描述湍流里大小尺度之间的非线性相互作用。原文说一百多年来「基本机理和有效计算至今仍有待弄清」，但没有说弄清到哪一步算完成，所以记为研究方向。成书后计算能力进步很大：直接数值模拟做到每边 32768 个网格点，带壁面模型的大涡模拟已能较好地算出民航客机构型的最大升力。但基本机理没有闭合的理论，近壁区建模仍不确定，常用的雷诺平均模型在难算的情形下仍会与实验差很多。2025 年的专家综述说，湍流问题不大可能一举解决。",
+  "frontier": "（1）直接数值模拟：2025 年 Yeung 等用百亿亿次超级计算机 Frontier 算了 32768³ 网格的各向同性湍流，泰勒尺度雷诺数 2500；综述把它与五十多年前的 32³ 相比，网格大了十亿倍，但能算到的雷诺数只有按常规预期的百分之几。（2）大涡模拟走向真实构型：2025 年美国航空航天局研讨会的总结说，带壁面模型的大涡模拟预测客机最大升力已有显著进步，但目标还没有完全达到，转捩预测、粗糙度和高昂的计算量仍是缺口；2026 年公开的数据集含 1800 个客机高升力构型算例，每例 3 亿到 5 亿网格，与风洞测量的总载荷吻合良好。（3）模型理论：2026 年的论文说，从第一性原理推导湍流封闭的一般框架仍然没有，只能大量依赖半经验和临时模型；机器学习封闭是最热的新路子，但训练目标与放进求解器后的长期统计要求不一致。（4）还缺：高雷诺数极限下没有封闭形式的解；壁面附近的边界层怎么建模仍不确定；即使方程求解无误，雷诺平均模型的结果有时仍与实验差得多。",
+  "evidence": [
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 2025)",
+      "year": 2025,
+      "quote": "The turbulence problem is unlikely to be solved with grand aplomb but via solutions to many excellent and challenging subproblems.",
+      "supports": "2025 年专家综述：湍流问题仍未解决，也不大可能一举解决。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 2025)",
+      "year": 2025,
+      "quote": "Although it remains unsolved in the sense that closed form solutions of the equations do not exist in the limit of high Reynolds numbers",
+      "supports": "高雷诺数极限下没有封闭形式的解。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 2025)",
+      "year": 2025,
+      "quote": "which is a billion-fold larger computational grid",
+      "supports": "直接数值模拟的网格规模五十多年里大了十亿倍（从 32³ 到 32768³）。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 2025)",
+      "year": 2025,
+      "quote": "with adequate resolution at Reynolds numbers that are only a few percent of this expectation",
+      "supports": "能算到的雷诺数远低于按网格规模的预期。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 2025)",
+      "year": 2025,
+      "quote": "there is uncertainty in modeling the part of boundary layers that are very close to solid walls.",
+      "supports": "大涡模拟的共同难题之一：近壁区建模不确定。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/smallscale-properties-from-exascale-computations-of-turbulence-on-a-mathbf327683-periodic-cube/ACBB7FFE296106B0F2E9CA1B50A1A456",
+      "title": "Yeung, Ravikumar, Uma-Vaideswaran, Dotson, Sreenivasan et al.: Small-scale properties from exascale computations of turbulence on a 32768³ periodic cube (J. Fluid Mech. 1019)",
+      "year": 2025,
+      "quote": "three-dimensional periodic domain using a GPU pseudo-spectral code on a 1.1 exaflop GPU supercomputer (Frontier)",
+      "supports": "里程碑：32768³ 网格的直接数值模拟（同一句前半写明 R_λ=2500 和网格数，因含公式未引）。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250006712/downloads/NASA-TM-20250006712.pdf",
+      "title": "Coleman, Malik, Rumsey, Slotnick: The State of Scale-Resolving Simulations for Aircraft High-Lift Applications (NASA/TM-20250006712)",
+      "year": 2025,
+      "quote": "There has been substantial improvement in the capability of WMLES to pre- dict CLmax for realistic, high-lift transport aircraft configurations.",
+      "supports": "带壁面模型的大涡模拟预测客机最大升力显著进步。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250006712/downloads/NASA-TM-20250006712.pdf",
+      "title": "Coleman, Malik, Rumsey, Slotnick: The State of Scale-Resolving Simulations for Aircraft High-Lift Applications (NASA/TM-20250006712)",
+      "year": 2025,
+      "quote": "The remaining tasks required to fully meet the TC were highlighted.",
+      "supports": "该技术目标（TC：预测最大升力达到取证试飞的精度）还没有完全达到。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250006712/downloads/NASA-TM-20250006712.pdf",
+      "title": "Coleman, Malik, Rumsey, Slotnick: The State of Scale-Resolving Simulations for Aircraft High-Lift Applications (NASA/TM-20250006712)",
+      "year": 2025,
+      "quote": "Even when these results are poor compared with experiments, they definitively demonstrate specific turbulence model weaknesses",
+      "supports": "雷诺平均模型（引文里的 these results 指上一句的 RANS 结果）有时与实验差得多，暴露模型本身的弱点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.19565",
+      "title": "Ashton, Clark, Goc, Heidt, Ivey et al.: HiLiftAeroML (arXiv 摘要)",
+      "year": 2026,
+      "quote": "Comparisons with wind-tunnel measurements for reference landing configurations show good agreement in integrated loads and sectional pressures",
+      "supports": "里程碑：1800 个客机高升力构型的大涡模拟数据集，与风洞吻合。"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.20365",
+      "title": "Jakhar, Guan, Hassanzadeh: An Analytical and AI-discovered stable, accurate, and Generalizable Subgrid-scale Closure for Geophysical Turbulence (arXiv:2509.20365)",
+      "year": 2026,
+      "quote": "Despite over a century of research, a general framework for deriving turbulence closures from first principles has remained elusive, resulting in the widespread reliance on semi-empirical and ad-hoc models",
+      "supports": "湍流模型仍没有从第一性原理推出的一般框架。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article-abstract/38/9/091302/3404733",
+      "title": "Hu, Yang: Bridging physics and data: A review of machine learning approaches for turbulence closure modeling (Phys. Fluids 38, 091302，摘要)",
+      "year": 2026,
+      "quote": "a mismatch between the pointwise, offline objective on which data-driven closures are trained and the solver-coupled, multi-scale, statistically stationary way they must perform",
+      "supports": "机器学习封闭的主要瓶颈。"
+    }
+  ],
+  "searches": [
+    "tinyfish（论文，2024 年起，专查 2024–2026）: turbulence modeling review RANS LES DNS progress challenges machine learning closure perspective 2025 2026",
+    "tinyfish（论文，2022 年起）: wall-modeled large-eddy simulation full aircraft high-lift prediction workshop accuracy CFD Vision 2030 progress",
+    "tinyfish（论文，2023 年起）: exascale direct numerical simulation turbulence 35 trillion grid points 32768^3 Frontier Yeung",
+    "lit.py arxiv: large eddy simulation wall-modeled aircraft（按日期）；direct numerical simulation 32768 turbulence（只有一篇二维湍流）",
+    "lit.py show: 复用 physics-023 已缓存的 2025 年 Annual Review 综述、arXiv:2509.20365、Physics of Fluids 2026 综述摘要"
+  ],
+  "notes": "判为方向的理由：先对照题材相近、作者和文字都不同的 physics-023「什么是湍流世纪难题」。023 有「不存在令人满意的理论」「没有成熟的方法」等具体的未决句，记了未解决；这篇只有一句总括「基本机理和有效计算至今仍有待弄清」，没有限定对象、范围和精度，按规程（只说要弄清机理、没有完成判据的记开放方向）判为方向。最容易被反对的一点：可以主张照 023 的口径把整篇记未解决；两种记法都表示没有解决。没有单列的句子：「精确求解 Navier-Stokes 方程组也由于其巨大的计算量无法实现对真实流动的有效模拟」没有限定哪种流动，原文是用它引出后面的模型方法，它的现状（高雷诺数真实流动仍不能直接数值模拟）写进了 frontier；「要得到湍流时解的解析表达式一般是不可能的」是事实判断，不是待解的问题；「我们不能够在单一的尺度上进行理论和数值研究」是对困难的说明。Yeung 等的作者里有 Sreenivasan，他也是所引综述的作者之一，两条来源不完全独立。来源问题：「CFD Vision 2030 Roadmap: Progress and Projections in 2026」（AIAA 2026-4020）被站点拦截，只见检索摘录，没有引用。NASA 备忘录是一次研讨会讨论的总结，不是实验或评审论文。"
+}

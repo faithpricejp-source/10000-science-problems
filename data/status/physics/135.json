@@ -1,0 +1,142 @@
+{
+  "id": "physics-135",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "重费米子化合物是电子有效质量可比自由电子大上千倍的一类金属，其中一些在低温下超导，且常出现在磁性刚被压掉的「量子临界点」附近。原文问：电子靠什么配对，超导与磁性、量子临界性是什么关系，两类量子临界理论谁对。成书后有关键的实验推进：中子散射在 CeCu₂Si₂ 里给出磁激发驱动配对的有力证据；原文说「还没观察到超导」的 YbRh₂Si₂，后来在几毫开尔文以下测到了超导。但配对的完整微观理论仍缺，YbRh₂Si₂ 的超导是不是由量子临界涨落造成，不同小组结论相反，四个问题都没有闭合。",
+  "subproblems": [
+    {
+      "name": "超导配对的微观机理",
+      "statement": "重费米子超导的电子靠什么配对；自旋涨落起作用的更直接证据。",
+      "posed": "大量的实验虽已表明重费米子超导的形成与自旋涨落紧密相关，但实验上一直缺乏更直接的证据",
+      "status": "unsolved",
+      "progress": "证据比成书时直接了，机理没有闭合。2011 年 Stockert 等用非弹性中子散射测到 CeCu₂Si₂ 进入超导态后打开自旋激发能隙，磁交换能的降低远大于超导凝聚能，据此认定反铁磁激发是配对的主要驱动力。但同一种材料的配对对称性又被改写：长期认为是有节点的 d 波，后来的极低温测量支持能隙处处不为零，几种理论方案并存。原文作者袁辉球参与的 2023 年《现代物理评论》专文说，CeCu₂Si₂ 仍需要完整的微观理论，为强关联超导体建立微观理论仍是凝聚态物理的重大挑战。"
+    },
+    {
+      "name": "超导与磁性、量子临界性的关系",
+      "statement": "重费米子超导与磁性在微观上是竞争还是共存，与量子临界性有没有联系、是什么联系。",
+      "posed": "重费米子超导与磁性在微观上到底是一种什么样的相互关系(如竞争，共存等)仍然没有一个统一的认识。重费米子超导与量子临界性是否有联系，有什么联系需要进一步的研究。",
+      "status": "unsolved",
+      "progress": "没有统一认识。CeRhIn₅ 及其掺锡样品的 2023 年霍尔测量显示，两者的量子临界点类型不同（一个是近藤破坏型，一个是自旋密度波型），超导转变温度却都在各自的临界点达到最高。YbRh₂Si₂ 则相反：2026 年伦敦大学皇家霍洛威学院等的测量看到，超导在主反铁磁相消失的临界磁场处被突然压掉，核自旋参与的另一种磁序反而增强超导，作者据此质疑量子临界性对配对的作用。"
+    },
+    {
+      "name": "局域量子临界态是否不利于超导",
+      "statement": "按局域量子临界理论解释的材料（YbRh₂Si₂ 等）当时没有看到超导，是不是说明这种临界态不利于超导形成。",
+      "posed": "由此产生的问题是否局域量子临界态是否不利于超导的形成？",
+      "status": "unsolved",
+      "progress": "事实前提变了，解释仍在争论。YbRh₂Si₂ 的超导 2016 年由磁化和比热测量报道（转变温度约 2 毫开尔文），2021 年由电阻测量印证，之后又有人在微加工样品上测到 1.2 毫开尔文的尖锐转变。发现者一方认为这有力地说明近藤破坏型量子临界性能稳定地驱动非常规超导，即并非不利；2026 年《自然·物理》上皇家霍洛威学院等的工作则指出超导恰在临界场处突然消失，质疑这种临界性对配对的意义，倾向于自旋涨落配对。"
+    },
+    {
+      "name": "量子临界态的本质与相应的理论",
+      "statement": "怎样用实验揭示量子临界态的本质特征，怎样建立量子相变和量子临界性的理论（自旋密度波图像还是局域/近藤破坏图像）。",
+      "posed": "怎样从实验来揭示这些量子临界态的本质特征以及其与超导等量子态间的关系，怎样发展和建立相应的量子相变和量子临界性理论，从微观上认识这些奇特量子态形成的过程和机理仍是物理界的一个重大挑战。",
+      "status": "unsolved",
+      "progress": "近藤破坏（局域量子临界）图像发展最多：2024 年的综述归纳为过临界点时费米面由大变小、临界点上准粒子在整个费米面上消失、动力学普朗克标度；2025 年底又有从磁有序一侧出发的场论推导。但同一材料 YbRh₂Si₂ 有相反的解读：2013 年的热导测量认为维德曼–弗朗兹定律在临界点仍成立，准粒子没有根本瓦解；另有理论把同一批反常归于临界价态涨落。"
+    }
+  ],
+  "frontier": "（1）配对证据：CeCu₂Si₂ 的中子散射（2011 年）把磁激发认定为配对的主要驱动力；这一材料的超导能隙后来被认为处处不为零，与早年的 d 波看法不同。（2）YbRh₂Si₂ 的超导（2016 年发现，2021 年、2022 年由电阻和噪声测量印证）改变了原文「暂时还没观察到超导」的事实前提；2026 年的测量进一步主张其中有奇宇称（自旋三重态）超导。（3）量子临界：CeRhIn₅ 的 2023 年实验在同一家族里分辨出近藤破坏型和自旋密度波型两种临界点。（4）仍缺：强关联超导体的完整微观理论；对 YbRh₂Si₂ 临界点性质和超导起因的一致解释。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1202.4112",
+      "title": "Stockert et al.: Magnetically driven superconductivity in CeCu2Si2 (Nature Physics 7, 119 (2011)，arXiv 2012 年上传)",
+      "year": 2012,
+      "quote": "We determine a lowering of the magnetic exchange energy in the superconducting state, in an amount considerably larger than the superconducting condensation energy. Our findings identify the antiferromagnetic excitations as the major driving force for superconducting pairing in this prototypical heavy-fermion compound located near an antiferromagnetic quantum critical point.",
+      "supports": "中子散射：反铁磁激发是 CeCu₂Si₂ 配对的主要驱动力。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.01901",
+      "title": "Smidman, Stockert, Nica, Liu, Yuan, Si, Steglich: Unconventional fully-gapped superconductivity in the heavy-fermion metal CeCu2Si2 (Rev. Mod. Phys. 2023)",
+      "year": 2023,
+      "quote": "More recently however, measurements using a range of techniques at very low temperatures ($T \\lessapprox 0.1$ K) provided evidence for a fully-gapped superconducting order parameter.",
+      "supports": "配对对称性的看法被改写：能隙处处不为零。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.01901",
+      "title": "Smidman et al.: Unconventional fully-gapped superconductivity in the heavy-fermion metal CeCu2Si2 (Rev. Mod. Phys. 2023)",
+      "year": 2023,
+      "quote": "a fully developed microscopic theory for CeCu2Si2 is still necessary. Indeed, developing fully microscopic theories for strongly correlated superconductors remains a grand challenge of condensed matter physics.",
+      "supports": "原文作者参与的综述：完整微观理论仍缺，是重大挑战。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08928",
+      "title": "Wang et al.: Evidence for charge delocalization crossover in the quantum critical superconductor CeRhIn5 (Nature Communications 14, 7341)",
+      "year": 2023,
+      "quote": "Our results demonstrate the importance of experimentally determining $E_\\text{loc}$ to characterize quantum criticality and the associated consequences for understanding the pairing mechanism of superconductivity that reaches a maximum $T_\\text{c}$ in both materials at their respective magnetic QCP.",
+      "supports": "两种类型的临界点处，超导转变温度都达到最高。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.14849",
+      "title": "Nguyen et al.: Superconductivity in an extreme strange metal (Nature Communications 12, 4341)",
+      "year": 2021,
+      "quote": "Here we use electrical resistivity measurements into the micro-Kelvin regime to discover superconductivity condensing out of an extreme strange metal state -- with linear resistivity over 3.5 orders of magnitude in temperature. We propose that the Cooper pairing is mediated by the modes associated with a recently evidenced dynamical charge localization-delocalization transition",
+      "supports": "电阻测量看到 YbRh₂Si₂ 的超导，作者提出由局域化–退局域化临界模配对。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.01617",
+      "title": "Schuberth, Wirth, Steglich: Nuclear-order-induced quantum criticality and heavy-fermion superconductivity at ultra-low temperatures in YbRh2Si2 (Front. Electron. Mater. 2022)",
+      "year": 2022,
+      "quote": "provide compelling evidence that the Kondo-destruction quantum criticality robustly drives unconventional superconductivity.",
+      "supports": "发现者一方的结论：近藤破坏型临界性驱动超导。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.03928",
+      "title": "Steppke et al.: Microstructuring YbRh2Si2 for resistance and noise measurements down to ultra-low temperatures (New J. Phys. 24, 123033)",
+      "year": 2023,
+      "quote": "SQUID-based thermal noise spectroscopy measurements in a nuclear demagnetisation refrigerator down to 0.95 mK, show a sharp superconducting transition at T_c = 1.2 mK.",
+      "supports": "在微加工样品上重复看到 YbRh₂Si₂ 的超导。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03247-x",
+      "title": "Levitin, Knapp, …, Brando, Saunders: Evidence for odd-parity superconductivity underpinned by antiferromagnetism in heavy-fermion metal YbRh2Si2 (Nature Physics 2026)",
+      "year": 2026,
+      "quote": "This calls into question the proposed significance of quantum criticality for the pairing mechanism",
+      "supports": "另一方的工作：超导在反铁磁临界场处突然消失，质疑量子临界性对配对的作用。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03247-x",
+      "title": "Levitin, Knapp, …, Brando, Saunders: Evidence for odd-parity superconductivity underpinned by antiferromagnetism in heavy-fermion metal YbRh2Si2 (Nature Physics 2026)",
+      "year": 2026,
+      "quote": "We also find that superconductivity is abruptly suppressed at the critical field associated with the primary antiferromagnetic transition of this compound. The onset of electro-nuclear spin density wave order enhances the superconductivity.",
+      "supports": "超导在主反铁磁相的临界场处被突然压掉，电子–核自旋密度波序增强超导。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.14183",
+      "title": "Hu, Chen, Si: Quantum critical metals and loss of quasiparticles（综述，Nature Physics 20, 1863 (2024)，arXiv 2022 年初版摘要）",
+      "year": 2022,
+      "quote": "These include a transformation of the Fermi surface from large to small when the system is tuned across the quantum-critical point, a loss of quasiparticles everywhere on the Fermi surface when it is perched at the quantum-critical point, and a dynamical Planckian scaling in various physical properties including charge responses.",
+      "supports": "近藤破坏图像的主要结论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.25036",
+      "title": "Wang, Sur, Liu, Si: Perturbative Kondo destruction and global phase diagram of heavy fermion metals（预印本）",
+      "year": 2025,
+      "quote": "Strange metals represent a foundational problem in quantum condensed matter physics, and heavy fermion systems provide a canonical setting to advance a general understanding.",
+      "supports": "2025 年底仍把奇异金属行为列为基础性问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1309.6315",
+      "title": "Reid et al.: Wiedemann-Franz law and non-vanishing temperature scale across the field-tuned quantum critical point of YbRh2Si2 (Phys. Rev. B 89, 045130)",
+      "year": 2013,
+      "quote": "we conclude that the Wiedemann-Franz law holds in YbRh2Si2, even at Hc, implying that no fundamental breakdown of quasiparticle behavior occurs in this material.",
+      "supports": "相反的解读：临界点上准粒子没有根本瓦解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.6223",
+      "title": "Watanabe, Miyake: New Universality Class of Quantum Criticality in Ce- and Yb-based Heavy Fermions (J. Phys.: Condens. Matter 24, 294208)",
+      "year": 2012,
+      "quote": "The quantum criticality of a Ce- or Yb-valence transition gives us a unified explanation for unconventional criticality commonly observed in heavy fermion metals such as YbRh2Si2",
+      "supports": "另一种理论：临界价态涨落。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: heavy fermion superconductivity YbRh2Si2（按日期）；heavy fermion superconductivity quantum criticality review（按日期）；CeCu2Si2 magnetically driven superconductivity；CeCu2Si2 nodeless pairing symmetry；Kondo destruction quantum critical point heavy fermion（按日期）；CeRhIn5 superconductivity local quantum criticality；heavy fermion superconductor pairing mechanism（按日期）",
+    "lit.py arxiv --id: 1202.4112、2303.01901、2203.01617、2106.14849、2301.03928、1309.6315 等；lit.py fetch: 2303.01901（PDF 与 ar5iv）、2210.14183、nature.com/articles/s41567-026-03247-x",
+    "tinyfish（research_paper，2023 年起）: heavy fermion superconductivity review pairing mechanism unresolved quantum criticality 2024 2025",
+    "tinyfish（research_paper，2016 年起）: superconductivity at Kondo destruction quantum critical point YbRh2Si2 CeRhIn5",
+    "tinyfish（research_paper，2024 年起）: heavy-fermion superconductors pairing mechanism open questions 2025 2026（0 条）",
+    "tinyfish: Nguyen Superconductivity in an extreme strange metal YbRh2Si2",
+    "lit.py wiki: Heavy fermion superconductor；--lang zh 重费米子（落到「费米子」条目）"
+  ],
+  "notes": "「局域量子临界态是否不利于超导」这一条最难套：YbRh₂Si₂ 有超导已由磁化、电阻、噪声几种测量看到（2021 年电阻论文的作者里有 2016 年发现者 Schuberth，两者不是独立小组；2022–2026 年皇家霍洛威学院与德累斯顿的测量没有 Schuberth 署名）；但原文问的是利与不利的因果关系，发现者一方和 2026 年皇家霍洛威学院等的解释相反，按「解释性问题仍在几种解释之间争论」记 unsolved，没有因为发现了超导就抬成已解决。「实验上缺乏更直接的证据」是机理没弄清的一个侧面，Stockert 等 2011 年的结果写进配对机理一条，不单列成已解决；该文也是原文那条路线（Steglich 组）在成书后不久的结果，正式发表 2011 年（arXiv 2012 年 2 月上传）。2016 年 Schuberth 等的发现原文（Science 351, 485）没有直接读到，依据的是同一作者 2022 年综述和后续论文的转述。原文「量子临界现象是否都与超导绑在一起？」并进第二条。「FFLO 相可能存在于 CeCoIn₅」、CeCu₂Si₂ 高压超导相、无中心对称超导是原文举的新现象，不是说还没做到的事，不单列，也没有专门核查后续。2026 年《自然·物理》一文由阅读接口读到全文；作者单位（伦敦大学皇家霍洛威学院等）据该页作者信息；作者中的 Brando、Krellner、Steppke 等与 2023 年微加工样品一文有重叠，Schuberth、Steglich、Paschen 不在作者名单里，但名单中有 Geibel 等德累斯顿样品方作者。"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "physics-011",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问的不是「铁为什么有磁性」的定性图像，而是一个数学物理问题：能否在一个合理、不过分人工、只含电子跳迁动能和与自旋无关的库仑排斥的模型（Hubbard 模型）里，不做近似地严格证明金属铁磁性（偏离半满、导电、基态铁磁）存在。原文交代的起点是两个定理：Nagaoka 定理（U 无穷大、只有一个空穴）和 Mielke–Tasaki 的结果（U 有限，但晶格很人工，而且半满时基态不导电）。到 2026 年这个证明没有做成。成书后新增的严格结果都还带着强限制：多轨道模型加洪德耦合、轨道内排斥取无穷大且电子只能沿一个方向跳（Li–Lieb–Wu 2014）；U 和带隙同时取无穷大、且空穴密度在热力学极限下趋于零（Tanaka–Tasaki 2016）。实验上则在量子点和冷原子光晶格里直接看到了 Nagaoka 型铁磁关联。",
+  "posed": "其次, 由于在半满的时候, 这一模型的基态是不导电的, 故 Mielke 和 Tasaki 的结果并没有说明为什么自然界存在金属铁磁性。这一问题的解决变得如此困难, 以至于著名的数学物理学家, 笔者的博士论文导师 Lieb 教授曾经数次公开宣称, 他在有生之年最希望看到解决的问题之一就是在某一个合理的而不是过于人工的, 仅仅依赖电子的跳迁动能和与自旋自由度无关的库仑相互作用的模型中证明金属铁磁性的存在。",
+  "frontier": "严格结果的边界：（1）绝缘的铁磁例子（平带及近平带模型）早已有，成书时就知道；（2）金属铁磁的严格例子都要取无穷大极限——Tanaka–Tasaki（成书前，2007）取 U 和带隙无穷大；Li–Lieb–Wu 2014 对正方和立方晶格上的多轨道 Hubbard 模型证明，轨道内排斥无穷大时洪德耦合使基态在一大段填充范围内完全自旋极化，但模型显含洪德耦合项，并依赖「每个轨道只沿一个方向跳」的准一维能带，Tanaka 和 Tasaki 评论说这种靠 Perron–Frobenius 定理的论证搬不到真正二维以上的跳迁上；Tanaka–Tasaki 2016 在「装饰」晶格的多带模型里证明了有限尺寸下的金属铁磁性，但热力学极限下空穴密度为零，两位作者自己写明处理不了载流子密度有限的情形；（3）Nagaoka 定理本身仍限于 U 无穷大、单空穴，2026 年发表的论文还在说它的前提（无穷大排斥、恰好一个掺杂）不现实；没有检索到对有限 U 或有限空穴密度的标准 Hubbard 模型的铁磁性定理，这方面的证据来自有限尺寸的数值计算（密度矩阵重正化群在有限大小的三角晶格上找到高自旋基态，Samajdar–Bhatt）。实验一侧，Nagaoka 机制已在四个量子点组成的方格（2020）和三角光晶格冷原子（2024，掺杂粒子周围的铁磁「Nagaoka 极化子」）里被直接观测，这些不是原文要的严格证明。2026 年有预印本用低密度展开论证面心立方等阻挫晶格上低密度时基态铁磁，作者写明这不是严格证明，并仍把 Hubbard 模型铁磁序的证明称作只部分解决的老问题，说朝「物理的密度和晶格范围」做的严格尝试在文献里很少见。原文作者和 Lieb 期望的那种证明——合理模型、有限相互作用、有限载流子密度——没有出现。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1601.04265",
+      "title": "Tanaka, Tasaki: Metallic ferromagnetism supported by a single band in a multi-band Hubbard model (arXiv:1601.04265v2; J. Stat. Phys., doi:10.1007/s10955-016-1515-y)",
+      "year": 2016,
+      "quote": "Although we are not able to treat the case where the density of carrier remains nonzero in the infinite volume limit, our result may be regarded as examples of metallic ferromagnetism when the system size is not too large.",
+      "supports": "成书后最接近的严格结果（2016）自己写明处理不了热力学极限下载流子密度有限的情形。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1601.04265",
+      "title": "Tanaka, Tasaki: Metallic ferromagnetism supported by a single band in a multi-band Hubbard model (arXiv:1601.04265v2)",
+      "year": 2016,
+      "quote": "It is most desirable to find a method for treating the situation with a finite density of holes.",
+      "supports": "有限空穴密度的情形在 2016 年仍是待解决的目标。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1601.04265",
+      "title": "Tanaka, Tasaki: Metallic ferromagnetism supported by a single band in a multi-band Hubbard model (arXiv:1601.04265v2), footnote 3",
+      "year": 2016,
+      "quote": "In these models, the motion of electrons in each orbital is restricted to one direction. This construction makes the Perron-Frobenius theorem applicable.. The same argument never works for models in genuine two and higher dimensions.",
+      "supports": "Tanaka–Tasaki 对文献 [19]（即 Li–Lieb–Wu，见下一条）的评价：靠的是每个轨道只沿一个方向运动这一限制，同样的论证用不到真正二维以上的模型上。（引文中间的双句点是脚注并入正文处，ar5iv 页面如此。）"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1601.04265",
+      "title": "Tanaka, Tasaki: Metallic ferromagnetism supported by a single band in a multi-band Hubbard model (arXiv:1601.04265v2), reference list",
+      "year": 2016,
+      "quote": "[19] Y. Li, E. H. Lieb, and C. Wu, Exact results for itinerant ferromagnetism in multiorbital systems on square and cubic lattices, Phys. Rev. Lett. 112, 217201 (2014).",
+      "supports": "确认上一条里被评价的文献 [19] 就是 Li–Lieb–Wu 2014。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.4391",
+      "title": "Li, Lieb, Wu: Exact Results on Itinerant Ferromagnetism in Multi-orbital Systems on Square and Cubic Lattices (Phys. Rev. Lett. 112, 217201, 2014)",
+      "year": 2014,
+      "quote": "In the strong coupling limit where doubly occupied orbitals are not allowed, we prove that the fully spin-polarized states are the unique ground states, apart from the trivial spin degeneracies, for a large region of fillings factors.",
+      "supports": "成书后的严格结果：多轨道 Hubbard 模型在强耦合极限下、一大段填充范围内基态完全自旋极化。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1310.4391",
+      "title": "Li, Lieb, Wu: Exact Results on Itinerant Ferromagnetism in Multi-orbital Systems on Square and Cubic Lattices (arXiv:1310.4391)",
+      "year": 2014,
+      "quote": "In the limit of infinite intra-orbital repulsion, we prove that the inter-orbital Hund’s rule coupling at each site drives the ground states to fully spin-polarized states.",
+      "supports": "该定理的条件：轨道内排斥无穷大，靠轨道间洪德耦合驱动。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0611318",
+      "title": "Tanaka, Tasaki: Metallic ferromagnetism in the Hubbard model: A rigorous example (Phys. Rev. Lett. 98, 116402, 2007)",
+      "year": 2007,
+      "quote": "In the limit where the band gap and the Coulomb repulsion become infinite, we prove that the ground states are completely ferromagnetic and at the same time conducting.",
+      "supports": "成书前已有的背景：二维以上第一个金属铁磁的严格例子，需取 U 与带隙无穷大。不算成书后的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.30607",
+      "title": "Niedziółka, Wojtkiewicz: Ferromagnetic ordering in Hubbard models (arXiv:2606.30607)",
+      "year": 2026,
+      "quote": "One of the long-standing and only partially solved problems of theoretical condensed matter physics and mathematical physics is to demonstrate that ground states of some of the versions of the Hubbard model can exhibit a ferromagnetic ordering.",
+      "supports": "2026 年仍被表述为只部分解决的老问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.30607",
+      "title": "Niedziółka, Wojtkiewicz: Ferromagnetic ordering in Hubbard models (arXiv:2606.30607)",
+      "year": 2026,
+      "quote": "Although the approach adopted cannot be treated as a rigorous proof that the ground state is ferromagnetic, the results obtained here strongly indicate that it can be the case.",
+      "supports": "2026 年用低密度展开研究阻挫晶格上的铁磁基态，作者写明不是严格证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.30607",
+      "title": "Niedziółka, Wojtkiewicz: Ferromagnetic ordering in Hubbard models (arXiv:2606.30607), introduction",
+      "year": 2026,
+      "quote": "To the best authors knowledge, rigorous attempts in this direction are very rare in literature [18], [19].",
+      "supports": "2026 年：朝物理的密度和晶格范围（即所谓 wealthy ferromagnetism）做的严格尝试在文献里很少见。"
+    },
+    {
+      "url": "https://arxiv.org/html/2410.00955v2",
+      "title": "Dieplinger, Samajdar, Bhatt: Itinerant magnetism in Hubbard models with long-range interactions (arXiv:2410.00955v2; Phys. Rev. B, 2026)",
+      "year": 2026,
+      "quote": "Although the Nagaoka theorem is exact, its practical relevance is limited, as the prerequisites of infinite onsite interaction strengths and exactly a single dopant are not realistic in experimental setups.",
+      "supports": "Nagaoka 定理到 2026 年仍限于 U 无穷大、单个掺杂；有限 U 和有限载流子密度下的情形靠数值研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.05683",
+      "title": "Samajdar, Bhatt: Nagaoka ferromagnetism in doped Hubbard models in optical lattices (arXiv:2305.05683v2)",
+      "year": 2024,
+      "quote": "Employing large-scale density-matrix renormalization group calculations, we establish the existence of high-spin ground states of the Hubbard model on finite-sized triangular lattices",
+      "supports": "有限 U、有限掺杂下的证据来自有限尺寸数值计算，不是定理。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.05680",
+      "title": "Dehollain et al.: Nagaoka ferromagnetism observed in a quantum dot plaquette (arXiv:1904.05680v3; Nature, doi:10.1038/s41586-020-2051-0)",
+      "year": 2020,
+      "quote": "Here we use a quantum simulator consisting of a four-site square plaquette of quantum dots to demonstrate Nagaoka ferromagnetism. This form of itinerant magnetism has been rigorously studied theoretically but has remained unattainable in experiment.",
+      "supports": "实验进展：四量子点方格里首次观测到 Nagaoka 铁磁。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.12269",
+      "title": "Lebrat et al.: Observation of Nagaoka Polarons in a Fermi-Hubbard Quantum Simulator (arXiv:2308.12269v2; Nature 629, 317, 2024)",
+      "year": 2025,
+      "quote": "Here we demonstrate the emergence of Nagaoka polarons in a Hubbard system realized with strongly interacting fermions in a triangular optical lattice.",
+      "supports": "实验进展：三角光晶格冷原子中观测到 Nagaoka 极化子（掺杂粒子周围的铁磁区）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Nagaoka ferromagnetism（没有对应条目，落到 Magnetism，未用）",
+    "lit.py arxiv: metallic ferromagnetism Hubbard rigorous",
+    "lit.py arxiv --sort date: Nagaoka ferromagnetism（看 2025–2026 年最新预印本）",
+    "tinyfish (research_paper, 2019+): rigorous proof metallic ferromagnetism Hubbard model finite U \"open problem\" OR \"remains open\" OR \"still open\" Nagaoka Tasaki",
+    "tinyfish (research_paper, 2024+): itinerant ferromagnetism Hubbard model exact result theorem proof saturated ferromagnetism finite hole density OR \"finite U\" 2024 2025 2026",
+    "lit.py fetch: ar5iv 1601.04265、1310.4391、1908.06286，arxiv.org/html/2410.00955v2，arxiv.org/pdf/2606.30607；Springer 上 Tasaki 2020 年专著第 11 章（503，未读到）",
+    "lit.py wiki --lang zh: 哈伯德模型（中文维基没有对应条目，落到「能带结构」，未用）"
+  ],
+  "notes": "不拆子问题：原文说成还没做到的只有一件事，就是 posed 里那句（Mielke–Tasaki 的结果没有说明金属铁磁性，Lieb 最希望看到的是在合理模型里证明它）。先前单列过「去掉 Nagaoka 定理的 U 无穷大（和单空穴）限制」，已并入 frontier：原文写的是「人们一直尝试着要去掉这一限制。到目前为止，最好的结果是由德国学者Mielke和日本学者Tasaki得到的」，而那个结果已经是有限 U，原文指出它缺的是晶格太人工、半满时不导电，也就是同一个问题；「单空穴」原文没有说成要去掉的限制，是我加的。置信度记 medium 的原因：最想引的来源是 Tasaki 2020 年专著《Physics and Mathematics of Quantum Many-Body Systems》第 11 章（The origin of ferromagnetism），Springer 页面 503 没读到；「仍未解决」落在 2016 年 Tanaka–Tasaki 的原文自述、2026 年两篇论文的表述，以及 2024–2026 年两次专门检索没有发现新的定理上。Li–Lieb–Wu 2014 是否算「部分解决」考虑过：它是成书后成立的定理，但既不是原文点名的子问题（原文要的是去掉无穷大排斥、且只用与自旋无关的库仑作用），文献里也没有把它称作原问题的某个具名弱形式，所以按规程记在 frontier，不单列子问题；这一条是我的判断。arXiv 上 2026 年 11 月还有 Katsura–Miyao 关于 Kollar–Strack–Vollhardt 单空穴模型铁磁性在声子和辐射场耦合下稳定性的严格结果（arXiv:2611.40300），属于单空穴一类模型的延伸，未作为证据引用。"
+}

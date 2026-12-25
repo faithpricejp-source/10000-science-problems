@@ -1,0 +1,207 @@
+{
+  "id": "physics-273",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "质子和中子内部除了三个主要的夸克，还有不断产生又消失的「海」夸克，其中奇异夸克和反奇异夸克总数相等。原文问：它们的动量分布和自旋分布是不是也一样？不一样的话由什么机制造成、怎么测准？它能不能解释 2002 年 NuTeV 中微子实验里弱混合角偏离标准模型约三个标准偏差的「反常」？到 2026 年都没有定论。几家用全世界数据做的整体拟合互相不一致：一家看到不为零，一家说与零相容；2026 年的会议论文直说对不对称的大小没有共识。NuTeV 反常现在多被归因于标准模型内的修正，但奇异夸克不对称占多大份额没有定下来。",
+  "subproblems": [
+    {
+      "name": "奇异与反奇异夸克动量分布不对称的机制，以及它的精确测量",
+      "statement": "核子海里奇异夸克与反奇异夸克的动量分布是否不同、差多少，是什么机制造成的，怎样在实验上可靠地测出来。",
+      "posed": "从理论上，造成这么分布不对称的机制是什么？另外，如何在实验上测量这种不对称性？",
+      "status": "unsolved",
+      "progress": "大小和正负都没有共识。成书前 NuTeV 组已由双缪子数据给出动量不对称 S⁻ = 0.00196 ± 0.00143（粒子数据组 2016 年版转述），不到两个标准偏差；整体拟合分开定奇异与反奇异分布 2007 年已有人做，NNPDF 2009 年 6 月（与成书同时）说误差仍非常大。成书后：MSHT20（2020 年）加入 LHC 的 W、Z 数据后，说不对称在 x≈0.1 处超出误差带、明显不为零，同时承认数据对它的约束仍较弱；CT18As（2022 年）说允许不对称与不允许时拟合质量相近；JAM（2024 年底）加入 W+粲夸克和半单举数据后，结果在 0.01<x<0.3 与零相容；2026 年 5 月的会议论文说 ATLAS 13 TeV 的 W+粲介子数据偏向小的不对称，并写明其大小「没有定论性的共识」。测量办法有了新路（LHC 上带正、负电的 W 与粲介子伴随产生之比，格点计算），但还没有测准。机制：介子—重子涨落（核子短暂变成 K 介子加超子）等模型一直有人计算，2016 年有手征有效理论的分析；不对称本身没有测准，还谈不上选定机制。"
+    },
+    {
+      "name": "奇异夸克不对称能否解释 NuTeV 反常",
+      "statement": "NuTeV 测得的弱混合角偏离标准模型约三个标准偏差，能否用标准模型之内的效应，特别是奇异—反奇异不对称来解释，还是意味着新物理。",
+      "posed": "然而，也有一些模型给出的理论预言不能或不足以解释 NuTeV 反常。因此，对核子海内奇异夸克与反夸克不对称的精确定量测量对这个回答是否正确是至关重要的。",
+      "status": "unsolved",
+      "progress": "总的倾向是标准模型之内的修正可以造成这个反常，但没有闭合。NNPDF 2009 年 6 月（与成书差不多同时）说，奇异夸克不对称的误差非常大，单这一项就足以让 NuTeV 结果与其他精密测量完全相容；这说明反常可以被它容纳，没有说明它就是原因。Bentz、Cloët 等人 2009 年 8 月把核内的同位旋矢量效应、电荷对称破坏和奇异不对称的限制合在一起重算，说修正后与标准模型极好相符；这是提出核效应解释的一方自己的结论。粒子数据组 2016 年版逐条列出这些修正，说精确影响要由合作组用新的部分子分布重新分析才能评定，在此之前不把中微子深度非弹数据放进默认拟合；2026 年版仍只说几个小组对结果的解读提出疑虑。2026 年 JAM 的论文称「广泛持有的看法」是标准模型修正「可能」是原因。奇异不对称本身的贡献随它的大小未定而未定。"
+    },
+    {
+      "name": "奇异与反奇异夸克的自旋分布是否不对称（含奇异磁矩）",
+      "statement": "奇异夸克与反奇异夸克的自旋分布是否也不同；原文以杰斐逊实验室测到核子奇异磁矩不为零作为证据，并说实验值与早期理论预言不一致。",
+      "posed": "另外，如果核子海内奇异夸克与反夸克的动量分布是不对称的，这意味着它们的自旋分布也可能是不对称的。而美国杰斐逊国家实验室（JLab）关于核子奇异夸克磁矩的实验恰好也表明核子的奇异磁矩不为零，这是核子海内奇异夸克与反夸克自旋分布不对称的实验证据。而且，核子奇异磁矩的实验值与早期的理论预言也不一致，这又导致一个新的热点问题。",
+      "status": "unsolved",
+      "progress": "原文引作证据的奇异磁矩后来没有坐实：2012 年的专家综述说，这批实验没有给出奇异夸克效应的令人信服的信号，95% 置信度下奇异夸克对质子磁矩的贡献小于 6%；HAPPEX 2011 年的测量也说全球数据与零相容。格点计算成书前就有：1997 年得到 -0.36±0.20，2008 年结合实验数据得到 Q²=0.23 处的 -0.034±0.021；成书后精度大增，2015 年首次以高显著性得到不为零的结果，2019 年给出奇异磁矩 -0.017(4)，极小。自旋分布本身：2024 年贴出的一项极化整体拟合（自称首次）放开奇异与反奇异自旋分布相等的假定，结论是现有数据定不出两者有没有差别；2026 年的拟合还在用未来电子—离子对撞机的模拟数据评估它能把这一项约束到什么程度。"
+    }
+  ],
+  "frontier": "（1）整体拟合：MSHT20 见到 x≈0.1 处不为零，CT18As 说两种假定拟合质量相近，JAM 2024 年底的结果与零相容，2026 年的会议论文说没有共识。（2）新测量手段：LHC 上 W 玻色子与粲介子伴随产生，2026 年的比较显示 ATLAS 数据偏向小的不对称；格点 QCD 数据已开始放进拟合，明显缩小大 x 区的误差。（3）NuTeV 反常：标准模型内的几种修正多朝缩小偏差的方向走，但没有合作组级别的重新分析，粒子数据组仍只记为解读存疑。（4）奇异磁矩：由成书时「不为零」的迹象变为实验上与零相容、上限约为质子磁矩的 6%，格点算出的是很小的负值。（5）自旋分布：数据还分不出奇异与反奇异的差别，要等更精确的带电 K 介子数据和电子—离子对撞机。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2609.12800",
+      "title": "Alanko, Helenius, Paukkunen: Associated W + charm production: indications for PDF analysis (DIS2026 会议论文, arXiv:2609.12800)",
+      "year": 2026,
+      "quote": "In particular, there is no conclusive consensus concerning the size of the the strangeness asymmetry [1], defined as the difference between the strange and the antistrange distributions.",
+      "supports": "2026 年：奇异不对称的大小没有定论性的共识。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.12800",
+      "title": "Alanko, Helenius, Paukkunen: Associated W + charm production: indications for PDF analysis (DIS2026 会议论文, arXiv:2609.12800)",
+      "year": 2026,
+      "quote": "can provide a sensitive probe of the strangeness asymmetry near 𝑥 ∼ 10−2 and that PDF fits with small asymmetry are favored by the recent ATLAS data.",
+      "supports": "W+粲介子产生比是新的测量手段；ATLAS 数据偏向小的不对称。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.00665",
+      "title": "Anderson, Melnitchouk, Sato: Strangeness in the proton from W+charm production and SIDIS data (arXiv:2501.00665)",
+      "year": 2024,
+      "quote": "The data place more stringent constraints on the strange asymmetry $s-\\bar s$, which is found to be consistent with zero in this range.",
+      "supports": "JAM 整体拟合：不对称在 0.01<x<0.3 与零相容。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2012.04684",
+      "title": "Bailey, Cridge, Harland-Lang, Martin, Thorne: MSHT20 PDFs (Eur. Phys. J. C 81, 341)",
+      "year": 2022,
+      "quote": "is to enlarge the strangeness asymmetry, with it now clearly non-zero at x ≈ 0.1 outside of the uncertainty band.",
+      "supports": "MSHT20：x≈0.1 处不对称明显不为零（与 JAM 不一致）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2012.04684",
+      "title": "Bailey, Cridge, Harland-Lang, Martin, Thorne: MSHT20 PDFs (Eur. Phys. J. C 81, 341)",
+      "year": 2022,
+      "quote": "This remains relatively unconstrained by the data in the fit.",
+      "supports": "上一句说的是图 28 的奇异不对称：数据对它的约束仍较弱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.11064",
+      "title": "Hou, Lin, Yan, Yuan: Impact of Lattice Strangeness Asymmetry Data in the CTEQ-TEA Global Analysis",
+      "year": 2022,
+      "quote": "in a global PDF analysis leads to a CT18As fit with similar quality to CT18A. Secondly, including the lattice data in the CT18As\\_Lat fit greatly reduces the $s_-$-PDF error band size in the large-$x$ region.",
+      "supports": "允许不对称时拟合质量与不允许时相近；格点数据缩小大 x 区误差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.03333",
+      "title": "Wang, Ji, Melnitchouk, Salamu, Thomas: Strange quark asymmetry in the proton in chiral effective theory",
+      "year": 2016,
+      "quote": "We perform a comprehensive analysis of the strange-antistrange parton distribution function (PDF) asymmetry in the proton in the framework of chiral effective theory, including the full set of lowest order kaon loop diagrams",
+      "supports": "机制方面：手征有效理论用 K 介子圈图计算不对称。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2016/reviews/rpp2016-rev-standard-model.pdf",
+      "title": "Erler, Freitas: Electroweak Model and Constraints on New Physics (Review of Particle Physics 2016)",
+      "year": 2016,
+      "quote": "Until the time that such an effort is completed we do not include the νDIS constraints in our default set of fits.",
+      "supports": "上一句说各项修正的精确影响要由合作组用新的部分子分布重新评定；在此之前不采用。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2016/reviews/rpp2016-rev-standard-model.pdf",
+      "title": "Erler, Freitas: Electroweak Model and Constraints on New Physics (Review of Particle Physics 2016)",
+      "year": 2016,
+      "quote": "= 0.00196 ± 0.00143, from dimuon events utilizing the first complete next-to-leading order QCD description",
+      "supports": "成书前的基线：NuTeV 2007 年测得的动量不对称 S⁻。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf",
+      "title": "Electroweak Model and Constraints on New Physics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "However, since then several groups have raised concerns about the interpretation of the NuTeV result, which could affect the extracted value of",
+      "supports": "2026 年版综述仍只把 NuTeV 结果记为解读存疑。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.26056",
+      "title": "Whitehill, Dalton, Liu, Melnitchouk, Sato: Impact of parity-violating deep-inelastic scattering on the weak mixing angle and high-x parton distributions",
+      "year": 2026,
+      "quote": "leading to the widely-held view that SM corrections may be responsible for the apparent anomaly.",
+      "supports": "2026 年：广泛的看法是标准模型修正「可能」造成反常。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0908.3198",
+      "title": "Bentz, Cloët, Londergan, Thomas: Reassessment of the NuTeV determination of the Weinberg angle",
+      "year": 2009,
+      "quote": "which is in excellent agreement with the running of sin^2 theta_W predicted by the Standard Model.",
+      "supports": "把核效应、电荷对称破坏和奇异不对称限制合并后，修正值与标准模型相符（提出方自己的结论）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1207.5238",
+      "title": "Armstrong, McKeown: Parity-Violating Electron Scattering and the Electric and Magnetic Strange Form Factors of the Nucleon (Annu. Rev. Nucl. Part. Sci.)",
+      "year": 2012,
+      "quote": "As a result, one can now conclude that, with 95% confidence, strange quarks contribute less than 5% of the mean-square charge radius and less than 6% of the magnetic moment of the proton.",
+      "supports": "综述：奇异夸克对质子磁矩的贡献小于 6%。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1207.5238",
+      "title": "Armstrong, McKeown: Parity-Violating Electron Scattering and the Electric and Magnetic Strange Form Factors of the Nucleon (Annu. Rev. Nucl. Part. Sci.)",
+      "year": 2012,
+      "quote": "In general, a convincing signal for a significant strange quark-antiquark effect in the vector form factors has not been obtained from these measurements.",
+      "supports": "综述：没有得到令人信服的奇异夸克信号。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1107.0913",
+      "title": "HAPPEX collaboration: New Precision Limit on the Strange Vector Form Factors of the Proton",
+      "year": 2011,
+      "quote": "the world data on strange contributions to nucleon form factors are seen to be consistent with zero and not more than a few percent of the proton form factors.",
+      "supports": "杰斐逊实验室 2011 年：全球数据与零相容。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1505.01803",
+      "title": "Green, Meinel et al.: High-precision calculation of the strange nucleon electromagnetic form factors (Phys. Rev. D 92, 031501)",
+      "year": 2015,
+      "quote": "For the first time, both $G_E^s$ and $G_M^s$ are shown to be nonzero with high significance.",
+      "supports": "格点 QCD 2015 年：奇异形状因子显著不为零。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.10744",
+      "title": "Alexandrou et al.: Nucleon strange electromagnetic form factors (Phys. Rev. D 101, 031501)",
+      "year": 2019,
+      "quote": "We obtain for the strange magnetic moment $μ^s=-0.017(4)$",
+      "supports": "格点 QCD 2019 年：奇异磁矩很小、为负。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.04712",
+      "title": "MAP Collaboration: Helicity-dependent parton distribution functions at next-to-next-to-leading order accuracy from inclusive and semi-inclusive deep-inelastic scattering data (arXiv:2404.04712v2)",
+      "year": 2025,
+      "quote": "we conclude that the currently available SIDIS data, even when analysed including NNLO corrections, is unable to pin down a possible polarised strange asymmetry.",
+      "supports": "现有数据定不出奇异与反奇异自旋分布有没有差别。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17298",
+      "title": "Khanpour et al.: Toward precision helicity PDFs from global DIS and SIDIS fits with projected EIC measurements",
+      "year": 2026,
+      "quote": "of polarized PDFs, and in particular on the strange helic- ity density and its possible quark-antiquark asymmetry.",
+      "supports": "2026 年仍把奇异夸克的自旋不对称当作有待未来电子—离子对撞机约束的「可能」效应。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.0456",
+      "title": "Thorne, Martin, Stirling, Watt: Parton Distributions for the LHC",
+      "year": 2007,
+      "quote": "For the first time we have a quantitative extraction of the strange quark and antiquark distributions and their uncertainties determined from CCFR and NuTeV dimuon cross sections.",
+      "supports": "成书前基线：2007 年已由双缪子数据分开定奇异与反奇异分布。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0906.1958",
+      "title": "NNPDF: Precision determination of electroweak parameters and the strange content of the proton from neutrino deep-inelastic scattering (Nucl. Phys. B 823, 195)",
+      "year": 2009,
+      "quote": "we find that the very large uncertainties in the strange valence momentum fraction are sufficient to bring the NuTeV result into complete agreement with the results from precision electroweak data.",
+      "supports": "与成书同时的基线（2009 年 6 月）：奇异不对称的误差很大，足以容纳 NuTeV 反常。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ph/9712483",
+      "title": "Dong, Liu, Williams: Lattice Calculation of the Strangeness Magnetic Moment of the Nucleon (Phys. Rev. D 58, 074504)",
+      "year": 1997,
+      "quote": "Our result is $G_M^s(0) = - 0.36 \\pm 0.20 $.",
+      "supports": "成书前基线：早期格点计算的奇异磁矩。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0807.0944",
+      "title": "Wang, Leinweber, Thomas, Young: Strange magnetic form factor of the proton at Q² = 0.23 GeV² (Phys. Rev. C 79, 065202)",
+      "year": 2008,
+      "quote": "namely $G_M^s=-0.034 \\pm 0.021$ $μ_N$.",
+      "supports": "成书前基线：2008 年已得到很小的负值。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: strange asymmetry nucleon lattice；strange-antistrange asymmetry global analysis（按日期）；NuTeV anomaly；strange magnetic form factor proton lattice；proton strangeness parton distributions（按日期，查 2024–2026 年）；strange form factor proton parity violation review（按日期）",
+    "tinyfish（research_paper，2023 年起）: nucleon strange-antistrange asymmetry s - sbar PDF global fit evidence lattice QCD 2024 2025（0 条）",
+    "tinyfish: strangeness asymmetry s(x) - sbar(x) proton parton distribution global analysis lattice constraint 2024 2025 arXiv",
+    "tinyfish: NuTeV anomaly status explained charge symmetry violation strange asymmetry nuclear corrections weak mixing angle 2022..2026",
+    "tinyfish: strange antistrange helicity asymmetry proton polarized PDF kaon SIDIS recent global analysis",
+    "tinyfish: review strange form factors nucleon parity-violating electron scattering program conclusion",
+    "lit.py wiki: NuTeV anomaly（没有对应条目）；lit.py search: strange antistrange asymmetry proton parton distribution（OpenAlex 限流，退到 Crossref，无用）",
+    "lit.py fetch: 粒子数据组 2016、2025、2026 年版电弱综述；arXiv 2501.00665、2211.11064、2012.04684、2609.12800、2606.26056、2404.04712、2602.17298、1207.5238",
+    "tinyfish: 核子 奇异夸克 反奇异夸克 不对称 NuTeV 反常 部分子分布 研究进展（中文；主要命中原文作者 2005 年的综述，没有成书后的专题综述）"
+  ],
+  "notes": "【判法】第一条把「机制是什么」和「怎么测」合在一起：原文是并排的两问，而不对称的大小没有测准，机制也就无从选定；按原文「精确定量测量……是至关重要的」判，不按「首次测量」判，因为首次测量（原文文献 [7]，NuTeV 2007 年）成书前就有。【第二条】原文作者自己就是用奇异不对称解释 NuTeV 反常的一方（文献 [5]），要靠别家认可；粒子数据组只说解读存疑，2026 年 JAM 论文只说「可能」，所以不记 solved，也不记 claimed。Bentz 等人的核效应论文 2009 年 8 月贴出，它所依据的同位旋矢量核效应一文 2009 年 1 月贴出（arXiv:0901.3559），与成书差不多同时，按基线处理；它的主要修正也不是奇异不对称。【第三条】原文说奇异磁矩的实验值与早期理论预言不一致「又导致一个新的热点问题」，没有单列，并在自旋分布一条里：原文是拿磁矩当自旋不对称的证据。2012 年综述认为实测值很小、小于许多模型的预言，格点计算与实验一致，而小负值的格点结果 1997、2008 年就有，成书前已有；若单列「实验与理论是否一致」并认为已由格点计算解决，整篇会变成部分解决，但那是「另外」一段里的旁支，原文也没有说清要达到什么才算完，所以没有这样做，这是最容易被反对的一点。A4 组 2009 年 3 月的测量（arXiv:0903.2733）与成书同时，算基线。奇异磁矩与自旋分布不对称不是同一个量，两者的关系是原文的说法，我没有核。【外部来源】Sufian 等 2018 年的论文用格点奇异形状因子论证不对称存在，参考文献列出的正式作者名单里有本篇作者马伯强，没有当作外部证据。中文检索只命中原文作者 2005 年的综述，没有成书后可用的资料。NNPDF 2009 年 6 月的结论有利于「能解释」，但它说的是误差大到足以容纳，不是测到了所需的不对称；JAM 2024 年底把不对称压到与零相容之后，这个说法还剩多少余地，没有查到专门的重算。Maas 与 Paschke 2017 年的综述（ScienceDirect）被拦，没有读到。JAM 论文引的是 2024 年 12 月 31 日的第一版摘要。"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "physics-253",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：带负电的 K 介子能不能被强相互作用深深束缚在原子核里（K 核）。原文引的几个早期「发现」没有站住，但日本 J-PARC 的 E15 实验 2019–2020 年在氦-3 上看到了一个清楚的峰，作者明说这就是最简单的 K 核 K⁻pp：束缚能约 42 MeV，衰变宽度约 100 MeV。2026 年 SPring-8 的 LEPS2 实验用光子束也看到了类似的信号，但还是预印本，自旋宇称没有测，文中仍称「候选」；所以这一条记「声称解决」，不算定论。原文另说的「浅势与深势之争」还没有结束，2026 年的新测量偏向浅势。整篇因此仍算没有解决。",
+  "subproblems": [
+    {
+      "name": "K 核（K 介子深束缚态）存在与否",
+      "statement": "负 K 介子靠强相互作用形成的核束缚态（最简单的是 K⁻pp）到底存不存在？",
+      "posed": "目前还难于对K核或K介子深束缚态的存在与否给出明确、肯定的答案。",
+      "status": "claimed",
+      "progress": "J-PARC E15 在经评审的论文里明说观测到了束缚态：³He(K⁻, Λp)n 反应的 Λp 不变质量谱在阈下有清楚的峰，束缚能 42±3 MeV、宽度 100±7 MeV（统计误差）。2026 年 6 月 LEPS2 用 γd→K⁰Λp 反应报告局域显著性 7.3σ 的阈下增强，称为光生反应里的首个证据，支持它存在。还不能记「已解决」：LEPS2 的文章只查到预印本，自己说 K̄NN 的证据此前仍不确定、自旋宇称没测、更复杂的耦合道效应不能完全排除，两个实验的峰位也不同；理论综述则质疑宽度比束缚能大一倍多的东西还算不算「束缚态」。原文点名的更重的 K 核（K⁻ppn 等）没有定论。"
+    },
+    {
+      "name": "K⁻ 与原子核的作用势是浅还是深",
+      "statement": "由手征方法算出的浅势，与由 K 原子数据拟合出的唯象深势（150–200 MeV），哪一个对？",
+      "posed": "并认为，由手征方法得到的浅势与唯象的深势之间的分歧仍未解决。",
+      "status": "unsolved",
+      "progress": "没有闭合，但证据偏向浅势。K 原子的 X 射线数据只探到核表面，深浅两类解都拟合得一样好，纳入 J-PARC E62 高精度数据后的全局分析仍得到两组解。2026 年 J-PARC 的 ¹²C(K⁻,p) 实验首次同时测了 K⁻ 逃逸的反应，得到实部约 −72 MeV、虚部约 −100 MeV，作者说深的实部不受支持，只是「解决了长期歧义的一部分」；而虚部又明显强于手征理论只算单核子吸收的预言。"
+    }
+  ],
+  "frontier": "（1）最简单的 K 核 K⁻pp：J-PARC E15 报告观测到束缚态（2019 年快报，2020 年全文），2024 年又测了它的介子衰变道，结论是以介子衰变为主。2025 年 Gal 的回顾称此前几个实验的说法「可疑」，E15 的信号「统计上可靠」。2026 年 LEPS2 用光子束得到 7.3σ（局域）的证据。（2）还缺什么：自旋宇称的测定，LEPS2 结果正式发表，以及不同反应道的峰位差别的解释；这些补上、综述把它当既成事实使用时，应改记「已解决」。（3）更重的 K 核：J-PARC 在氦-4 上看 Λd 谱，2025 年 11 月的报告只有初步结果；专门的 E80 实验已获第二阶段批准，只是其中针对 Λd 衰变的「第一期」提案（P92）在 2026 年的评审会上被推迟；合作组 2025 年说，换上新探测器的下一代实验 2027 年开始。（4）原文引的 3 重子态 S⁰(3115)，KEK 的后续实验没有重现，并排除了大的形成率。（5）作用势：2026 年的逃逸截面测量偏向浅的实部加很强的吸收。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2006.13433",
+      "title": "Yamaga et al. (J-PARC E15): Observation of a K̄NN bound state in the ³He(K⁻, Λp)n reaction (Phys. Rev. C 102, 044002)",
+      "year": 2020,
+      "quote": "invariant mass spectrum, a clear peak was observed below the mass threshold of",
+      "supports": "E15 在 Λp 不变质量谱里看到阈下的清楚的峰，作为 K̄NN 束缚态的信号；摘要同段给出束缚能 42 MeV、宽度 100 MeV。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.16258",
+      "title": "Kobayakawa et al. (LEPS2): Evidence for a K̄NN quasi-bound state in the γd → K⁰Λp reaction（预印本）",
+      "year": 2026,
+      "quote": "quasi-bound state in photoproduction.",
+      "supports": "LEPS2：结果支持光生反应中存在 K̄NN 准束缚态（引文取自摘要末句，避开公式）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.16258v1",
+      "title": "Kobayakawa et al. (LEPS2)，全文",
+      "year": 2026,
+      "quote": "state are still under active debate due to alternative interpretations",
+      "supports": "E15 以外的 K̄NN 候选仍有争论，存在别的解释。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.16258v1",
+      "title": "Kobayakawa et al. (LEPS2)，全文",
+      "year": 2026,
+      "quote": "candidate remain to be determined experimentally",
+      "supports": "E15 所见候选态的自旋和宇称还没有测定。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.16258v1",
+      "title": "Kobayakawa et al. (LEPS2)，全文",
+      "year": 2026,
+      "quote": "These possibilities cannot be fully excluded; however, the localized nature of the structure favors a quasi-bound-state interpretation.",
+      "supports": "更复杂的耦合道效应不能完全排除，但作者认为更像准束缚态。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2508.02267",
+      "title": "Gal: Tribute to Toshimitsu Yamazaki (1934-2025): Quest for Exotic Hadronic Matter (PoS HADRON2025)",
+      "year": 2025,
+      "quote": "J-PARC E15 reported a statistically reliable",
+      "supports": "会外专家的回顾：在此前几个实验的「可疑」说法之后，E15 报告了统计上可靠的 K⁻pp 信号。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2202.06181",
+      "title": "Hyodo, Weise: Theory of kaon-nuclear systems",
+      "year": 2022,
+      "quote": "It raises, however, the issue whether the extremely short lifetime of such an object still justifies the notion of a bound system.",
+      "supports": "理论综述对 E15 结果的保留：寿命极短，还算不算束缚体系。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.01773",
+      "title": "Yamaga et al.: Measurement of the mesonic decay branch of the K̄NN quasi-bound state (Phys. Rev. C 110, 014002)",
+      "year": 2024,
+      "quote": "The results indicate that mesonic decay is the dominant decay branch of",
+      "supports": "2024 年的后续测量：K̄NN 以介子衰变为主。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.18398v2",
+      "title": "Oura et al.: First Measurement of the K⁻ Escape Cross Section in the ¹²C(K⁻,p) Reaction (Phys. Rev. Lett. 137, 132501)",
+      "year": 2026,
+      "quote": "providing firm evidence for a",
+      "supports": "另一个 J-PARC 实验组把 E15 的结果称为 K 核束缚体系的「坚实证据」。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.18398v2",
+      "title": "Oura et al.: First Measurement of the K⁻ Escape Cross Section in the ¹²C(K⁻,p) Reaction (Phys. Rev. Lett. 137, 132501)",
+      "year": 2026,
+      "quote": "the deep-real solutions are disfavored",
+      "supports": "2026 年的测量不支持深的实部，同句称只解决了长期歧义的一部分。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.18398v2",
+      "title": "Oura et al.，全文",
+      "year": 2026,
+      "quote": "ambiguity unresolved. Recent high-precision X-ray measurements at J-PARC E62",
+      "supports": "K 原子数据不能区分浅势与深势，歧义没有解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0708.2968",
+      "title": "Sato et al.: Search for strange tribaryon states in the inclusive ⁴He(K⁻stopped, p) reaction",
+      "year": 2007,
+      "quote": "No significant narrow structure was observed in the mass region from 3000 to 3200 MeV/c^2 in an inclusive missing mass spectrum.",
+      "supports": "原文引的 S⁰(3115) 在高统计量重做时被排除（大的形成率）。"
+    },
+    {
+      "url": "https://indico.gsi.de/event/23172/contributions/94114/attachments/53502/80714/20251113_EMMI_Hashimoto.pdf",
+      "title": "Hashimoto（J-PARC E15/E31/E73、E80/E89 合作组）: Hypertriton and kaonic nuclei at J-PARC（2025 年 11 月工作会幻灯片）",
+      "year": 2025,
+      "quote": "Λd analysis with the He target",
+      "supports": "在氦-4 靶上看 Λd 谱以寻找更重的 K 核；幻灯片里的 Λd 图都标着「preliminary」（初步）。"
+    },
+    {
+      "url": "https://j-parc.jp/researcher/Hadron/en/pac_2607/J-PARC-PAC-42-final_261015.pdf",
+      "title": "J-PARC 第 42 次项目评审会纪要（无日期）",
+      "year": 2026,
+      "quote": "P92 F.Sakuma RIKEN Deferred. K1.8BR KNNN",
+      "supports": "K̄NNN 束缚态的 E80 第一期提案在评审表里，状态为 Deferred（推迟）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2022 年起）: kaonic nuclei K̄NN bound state K-pp J-PARC E15 established review status 2025（0 条）",
+    "tinyfish（research_paper，2016 年起）: antikaon-nuclear quasi-bound state existence evidence K-pp controversial independent confirmation ...",
+    "tinyfish: J-PARC E80 E15 kaonic nuclei K̄NN K̄NNN bound state 2025 2026 results Λd invariant mass T77（找到 LEPS2 2026 年预印本）",
+    "tinyfish: strange tribaryon S0(3115) S+(3140) not confirmed high statistics KEK-PS E549 ...",
+    "lit.py arxiv（按日期）: kaonic nuclei；kaonic nuclear J-PARC；K-ppn；tribaryon stopped kaon；另按编号取 1805.12275、2006.13433、2404.01773、2606.16258、2606.18398、2602.19716、0708.2968",
+    "lit.py fetch: 2202.06181（ar5iv 综述）、2508.02267、2404.01773（PDF）、2606.16258、2606.18398、knucl.kek.jp、J-PARC PAC 纪要、GSI 工作会幻灯片（Hashimoto 2025）",
+    "lit.py wiki: Kaonic nuclei（没有专条，返回超核条目）；中文维基「K介子核」（没有专条，返回介子条目）",
+    "lit.py search（2019 年起）: kaonic nuclei K-pp bound state（OpenAlex，E15 方的会议文章为主，没有与现判不符的结果）"
+  ],
+  "notes": "判法：第一条按「观测或实验上的发现」一段记 claimed：E15 在经评审的论文里明说观测到，同行仍称候选。LEPS2 是另一台装置、另一种反应，但有三点使我没有升为 solved：只有预印本；与 E15 有共同作者（两篇的作者表里都有 S. Ajimura）；峰位（2.354 对 2.328 GeV）不同。反方向的话也有：Oura 等 2026 年称 E15 是「坚实证据」（firm evidence），Gal 称信号统计上可靠，所以这一条离 solved 很近，若二审认为够了，整篇会变成「部分解决」。「深」的界定：按原文图 1，K 核态与原子态相对，束缚能在几十 MeV 量级，E15 的 42 MeV 算这一类；但 Akaishi 和 Yamazaki 设想的窄宽度没有出现。第二条是文献[5]的话，由原文转述为未解决，与题目直接相关，所以单列；势阱深度「有很强的模型相关性」是同一件事，并入。未单列：S⁰(3115)、S⁺(3140)、FINUDA 的 K⁻pp 是引出争论的实例；「K 核中心密度可达 8 倍」是一家说法。成书时的基线：S⁰(3115) 的否定结果（arXiv:0708.2968）在成书前（2007 年预印本）就有，原文没有引到，不算成书后的进展；E15 和 LEPS2 都在成书后。E15 一方 2025 年的幻灯片自称「确立了 K 核的存在」，这是当事一方的说法，不算独立确认。E80 评审会的时间「2026 年 7 月」是由网址里的 pac_2607 推出的，页面抽出的文字里没有日期；提案的「推迟」取自纪要表格，表格文字抽取后次序有错位，是按版面读的。整篇是「未解决」还是「声称解决」取决于第二条单不单列：若把它并进第一条，就只剩一条 claimed，整篇会变成 claimed。单列的理由：原文明说这个分歧「仍未解决」，而且两问的答案可以分开——2026 年的数据偏向浅势，K̄NN 态照样有实验报告看到。"
+}

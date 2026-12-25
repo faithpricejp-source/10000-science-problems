@@ -1,0 +1,72 @@
+{
+  "id": "physics-242",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "纳米核孔是用重离子打穿聚合物薄膜、再化学刻蚀出来的纳米孔（径迹蚀刻孔）。原文自己说，用它检测生物分子在实验室里已多次做成，没解决的是从实验室走到实用，并点了一个具体障碍：高选择性和高流量不能兼得，提高选择性就得牺牲流量，检测时间变长。到 2026 年这两条都没有闭合。实验室指标进步很大：原文说检测限约 10 pM，2020 年单个核孔纳米通道检测肝癌相关 microRNA 的检测限已到 97.2 aM。但 2025 年专讲核孔膜传感器的综述仍写明，这类传感器进入日常医疗或商业使用之前还有稳定性、批次一致性、规模化制造等现实问题。选择性与流量的矛盾在离子筛分上有突破（2018 年的亚纳米孔离子径迹膜），在生物分子检测和分离上没有查到已经解决的证据。",
+  "subproblems": [
+    {
+      "name": "从实验室到实用化",
+      "statement": "用纳米核孔膜检测生物分子的可行性、可靠性和高灵敏度在实验室阶段已被多次论证；它能否完成从实验室到实用化的跨越，成为实际使用的检测手段？",
+      "status": "unsolved",
+      "progress": "实验室一侧继续推进：给孔壁接上 DNA/RNA 探针、酶、抗体等识别元件后，核孔纳米通道已用于从离子、小分子到 DNA 和蛋白质的检测，最灵敏的工作把核酸检测做到阿摩尔（aM）量级（如 2020 年检测肝癌相关 microRNA，检测限 97.2 aM；原文成书时约为 10 pM）。实用一侧没有跨过去：2025 年的核孔膜传感器综述把长期稳定性、批次间一致性、抗污染、规模化制造和与电子学集成列为进入日常医疗或商业使用之前要解决的问题，并说今后几年是把实验室成果转成实际方案的关键期。同年另一篇综述指出固态纳米孔整体上都面临商业化困难。没有查到以径迹蚀刻纳米孔为传感元件、已投入常规使用的生物分子检测产品。"
+    },
+    {
+      "name": "高选择性与高流量的矛盾",
+      "statement": "原文：目前只能在牺牲流量的基础上提高选择性，流量小使检测时间变长，给实际应用造成困难。能否做到选择性和流量兼得？",
+      "status": "unsolved",
+      "progress": "相邻问题上有突破：2018 年 Wang 等在 Nature Communications 报道，用 GeV 重离子辐照 2 μm 厚的 PET 膜再经紫外照射（同年的综述把这种做法叫 track-UV 技术，与传统的径迹刻蚀并列），得到半径约 0.5 nm、密度高达 5×10¹⁰ cm⁻² 的孔，K⁺ 的传输速率达 14 mol h⁻¹ m⁻²，碱金属离子对重金属离子的选择性超过 500，作者称在离子的选择性和通量之间取得了很好的平衡。这是离子筛分，不是生物分子的检测或分离。作者多有重叠的一篇 2018 年综述仍把「选择性与通量的折中」列为纳米孔膜性能的限制，认为用核孔膜克服它「有希望」。针对生物分子，没有查到宣称已经兼得的工作。"
+    }
+  ],
+  "frontier": "灵敏度：从原文的约 10 pM 到 2020 年的 97.2 aM（单个核孔纳米通道，microRNA），2025 年综述称最先进的核孔膜传感器能在阿摩尔浓度检测核酸。实用化：2025 年的综述仍说进入日常医疗或商业使用之前有现实问题要解决（稳定性、一致性、抗污染、规模化制造）；2025 年 ACS Nano 的综述说固态纳米孔因制造复杂、成本高而面临商业化困难。选择性与流量：2018 年亚纳米孔离子径迹膜在离子筛分上同时得到高通量和高选择性；生物分子方向没有对应结果。什么情况下应改判：出现以径迹蚀刻纳米孔为核心、经临床或行业验证并实际使用的生物分子检测产品或方法，或有论文在生物分子检测/分离上给出选择性和流量同时达标的数据。",
+  "evidence": [
+    {
+      "url": "https://ejc.buketov.edu.kz/index.php/ejc/article/download/378/298",
+      "title": "Sütekin, Rakisheva, Mashentseva, Barsbay: A Mini Review on Track-Etched Membranes Potential for Sensors Development (Eurasian Journal of Chemistry 30, 3(119), 7–22)",
+      "year": 2025,
+      "quote": "Some of the most advanced TeM-based sensors can detect nucleic acids at attomolar concentrations, an impressive level of sensitivity that makes them ideal for early disease detection and precise diagnostics. Despite these advancements, there are still some real-world challenges to address before these sensors become a part of everyday medical or commercial use.",
+      "supports": "2025 年：核孔膜传感器灵敏度已到阿摩尔量级，但还没有进入日常医疗或商业使用。"
+    },
+    {
+      "url": "https://ejc.buketov.edu.kz/index.php/ejc/article/download/378/298",
+      "title": "Sütekin, Rakisheva, Mashentseva, Barsbay: A Mini Review on Track-Etched Membranes Potential for Sensors Development (Eurasian Journal of Chemistry 30, 3(119), 7–22)",
+      "year": 2025,
+      "quote": "single nanochannel systems have achieved extraordinary sensitivity in detecting trace biomarkers, such as liver cancer-associated microRNAs (miRNAs), with detection limits as low as 97.2 aM",
+      "supports": "检测限的进展：单个纳米通道检测肝癌相关 microRNA，检测限 97.2 aM（综述引的原始工作是 Zhang 等，Analytical Chemistry 92, 5952, 2020）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12269366/",
+      "title": "Salehirozveh, Dehghani, Mijakovic: Nanopore-based neurotransmitter detection: advances, challenges, and future perspectives (ACS Nano；PMC12269366)",
+      "year": 2025,
+      "quote": "Despite these advantages, SSNs face commercialization challenges due to the complexity and cost of their manufacturing processes.",
+      "supports": "2025 年：固态纳米孔（SSN）整体上面临商业化困难。说的是固态纳米孔这一大类，不专指径迹蚀刻孔。"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-018-02941-6",
+      "title": "Wang, Wang, Liu, Ding, Wang, et al.: Ultrafast ion sieving using nanoporous polymeric membranes (Nature Communications)",
+      "year": 2018,
+      "quote": "The great potential of nanoporous membranes for water filtration and chemical separation has been challenged by the trade-off between selectivity and permeability. Here we report on nanoporous polymer membranes with an excellent balance between selectivity and permeability of ions.",
+      "supports": "选择性与通量的矛盾：2018 年在离子筛分上用重离子辐照的聚合物膜取得两者的平衡（引自 OpenAlex 收录的摘要）。对象是离子，不是生物分子。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1361-6528/aaed6d",
+      "title": "Liu, Wang, Wang, Wang, Shen, et al.: Fabrication and application of nanoporous polymer ion-track membranes (Nanotechnology)",
+      "year": 2018,
+      "quote": "However, their performance has often been limited by the trade-off between selectivity and permeability and the lack of scalability. The prospect of overcoming these problems with nanoporous polymer ion-track membranes is promising.",
+      "supports": "2018 年的综述：选择性与通量的折中仍是纳米孔膜的限制，用核孔膜克服它只是「有希望」（引自 OpenAlex 收录的摘要）。"
+    }
+  ],
+  "searches": [
+    "lit.py search: track-etched nanopore biosensing biomolecule detection review (2012+)（OpenAlex 429，未返回）",
+    "lit.py search: track-etched membrane selectivity permeability trade-off high flux biomolecule protein separation nanopore (2012+)（OpenAlex 429，未返回）",
+    "lit.py search: nanoporous polymeric membranes heavy ion irradiation trade-off between selectivity and permeability ions (2016+)",
+    "lit.py arxiv --sort date: track-etched nanopore biomolecule sensing（0 条）",
+    "lit.py wiki: Nanopore；Nanopore sequencing（没有径迹蚀刻孔的内容）",
+    "tinyfish (research_paper, 2019+): track-etched nanopores biosensing biomolecule detection review challenges commercialization \"track-etched\" single nanopore DNA protein sensing practical applications",
+    "tinyfish (research_paper, 2016+): track-etched polymer membrane nanopores \"trade-off\" selectivity flux OR permeability \"high flux\" \"high selectivity\" protein OR biomolecule separation ion-track sub-nanometer",
+    "tinyfish (research_paper, 2024+): track-etched nanochannel OR nanopore biosensor DNA OR protein OR microRNA detection clinical samples practical application limit of detection throughput（2024–2026 专项）",
+    "lit.py fetch: Eurasian Journal of Chemistry 2025 综述 PDF；MDPI Polymers 16, 2616 (2024)；PMC12269366"
+  ],
+  "notes": "1) 题名的字面问题（能不能检测）原文自己已回答「实验室里能」，所以没有把它单列成一个「已解决」的子问题；这里判的是原文真正留下的两件事。如果只按题名字面读，答案在成书时就是「能」。2) 「没有投入使用的产品」是推断：依据是 2025 年综述的表述，以及检索中没有见到这类产品；我没有系统查过厂商名录或专利。3) 第二个子问题把握较低：没有找到 2019 年以后专门讨论「核孔膜检测或分离生物分子时选择性与流量矛盾」的来源，两条证据都是 2018 年的，且讲的是离子。4) 两篇 2018 年文献 OpenAlex 只列出前五位作者，是否出自原文撰稿人王宇钢的课题组没有核实；Nanotechnology 综述的年份按 OpenAlex 记 2018。5) 没读到的来源：ACS Nano 2021 年「Bio-inspired track-etched polymeric nanochannels」综述、Nanoscale 2026 年固态纳米孔与纳米通道综述、Exploration 2026 年「Biosensing with nanofluidics」（Wiley 页面被拦）、J. Nanobiotechnology 2025 年综述（Springer 503）。MDPI Polymers 2024 年复合核孔膜综述读了，其中「这一领域尚处早期」一句是在转述 2007 年的工作，没有用作证据。 7) 跨家族二审把本篇判为 open_direction，理由是「实用化」没有清晰的判据；这里维持 question / unsolved，因为第二个子问题（高选择性与高流量能否兼得）有可判的指标，按规程属于 question，目前没有做到，而第一个子问题「实用化」的判据确实比第二个松。"
+}

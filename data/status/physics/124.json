@@ -1,0 +1,170 @@
+{
+  "id": "physics-124",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "格子-玻尔兹曼法是用分布函数在网格上的演化来算流动的方法。原文问怎样把它做到能准确模拟微纳米尺度的流动与传热，列出稀薄气体、气体传热、纳米级液体、纳米尺度传热与电动效应几个难点。气体方面进展最大：增加离散速度后，平板间流动等简单情形能与基准解符合得很好，2021 年的论文在努森数（分子平均自由程与通道尺度之比）2 以内把误差压到 1% 以下。但这些都是简单算例：另一支只用少量离散速度的做法，到了粗糙壁面和多孔介质里精度明显下降；带正则化处理的高阶模型在更稀薄时会出现振荡。纳米液体方面，近壁分层结构已能由相近的分子动理学方法算准，但壁面滑移和温度跳跃仍缺可靠模型。原文要的能通用于微纳尺度的新一代模型还没有。",
+  "subproblems": [
+    {
+      "name": "稀薄气体流动：充分离散粒子速度和物理空间，准确刻画稀薄效应",
+      "statement": "原文：现有模型在速度空间和物理空间上离散不充分，只能模拟宏观运动；第一个难点是如何充分离散粒子速度并构造高阶空间格式，同时要解决数值稳定性和复杂边界条件。",
+      "posed": "第一个难点就是如何充分地离散粒子速度和构造一个高阶物理空间离散格式，从而使得所得模型能准确地刻画气体稀薄效应。",
+      "status": "unsolved",
+      "progress": "简单情形已能算准。2009 年 8 月的分析（与成书同时）已指出关键在速度求积的阶数，而不在平衡态展开的阶数。之后用半程求积处理壁面的模型，在平板间的库埃特流和泊肃叶流上与基准数据符合极好，一直到过渡区；2021 年用 29 阶求积的模型在光散射基准问题上与离散速度法的误差低于 1%，直到努森数 2.0。但做成的都是平板流动、周期流动一类基准算例。2017 年的论文指出，离散速度不多的高阶模型只准到过渡区前段；另一支靠按离壁距离修改弛豫时间的模型，在粗糙壁面和多孔介质中精度显著下降。2025 年的研究发现，不加正则化的高阶模型始终稳定，精度取决于求积精度；加正则化后在努森数约 1 以上出现振荡，并有稳定性门槛。没有查到高阶模型在复杂几何边界中得到系统验证。"
+    },
+    {
+      "name": "稀薄气体传热：平衡态引入温度并保持数值稳定",
+      "statement": "原文：稀薄效应使流动与传热紧密耦合，双分布函数模型必须重建，平衡态要考虑温度影响，还要得到稳定的算法。",
+      "posed": "怎样合理地在平衡态分布函数中引入温度影响并得到稳定的数值算法，是当今格子-玻尔兹曼研究中的另一难点。",
+      "status": "unsolved",
+      "progress": "已有做法：罗马尼亚小组用两组约化分布函数追踪温度和热流，2019 年报告平板间流动的结果一直到过渡区都与基准符合，但用的是有限差分推进，不是传统的逐格迁移。只见到平板间等简单流动的验证；没有查到综述认定微纳尺度稀薄气体传热的格子-玻尔兹曼模型已经成熟。"
+    },
+    {
+      "name": "0.1 纳米到几纳米的液体：近壁分层结构和输运关系",
+      "statement": "原文：要依托液体的分子动理学，对 BBGKY 方程组（逐级描述多分子关联的方程）作简化和离散，准确定量地模拟近壁分层结构及原子尺度的热力学和输运关系，边界条件也要同步解决。",
+      "posed": "怎样对复杂的BBGKY链低阶方程组做出适当简化和离散，设计出计算精度高和数值稳定性好的算法，准确定量地模拟出因壁面固体分子/原子对流体分子的作用力而形成的近壁面分层结构及相关原子尺度下的热力学和动力传输基本关系是这个方面研究的首要核心内容。",
+      "status": "unsolved",
+      "progress": "Marconi 与 Melchionna 自 2010 年起用格子-玻尔兹曼法求解硬球类混合流体在分子厚度狭缝中的结构和流动（这条路线的单组分版本在成书前已有，即原文文献 [7]）。2020 年华中科技大学等用吸收了格子-玻尔兹曼思路的离散统一气体动理学格式，算出的分层结构和流动与蒙特卡罗或分子动力学结果符合。没有闭合的是边界：2026 年的综述说，纳米受限流体壁面的速度滑移和温度跳跃仍难以准确建模，这类模型对实际应用仍然计算量过大。"
+    },
+    {
+      "name": "纳米尺度液体的传热与电解质溶液的电动效应",
+      "statement": "原文：除等温非极性流体外，用格子-玻尔兹曼法模拟相应的传热问题和电动效应（针对电解质溶液）也尚待解决。",
+      "posed": "运用格子-玻尔兹曼法模拟相应传热问题和电动效应(针对电解质溶液)也是另一个尚待解决的研究问题。",
+      "status": "unsolved",
+      "progress": "电动效应一半有实质进展：同两位作者 2011–2012 年把电解质当作两种离子加一种中性溶剂的三元混合物，用格子-玻尔兹曼法算出极窄通道和不规则、纳米级粗糙通道中的电渗流和电荷输运，不需另设输运关系式。这是一条路线的模型计算，没有查到它被认定为通用、定量可靠的方法。传热一半没有查到同等的格子-玻尔兹曼工作，温度跳跃的建模仍列在 2026 年综述的待解清单里。"
+    }
+  ],
+  "frontier": "（1）稀薄气体：高阶模型在简单几何中可用到努森数 2 左右（与离散速度法相差不到 1%），半程求积解决了平直壁面的漫反射边界；更高努森数、粗糙表面和多孔介质中能否同样算准，没有查到系统验证。（2）传热：两组约化分布函数的高阶模型在平板间流动中能算到过渡区。（3）纳米液体：相近的动理学方法能复现近壁分层，壁面滑移和温度跳跃仍缺可预测的模型。（4）电动效应：三元混合物模型可算纳米通道的电渗和电荷输运。原文预言格子-玻尔兹曼法将取代分子动力学法和蒙特卡罗法；近年的论文仍拿这两种方法的结果作检验标准。",
+  "evidence": [
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/accuracy-of-highorder-lattice-boltzmann-method-for-nonequilibrium-gas-flow/E2F7F382530CF351D31720918C966536",
+      "title": "Shi, Wu, Shan: Accuracy of high-order lattice Boltzmann method for non-equilibrium gas flow (J. Fluid Mech. 907, A25)",
+      "year": 2021,
+      "quote": "Although the ability of the high-order LBM to capture rarefaction effects has been demonstrated by many authors, its accuracy and efficiency are often undermined by numerical dissipation introduced by the off-lattice abscissas in Gauss–Hermite quadrature.",
+      "supports": "高阶模型刻画稀薄效应的能力已被多次演示，但精度和效率常受数值耗散拖累。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/accuracy-of-highorder-lattice-boltzmann-method-for-nonequilibrium-gas-flow/E2F7F382530CF351D31720918C966536",
+      "title": "Shi, Wu, Shan: Accuracy of high-order lattice Boltzmann method for non-equilibrium gas flow (J. Fluid Mech. 907, A25)",
+      "year": 2021,
+      "quote": "With a quadrature of 29th order, the error between the LBM and the discrete velocity method is found to be below 1 %",
+      "supports": "29 阶求积时与离散速度法误差低于 1%；原文接着写明直到 Kn=2.0。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0908.4520",
+      "title": "Meng, Zhang: Accuracy analysis of high-order lattice Boltzmann models for rarefied gas flows (arXiv:0908.4520)",
+      "year": 2009,
+      "quote": "Meanwhile, appropriate Gauss-Hermite quadrature has the most significant effect on whether LB models can describe the essential flow physics of rarefied gas accurately.",
+      "supports": "与成书同时的基线：速度求积的选取是能否算准稀薄气体的关键。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.03126",
+      "title": "Su, Lindsay, Liu, Wu: Comparative study of the discrete velocity and lattice Boltzmann methods for rarefied gas flows through irregular channels (Phys. Rev. E 96, 023309)",
+      "year": 2017,
+      "quote": "we find that the accuracy of the lattice Boltzmann method is reduced significantly in the simulation of rarefied gas flows through the rough surface and porous media",
+      "supports": "粗糙表面和多孔介质中，格子-玻尔兹曼法对稀薄气体的精度显著下降。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.03126",
+      "title": "Su, Lindsay, Liu, Wu 2017 (Phys. Rev. E 96, 023309；arXiv:1704.03126)",
+      "year": 2017,
+      "quote": "with a limited number of discrete velocities (i.e. D2Q36), is accurate up to the early transition flow regime",
+      "supports": "离散速度不多的高阶模型只准到过渡区前段。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article/37/2/023130/3336526",
+      "title": "Nakprapatsorn et al.: Accuracy of two-dimensional high-order lattice Boltzmann method with regularization for transition flows (Phys. Fluids 37, 023130)",
+      "year": 2025,
+      "quote": "the results from LBM with regularization contain oscillation, which is reduced as we increase the order of regularization",
+      "supports": "努森数约 1 以上时，带正则化的高阶模型结果出现振荡。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article/37/2/023130/3336526",
+      "title": "Nakprapatsorn et al. 2025 (Phys. Fluids 37, 023130)",
+      "year": 2025,
+      "quote": "For a given order of regularization, there exists a numerical stability threshold for the degree of precision.",
+      "supports": "高阶正则化模型仍有数值稳定性限制。"
+    },
+    {
+      "url": "https://library.oapen.org/bitstream/handle/20.500.12657/23064/1/1007094.pdf",
+      "title": "Ambruş, Sofonea: Quadrature-Based Lattice Boltzmann Models for Rarefied Gas Flow（Flowing Matter 第 9 章，Springer）",
+      "year": 2019,
+      "quote": "Excellent agreement is found between our results and benchmark data available in the literature from the Navier– Stokes level up to the transition regime.",
+      "supports": "平板间库埃特流和泊肃叶流：从连续区到过渡区都与基准数据符合。"
+    },
+    {
+      "url": "https://library.oapen.org/bitstream/handle/20.500.12657/23064/1/1007094.pdf",
+      "title": "Ambruş, Sofonea: Quadrature-Based Lattice Boltzmann Models for Rarefied Gas Flow（Flowing Matter 第 9 章，Springer）",
+      "year": 2019,
+      "quote": "In order to correctly track the evolution of the temperature and heat flux fields, we employed two reduced distribution functions",
+      "supports": "用两组约化分布函数追踪温度场和热流。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1009.5600",
+      "title": "Marini Bettolo Marconi, Melchionna: Dynamics of fluid mixtures in nanospaces (J. Chem. Phys. 134, 064118, 2011)",
+      "year": 2011,
+      "quote": "Finally we consider inhomogeneous systems and study the dynamics of mixtures in slits of molecular thickness and relate structural and flow properties.",
+      "supports": "用格子-玻尔兹曼法求解分子厚度狭缝中混合流体的结构和流动。"
+    },
+    {
+      "url": "https://strathprints.strath.ac.uk/72656/1/Shan_etal_PRE_2020_Discrete_unified_gas_kinetic_scheme_for_all_Knudsen_number.pdf",
+      "title": "Shan, Wang, Zhang, Guo: Discrete unified gas kinetic scheme for all Knudsen number flows. IV. Strongly inhomogeneous fluids (Phys. Rev. E 101, 043303)",
+      "year": 2020,
+      "quote": "The static fluid structures and dynamic flow behaviors agree well with Monte Carlo simulation and/or MD results",
+      "supports": "离散统一气体动理学格式算出的纳米受限流体结构和流动，与蒙特卡罗或分子动力学结果符合。"
+    },
+    {
+      "url": "https://strathprints.strath.ac.uk/72656/1/Shan_etal_PRE_2020_Discrete_unified_gas_kinetic_scheme_for_all_Knudsen_number.pdf",
+      "title": "Shan et al. 2020 (Phys. Rev. E 101, 043303)",
+      "year": 2020,
+      "quote": "Combining the advantages of the lattice Boltzmann method (LBM) [32] and the unified gas kinetic scheme (UGKS) [15], the DUGKS [31] was proposed recently for rarefied gas flows",
+      "supports": "该格式结合了格子-玻尔兹曼法与另一方法的长处，是相近的另一种方法。"
+    },
+    {
+      "url": "https://www.sciengine.com/parse/pdf/0567-7718/2B399991F15B43BA817030C599D918BF.pdf",
+      "title": "Shan et al.: Molecular kinetic modelling of confined fluid transport—a mesoscopic approach (Acta Mech. Sin. 42, 724893)",
+      "year": 2026,
+      "quote": "Challenges remain in the accurate modelling of intrinsic",
+      "supports": "2026 年综述：纳米受限流体在固液界面的速度滑移和温度跳跃仍难以准确建模（引文因双栏排版截在行末）。"
+    },
+    {
+      "url": "https://www.sciengine.com/parse/pdf/0567-7718/2B399991F15B43BA817030C599D918BF.pdf",
+      "title": "Shan et al.: Molecular kinetic modelling of confined fluid transport—a mesoscopic approach (Acta Mech. Sin. 42, 724893)",
+      "year": 2026,
+      "quote": "they remain computationally demanding for",
+      "supports": "分子动理学模型虽比微观方法快，对实际应用计算量仍然很大（引文因双栏排版只取一行）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1107.4883",
+      "title": "Melchionna, Marini Bettolo Marconi: Electro-osmotic flows under nanoconfinement: a self-consistent approach (EPL 95, 44002)",
+      "year": 2011,
+      "quote": "We introduce a theoretical and numerical method to investigate the properties of electro-osmotic flows under conditions of extreme confinement.",
+      "supports": "用格子-玻尔兹曼离散求解极端受限下的电渗流，电解质按三元混合物处理。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1209.2500",
+      "title": "Marini Bettolo Marconi, Melchionna: Charge transport in nanochannels: a molecular theory (Langmuir 2012)",
+      "year": 2012,
+      "quote": "Moreover, we model channels of arbitrary shape and nanometric roughness, features that have important repercussions on the transport properties of these systems.",
+      "supports": "推广到任意形状和纳米级粗糙的通道中的电荷输运。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article/37/2/023130/3336526",
+      "title": "Nakprapatsorn et al. 2025 (Phys. Fluids 37, 023130)",
+      "year": 2025,
+      "quote": "is stable no matter what degree of precision is chosen",
+      "supports": "不加正则化的高阶模型在任何求积精度下都稳定。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2016 年起）: lattice Boltzmann rarefied gas flow high-order models review discrete unified gas kinetic scheme microscale gas flow transition regime limitations",
+    "tinyfish（research_paper，2010 年起）: lattice Boltzmann / kinetic model strongly inhomogeneous fluids nanoscale confined liquid density layering Enskog compared with molecular dynamics",
+    "tinyfish（research_paper，2018 年起）: high-order thermal lattice Boltzmann model rarefied gas flow heat transfer microscale transition regime accuracy compared DSMC",
+    "tinyfish（research_paper，2010 年起）: lattice Boltzmann method nanofluidics nanoscale electrokinetic flow ionic solution wall layering molecular dynamics comparison",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 进展）: lattice Boltzmann method review nanoscale fluid flow heat transfer rarefied gas challenges open problems",
+    "tinyfish（research_paper，2020 年起）: Shi Wu Shan Accuracy of high-order lattice Boltzmann method for non-equilibrium gas flow",
+    "lit.py arxiv: accuracy high-order lattice Boltzmann non-equilibrium gas flow；thermal lattice Boltzmann rarefied half-range（0 条）；lit.py wiki: Lattice Boltzmann methods，中文「格子玻尔兹曼方法」"
+  ],
+  "notes": "拿不准的一处：第一条（稀薄气体）。高阶模型在平板流动和基准问题上确已算准，若把原文读成「能不能靠增加离散速度刻画稀薄效应」，可以主张记 partially_solved。这里记 unsolved 的理由：（a）高阶求积这条路线成书时已有（原文文献 [5]，以及 2009 年 8 月的预印本）；（b）成书后做成的都是简单基准算例，按「特例上演示过只算进展」处理，原文同一段要求同步解决的复杂边界没有查到系统验证。2017 年论文检验的是只用少量离散速度、按离壁距离修改弛豫时间的那一支，不是高阶模型，所以复杂几何的结论只直接适用于那一支，高阶模型在复杂几何中的表现没有查到系统评估。离散统一气体动理学格式（DUGKS）和恩斯库格类动理学模型不是严格意义上的格子-玻尔兹曼法，它们的成功只算旁证。没有单列：开头「现有各种格子-玻尔兹曼模型不能准确描述所有的微纳尺度流体流动和传热」是总起句，内容落在四个子问题里；「必将取代分子动力学法和蒙特卡罗法」是预言。只读到摘要的：该 2021 年论文、Phys. Fluids 2025、Marconi 与 Melchionna 三篇。2026 年综述的期刊页（Springer）返回 503，用的是科学出版社 sciengine 的 PDF，双栏交错，引文只能取单行；其上下文已读过。中文论文没有另查。"
+}

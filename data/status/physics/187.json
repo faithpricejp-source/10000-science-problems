@@ -1,0 +1,81 @@
+{
+  "id": "physics-187",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文是一篇技术综述加展望：扫描隧道显微镜（STM）怎样搬动单个原子和分子，这种本领对纳米科技有什么用。文中没有说哪一件具体的事还没做到、还不知道，所以按研究方向记。成书后这项技术走得很远：有人用原子空位做出 1 千字节可重写存储器，用针尖反应合成了碳环分子，用搬动原子搭出多量子比特并做了逻辑门，搬原子的过程也开始由人工智能自动完成。但它仍是低温实验室里的手段，规模化还在研究。",
+  "frontier": "（1）规模：2016 年 Kalff 等用氯原子空位阵列做出 1 千字节（8000 位）可重写的原子存储器，读写自动进行，空位在 77 K 以下稳定。（2）量子结构：2019 年的综述总结了用 STM 逐个原子搭出人工电子晶格和自旋晶格、得到拓扑狄拉克色散和复杂磁序等工作。（3）单分子化学：2019 年 Kaiser 等用原子操纵从前体分子去掉一氧化碳，做出 18 个碳原子的环碳，并看清它是单键、三键交替的结构；2026 年的预印本把环做到 88 个碳。（4）量子比特：电子自旋共振与 STM 结合后，2025 年的综述记录了用原子操纵搭出的多量子比特结构和受控非门、Toffoli 门。（5）自动化：2022 年 Chen 等用深度强化学习自主搬运银原子；2025 年 Narasimha 等自动搭出人工石墨烯晶格，同时说明搬运耗时、针尖状态敏感限制了结构的规模，规模化仍有困难。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1604.02265",
+      "title": "Kalff 等: A kilobyte rewritable atomic memory（arXiv 摘要）",
+      "year": 2016,
+      "quote": "Here we present a robust digital atomic scale memory of up to 1 kilobyte (8,000 bits) using an array of individual surface vacancies in a chlorine terminated Cu(100) surface.",
+      "supports": "1 千字节原子存储器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.02265",
+      "title": "Kalff 等: A kilobyte rewritable atomic memory（arXiv 摘要）",
+      "year": 2016,
+      "quote": "the chlorine vacancies are found to be stable at temperatures up to 77 K",
+      "supports": "稳定温度上限约 77 K，仍属低温。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.11680",
+      "title": "Khajetoorians, Wegner, Otte, Swart: Designer quantum states of matter created atom-by-atom（综述，Nat. Rev. Phys. 1, 703；arXiv 摘要）",
+      "year": 2019,
+      "quote": "We review the recent advances in creating artificial electronic and spin lattices that lead to various exotic quantum phases of matter, ranging from topological Dirac dispersion to complex magnetic order.",
+      "supports": "逐原子搭建人工量子结构的综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.05904",
+      "title": "Kaiser 等: An sp-hybridized molecular carbon allotrope, cyclo[18]carbon（arXiv 摘要）",
+      "year": 2019,
+      "quote": "We generated cyclo[18]carbon (C18) using atom manipulation on bilayer NaCl on Cu(111) at 5 Kelvin by eliminating carbon monoxide from a cyclocarbon oxide molecule C24O6.",
+      "supports": "用原子操纵合成环碳分子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.02040",
+      "title": "Sellies 等: On-surface synthesis and aromaticity of large cyclocarbons（arXiv 摘要）",
+      "year": 2026,
+      "quote": "we synthesized large cyclo[N]carbons, with N up to 88, by tip-induced chemistry on a NaCl surface",
+      "supports": "针尖诱导化学把碳环做到 88 个碳。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.10079",
+      "title": "Choi, Phark, Heinrich, Lorente: Electron spin resonance with scanning tunneling microscopy（综述，Nanoscale Adv. 7, 4551；arXiv 摘要）",
+      "year": 2025,
+      "quote": "We further demonstrate multi-qubit control architectures enabled by atom manipulation and local magnetic field engineering, culminating in the realization of multi-qubit logic gates such as the Controlled-NOT and Toffoli gates.",
+      "supports": "原子操纵搭出的多量子比特和逻辑门。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.06975",
+      "title": "Chen, Aapro, Kipnis, Ilin, Liljeroth 等: Precise atom manipulation through deep reinforcement learning（Nat. Commun. 13, 7499；arXiv 摘要）",
+      "year": 2022,
+      "quote": "The reinforcement learning agent learns to manipulate Ag adatoms on Ag(111) surfaces with optimal precision and is integrated with path planning algorithms to complete an autonomous atomic assembly system.",
+      "supports": "搬运原子的过程可以自动完成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.02581",
+      "title": "Narasimha 等: Automated Construction of Artificial Lattice Structures with Designer Electronic States（arXiv 摘要）",
+      "year": 2025,
+      "quote": "Using our approach, we demonstrate the automated construction of an extended artificial graphene lattice and confirm the existence of characteristic Dirac point in its electronic structure.",
+      "supports": "自动搭出人工石墨烯晶格。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.02581",
+      "title": "Narasimha 等: Automated Construction of Artificial Lattice Structures with Designer Electronic States（arXiv 摘要）",
+      "year": 2025,
+      "quote": "the time-consuming nature of the manipulation process, coupled with the sensitivity of the STM tip, constrains the exploration of diverse configurations and limits the size of designed features",
+      "supports": "规模化的主要限制。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: review atom manipulation scanning tunneling microscope artificial lattices atomically precise fabrication challenges scalability",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: autonomous atom manipulation STM machine learning 2025 2026 molecule manipulation single-molecule reaction",
+    "lit.py arxiv: atom manipulation deep reinforcement learning；kilobyte rewritable atomic memory；creating designer quantum states of matter atom-by-atom；single-atom transistor silicon；atomic-scale multi-qubit platform scanning tunneling；cyclocarbon atom manipulation；atom manipulation scanning tunneling autonomous（按日期）；Automated Construction of Artificial Lattice Structures（编号 2508.02581）",
+    "lit.py wiki: 中文 单原子操纵（得到「扫描隧道显微镜」条目，只看了标题）"
+  ],
+  "notes": "（1）为什么没有子问题：全文找不到作者说「还没做到、不知道、尚未证明」的事。最接近的几句是「利用隧穿电子控制多原子分子的解离是复杂的」「这时通过单个原子/分子的电子数目不再可控」和「只有为数不多的研究组才拥有这样的技术」，前两句是技术特点的说明，最后一句是当时的普及程度；「新的化学反应途径会被发现」「相信 STM 操纵也将……跟随……未来的纳米技术工业的发展」是展望。按规程都不立子问题，成书后的结果写成里程碑。（2）在 STM 光刻的硅器件（单原子晶体管等）方向，只查到用到它的后续论文，没有读到首篇，所以没有写进进展。（3）2026 年 Nature Communications 一篇用深度学习自主断开单个化学键的论文（s41467-026-69080-1）返回 503，没有读到，未引用；2025 年的「原子级构筑量子平台路线图」读到了页面，没有引用。（5）除路线图外，各里程碑读的是 arXiv 摘要，没有读全文。"
+}

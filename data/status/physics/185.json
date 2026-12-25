@@ -1,0 +1,121 @@
+{
+  "id": "physics-185",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问两件事：冰为什么比一般固体滑；冰在融点以下表面那层「近水层」（预融化层）有多厚、随温度怎么变、结构如何。成书后实验和模拟都推进了很多：存在这样一层无序的水已基本没有疑问，模拟与部分实验趋向「融点附近约一到几纳米」。但厚度在不同实验手段之间仍有分歧，2026 年的综述仍说这是一百多年来未平息的争论；冰为什么滑，2025 年和 2026 年两组人给出不同的主因（低温下被剪切「磨」成非晶，还是摩擦生热），2026 年的论文直接写明还没有共识。",
+  "frontier": "（1）厚度：2026 年的综述认为，去掉不可靠的测量后，各实验在约 −1℃ 以下相差不超过一个数量级，模拟与理论支持三相点附近约 1 纳米、表面不完全融化的图像；作者也说这个解释还有实验（约 9 纳米厚的液膜）没有对上。（2）平衡与非平衡：2019 年的综述把平衡态的无序层同偏离平衡才出现的准液滴、准液膜分开，但仍把近融点的厚度列为将来的难题。（3）结构：2024 年 Hong 等用原子力显微镜看到冰 Ih 基面在 120 K 以上开始变得无序，融化从两种堆垛的边界处开始；这是低温下的起始阶段，不是融点附近那层的结构。（4）为什么滑：2022 年的模拟认为是自发预融化、压力融化和摩擦生热共同作用；2025 年的模拟认为主要是滑动引起的低温非晶化，不靠热力学意义上的融化；2026 年的第一性原理模拟加摩擦生热模型又把主因归于摩擦生热，并说明雪和其他材料、涂层的情形仍开放。",
+  "subproblems": [
+    {
+      "name": "冰为什么比一般固体滑",
+      "statement": "冰面摩擦小的主要原因是什么：预先存在的近水层、压力融化、摩擦生热，还是别的机制。",
+      "posed": "然而对于为什么冰不同于一般固体，表面比较滑的这个问题，一直以来都得不到很好的解决",
+      "status": "unsolved",
+      "progress": "几种解释仍在争论。2022 年的模拟认为预融化、压力融化、摩擦生热三者并存；2025 年的模拟认为主因是滑动引起的低温非晶化；2026 年的第一性原理工作认为主因是摩擦生热，同时写明目前没有共识。"
+    },
+    {
+      "name": "近水层的厚度、温度依赖和结构",
+      "statement": "融点以下冰表面的近水层有多厚，随温度怎样变化，结构性质如何。",
+      "posed": "但是这个近水层有多厚？与温度的依赖关系怎样？结构性质如何？则众说纷纭。不同的实验，往往得出不同的结论。",
+      "status": "unsolved",
+      "progress": "2026 年的综述提出了能调和多数数据的图像（三相点附近约 1 纳米，不完全融化），但仍称起始温度、厚度等问题争论未平息，各实验数据离散很大；2019 年的综述把近融点的厚度列为将来的难题。低温下基面的原子结构和变无序的起点在 2024 年被直接看到。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2509.13221",
+      "title": "MacDowell: The Key Physics of Ice Premelting（综述，J. Chem. Phys. 164, 030901；读的是 arXiv 第 2 版）",
+      "year": 2026,
+      "quote": "have been a matter of unsettled controversy for more than a century",
+      "supports": "近水层的起始温度、厚度、与体相液态水的关系至今仍有争论。"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.13221",
+      "title": "MacDowell: The Key Physics of Ice Premelting（综述，J. Chem. Phys. 164, 030901；读的是 arXiv 第 2 版）",
+      "year": 2026,
+      "quote": "All of them agree that the data exhibit enormous dispersion, with discrepancies spanning several orders of magnitude. However, the large extent of scatter can be reduced significantly by a judicious selection of experimental results.",
+      "supports": "厚度的实验数据离散极大，经筛选后可以缩小。"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.13221",
+      "title": "MacDowell: The Key Physics of Ice Premelting（综述，J. Chem. Phys. 164, 030901；读的是 arXiv 第 2 版）",
+      "year": 2026,
+      "quote": "However, this interpretation is yet to meet an important challenge.",
+      "supports": "作者自己指出，约纳米厚、不完全融化的图像还有实验没有对上。"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.13221",
+      "title": "MacDowell: The Key Physics of Ice Premelting（综述，J. Chem. Phys. 164, 030901；读的是 arXiv 第 2 版）",
+      "year": 2026,
+      "quote": "reaches a thickness of the order of one nanometer in the neighborhood of the triple point",
+      "supports": "正在形成的图像：三相点附近厚约 1 纳米。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727213/",
+      "title": "Nagata 等: The Surface of Ice under Equilibrium and Nonequilibrium Conditions（综述，Acc. Chem. Res. 52, 1006）",
+      "year": 2019,
+      "quote": "Despite many experimental and theoretical attempts to characterize the ice premelt definitively, the conclusions regarding its thickness and nature vary substantially.",
+      "supports": "厚度和性质的结论差别很大。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727213/",
+      "title": "Nagata 等: The Surface of Ice under Equilibrium and Nonequilibrium Conditions（综述，Acc. Chem. Res. 52, 1006）",
+      "year": 2019,
+      "quote": "identifying the thickness of the disordered layer near the melting point is a future challenge",
+      "supports": "近融点的厚度被列为将来的难题。"
+    },
+    {
+      "url": "https://arxiv.org/html/2603.11539",
+      "title": "Bore, Persson, Sveinsson: Why ice is so slippery（Phys. Rev. Lett. 2026；读的是 arXiv 版）",
+      "year": 2026,
+      "quote": "From these conflicting views, it can be concluded that no consensus has been reached on why ice is so slippery.",
+      "supports": "冰为什么滑，至今没有共识。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.11539",
+      "title": "Bore, Persson, Sveinsson: Why ice is so slippery（Phys. Rev. Lett. 2026；arXiv 摘要）",
+      "year": 2026,
+      "quote": "Premelting forms the film without sliding or heating, but its slipperiness hinges on frictional heating, as Bowden and Hughes proposed in 1939, without melting. Snow, other materials and coatings remain open.",
+      "supports": "该文主张摩擦生热是主因，并说明其他情形仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.10843",
+      "title": "Atila, Sukhomlinov, Müser: Cold self-lubrication of sliding ice（Phys. Rev. Lett. 135, 066204, 2025；读的是 arXiv 摘要）",
+      "year": 2024,
+      "quote": "ice surfaces liquefy without melting thermodynamically but predominantly by cold, displacement-driven amorphization",
+      "supports": "相反的解释：主要是滑动引起的低温非晶化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.01313",
+      "title": "Baran, Llombart, Rżysko, MacDowell: Ice friction at the nanoscale（PNAS 119, e2209545119）",
+      "year": 2022,
+      "quote": "Our results show the atomic scale frictional behavior of ice is a combination of spontaneous premelting, pressure melting and frictional heating.",
+      "supports": "第三种说法：几种机制共同作用。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38778112/",
+      "title": "Hong 等: Imaging surface structure and premelting of ice Ih with atomic resolution（Nature 630, 375）",
+      "year": 2024,
+      "quote": "the ice surface gradually becomes disordered with increasing temperature (above 120 Kelvin), indicating the onset of the premelting process",
+      "supports": "原子分辨看到低温下基面开始变无序。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Phases_of_ice",
+      "title": "Wikipedia: Phases of ice（页面无日期，按抓取年份记）",
+      "year": 2026,
+      "quote": "Currently, twenty-two crystalline phases have been observed, including ice Ih, Ic, ..., XXI.",
+      "supports": "冰的已知晶相还在增加（只用于 notes 里的背景说明）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: review premelting ice surface quasi-liquid layer thickness temperature dependence discrepancy between experiments",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: why is ice slippery 2025 2026 debate mechanism …（0 条）",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: why ice is slippery mechanism lubricating layer friction",
+    "tinyfish: Imaging surface structure and premelting of ice Ih with atomic resolution cryo-AFM Nature 2024",
+    "lit.py arxiv: ice slippery（超时）；ice friction slippery（按日期）；Why ice is so slippery；Cold self-lubrication of sliding ice；machine learning potential ice surface premelting；surface proton order ice Ih；new ice phase discovery XXI（0 条）",
+    "lit.py wiki: Phases of ice；Ice；中文 预融化（只得到「熔化」条目，无关）",
+    "lit.py search: 冰 表面 预融化 准液体层；Surface energy and surface proton order of ice Ih（都因 OpenAlex 限流退到 Crossref，中文一条没有相关结果）"
+  ],
+  "notes": "（1）没有单列的句子：「现在还不能断定，是否已经找到了冰的全部相」出现在讲氢键与体相的附带段落，与题目（表面预融化）没有直接关系；成书后又陆续发现新相（维基百科现列 22 种晶相），但找到新相并不能回答「是否已全部找到」，不影响判定。预融化层与臭氧层分解的关系是背景。（2）「本课题将主要针对冰相 Ih，对照它的有序形式冰 XI……得到结构特征、表面能、振动谱」是作者的计划，不立子问题；原文第一作者潘鼎等关于冰 Ih 表面能和表面质子序的第一性原理论文已在 2008 年发表（Phys. Rev. Lett. 101, 155703），后续文章 2010 年发表（J. Phys.: Condens. Matter 22, 074209），只见到题录，属成书时的基线。（3）2024 年 Nature 那篇的作者里有 Pan D 和 Wang EG，与原文两位作者的姓名对得上（同一人是我的推断）；该文摘要称结束了关于冰表面结构的长期争论，指的是低温晶态表面，不是融点附近近水层的厚度和结构，所以只当里程碑。（4）Slater 与 Michaelides 2019 年的综述（Nat. Rev. Chem.）两种方式都返回 503，没有读到，未引用。（5）Bore 等 2026 年的期刊信息来自检索结果，正文读的是 arXiv 版。"
+}

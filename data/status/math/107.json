@@ -1,0 +1,90 @@
+{
+  "id": "math-107",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "summary": "李超代数是描述「超对称」的代数结构。它的每个有限维不可约表示都有一张「成分清单」，叫特征标：每种权出现多少次。原文问的是 osp 型（正交—辛型）李超代数的特征标怎么算，说当时只解决了 osp(2|2n) 一种情形。这个问题已经解决，而且就在成书后不久：Gruson 与 Serganova 2009 年 6 月贴出对全部 osp 型的完整解法（本书 2009 年 5 月出版），2010 年发表；Cheng、Lam、Wang 2009 年 11 月又用完全不同的方法独立解决，2011 年发表在 Inventiones。后来的评审论文都把它当既成结果引用。得到的是有限的组合公式或 Kazhdan–Lusztig 型多项式，不是一条简单的封闭公式；一般情形也不指望有那样的公式。",
+  "posed": "但对osp型的李超代数问题仍没有解决",
+  "frontier": "（1）成书后一个月的解决：Gruson–Serganova 的论文 2009 年 6 月 4 日贴出（本书 2009 年 5 月出版），2010 年发表，用超旗流形上的上同调算出所有有限维单模的特征标，写成有限个显式特征标（Euler 特征标）的整系数组合，系数由权图的组合规则给出。（2）成书后的独立解决：Cheng–Lam–Wang（2009 年 11 月贴出，2011 年发表于 Invent. Math.）把 osp 型李超代数与 B、C、D 型李代数都放到无穷秩，证明两边的抛物范畴等价（超对偶），从而用经典的 Kazhdan–Lusztig 多项式表示全部不可约特征标。（3）整理与应用：Gorelik 与 Heidersdorf 2021 年的论文把 Gruson–Serganova 公式改写成统一形式，并得出维数和超维数的组合公式。（4）更简单的单项封闭公式只对一部分表示成立：Cheng 与 Kwon 证明 osp 型的「驯顺」模满足 Kac–Wakimoto 公式，并指出一般情形由较复杂的 Kazhdan–Lusztig 型多项式控制，不指望有封闭公式。（5）原文作者苏育才与张瑞斌 2009 年 11 月也对 osp(k|2) 给出显式的特征标和维数公式。（6）原文提到的总问题（所有有限维典型单李超代数）：据 Gorelik–Heidersdorf 的回顾，例外型和 q(n) 型已有公式，p(n) 型有无限和形式的公式。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0911.0129",
+      "title": "Cheng, Lam, Wang: Super duality and irreducible characters of ortho-symplectic Lie superalgebras (Invent. Math. 183, 2011; arXiv:0911.0129v2)",
+      "year": 2010,
+      "quote": "This provides a complete and conceptual solution of the irreducible character problem for the ortho-symplectic Lie superalgebras in a parabolic category $O$, which includes all finite-dimensional irreducible modules, in terms of classical Kazhdan-Lusztig polynomials.",
+      "supports": "成书后半年贴出的独立完整解决，覆盖全部有限维不可约表示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0906.0918",
+      "title": "Gruson, Serganova: Cohomology of generalized supergrassmannians and character formulae for basic classical Lie superalgebras (Proc. London Math. Soc. 101, 2010; arXiv:0906.0918，2009-06)",
+      "year": 2009,
+      "quote": "compute the character of every finite dimensional simple module over a basic classical Lie superalgebra",
+      "supports": "基线：2009 年 6 月 4 日贴出，与成书几乎同时，对全部 osp 型给出完整答案。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0906.0918v2",
+      "title": "Gruson, Serganova（同上，正文）",
+      "year": 2009,
+      "quote": "The results were announced in [25] without proof and one statement (typical lemma) was formulated with a mistake there.",
+      "supports": "基线：1998 年国际数学家大会报告只宣布过结果，没有证明，且有一处错误。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2104.12634",
+      "title": "Gorelik, Heidersdorf: Gruson-Serganova character formulas and the Duflo-Serganova cohomology functor (J. reine angew. Math. 2023；引自 arXiv:2104.12634v1，2021-04-26)",
+      "year": 2021,
+      "quote": "For the osp-case a finite character formula was produced by C. Gruson and V. Serganova in [GS1].",
+      "supports": "作者以外的人在评审期刊论文的历史回顾里把它当既成结果，并说明是有限公式。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2104.12634",
+      "title": "Gorelik, Heidersdorf: Gruson-Serganova character formulas and the Duflo-Serganova cohomology functor (J. reine angew. Math. 2023；引自 arXiv:2104.12634v1，2021-04-26)",
+      "year": 2021,
+      "quote": "As an application we get combinatorial formulas for superdimensions, dimensions and g0 -decompositions for gl(m|n) and osp(m|2n).",
+      "supports": "公式能实际用来算维数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1406.6739",
+      "title": "Cheng, Kwon: Kac-Wakimoto character formula for ortho-symplectic Lie superalgebras (Adv. Math. 304, 2017；引自 arXiv:1406.6739v3，2015-11-10)",
+      "year": 2015,
+      "quote": "Gruson and Serganova in [GS] gave an algorithm to compute the finite-dimensional irreducible characters of the ortho-symplectic Lie superalgebras.",
+      "supports": "评审期刊论文把 Gruson–Serganova 的结果当既成事实引用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1406.6739",
+      "title": "Cheng, Kwon: Kac-Wakimoto character formula for ortho-symplectic Lie superalgebras (Adv. Math. 304, 2017；引自 arXiv:1406.6739v3，2015-11-10)",
+      "year": 2015,
+      "quote": "Thus, closed formulas are not expected in general.",
+      "supports": "范围限制：一般情形不指望有简单的封闭公式。上一句说的是这些特征标由较复杂的 Kazhdan–Lusztig 型多项式控制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.04034",
+      "title": "Ehrig, Stroppel: On the category of finite-dimensional representations of OSp(r|2n): Part I（EMS 会议报告集，2016；arXiv:1607.04034）",
+      "year": 2016,
+      "quote": "This refines earlier results of Gruson and Serganova.",
+      "supports": "别的小组在该结果上继续细化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0911.0735",
+      "title": "Su, Zhang: Generalised Verma modules for the orthosymplectic Lie superalgebra osp(k|2) (J. Algebra 357, 2012; arXiv:0911.0735)",
+      "year": 2009,
+      "quote": "The results enable us to obtain explicit formulae for the formal characters and dimensions of the finite-dimensional irreducible modules.",
+      "supports": "原文作者本人对 osp(k|2) 的后续结果。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: --id 0906.0918、0911.0129、2104.12634；character formula orthosymplectic Lie superalgebra finite-dimensional irreducible；irreducible characters osp Lie superalgebra；character dimension formulae orthosymplectic；Gruson Serganova osp characters；orthosymplectic supergroup finite-dimensional representations Khovanov algebra type D；Duflo-Serganova functor osp；Kac-Wakimoto character formula Lie superalgebras；super duality ortho-symplectic（均按日期）",
+    "tinyfish（research_paper，2012 年起）: character formula finite-dimensional irreducible modules orthosymplectic osp(m|2n) solved survey",
+    "tinyfish（web，2015 年起）: characters of finite-dimensional irreducible osp(m|2n)-modules solved（无结果）",
+    "tinyfish（research_paper，2024–2026）: orthosymplectic Lie superalgebra finite-dimensional simple modules characters weight diagrams new formula（没有查到质疑或重新打开的说法）",
+    "lit.py fetch: 2606.11551、2610.25642、2512.24030（2025–2026 年的引用情况）",
+    "lit.py show: openai/math 的 CONTENTS.md（只查已有缓存，按 superalgebra、orthosymplectic 查，没有涉及本篇问题的稿件）"
+  ],
+  "notes": "主会话回收时的改动（2026-12-25，看二审之前）：子代理按提示词里「2009 年上半年贴出的算成书时的基线」记了未解决。那句提示词写宽了：规程的界线是成书（2009 年 5 月出版）之前，Gruson–Serganova 的稿件 2009 年 6 月 4 日才贴出，在成书之后，2010 年经评审发表；Cheng–Lam–Wang 的独立解法 2009 年 11 月贴出、2011 年发表。所以不属于「成书前已有答案」，改记已解决。成书前只有 Serganova 1998 年国际数学家大会报告里的预告，没有证明，且有一处陈述是错的（Gruson–Serganova 自己这样说），不算成书前的答案。\n最容易被反对的一点：稿件只比成书晚一个月，撰稿人写稿时这个结果多半已经做出来了；若把界线放宽到「与成书差不多同时」，这篇就归入「成书前已有答案」一类，按现行规则记未解决。另一点是标准：原文嫌递推公式「难以应用」，若要求一条不带组合系数的封闭公式，Cheng–Kwon 认为一般情形不可指望，那样读就不算解决。\n记已解决的依据：两组作者各自的评审论文；作者以外的评审论文把它当既成结果用（Gorelik–Heidersdorf、Ehrig–Stroppel）。math-108 第一条不同：那里的答案（Rudakov 1986）确实在成书前，仍按「成书前已有答案」记未解决。\n原文每一句「还没做到」的落点：「但对osp型的李超代数问题仍没有解决」和「对于一般的情形仍没有什么进展」说的是同一件事，都落在顶层这一个问题上。开头 Kac 的总问是引言，不单列，现状写在 frontier 第（6）点。\n原文嫌 sl 型的递推公式「在实际问题中难以应用」，似乎想要 Weyl–Kac 型的显式公式。Gorelik–Heidersdorf 的回顾说 Gruson–Serganova 给的是有限公式，写成 Kac–Wakimoto 项的有限整系数组合，与苏育才、张瑞斌的 gl(m|n) 公式同类；若把标准抬到「一条不带组合系数的封闭公式」，Cheng–Kwon 认为一般情形不可指望。\nCheng–Kwon 的作者之一就是 Cheng–Lam–Wang 的 Cheng，所以它只当作 Gruson–Serganova 一方的外部引用；Gorelik、Heidersdorf 与两组作者都不同。\nGorelik–Heidersdorf 的期刊信息（Crelle，doi 10.1515/crelle-2022-0080）来自 Crossref 题录，正文读的是 arXiv 版。",
+  "solution": {
+    "result": "肯定解决：全部 osp 型（正交—辛型）李超代数的有限维不可约表示的特征标都能算出，有两套互相独立的完整解法。",
+    "authors": "Caroline Gruson 与 Vera Serganova；Shun-Jen Cheng、Ngau Lam 与 Weiqiang Wang（独立的另一解法）",
+    "year": 2010,
+    "method": "Gruson–Serganova：用超旗流形（广义超格拉斯曼流形）上的上同调，把每个有限维单模的特征标写成有限个显式的 Euler 特征标的整系数组合，系数由权图的组合规则给出。Cheng–Lam–Wang：把 osp 型李超代数与 B、C、D 型李代数都放到无穷秩，证明两边的抛物范畴等价（超对偶），于是全部不可约特征标由经典的 Kazhdan–Lusztig 多项式给出。"
+  }
+}

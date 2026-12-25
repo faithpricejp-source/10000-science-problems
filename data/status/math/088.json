@@ -1,0 +1,113 @@
+{
+  "id": "math-088",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "两个代数簇若只在很小的地方不同，而且典范类对得上，就叫 K 等价。它们的普通上同调环（记录子空间怎样相交的代数）可以不同；猜想说，把曲线计数的修正也算进去以后得到的「量子上同调环」是相同的。成书后最大的一步是 McLean 2020 年在《数学年刊》证明：互相双有理的射影卡拉比–丘流形有同构的小量子上同调环；Lee、Lin、Qu、Wang 2016 年发表的论文把「通常 flop」的情形做完整。轨形版本只在环面（toric）等情形得到证明，一般情形未解决。一般的 K 等价簇没有证明，也没有查到反例。",
+  "subproblems": [
+    {
+      "name": "主猜想：K 等价光滑代数簇的量子上同调环同构",
+      "statement": "若 X 与 X′ 是 K 等价的光滑射影代数簇，则它们的量子上同调环同构（通行的理解是：把量子参数作解析延拓或相应换环之后同构）。",
+      "posed": "目前该问题还没解决, 但是已取得了很多重要进展.",
+      "status": "partially_solved",
+      "progress": "已成定理的情形：（甲）互相双有理的射影卡拉比–丘流形，小量子上同调环在更换 Novikov 环后同构（McLean，2018 年预印本，Ann. of Math. 2020）。这是 Morrison 与阮勇斌单独提出过的猜想；McLean 自己说它对小量子上同调「基本上」证明了该猜想，缺点是同构没有显式写出。（乙）通常的光滑 flop，允许例外集是任意光滑底上的射影丛，大量子环不变（Lee–Lin–Wang 两篇 2016 年，Lee–Lin–Qu–Wang 2016 年）；原文引的 2009 年结果是其中的简单 flop。没有闭合的：卡拉比–丘以外的一般 K 等价簇，以及卡拉比–丘情形的大量子上同调。"
+    },
+    {
+      "name": "较弱的猜想：Ruan 上同调环同构",
+      "statement": "若 X 与 X′ 是 K 等价的光滑代数簇，则它们的 Ruan 上同调环（只用双有理变换例外曲线类的量子修正得到的环）同构。",
+      "posed": "因此一个较弱的猜想是: 两个 $K$ 等价的光滑代数簇有同构的 Ruan 上同调环.",
+      "status": "unsolved",
+      "progress": "没有查到一般情形的证明，也没有查到专门以这个环为对象、成书后做成的有名字的情形。成书前已知 Mukai flop（胡建勋–张皖川 2004）。通常 flop 的大量子环不变性应当推出这一情形（这是推断，见 notes）。"
+    },
+    {
+      "name": "轨形（orbifold）推广",
+      "statement": "K 等价（crepant 双有理）的轨形之间，或轨形与其 crepant 解消之间，量子上同调在解析延拓和适当的参数代换之后等价；其上同调形式说，轨形的 Chen–Ruan 上同调环可由 crepant 解消的量子上同调在特定参数值处得到。",
+      "posed": "Ruan 还将此类猜想推广到 orbifold 情形.",
+      "status": "unsolved",
+      "progress": "Coates–Iritani–Jiang（2014 年预印本，Adv. Math. 2018）对一次环面跨墙联系的 K 等价环面 Deligne–Mumford 叠及环面完全交，在亏格零证明了「crepant 变换猜想」。2026 年的预印本又证明了曲面上点的希尔伯特概形情形（例外曲线类、所有亏格，Nesterov）和 ADE 曲面奇点的等变上同调形式（Li–Perroni）。一般轨形没有证明；McLean 在 2022 年国际数学家大会报告里仍把双有理卡拉比–丘轨形的比较列为公开问题。"
+    }
+  ],
+  "frontier": "已闭合的是特定的几何类型：双有理卡拉比–丘流形（小量子环，辛几何的 Floer 方法），通常 flop（大量子环，退化公式加量子分裂原理），环面情形（镜像定理加解析延拓）。2024 年以后的进展集中在新的 flop 类型和更细的结构：Grassmann flop 的 crepant 变换猜想（2024 年两份预印本，其中一份 2025 年刊于 SIGMA），简单 flop 下曲线计数等价与导出范畴等价相容（2026 年 4 月预印本）。一般 K 等价没有统一方法；2026 年 4 月的论文仍把「crepant 变换联系的簇有等价的 Gromov–Witten 理论」称作猜想。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.4007/annals.2020.191.2.4",
+      "title": "McLean: Birational Calabi–Yau manifolds have the same small quantum products (Ann. of Math. 191, 2020)",
+      "year": 2020,
+      "quote": "We show that any two birational projective Calabi-Yau manifolds have isomorphic small quantum cohomology algebras after a certain change of Novikov rings.",
+      "supports": "主猜想的卡拉比–丘情形（小量子环）成为定理。"
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/33216",
+      "title": "McLean: Floer cohomology, singularities, and birational geometry (Proc. ICM 2022)",
+      "year": 2022,
+      "quote": "The following theorem essentially proves Conjecture 4.1 for small quantum cohomology algebras.",
+      "supports": "作者说明该定理与 Morrison–Ruan 猜想的关系：小量子上同调基本解决。"
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/33216",
+      "title": "McLean（同上）",
+      "year": 2022,
+      "quote": "Can one use the techniques in the previous section to relate the quantum cohomology of X and X",
+      "supports": "双有理卡拉比–丘轨形的情形被列为公开问题 4.7。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1401.7097",
+      "title": "Lee, Lin, Qu, Wang: Invariance of quantum rings under ordinary flops III (arXiv:1401.7097；Camb. J. Math. 2016)",
+      "year": 2014,
+      "quote": "In this paper we prove the invariance of quantum rings for general ordinary flops, whose local models are certain non-split toric bundles over arbitrary smooth base.",
+      "supports": "通常 flop 的一般情形完成。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.09962",
+      "title": "Chen, Tseng: Descendant and Fourier–Mukai equivalences for simple flops (arXiv:2604.09962)",
+      "year": 2026,
+      "quote": "The invariance of genus 0 Gromov- Witten theory under ordinary flops has been proved in [17, 14].",
+      "supports": "作者以外的学者把通常 flop 的结果当作已证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.09962",
+      "title": "Chen, Tseng（同上）",
+      "year": 2026,
+      "quote": "It is conjectured that varieties related by crepant transforma- tions have equivalent Gromov-Witten theories, in a suitable sense",
+      "supports": "2026 年 4 月，一般情形仍称猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.0024",
+      "title": "Coates, Iritani, Jiang: The crepant transformation conjecture for toric complete intersections (arXiv:1410.0024；Adv. Math. 329, 2018)",
+      "year": 2014,
+      "quote": "Let X and Y be K-equivalent toric Deligne-Mumford stacks related by a single toric wall-crossing. We prove the Crepant Transformation Conjecture in this case, fully-equivariantly and in genus zero.",
+      "supports": "轨形版本的环面情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.03036",
+      "title": "Nesterov: On the Hilbert–Chow crepant resolution conjecture (arXiv:2601.03036)",
+      "year": 2026,
+      "quote": "In particular, this confirms Ruan's cohomological Hilbert-Chow crepant resolution conjecture.",
+      "supports": "2026 年的轨形情形进展（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.17494",
+      "title": "Li, Perroni: Equivariant cohomological crepant resolution conjecture for ADE-orbifolds (arXiv:2609.17494)",
+      "year": 2026,
+      "quote": "Subsequent examples showed that, in general, this prescription has to be replaced by special- ization at suitable roots of unity",
+      "supports": "阮勇斌最初的参数取值（−1）后来改为单位根，轨形版本的表述因此修正。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.12303",
+      "title": "Priddis, Shoemaker, Wen: Wall crossing and the Fourier–Mukai transform for Grassmann flops (arXiv:2404.12303；SIGMA 2025)",
+      "year": 2024,
+      "quote": "We prove the crepant transformation conjecture for relative Grassmann flops over a smooth base $B$.",
+      "supports": "新的 flop 类型。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2022 年起）: K-equivalent varieties isomorphic quantum cohomology conjecture (Ruan, Wang) proof OR counterexample 2024 2025 2026",
+    "tinyfish（2026 年起）: crepant resolution conjecture / K-equivalence quantum cohomology invariance proved in general",
+    "tinyfish（research_paper，2016 年起）: invariance of quantum rings under ordinary flops, McLean, Lee–Lin–Wang",
+    "tinyfish（3 次）: McLean 定理的后续引用；K-equivalence 与 F-bundles、atoms（其中两次返回 0 条）",
+    "lit.py arxiv: K-equivalence quantum cohomology；crepant transformation conjecture；Ruan cohomology；cohomological crepant resolution conjecture；ordinary flops；birational Calabi-Yau small quantum products",
+    "OpenAI math 仓库 CONTENTS（按 K-equiv、quantum cohomology、crepant 查，没有本题的稿件）"
+  ],
+  "notes": "记「部分解决」主要靠主猜想的卡拉比–丘情形：双有理的卡拉比–丘流形互为 K 等价，这一情形在文献里有自己的名字（Morrison–Ruan 猜想），是原文主猜想的直接特例，成书后（2018 年预印本、2020 年评审发表）才成定理。通常 flop 的一般情形是第二个支撑，但原文第三条已把简单 flop 的结果说成「通常的光滑 flop」，所以只当辅助。McLean 的结论只到小量子上同调，且要换 Novikov 环；若坚持要大量子环加解析延拓，卡拉比–丘情形就没有闭合，整篇应改记未解决：通常 flop 推广到一般底、轨形的环面情形都只是对某类对象成立，按规程不足以单独撑起部分解决。\n轨形一条记 unsolved：环面情形的定理是这个猜想对一类对象的验证，不是另有名字的命题，拿不准取严；改记部分解决也不影响整篇。\n基线：三维情形（Li–Ruan 2001）、Mukai flop（2004）、简单 flop（Lee–Lin–Wang，2010 年刊于 Ann. of Math.，成书前已有预印本）、一类带奇点的 flop（2008 年预印本）原文都已写明，不算成书后进展。\n较弱的 Ruan 上同调猜想记 unsolved 是保守取法：把大量子环里例外类以外的参数取零，应能从通常 flop 的结果推出这一情形，但这是我的推断，没有找到来源明说，所以没有据此记部分解决；改记也不影响整篇。\nMcLean 定理的第三方引用只查到方法上的沿用（Borman–Sheridan–Varolgunes 2021、Cho 2022），没有找到把整条定理当前提使用的原话；它已在《数学年刊》评审发表，这里只用来支撑「部分解决」。「一般情形没有反例」只代表本次检索。Camb. J. Math. 与 Algebr. Geom. 的发表信息取自 Chen–Tseng 和 McLean 的参考文献表。\n「是否存在一个新的合理的环结构」是引出猜想的话，不单列。"
+}

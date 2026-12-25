@@ -1,0 +1,146 @@
+{
+  "id": "physics-035",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文以中微子为线索，落在两个难题上：大质量恒星核心坍缩后为什么会炸成超新星，伽马射线暴的能量从哪里来。前一个推进很大：成书时多数数值模拟炸不起来，现在多个小组的三维自洽模拟都得到了由中微子加热推动的爆发，2025 年的综述称这一机制已被广泛接受为多数核坍缩超新星的动力；但哪些恒星会炸、哪些直接成黑洞仍有争议，也还有人主张另一种机制。后一个没有定论：中心能源是吸积黑洞还是强磁中子星、能量是靠中微子还是靠磁场取出，都没有公认答案。",
+  "subproblems": [
+    {
+      "name": "核坍缩超新星的爆发机制",
+      "statement": "原文：核坍缩超新星爆发的机制还很不清楚，是天体物理中重大的疑难问题。",
+      "posed": "核坍缩超新星爆发的机制目前还很不清楚。",
+      "status": "unsolved",
+      "progress": "原文说的具体障碍（多维数值模拟炸不起来）已经越过：Janka 2025 年的综述列出 9 到 100 倍太阳质量范围内多个小组的三维中微子驱动爆发，称「普遍同意中微子驱动机制能够推动核坍缩超新星爆发」，并称它已被广泛接受为多数此类爆发的动力。Burrows 和 Vartanyan 2021 年在《自然》上的综述也说，许多小组的前沿模拟都显示经中微子机制爆发。限制：Prometheus-Vertex 程序的三维爆发是在特定条件下得到的（低质量前身星、有转动、略微调整的中微子不透明度，或采用三维前身星结构）。 但机制问题本身没有闭合：同一篇 2025 年综述说，这一机制在单颗前身星上成功还是失败仍有争议，不同程序给出不同答案，因此还不清楚哪些恒星爆发、哪些形成黑洞。Burrows 和 Vartanyan 说人们「很想宣布问题已经解决」，但在能明确宣告胜利之前还有许多问题要处理。Soker 2024 年的论文则认为中微子加热给不出观测到的爆发能量，不可能是主要机制。能量特别大的极超新星，综述认为更可能由磁流体喷流驱动。"
+    },
+    {
+      "name": "伽马射线暴的中心能源机制",
+      "statement": "原文：火球是怎么产生的一直是重大疑难；流行的想法是恒星级黑洞超吸积、正反中微子湮灭形成火球，但还没有得到广泛认可的理论模型。",
+      "posed": "但伽马射线暴的中心能源机制，即火球是怎么产生的一直是天体物理中的重大疑难问题之一。",
+      "status": "unsolved",
+      "progress": "前身星查清了一部分，中心能源没有。大质量恒星坍缩和双中子星并合都已得到观测证实，后者靠 2017 年引力波事件 GW170817 与伴随的伽马暴。中心能源仍有两个候选：超吸积黑洞，或高速自转的强磁中子星。喷流怎么发动也有两条路：原文说的中微子湮灭，或磁场抽取黑洞转动能（Blandford–Znajek 过程）。2024 年底的综述列出前身星、喷流成分与磁场来源等大问题，说「至今没有一个有确定答案」。"
+    }
+  ],
+  "frontier": "（1）超新星：三维模拟从「刚起步」走到成熟，多个小组在约 9 到 100 倍太阳质量的前身星上得到中微子驱动爆发，并能一直算到激波冲出恒星表面，重现观测到的爆发能量、中子星反冲和放射性同位素产量。适用范围上，Prometheus-Vertex 程序的三维爆发要在特定前身星或物理条件下才得到。剩下的是哪些星会炸（各程序结论不一）、中微子味转换的影响、核物质状态方程，以及 Soker 等人主张的替代机制。（2）伽马射线暴：GW170817 证实至少一部分短暴来自双中子星并合；广义相对论磁流体模拟使喷流发动的研究进展很大；但近年出现不守「长暴来自坍缩、短暴来自并合」分法的例外，中心能源是黑洞还是磁星仍是两个并列候选，什么决定暴的持续时间等性质也仍是开放问题。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges (Annu. Rev. Nucl. Part. Sci. 2025)",
+      "year": 2025,
+      "quote": "Although the neutrino-heating mechanism is widely accepted as driver of most CCSN explosions now, its success or failure in individual progenitor stars (progenitor “explodability”) is still controversial",
+      "supports": "中微子加热机制已被广泛接受为多数爆发的动力；单颗星能否爆发仍有争议。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges (Annu. Rev. Nucl. Part. Sci. 2025)",
+      "year": 2025,
+      "quote": "Despite the general agreement that the neutrino-driven mechanism is able to drive CCSN explosions, simulations for individual progenitors often differ quantitatively as well as qualitatively",
+      "supports": "普遍同意该机制能驱动爆发，但各家对单颗前身星的结果不同。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges (Annu. Rev. Nucl. Part. Sci. 2025)",
+      "year": 2025,
+      "quote": "3D CCSN modeling with elaborate neutrino transport has developed from its infancy to a mature state, and the pool of 3D models has expanded accordingly.",
+      "supports": "三维模拟已从起步走到成熟；原文其后逐一列出得到爆发的前身星质量，范围约 9 到 100 倍太阳质量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges (Annu. Rev. Nucl. Part. Sci. 2025)",
+      "year": 2025,
+      "quote": "the self-consistent successful explosions in 3D were obtained under special assumptions (low-mass progenitors, rotation, slightly modified neutrino opacities) or when 3D progenitor conditions were considered",
+      "supports": "Prometheus-Vertex 三维爆发的适用条件。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae: Progress and Challenges (Annu. Rev. Nucl. Part. Sci. 2025)",
+      "year": 2025,
+      "quote": "Despite these successes it is currently unclear which stars explode or form BHs, because different modeling approaches disagree",
+      "supports": "哪些恒星爆发、哪些形成黑洞仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.14836",
+      "title": "Janka: Long-Term Multidimensional Models of Core-Collapse Supernovae（摘要页）",
+      "year": 2025,
+      "quote": "Thus they provide general support for the neutrino-driven explosion mechanism by reproducing observed SN energies, neutron-star (NS) kicks, and diagnostically relevant radioactive isotope yields",
+      "supports": "模拟重现了观测到的能量、中子星反冲和同位素产量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.14157",
+      "title": "Burrows, Vartanyan: Core-Collapse Supernova Explosion Theory (Nature 589, 29)",
+      "year": 2021,
+      "quote": "state-of-the-art simulations from many groups evince explosions via the neutrino mechanism with roughly the correct general character and properties. Not all researchers agree on the details.",
+      "supports": "多个小组的模拟都经中微子机制爆发。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.14157",
+      "title": "Burrows, Vartanyan: Core-Collapse Supernova Explosion Theory (Nature 589, 29)",
+      "year": 2021,
+      "quote": "to zeroth-order, the neutrino mechanism seems to work, and one is, therefore, tempted to declare that the overall problem of the mechanism of supernova explosions is solved, the rest being details. However, these details include",
+      "supports": "作者说很想宣布已解决，但紧接着列出仍缺的部分。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.14157",
+      "title": "Burrows, Vartanyan: Core-Collapse Supernova Explosion Theory (Nature 589, 29)",
+      "year": 2021,
+      "quote": "The delayed neutrino-heating mechanism is emerging as a robust solution, but there remain many issues to address, not the least of which involves the chaos of the dynamics, before victory can unambiguously be declared.",
+      "supports": "在明确宣告胜利之前仍有许多问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.08555",
+      "title": "Soker: The two alternative explosion mechanisms of core-collapse supernovae: 2024 status report (Universe 10, 458)",
+      "year": 2024,
+      "quote": "neutrino heating can supply a non-negligible fraction of the explosion energy but not the observed energies, hence cannot be the primary explosion mechanism",
+      "supports": "反对意见：中微子加热不是主要机制。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.05297",
+      "title": "Levan: Gamma-ray bursts (arXiv:2510.05297，综述)",
+      "year": 2025,
+      "quote": "The central engines of GRBs are thought to be either a hyperaccreting black hole or a highly magnetized neutron star (magnetar).",
+      "supports": "中心能源仍是两个候选。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.05297",
+      "title": "Levan: Gamma-ray bursts (arXiv:2510.05297，综述)",
+      "year": 2025,
+      "quote": "only the collapse of massive stars and the merger of two neutron stars have been observationally confirmed",
+      "supports": "两类前身星已得到观测证实。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2510.05297",
+      "title": "Levan: Gamma-ray bursts (arXiv:2510.05297，综述)",
+      "year": 2025,
+      "quote": "While the progenitors of at least some GRBs are unambiguously clear, what drives the observed properties of the GRB (e.g. duration) is still an open question.",
+      "supports": "什么决定伽马暴的观测性质仍是开放问题。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/2",
+      "title": "Pe'er: Gamma-Ray Bursts: What Do We Know Today That We Did Not Know 10 Years Ago? (Galaxies 13, 2)",
+      "year": 2024,
+      "quote": "as of today there is no firm answer to any of these questions",
+      "supports": "2024 年底的综述：列出的伽马暴大问题至今都没有确定答案。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/2",
+      "title": "Pe'er: Gamma-Ray Bursts: What Do We Know Today That We Did Not Know 10 Years Ago? (Galaxies 13, 2)",
+      "year": 2024,
+      "quote": "There is a clear association of (at least some) short GRBs with binary neutron star mergers.",
+      "supports": "GW170817 证实至少一部分短暴来自双中子星并合。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/2",
+      "title": "Pe'er: Gamma-Ray Bursts: What Do We Know Today That We Did Not Know 10 Years Ago? (Galaxies 13, 2)",
+      "year": 2024,
+      "quote": "An alternative scenario for jet launching is the Blandford–Znajek process [66]. In this model, the source of energy is the rotational energy of the newly formed BH.",
+      "supports": "中微子湮灭之外的另一种喷流发动方案。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，专查近年进展）: core-collapse supernova explosion mechanism review neutrino-driven three-dimensional simulations self-consistent explosions status open questions",
+    "tinyfish（research_paper，2024 年起，专查近年进展）: gamma-ray burst central engine review black hole neutrino annihilation Blandford-Znajek magnetar open question",
+    "lit.py wiki: Supernova neutrinos；lit.py arxiv: two alternative explosion mechanisms core-collapse supernovae",
+    "lit.py fetch: 2009.14157、2502.14836、2509.16306、2411.08555、2510.05297、Galaxies 13, 2"
+  ],
+  "notes": "二审后的改动（2026-12-25）：起初把「延迟爆发机制在多维模拟中能否引爆」单列记 solved，整篇因此是 partially_solved。它与「爆发机制」是同一个问题，拆开才抬高了整篇；Gemini 盲审只列一条机制问题、判 unsolved，主会话在看它的答案之前也这样判。已并入「核坍缩超新星的爆发机制」一条，按「主流答案成形但未闭合」记 unsolved。拿不准的一处：「机制还很不清楚」这一条，2025 年综述已说中微子加热「被广泛接受」为多数爆发的动力，也可以判 solved；我把「延迟机制能否引爆」单列为 solved，把整体机制记 unsolved，因为两篇综述都写明尚有未决部分（哪些星会炸仍有争议），且还有人主张替代机制。Soker 是少数派意见，不能单独作为「未解决」的依据。无论这第二条怎么判，伽马暴一条仍开放，整篇都是 partially_solved；但整篇的 partially_solved 依赖第一条记 solved，如果第一条不算 solved，整篇就是 unsolved。第一条用的是规程「问某方法能否用于某情形，主要情形已经做成并被沿用，记 solved，范围限制另写」这一款，依据是综述所说的「普遍同意」和「广泛接受」。没有立子问题的：中微子总质量上限、代数、太阳中微子短缺、振荡的平方质量差，原文是当作已有结果介绍的，没有说还没做到；「我们目前还不知道它们爆发的物理本质」是对两个问题的合并复述，已由后两条覆盖。「伽马射线暴的物理本质目前我们还很不清楚」「目前还没有一个得到广泛认可的理论模型」与中心能源一条是同一件事。"
+}

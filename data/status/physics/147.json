@@ -1,0 +1,143 @@
+{
+  "id": "physics-147",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问两件事：生命里的氨基酸为什么几乎全是左手型、糖为什么是右手型（单一手性的起源）；手性催化剂到底靠什么物理机制把手性传给产物。两件都没有定论。单一手性的起源在 2025–2026 年的论文里仍被称为谜，最受注意的新方案是磁铁矿表面借电子自旋挑选手性分子，2023 年在实验室里从外消旋的 RNA 前体得到了单一手性晶体，但只是一条可能的途径。手性催化这边，具体反应的机制弄清了不少，单个分子对的手性传递也能用扫描隧道显微镜看到，但一般性的理解仍不完整。",
+  "subproblems": [
+    {
+      "name": "自然界生命分子单一手性的起源",
+      "statement": "生命体中的氨基酸几乎都是 L 构型、糖都是 D 构型。这种单一手性是怎么来的？原文说没有确切的实验证据和理论能解释。",
+      "posed": "但是并没有确切实验证据和理论能够解释自然界生命体手性单一构型的起源和物理作用和分子间手性传递的过程",
+      "status": "unsolved",
+      "progress": "没有公认答案。新的进展是把手性诱导自旋选择效应（手性分子与电子自旋强耦合）用到这个问题上：2022 年 Ozturk 和 Sasselov 提出磁铁矿沉积物在紫外照射下放出的自旋极化电子可以引发手性选择，2023 年他们与合作者让外消旋的 RNA 前体在磁铁矿表面结晶，对映体过量约 60%，再结晶得到单一手性晶体。2025 年的论文仍说单一手性的确切机制是谜；2026 年的论文指出早期地球条件下形成的磁铁矿与以往实验用的纳米薄膜磁性差别明显，并继续有人提出超新星中微子等别的来源。这些都是可能途径，没有证据说明历史上走的是哪一条。"
+    },
+    {
+      "name": "手性催化反应的物理机制与分子间的手性传递",
+      "statement": "手性催化剂怎样把手性传给产物，分子之间的手性传递靠什么相互作用？原文说没有得到很好的解答。",
+      "posed": "关于手性催化反应的物理机制，分子间手性传递的理解，尤其是自然间单一手性的起源问题仍没有得到很好的解答",
+      "status": "unsolved",
+      "progress": "很多具体反应已经弄清：计算与动力学实验结合，能指认是哪几个弱的非共价相互作用（氢键、阳离子–π、色散力等）稳定了通向主产物的过渡态。但没有一般性的答案：2025 年的综述说，选择性主要来自稳定有利的过渡态还是抬高不利的过渡态，这个根本问题单靠理论难以回答，因为决定选择性的能量差很小；有直接实验证据的例子仍然不多。"
+    },
+    {
+      "name": "手性修饰的金属表面上基底与修饰分子的相互作用",
+      "statement": "在金属表面吸附手性分子可以得到很高的对映体过量，但基底与手性修饰分子的相互作用还有许多细节未知。这些细节弄清了吗？",
+      "posed": "但是基底与金属表面的手性修饰的相互作用的许多细节仍然是未知的",
+      "status": "unsolved",
+      "progress": "细节清楚了一部分，没有全部弄清。2017 年的综述性文章用扫描隧道显微镜和密度泛函计算，在铂表面上逐个看到手性修饰分子与反应物形成的复合体，确定了主要的氢键和次要的 CH···O 作用，统计出的比例与实际催化的对映体比接近；作者同时说这类机制因催化剂的多位点性质而难以确定，分子图像只是「刚够详细，预示快速进展」。2020 年的计算表明修饰分子的取向随氢覆盖度变化。2023 年的综述仍把深入理解反应机制列为要解决的问题。"
+    }
+  ],
+  "frontier": "（1）单一手性起源：研究通常拆成打破对称、放大、传递三步。成书后最突出的是自旋选择路线（2022 年提出，2023 年在磁铁矿表面做到约 60% 的对映体过量，再结晶得到单一手性晶体）；2026 年查明了合乎早期地球条件的磁铁矿的磁畴状态，并用模拟说明它与手性分子可以互相增强。仍缺：各步在真实早期地球环境里可行的证据，以及从多条候选途径里作出选择的办法。（2）手性催化：非共价相互作用成为解释选择性的主要语言，并已用来设计催化剂；一般性的预测理论还没有。（3）手性金属表面：已能逐个观察铂表面上单个手性复合体的构型和互变，但反应条件下（有溶剂、高氢压、多种吸附位）的机制仍未完全清楚。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2507.08287",
+      "title": "Fay: Enantioselective radical reactions can be induced by electron spin polarization: A quantum mechanism for Nature's emergent homochirality?",
+      "year": 2025,
+      "quote": "Biomolecules that constitute life on Earth are chiral, but the precise mechanism by which homochirality emerged remains a mystery.",
+      "supports": "2025 年：单一手性的起源机制仍是谜。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.01394",
+      "title": "Ozturk, Liu, Sutherland, Sasselov: Origin of Biological Homochirality by Crystallization of an RNA Precursor on a Magnetic Surface (Science Advances 9)",
+      "year": 2023,
+      "quote": "Homochirality is a signature of life on Earth yet its origins remain an unsolved puzzle.",
+      "supports": "提出新方案的作者自己也称起源仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.01394",
+      "title": "Ozturk, Liu, Sutherland, Sasselov（同上）",
+      "year": 2023,
+      "quote": "on magnetite ($Fe_3O_4$) surfaces, achieving an unprecedented enantiomeric excess of about 60$\\%$. Following the initial enrichment, we then obtained homochiral crystals of RAO after a subsequent crystallization.",
+      "supports": "磁铁矿表面上从外消旋原料得到约 60% 对映体过量，再结晶得单一手性晶体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.16011",
+      "title": "Ozturk, Sasselov: On the Origins of Life's Homochirality: Inducing Enantiomeric Excess with Spin-Polarized Electrons (PNAS 119)",
+      "year": 2022,
+      "quote": "We hypothesize that UV (200-300nm) irradiation of magnetite deposits could generate hydrated spin-polarized electrons sufficient to induce chirally selective prebiotic chemistry.",
+      "supports": "自旋极化电子路线的提出。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.19387",
+      "title": "Devienne et al.: Prebiotic magnetite enables chirality-magnetic surface feedback",
+      "year": 2026,
+      "quote": "Magnetic measurements and electron microscopy confirm that these populations differ markedly from the nano-fabricated thin-film substrates conventionally used in previous CISS experiments.",
+      "supports": "合乎早期地球条件的磁铁矿与以往实验的薄膜不同，环境可行性仍在检验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.12813",
+      "title": "Jannat, Shakeri, Shahbazi: Supernova Neutrinos and the Origin of Biomolecular Homochirality",
+      "year": 2026,
+      "quote": "We investigate the role of parity-violating interactions between supernova neutrinos and chiral molecules in nearby interstellar molecular clouds as a potential source of biomolecular homochirality.",
+      "supports": "2026 年仍在提出别的来源，说明没有定论。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476251/",
+      "title": "Sak, Jacobsen: Selective Noncovalent Catalysis with Small Molecules (Chemical Reviews)",
+      "year": 2025,
+      "quote": "the fundamental question of whether selectivity in a catalytic reaction is achieved primarily through stabilizing the preferred TS or destabilizing competing TSs is difficult to answer through a purely theoretical approach",
+      "supports": "综述：选择性来自哪一侧这个根本问题难以单靠理论回答。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476251/",
+      "title": "Sak, Jacobsen（同上）",
+      "year": 2025,
+      "quote": "examples wherein explicit experimental evidence for selective NCC in small-molecule catalyst systems has been obtained remain relatively uncommon.",
+      "supports": "有直接实验证据的例子仍不多。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.accounts.6b00516",
+      "title": "Dong, Goubert, Groves, Lemay, Hammer, McBreen: Structure and Dynamics of Individual Diastereomeric Complexes on Platinum (Acc. Chem. Res. 50, 1163)",
+      "year": 2017,
+      "quote": "While there has been progress in understanding how chirality transfer occurs, the intrinsic difficulties in determining enantioselective reaction mechanisms are compounded by the multisite nature of heterogeneous catalysts and by the challenges facing stereospecific surface analysis. However, molecular descriptions have now emerged that are sufficiently detailed to herald rapid advances in the area.",
+      "supports": "铂表面手性传递：有进展，但机制仍难确定。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.accounts.6b00516",
+      "title": "Dong et al.（同上）",
+      "year": 2017,
+      "quote": "In particular, privileged complexes formed by KPL and MTFP reveal the participation of secondary CH···O interactions in stereocontrol.",
+      "supports": "指认出参与立体控制的次要相互作用。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.0c03255",
+      "title": "Hahn, Baiker: Comparative DFT Study of Cinchonidine and Hydrogen Coadsorption on Platinum Group Metals (J. Phys. Chem. C)",
+      "year": 2020,
+      "quote": "At high H-coverages, the position of the quinoline ring becomes tilted and the binding energy of CD decreases.",
+      "supports": "修饰分子的取向随氢覆盖度变化。"
+    },
+    {
+      "url": "https://www.cell.com/chem-catalysis/fulltext/S2667-1093(23)00152-5",
+      "title": "Marianov, Jiang, Baiker, Huang: Homogeneous and heterogeneous strategies of enantioselective hydrogenation: Critical evaluation and future prospects (Chem Catalysis)",
+      "year": 2023,
+      "quote": "These promising developments are likely to flourish in the near future provided the issues of catalyst stability and in-depth understanding of reaction mechanisms are resolved.",
+      "supports": "2023 年综述：深入理解反应机制仍是待解决的问题。"
+    },
+    {
+      "url": "https://www.cell.com/chem-catalysis/fulltext/S2667-1093(23)00152-5",
+      "title": "Marianov, Jiang, Baiker, Huang（同上）",
+      "year": 2023,
+      "quote": "It was demonstrated that chirally modified metallic catalysts are exceptionally complex systems notwithstanding their apparent simplicity of preparation.",
+      "supports": "手性修饰的金属催化剂是极复杂的体系。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Homochirality",
+      "title": "Wikipedia: Homochirality",
+      "year": 2026,
+      "quote": "Many mechanisms for the origin of homochirality have been proposed. Some of these models propose three distinct steps: a mirror-symmetry breaking mechanism to create a minute enantiomeric imbalance",
+      "supports": "起源机制有多种提案，通常分三步。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Homochirality",
+    "lit.py arxiv（按日期）: origin of biological homochirality；homochirality magnetite spin-polarized；chirality transfer chiral surface scanning tunneling microscopy；chiral induced spin selectivity mechanism",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 年进展）: origin of biological homochirality review unresolved open question",
+    "tinyfish（research_paper，2018 年起）: heterogeneous asymmetric hydrogenation cinchona chirally modified platinum surface mechanism still debated",
+    "tinyfish（research_paper，2021 年起）: origin of enantioselectivity asymmetric catalysis noncovalent interactions mechanism review",
+    "tinyfish（research_paper，2024 年起）: chirality-induced spin selectivity homochirality ... controversy reproducibility（只返回 1 条）",
+    "tinyfish（research_paper，2011 年起）: chiral modifier substrate docking complex metal surface STM Pt(111)",
+    "tinyfish（research_paper，2019 年起）: cinchona-modified platinum ... not fully understood / still debated（0 条）"
+  ],
+  "notes": "三条都是「为什么会这样」的解释性问题，近年文献没有写明已有公认解释，按规程记未解决。手性催化一条范围很宽，单个反应的机制早就有清楚的（成书前就有），这里按原文问的一般性物理机制判。2026 年 Chemistry Letters 的综述（The Origin of Homochirality: Chiral Bias, Autocatalysis, Self-Replication, and Supramolecular Recognition）在检索摘录里也说起源仍未解决，但页面被拦，没读到，没有当证据。Nature Chemistry 2017 年单个手性传递复合体的论文返回 503，没读到，用了同组的综述性文章。原文末尾「手性起源和手性催化、分子间手性传递的基本物理本质……成为一个非常重要的物理难题」是总括，已由三条覆盖。Rikken 的磁手性光化学实验是成书前的背景实例，不单列。"
+}

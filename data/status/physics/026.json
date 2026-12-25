@@ -1,0 +1,143 @@
+{
+  "id": "physics-026",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文从氦原子 2³P 精细结构的理论与实验对不上说起，追问怎样在原子里同时算好电子关联、相对论、准简并和高阶量子电动力学（QED）效应，尤其是高电荷离子里的多体 QED。氦的那处偏差已经解决：2010 年 Pachucki 和 Yerokhin 重算后与实验一致，查明是旧计算里的一个符号错误和核反冲项不准。一般的多体 QED 问题没有解决：严格的计算只做到微扰论前两阶，适用于电子很少的离子，更高阶的电子关联靠近似补上，价电子一多就极难算。",
+  "subproblems": [
+    {
+      "name": "同时处理强关联、相对论、准简并和高阶 QED 的理论方法",
+      "statement": "多组态和多体微扰方法能处理电子关联、相对论效应和准简并，却不能同时处理高阶 QED；束缚态 QED 的 S 矩阵方法反过来处理不了强关联和准简并。能不能有一个统一的方法？",
+      "posed": "现有的 MCHF, MCDF 和 MBPT 等理论方法可以处理前两个或三个问题，但是不能同时处理高阶 QED 效应，而标准的处理束缚态 QED 的 S 矩阵方法 $^{[5]}$ 却不能处理强电子关联和准简并问题。",
+      "status": "unsolved",
+      "progress": "原文寄望的 Lindgren 方案在 2012 年仍只算出一部分效应，作者写明后续工作在进行中。2013 年 Shabaev 等提出「模型 QED 算符」，可以加进任何基于 Dirac-Coulomb-Breit 哈密顿量的多电子计算，用得很广，但它是用类氢波函数的结果拟合出来的近似，不是严格的统一理论。2019 年的综述仍把「目前的 QED 计算算不了的多体效应」另列一类，用其他方法估计。"
+    },
+    {
+      "name": "高电荷离子中多体 QED 效应的精确计算",
+      "statement": "高电荷离子里波函数向核区收缩，QED 效应相对变大。怎样精确算出多体 QED 对能级（不只是精细结构）的贡献？",
+      "posed": "其中如何精确计算高电荷离子体系中的多体QED效应的贡献(不仅是对精细结构的贡献)，就是一个紧迫需要解决的问题。",
+      "status": "unsolved",
+      "progress": "两到四个电子的离子已有不按 αZ 展开、到微扰论二阶的严格计算，更高阶关联用 Breit 近似补上；2024 年类氦铀的 X 射线实验与这类计算一致，并能区分含不含二阶 QED 修正的算法。但完整 QED 计算做不到两光子交换以上；2026 年的论文仍说，严格计算对单价电子离子就已相当复杂，对有几个价电子的离子可能极难。没有查到有人宣称这个问题已普遍解决。"
+    }
+  ],
+  "frontier": "（0）原文用来引出问题的实例，氦原子 2³P 精细结构理论与实验的偏差，成书后查明了：Pachucki 和 Yerokhin 2010 年（Phys. Rev. Lett. 104, 070403）重算了到 α⁵ Ry 阶的全部 QED 效应，得到 29616.9523(17) MHz，与原文引用的 29616.9509(9) MHz 在误差内一致。他们说明旧偏差来自早先 Bethe 对数计算的一个符号错误和核反冲贡献的不准确，原文「理论处理不当」的判断是对的。2023 年 Hessels 组把同一间距测到 29616.955018(60) MHz，比最好的理论值大 1.6 倍理论误差，仍属相容；现在是理论精度落后于实验。这说明那处偏差出在旧计算，不是多体 QED 的理论方法有了突破，所以写在这里，不算原文所问问题的一部分。（1）氦精细结构：理论从 29616946.4(2) kHz 改正为 29616952.3(17) kHz，与实验相符；实验已到 60 Hz，理论误差还在 kHz 量级。（2）高电荷离子：少电子体系严格算到二阶，类氦中等核电荷数（2018 年预印本）和类铍 Z=18–96（2014）都有结果；类氦铀实验（Nature 2024）支持这些计算。2026 年类钠离子（Z=30–92）上，严格计算与模型 QED 算符符合良好。（3）还差的：超过两光子交换的完整 QED，以及多价电子体系。（4）相关的新疑点：氦 2³S 态的电离能比理论高出 9 个标准差，2026 年 12 月有预印本提出一个 mα^(15/2) 阶的两光子交换项可以补上，尚未经同行评审；这说明即使两电子体系，电子之间的 QED 效应也可能有漏算。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1001.5116",
+      "title": "Pachucki, Yerokhin: Fine structure of heliumlike ions and determination of the fine structure constant (Phys. Rev. Lett. 104, 070403)",
+      "year": 2010,
+      "quote": "For the helium atom, we resolve the previously reported disagreement between theory and experiment and determine the fine structure constant with an accuracy of 31 ppb.",
+      "supports": "氦精细结构的理论与实验偏差已消除。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1001.5116",
+      "title": "Pachucki, Yerokhin: Fine structure of heliumlike ions and determination of the fine structure constant (Phys. Rev. Lett. 104, 070403)",
+      "year": 2010,
+      "quote": "In the present Letter, this disagreement is explained to be due to a sign mistake in the original calculation of Bethe logarithms [4] and an inaccuracy in the nuclear recoil contribution.",
+      "supports": "偏差的原因：理论计算有误。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1001.5116",
+      "title": "Pachucki, Yerokhin: Fine structure of heliumlike ions（arXiv 第 2 版 PDF，表 II）",
+      "year": 2010,
+      "quote": "29 616.952 3(17)       29 616.951 66(70)    [9]",
+      "supports": "ν01 的新理论值与实验值并列；同一表里原文引用的 29616.9509(9) MHz 也在误差内。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.17040",
+      "title": "Heydarizadmotlagh et al.: Precision measurement of the n=2 triplet P J=1-to-J=0 fine structure of atomic helium",
+      "year": 2023,
+      "quote": "Our result of $29\\,616\\,955\\,018(60)$~Hz represents a landmark for helium fine-structure measurements, and, for the first time, will allow for a 1-ppb determination of the fine-structure constant when QED theory for the interval is improved.",
+      "supports": "同一间距的最新实验值，精度已超过理论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.17040",
+      "title": "Heydarizadmotlagh et al.: Precision measurement of the n=2 triplet P J=1-to-J=0 fine structure of atomic helium（PDF）",
+      "year": 2023,
+      "quote": "Our measured value is somewhat larger (1.6 times the",
+      "supports": "新测量值比最好的理论值大 1.6 倍理论误差（双栏排版，引文截在行末）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.6482",
+      "title": "Lindgren, Salomonson, Holmberg: Energy-dependent perturbation theory: Possibility for improved tests of quantum-electrodynamics",
+      "year": 2012,
+      "quote": "Calculation of some of these effects have been performed at our laboratory in Gothenburg, and numerical results are given. Further work along this line is now in progress.",
+      "supports": "原文寄望的 Lindgren 方案到 2012 年只算出部分效应。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1305.6333",
+      "title": "Shabaev, Tupitsyn, Yerokhin: Model operator approach to the Lamb shift calculations in relativistic many-electron atoms (Phys. Rev. A 88, 012513)",
+      "year": 2013,
+      "quote": "The model operator can be easily included in any calculations based on the Dirac-Coulomb-Breit Hamiltonian",
+      "supports": "近似处理多电子 QED 的通用工具。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.06274",
+      "title": "Indelicato: QED tests with highly-charged ions (J. Phys. B 综述)",
+      "year": 2019,
+      "quote": "Evaluation of one and two body QED correction is presented, as well as methods to evaluate many-body effects that cannot beevaluated with present-day QED calculations.",
+      "supports": "2019 年综述：一部分多体效应仍不能用现有 QED 计算得到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1909.06274",
+      "title": "Indelicato: QED tests with highly-charged ions（PDF）",
+      "year": 2019,
+      "quote": "the difficulty of performing full QED calculations beyond the two-photon exchange requires the development of methods able to include higher orders.",
+      "supports": "完整 QED 计算难以超过两光子交换。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.1961",
+      "title": "Malyshev et al.: QED calculation of the ground-state energy of berylliumlike ions (Phys. Rev. A 90, 062517)",
+      "year": 2014,
+      "quote": "Ab initio QED calculations of the ground-state binding energies of berylliumlike ions are performed for the wide range of the nuclear charge number: Z=18-96.",
+      "supports": "四电子高电荷离子的从头 QED 计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.08968",
+      "title": "Malyshev et al.: QED calculations of the n=2 to n=1 x-ray transition energies in middle-Z heliumlike ions (Phys. Rev. A 99, 010501)",
+      "year": 2018,
+      "quote": "The calculation approach combines the rigorous QED treatment in the first two orders of the perturbation theory constructed within the extended Furry picture with the third- and higher-order correlation effects evaluated in the Breit approximation.",
+      "supports": "现行最严格做法：前两阶严格 QED，更高阶关联用近似。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808054",
+      "title": "Loetzsch et al.: Testing quantum electrodynamics in extreme fields using helium-like uranium (Nature 2024)",
+      "year": 2024,
+      "quote": "this result enables us to differentiate between different theoretical methods for describing few-electron systems with and without incorporating second-order one-electron and two-electron QED corrections in strong Coulomb fields.",
+      "supports": "类氦铀实验能检验二阶单电子和双电子 QED 修正。"
+    },
+    {
+      "url": "https://arxiv.org/html/2603.25212",
+      "title": "Yang et al.: Self-energy corrections to the ionization energies in sodium-like ions (arXiv:2603.25212)",
+      "year": 2026,
+      "quote": "QED calculations are rather complicated even for one-valence electron and may become extremely difficult for ions with several valence electrons",
+      "supports": "2026 年：多价电子离子的从头 QED 计算仍然极难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.25212",
+      "title": "Yang et al.: Self-energy corrections to the ionization energies in sodium-like ions (arXiv:2603.25212)",
+      "year": 2026,
+      "quote": "demonstrating good agreement and thus validating the accuracy and efficiency of the model-QED-operator approach for many-electron systems.",
+      "supports": "类钠离子上严格计算与模型算符符合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29281",
+      "title": "Czarnecki, Puchalski: A half-integer power of the fine-structure constant resolves the helium ionization-energy anomaly (arXiv:2612.29281)",
+      "year": 2026,
+      "quote": "The measured ionization energy of the $2\\,^3S_1$ state in $^4$He and $^3$He exceeds the theory by nine standard deviations.",
+      "supports": "氦电离能的新偏差；同文提出 mα^(15/2) 阶的两光子交换贡献来解释。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: helium fine structure 2 3P；helium n=2 triplet P fine structure Hessels；helium ionization energy discrepancy QED（均按日期，看 2024–2026）",
+    "lit.py arxiv: many-body QED highly charged ions；bound-state QED test highly charged ions review；heliumlike uranium QED；fine structure highly charged ions two-electron QED",
+    "lit.py arxiv: Lindgren covariant evolution operator；Malyshev ab initio QED binding energies ions；Shabaev QED model operator many-electron；Dirac-Coulomb-Breit QED Mátyus",
+    "lit.py fetch: arXiv 1001.5116、2310.17040、1909.06274、2603.25212、2612.29281；PMC10808054",
+    "tinyfish（research_paper，2023 年起）: QED theory of highly charged ions many-electron review heliumlike uranium two-electron QED test 2024 2025",
+    "tinyfish（research_paper，2010 年起）: helium 2 3P fine structure theory experiment agreement alpha determination",
+    "tinyfish: Testing quantum electrodynamics in extreme fields using helium-like uranium Loetzsch Nature 2024",
+    "tinyfish（research_paper，2010 年起）: Lindgren many-body perturbation theory combined with QED Green's operator heliumlike ions"
+  ],
+  "notes": "二审后的改动（2026-12-25）：起初把「氦 2³P 精细结构偏差」立为子问题记 solved，整篇因此是 partially_solved。它是原文引出问题的实例，原文问的是统一的理论方法和高电荷离子的多体 QED；偏差后来查明是旧计算的符号错误，没有推进所问的问题。Gemini 盲审没有把它列为子问题、整篇判 unsolved，主会话在看它的答案之前也这样判，已改为里程碑写进 frontier（0）。判法：整篇的 partially_solved 只由第一条撑着，它是原文用来引出问题的实例，不是全篇主问题；主问题（后两条）都仍开放。第三条如果只看两到四个电子的高电荷离子，可以说到二阶已经做成，但原文问的是一般的多体贡献，文献里也没有一个有名字的弱形式被宣布解决，按「拿不准记 unsolved」处理。原文「至少可以说，现有的关于原子精细结构的理论是不完全的」与第一条是同一件事，没有单列。氦电离能异常不在原文里，只写进 frontier。2612.29281 只看了摘要和部分正文，没有逐步核对推导；文中称该项把 2³P 能级也抬高约为 2³S 的五分之四，对 2³P 精细结构间距的影响没有查。"
+}

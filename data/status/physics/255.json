@@ -1,0 +1,198 @@
+{
+  "id": "physics-255",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "质子的自旋是 1/2，但其中的夸克自旋加起来只占约三成，其余来自哪里？原文问的核心——夸克自旋、胶子自旋、两者的轨道运动各占多少——到 2026 年仍没有定下来：胶子自旋在实验够得着的范围内是正的，总量未定；轨道部分还没有测到，要等正在筹建的电子—离子对撞机（EIC）。做成的是一部分理论问题：自旋和轨道该怎么定义的争论在成书后有了结果，即规范不变的拆法存在但不止一种，通用的是两套。因子化定理的证明、横向自旋分布的准确测量仍在进行中。",
+  "subproblems": [
+    {
+      "name": "质子自旋在夸克、胶子的自旋与轨道角动量之间的分配",
+      "statement": "质子的自旋是如何分布在价夸克、海夸克和胶子上的？多少来自自旋，多少来自轨道角动量？",
+      "posed": "质子的自旋是如何分布在价夸克、海夸克和胶子上的？其中多少贡献来自自旋，多少来自轨道角动量？这都是需要确切的回答。",
+      "status": "unsolved",
+      "progress": "四项没有都定下来。夸克自旋目前公认约 30%，2026 年的综述说谜题「延续至今」。胶子自旋：RHIC 的对撞数据表明在中等动量分数处为正，但小动量分数处没有数据，2026 年的综述说完整的总量「尚不可得」，因此也不能反推轨道部分。格点计算 2025 年底给出胶子自旋约占 46(9)%，是一份预印本的结果。奇异夸克的贡献不确定度仍大。轨道角动量没有实验测量。"
+    },
+    {
+      "name": "自旋和轨道角动量如何定义、如何测量",
+      "statement": "如何定义夸克、胶子的自旋和轨道角动量？通过什么物理过程测量它们，尤其是如何准确测量胶子的部分？",
+      "posed": "这涉及如何定义夸克的自旋和轨道角动量？如何测量味道相关的夸克自旋？如何定义胶子的自旋和轨道角动量？通过何种物理过程测量这些物理量？具有挑战性的一个问题是如何准确可靠地测量胶子的自旋和轨道角动量贡献？",
+      "status": "partially_solved",
+      "progress": "「定义」一半在成书后有了结果。原文文献[7]（Chen 等 2008 年）提出把规范场拆成物理部分和纯规范部分，引发了一场争论；结论是规范不变的分解存在，但不唯一（Leader 和 Lorcé 的综述），Jaffe–Manohar 分解有了规范不变的完整形式（Hatta 2011 年），两种轨道角动量之差来自规范链的两种取法。2021 年的综述把 Ji 和 Jaffe–Manohar 两套求和规则称为公认的做法。「测量」一半没有闭合：夸克自旋总量已测得较准；胶子自旋只在 RHIC 覆盖的区间有约束；轨道角动量难测，2026 年的综述说它的可观测性仍需研究，EIC 将是第一台能触及它的装置。"
+    },
+    {
+      "name": "夸克的横向分布（transversity）如何准确测量",
+      "statement": "如何在实验上准确可靠地测量 transversity？原文没有给精度要求。",
+      "posed": "如何在实验上准确可靠地测量这个物理量，就成为理论和实验物理学家当前工作的一个重点。",
+      "status": "open_direction",
+      "progress": "已能由半单举散射、正负电子湮灭和质子对撞的数据作全局分析提取，味道依赖和张量荷越定越准；但只用实验数据得到的张量荷与格点计算之间可能有偏差。2026 年的论文估计，杰斐逊实验室和 EIC 的未来数据会明显缩小误差。"
+    },
+    {
+      "name": "因子化定理的证明（含横动量的情形）",
+      "statement": "分布函数的引入所依赖的因子化定理能否最终证明，特别是加入横动量以后？",
+      "posed": "另外，分布函数的引入依赖于因子化定理，而这个定理的证明还没有最终解决，特别是加入了横动量后，也使因子化的过程更加复杂。",
+      "status": "unsolved",
+      "progress": "通行的看法是主要过程上因子化成立，但主要的论证早于成书（1980 年代的 Collins–Soper–Sterman 等）。2026 年 Sterman 等的综述说，这些论证常被称作「严格」证明，但严格是按理论物理而不是数学的习惯，还有可以探究和改进之处；延伸到含横动量的情形，说法是「历史悠久、仍然活跃」。含横动量时，已确立的是半单举深度非弹散射、Drell–Yan 和正负电子湮灭三类过程。更一般的强子对撞中会失效：Rogers 和 Mulders 2010 年给出反例，说明连「广义」的横动量因子化也没有普遍证明。"
+    }
+  ],
+  "frontier": "（1）数值：夸克自旋约 30%；胶子自旋在中等动量分数处为正，全局分析已做到次次领头阶，总量受小动量分数处没有数据所限；2025 年底格点计算给出胶子自旋约占 46(9)%。（2）定义：Ji 与 Jaffe–Manohar 两套分解并存，互补而不完全等价。（3）轨道角动量：没有实验测量，EIC 将首次触及。（4）transversity：全局分析在变准，与格点的张量荷可能有偏差。（5）因子化：三类主要过程上当作已确立；一般强子对撞过程中横动量因子化有反例。（6）2026 年的综述说「危机」一词如今只在讲历史时才用。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "the currently accepted value is larger ∆Σ ∼ 30%. This is however still significantly below unity, and the puzzle continues to date.",
+      "supports": "夸克自旋约占 30%，谜题延续至今。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "The EIC will also be the first machine to access the OAM contributions Lq,g in (1).",
+      "supports": "轨道角动量还没有实验触及，要等 EIC。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "a proposal by Chen et al. (2008) triggered a substantial controversy in the QCD spin physics community",
+      "supports": "原文文献[7]引发了关于自旋分解定义的争论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "achieves the gauge invariant completion of the Jaffe-Manohar decomposition (1) relevant to high energy QCD spin physics.",
+      "supports": "Jaffe–Manohar 分解的规范不变完整形式（作者对自己 2011 年工作的陈述）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "Nowadays, the word “crisis” is used only in a historical context. The Jaffe–Manohar and Ji decompositions offer complementary but not fully equivalent perspectives",
+      "supports": "「危机」已是历史用语；两套分解互补而不完全等价。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.20761",
+      "title": "Hatta: Spin Structure of the Nucleon: Overview（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "further theoretical and phenomenological studies–particularly concerning the observability of OAM–are still needed",
+      "supports": "轨道角动量的可观测性仍需研究。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.24613",
+      "title": "Nocera: Global analyses of helicity-dependent parton distribution functions（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "A controlled determination of the complete moment of the polarised gluon distribution is therefore not yet available. For the same reason, present truncated moments should not be inserted directly into the proton-spin sum rule to infer an orbital-angular-momentum contribution.",
+      "supports": "胶子自旋总量还没有可靠的测定，也不能由此反推轨道角动量。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.24613",
+      "title": "Nocera: Global analyses of helicity-dependent parton distribution functions（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "Measurements of jet, dijet, and hadron production at RHIC provide evidence for a positive gluon polarisation in the moderate-x region",
+      "supports": "RHIC 数据表明中等动量分数处胶子极化为正。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.24613",
+      "title": "Nocera: Global analyses of helicity-dependent parton distribution functions（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "The strange distribution remains considerably more uncertain",
+      "supports": "奇异夸克极化不确定度仍大（味道相关的夸克自旋未测准）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.24315",
+      "title": "Zhao et al.: Total Gluon Helicity Contribution to the Proton Spin from Lattice QCD（预印本）",
+      "year": 2025,
+      "quote": "which constitutes approximately $46(9)\\%$ of the proton spin",
+      "supports": "格点计算的胶子自旋总贡献约 46(9)%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1309.4235",
+      "title": "Leader, Lorcé: The angular momentum controversy: What's it all about and does it matter? (Phys. Rept. 541, 163–248)",
+      "year": 2013,
+      "quote": "one of the main problems is that such a decomposition is not unique",
+      "supports": "规范不变的分解可以做，但不唯一。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.01291",
+      "title": "Ji, Yuan, Zhao: Proton spin after 30 years: what we know and what we don't? (Nature Rev. Phys. 3, 27–38)（ar5iv 渲染版，无日期）",
+      "year": 2020,
+      "quote": "There are two well-established approaches to look at the composition of the proton spin",
+      "supports": "综述：公认的自旋分解做法是两套（Ji 与 Jaffe–Manohar）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.01291",
+      "title": "Ji, Yuan, Zhao: Proton spin after 30 years: what we know and what we don't? (Nature Rev. Phys. 3, 27–38)（ar5iv 渲染版，无日期）",
+      "year": 2020,
+      "quote": "comes from two different ways to define gauge links in the Wigner functions",
+      "supports": "两种轨道角动量之差来自规范链的两种取法。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2009.01291",
+      "title": "Ji, Yuan, Zhao: Proton spin after 30 years: what we know and what we don't? (Nature Rev. Phys. 3, 27–38)（ar5iv 渲染版，无日期）",
+      "year": 2020,
+      "quote": "The total quark spin contribution has been well determined from DIS measurements",
+      "supports": "夸克自旋总量已测得较准。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.07954",
+      "title": "Prokudin: Transverse momentum dependent distributions: phenomenology（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "These studies have led to increasingly precise determinations of the flavor dependence of transversity and of the nucleon tensor charge.",
+      "supports": "transversity 的提取越来越准。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.07954",
+      "title": "Prokudin: Transverse momentum dependent distributions: phenomenology（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "The comparison of extractions based solely on experimental data with lattice-QCD determinations suggests a potential tension between the two.",
+      "supports": "张量荷的实验提取与格点计算可能有偏差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.00362",
+      "title": "Sawaya et al.: Impact of Future Dihadron Production Measurements on the Transversity Distributions ... (Phys. Rev. D 114, 074009)",
+      "year": 2026,
+      "quote": "We find that future data from Jefferson Lab will significantly reduce uncertainties in the transversity PDFs in the region of intermediate-to-large quark momentum fractions",
+      "supports": "未来实验数据会明显缩小 transversity 的误差。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.38666",
+      "title": "Sterman, Yu: Collinear Factorization and Evolution（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "It should be emphasized that the rigor of such arguments follows the conventions of theoretical physics and not mathematics. There is more to explore and improve.",
+      "supports": "共线因子化的「严格」证明是按理论物理的习惯，还有改进余地。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.38666",
+      "title": "Sterman, Yu: Collinear Factorization and Evolution（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "The possibility of extending factorization to processes that are sensitive to the “intrinsic” transverse momentum of partons has a long",
+      "supports": "含横动量的因子化：接着的原话是「历史悠久，仍然活跃」（原句跨页，中间夹页眉，引文截到页末）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.07954",
+      "title": "Prokudin: Transverse momentum dependent distributions: phenomenology（2026 年综述，预印本）",
+      "year": 2026,
+      "quote": "While TMD factorization is established for SIDIS, Drell–Yan lepton-pair production, and nearly back-to-back hadron production in electron–positron annihilation, its extension to more general hadron–hadron scattering processes is nontrivial.",
+      "supports": "含横动量的因子化在三类过程上已确立，推广到一般强子对撞并不平凡。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1001.2977",
+      "title": "Rogers, Mulders: No Generalized TMD-Factorization in the Hadro-Production of High Transverse Momentum Hadrons (Phys. Rev. D 81, 094006)",
+      "year": 2010,
+      "quote": "a single counter-example suffices to show that a general proof does not exist",
+      "supports": "反例说明广义横动量因子化没有普遍证明。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起）: proton spin decomposition 2025 2026 gluon helicity global analysis orbital angular momentum lattice QCD result",
+    "tinyfish（research_paper，2022 年起）: TMD factorization theorem proof status Glauber gluons Drell-Yan all orders collinear factorization proof remains review 2024 2025",
+    "lit.py arxiv（按日期，看 2024–2026 年）: gluon helicity global analysis；proton spin lattice QCD decomposition；transversity global analysis tensor charge lattice；factorization theorem proof Glauber",
+    "lit.py fetch: 2607.24613、2610.38666（PDF）、Science Advances 2026 年综述 Spin in quantum chromodynamics（读到，没有引用）；1001.2977 摘要",
+    "沿用 physics-019 核查时已进缓存的页面：2607.20761、2612.07954、2009.01291（ar5iv）、1309.4235；其中 2607.20761、2612.07954 重新查看了相关段落",
+    "lit.py wiki: Proton spin crisis（称仍是重要未解问题；另说 2008 年一篇论文已用夸克轨道角动量解释缺失的自旋，那是成书前的一家说法，与 2026 年综述「谜题延续至今」不一致，以综述为准）；中文维基「质子自旋危机」（限流，没有读到）",
+    "tinyfish（中文）: 质子自旋危机 胶子自旋 轨道角动量 最新进展 综述 2025（没有可用的新来源）"
+  ],
+  "notes": "与 physics-019 题目高度重叠但不是同一篇文章，判法与它对齐。整篇的「部分解决」只靠第二条撑着：它问的「如何定义夸克、胶子的自旋和轨道角动量」是原文列出的待答问题，指得出的已做成的命题是「规范不变的自旋/轨道分解存在但不唯一，Jaffe–Manohar 分解有规范不变的完整形式」。它不是里程碑或背景：原文文献[7]正是引发这场争论的 2008 年论文，说明作者心里就有这件事（该文 arXiv 号 0806.3166，即 2008 年 6 月，早于成书；争论的结果在成书后）。最容易被反对的一点是 Ji（1997）和 Jaffe–Manohar（1990）两套求和规则都早于成书，若认为定义问题成书前已有答案，这条应改 unsolved，整篇也随之变成 unsolved，所以 confidence 记 medium。因子化一条记 unsolved：主要论证早于成书，今天通行的看法是三类主要过程上已成立，若按今天有没有公认答案判，这条可算 partially_solved；另一种读法是把 Rogers–Mulders 2010 年发表的反例当作成书后被否证的具名命题，也得 partially_solved；两种读法都不改变整篇状态。transversity 一条原文只说「准确可靠地测量」而没有给精度，按现行分法记 open_direction；成书前（2007 年）已有第一次提取，这个年份是凭记忆写的，没有核。未单列：「实验现象是否与夸克模型冲突」原文自己说已不存在实质冲突；Sivers、Boer–Mulders、Collins 函数和其他重子的自旋结构只说是活跃领域；「实验研究还会持续 20～30 年」是展望。Hatta、Nocera、Prokudin、Sterman 四篇都是 2026 年的预印本综述，未查正式出版信息。「正在筹建的 EIC」据 Hatta 综述「to be constructed」。"
+}

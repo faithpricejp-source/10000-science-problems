@@ -1,0 +1,118 @@
+{
+  "id": "physics-075",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "posed": "直到现在，远场的打破衍射极限的光学透镜仍然是大家努力追求的目标。",
+  "summary": "原文问：能不能造出一种透镜，离开物体表面、在远场成像，分辨率又突破半波长的衍射极限？负折射「完美透镜」曾带来希望，但考虑吸收和色散后仍只能在近场工作。成书后答案是「能，但有代价」：2012 年英国南安普敦大学小组用「超振荡透镜」（一片刻有精密图案的掩模，让大量光束在远处干涉出小于半波长的光斑）做成显微镜，用 640 nm 激光分辨出相距 105 nm（0.16 个波长）的小孔，不靠荧光标记，也不靠近场。代价是光斑能量低、周围有强光环，实际分辨率难以超过约五分之一波长。负折射完美透镜这条路至今没有变成实用的成像技术。",
+  "solution": {
+    "result": "超振荡透镜显微镜在远场、无荧光标记的条件下成像，分辨出间距 137 nm 的狭缝和 105 nm（0.16λ）的圆孔，超出常规显微镜的衍射极限。",
+    "authors": "Rogers、Lindberg、Roy、Savo、Chad、Dennis、Zheludev（英国南安普敦大学等）",
+    "year": "2012",
+    "method": "用二元振幅掩模把激光衍射成许多光束，精确安排它们的干涉，在倏逝波已经衰减掉的距离上形成一个小于半波长的光斑，再用这个光斑扫描物体、以共焦方式收集信号成像。不需要回收倏逝波，因此避开了负折射透镜受吸收和色散限制的难题。"
+  },
+  "frontier": "适用范围：超振荡光斑越小能量越低、旁边的光环越强，常规共焦方式下很难超过 λ/5；成像靠逐点扫描，有效视场受光环限制。2022 年前后已用于未标记活细胞的高帧率成像，也有别的小组做出消色差的多色荧光成像。2026 年同一研究组利用「物体尺寸有限」这一先验，在实验中对亚波长物体做到 λ/8，但这依赖计算重建，不是单靠透镜。原文寄望的负折射超透镜仍面临很大技术障碍，未成为实用成像技术。2023 年的无标记超分辨路线图认为，在远场突破衍射极限仍「极具挑战」，主要因为未染色的纳米物体散射光子太少。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22447113/",
+      "title": "Rogers 等: A super-oscillatory lens optical microscope for subwavelength imaging (Nature Materials 11, 432)",
+      "year": 2012,
+      "quote": "Here we report a new super-resolution microscope for optical imaging that beats the diffraction limit of conventional instruments and the recently demonstrated near-field optical superlens and hyperlens. This non-invasive subwavelength imaging paradigm uses a binary amplitude mask for direct focusing of laser light into a subwavelength spot in the post-evanescent field by precisely tailoring the interference of a large number of beams diffracted from a nanostructured mask.",
+      "supports": "一手论文：用透镜在倏逝波以外的区域聚焦出亚波长光斑并成像，突破衍射极限。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "Such a microscope was first demonstrated in 2012 using binary",
+      "supports": "综述：超振荡显微镜 2012 年首次演示（随后写明分辨出 137 nm 狭缝和 105 nm 即 0.16λ 的圆孔）。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "Both are far-field super-resolution techniques, but",
+      "supports": "综述把超振荡显微镜与 STED 同列为远场超分辨技术，并说明 STED 需要荧光标记而它不需要。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "resolved nanoscale slits in an opaque screen spaced by a distance of 137 nm and round holes spaced by a distance",
+      "supports": "2012 年显微镜分辨出间距 137 nm 的狭缝。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "of 105 nm (0.16λ). The slits were completely unresolved if conventional illumination was used in the same",
+      "supports": "圆孔间距 105 nm（0.16λ）；同一台显微镜用常规照明完全分辨不出狭缝。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "frame-rate polarisation-contrast imaging of unmodified living cells with resolution significantly exceeding that",
+      "supports": "已用于未经处理的活细胞高帧率成像，分辨率明显超过常规仪器。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "beyond λ/5 using superoscillatory illumination.",
+      "supports": "适用范围：常规共焦方式下难以超过 λ/5（承接上一行「it is practically difficult to reach resolution」）。"
+    },
+    {
+      "url": "https://dr.ntu.edu.sg/bitstreams/a9b20666-845e-4671-803e-a0981bb886b2/download",
+      "title": "Zheludev, Yuan: Optical superoscillation technologies beyond the diffraction limit (Nature Reviews Physics 2022，南洋理工大学机构库作者稿，无日期)",
+      "year": 2022,
+      "quote": "however, faces substantial technological challenges in its implementation in optics, and has not yet been",
+      "supports": "负折射超透镜至今没有成为实用成像技术（原句跨行，只引前半）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178318",
+      "title": "Astratov 等: Roadmap on Label-Free Super-Resolution Imaging (Laser & Photonics Reviews 2023)",
+      "year": 2023,
+      "quote": "Experimentally, the subdiffraction hot spots produced by array of nanoholes illuminated with coherent light and by binary zone plates were observed and applied for super-resolution imaging [113–116].",
+      "supports": "多家单位合写的路线图把超振荡光斑用于超分辨成像当作既成事实。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178318",
+      "title": "Astratov 等: Roadmap on Label-Free Super-Resolution Imaging (Laser & Photonics Reviews 2023)",
+      "year": 2023,
+      "quote": "The problem of overcoming the far-field diffraction limit is extremely challenging in view of the limited photon budgets offered by unstained nanoscale objects.",
+      "supports": "同一路线图：无标记远场突破衍射极限仍很困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.02335",
+      "title": "Li 等: Super-resolution multicolor fluorescence microscopy enabled by an apochromatic super-oscillatory lens with extended depth-of-focus",
+      "year": 2022,
+      "quote": "Experimental implementation of this GA-optimized SOL demonstrates simultaneous focusing of blue, green and red light beams into an optical needle half of the incident wavelength in diameter at 428 um WD, resulting in an ultimate resolution better than one third of the incident wavelength in the lateral dimension.",
+      "supports": "别的小组沿用超振荡透镜：工作距离 428 μm 处实验达到优于三分之一波长的横向分辨率，并用于神经元的多色荧光成像。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.00719",
+      "title": "Chang, Adamo, Zheludev: Super-resolution Imaging of Limited-size Objects",
+      "year": 2026,
+      "quote": "experimentally demonstrated λ/8 resolution of sub-wavelength objects.",
+      "supports": "2026 年：利用物体尺寸有限的先验，无标记远场成像达到 λ/8。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0812.0508",
+      "title": "Huang, Zheludev: Super-resolution without Evanescent Waves (arXiv:0812.0508; Nano Lett. 9, 1249)",
+      "year": 2008,
+      "quote": "Here we propose a solution that removes the need for evanescent fields.",
+      "supports": "成书时的基线：超振荡掩模这条路线 2008 年 12 月已作为方案提出（设计和计算），不是成书后才有的想法；成书后新增的是 2012 年的实验成像。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2020 年起）: label-free far-field super-resolution imaging beyond diffraction limit superlens hyperlens microsphere superoscillation review challenges",
+    "tinyfish（research_paper，2019 年起）: superoscillatory lens far-field subwavelength imaging review 2024 2025 2026",
+    "tinyfish: Rogers Zheludev A super-oscillatory lens optical microscope for subwavelength imaging",
+    "tinyfish: Astratov Roadmap on Label-Free Super-Resolution Imaging",
+    "lit.py wiki: Superlens；--lang zh: 超透镜（无此条目）、衍射极限",
+    "lit.py arxiv: roadmap label-free super-resolution imaging、super-resolution imaging of limited-size objects、super-oscillatory lens optical microscope"
+  ],
+  "notes": "判 solved 的依据是规程「问某方法能否用于某情形、答案是『能，但有适用范围』」那条：题名问能否实现打破衍射极限的远场成像（英文题名问的是远场聚焦），超振荡透镜做到了，并被别的小组沿用。它靠扫描光斑成像，不是像普通透镜那样一次成像，但这不影响判定：原文拿来对照的是近场光学显微镜和只能近场工作的负折射透镜，要求的是离开表面、在远场工作，自己写的目标就是「远场的打破衍射极限的光学显微镜」，没有要求一次成像。把握定中等，因为2022 年综述的作者 Zheludev 就是 2012 年论文的作者，独立旁证主要来自 2023 年的路线图，而路线图同时说这件事仍极具挑战。不计入成书后进展的：受激发射损耗（STED）等荧光超分辨显微术在成书前已有，且靠荧光标记，不是透镜本身突破极限；远场双曲透镜（2007 年）和超振荡聚焦的早期实验（2007–2009 年）也在成书前，这几项年份除路线图参考文献所列 2007、2008 年论文外凭常识，未逐一核对。原文「如何得到远场的打破衍射极限的光学显微镜是科学家们追求的目标」与末句是同一问题，未拆。微球透镜需贴在物体上，未当作远场透镜。Nature 系页面多次返回 503，综述读的是机构库作者稿；Nature Photonics 2026 年那篇读的是 arXiv 摘要。中文维基没有超透镜条目，「衍射极限」条目没有涉及超分辨进展。综述稿带行号，跨行的句子只能分段引。 复核（2026-12-25，主会话）：核了成书时的基线。Huang 和 Zheludev 的超振荡掩模方案 2008 年 12 月已有预印本（arXiv:0812.0508，2009 年发表），摘要说的是「提出一种不需要倏逝场的办法」并用计算演示它可以成像；原文的参考文献止于 2005 年，只讨论了负折射这条路，没有提到它。2012 年的论文凭什么算过线：它是这条路线第一次在实验上给物体成像并分辨出小于衍射极限的间距，此前只有方案和亚波长光斑；原文中文题名和正文要的是远场成像的显微镜或透镜，英文题名写的是聚焦。弱点没有变：2023 年的路线图仍称远场突破衍射极限极具挑战，实际分辨率增益限于约五分之一波长，负折射完美透镜没有做成。主会话先判倾向部分解决，但没有子问题时部分解决要指得出一个有名字的命题，这里指不出，所以暂维持 solved，等能联网的审稿方；若它们认为扫描光斑成像不算原文要的透镜成像，改记 unsolved，把超振荡显微镜写进 frontier。 二审（2026-12-25）：Kimi、GLM 联网盲审都判已解决，并举出别的团队的后续实验（Li 等 2023，工作距离 428 微米）和别家综述把超振荡成像列为远场超分辨技术。Gemini（不联网）判部分解决，理由是超振荡透镜只能小视场逐点扫描、能量效率低，不是可以宽场直接成像的通用透镜，负折射透镜这条路仍停在近场。没有采纳：原文题目问的是「能够实现…吗」，这一问已有肯定的、被别家重复的回答；视场和效率的代价摘要里已写明。若 GPT 也判部分解决再改。"
+}

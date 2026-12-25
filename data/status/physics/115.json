@@ -1,0 +1,96 @@
+{
+  "id": "physics-115",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "电流变液、磁流变液是加上电场或磁场就会变稠甚至变「硬」的悬浮液。原文说大规模使用之前还缺三样东西：能同时解释传统电流变液和极化分子（巨）电流变液的模型；长期使用不变稠、强剪切下应力不大幅下降的材料；以及对临界麦森数（场力与流体力之比的门槛）实验与理论不符的解释。后来巨电流变效应有了分子尺度的机制模拟，磁流变液「越用越稠」在综述里归因于颗粒氧化，剪切下的片层结构也能在大规模模拟中重现。但 2025 年的综述仍把材料稳定性不足和机理认识不完整列为商业化的障碍。",
+  "subproblems": [
+    {
+      "name": "能统一解释传统与极化分子电流变液的模型",
+      "statement": "能不能有一个模型，既完整描述传统电流变液，又解释极化分子电流变液的全部重要实验结果，并在参数变化时自动从后者过渡到前者？",
+      "posed": "但是尚未找到既可完整描述传统电流变液，也能解释极化分子电流变液所有重要实验结果的模型",
+      "status": "unsolved",
+      "progress": "2010 年香港科技大学的 Chen、沈平等人用分子动力学模拟尿素与硅油的混合物，发现电场会使极性分子在颗粒间的纳米缝隙里排成贯通两侧的细丝，算出的屈服应力随电场的变化与巨电流变液实验相符。这只是极化分子一侧的机制，没有查到有人证明它能连续过渡到传统的介电极化情形。2025 年的综述仍说机理认识不完整。"
+    },
+    {
+      "name": "材料稳定性：长期使用不稠化，强剪切下应力不大幅下降",
+      "statement": "怎样延长材料寿命、避免零场黏度越用越高，并提高强剪切下颗粒层状结构的稳定性，使材料能大规模使用？",
+      "posed": "电流变液（磁流变液）在大规模使用前还得提高材料稳定性。所谓提高稳定性一是指材料延长使用寿命，解决长期使用后材料零场黏度过高（使用稠化）的问题，二是指提高在强剪切下颗粒层状结构稳定性，使得剪切应力不致大幅下降。",
+      "status": "unsolved",
+      "progress": "局部原因查清了一些：磁流变阻尼器长期加载后阻尼力上升，2020 年的综述把它归因于颗粒氧化。沉降问题上，改颗粒、改基液、加添加剂的配方很多，2022 年的专题综述仍把防沉降称为有待探索的工作。大规模颗粒模拟能重现剪切下的片层结构，并显示剪切率越高片层越难形成、磁场越强越容易形成。没有查到公认已达到大规模使用要求的极化分子电流变液；2025 年的综述说商业化仍受材料稳定性不足所限。"
+    },
+    {
+      "name": "临界麦森数为什么与二流体连续模型不符，电流变液与磁流变液又为什么不同",
+      "statement": "二流体连续模型预言临界麦森数只与颗粒体积分数有关、与剪切速率无关；实验却发现电流变液有微弱关系、磁流变液明显相关。原因是什么？",
+      "posed": "这两个结果和二流体连续模型的预测都不相同，磁流变液和该模型的差异更大，其中原因尚不清楚。",
+      "status": "unsolved",
+      "progress": "没有查到直接回答这个差异的工作。相近的进展是稳态黏度曲线：2017 年 Ruiz-López 等人用反相铁磁流体验证了一条以约化麦森数表示的普适主曲线，其中临界麦森数只含颗粒浓度、并随浓度线性变化。但那里的临界麦森数由屈服应力定义，与原文讨论的、剪切中形成层状结构的门槛不是同一个量，不能算回答。"
+    }
+  ],
+  "frontier": "（1）巨电流变效应：有了「极性分子在纳米缝隙中排成细丝」的微观模拟机制（2010），能给出屈服应力随电场的变化；与传统电流变效应的统一模型仍缺。2026 年 Vasilyev 等人发现，电场与大幅振荡剪切同时作用会让低浓度电流变悬浮液的线性流变性能大幅提高，剪切再大才破坏结构。（2）稳定性：磁流变液的使用稠化归因于铁颗粒氧化；沉降有多种缓解配方；电流变液商业化仍受材料稳定性所限（2025 年综述）。（3）剪切下的结构：大规模模拟重现片层，剪切率升高会抑制片层形成。（4）麦森数：稳态磁流变曲线可按约化麦森数归并到一条主曲线（2017），但原文所问的层状结构临界麦森数的剪切率依赖没有查到公认解释。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/2631-8695/ae19da/meta",
+      "title": "Liu, Liu, Wang, Tao, Bi: Current electrorheological fluids from a multidisciplinary perspective: material engineering and engineering applications (Engineering Research Express)",
+      "year": 2025,
+      "quote": "Although significant progress has been made in electrorheological technology, its commercialization still faces challenges such as insufficient material stability and incomplete mechanistic understanding.",
+      "supports": "2025 年综述：稳定性不足、机理不完整，两条都没闭合。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20867864",
+      "title": "Chen, Huang, van der Vegt, Wen, Sheng: Giant Electrorheological Effect: A Microscopic Mechanism (Phys. Rev. Lett. 105, 046001)",
+      "year": 2010,
+      "quote": "the electric field can induce the formation of aligned (urea) dipolar filaments that bridge the two boundaries of the nanoscale confinement",
+      "supports": "巨电流变效应的微观机制模拟。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20867864",
+      "title": "Chen, Huang, van der Vegt, Wen, Sheng: Giant Electrorheological Effect: A Microscopic Mechanism (Phys. Rev. Lett. 105, 046001)",
+      "year": 2010,
+      "quote": "The resulting electrical energy density yields an excellent account of the observed GER yield stress variation as a function of the electric field.",
+      "supports": "该机制能给出屈服应力随电场的变化。"
+    },
+    {
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm01082k",
+      "title": "Morillas, de Vicente: Magnetorheology: a review (Soft Matter 16, 9614)",
+      "year": 2020,
+      "quote": "reported an in-use-thickening meaning the damping force increases with the number of load cycles during long-term loading of a MR damper. This was found to be a result of the oxidation of the particles.",
+      "supports": "磁流变液的使用稠化归因于颗粒氧化。"
+    },
+    {
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm01082k",
+      "title": "Morillas, de Vicente: Magnetorheology: a review (Soft Matter 16, 9614)",
+      "year": 2020,
+      "quote": "Sheet formation was inhibited by increasing shear rates and aided by increasing magnetic field strength.",
+      "supports": "模拟中片层结构随剪切率升高而受抑制。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36363925/",
+      "title": "Choi: Sedimentation Stability of Magnetorheological Fluids: The State of the Art and Challenging Issues (Micromachines 13, 1904)",
+      "year": 2022,
+      "quote": "These are challenging works to be explored and developed for successful application systems' MRFs.",
+      "supports": "2022 年综述仍把防沉降列为待探索的工作。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-665X/aa6648/meta",
+      "title": "Ruiz-López, Hidalgo-Alvarez, de Vicente: Towards a universal master curve in magnetorheology (Smart Materials and Structures 26, 054001)",
+      "year": 2017,
+      "quote": "A linear dependence of the critical Mason number with the particle concentration is observed that is in good agreement with a mean (average) magnetization approximation, particle level dynamic simulations and micromechanical models available in the literature.",
+      "supports": "稳态主曲线里的临界麦森数随浓度线性变化（定义与原文不同）。"
+    },
+    {
+      "url": "https://cris.technion.ac.il/en/publications/unusual-electrorheological-response-of-low-concentration-suspensi",
+      "title": "Vasilyev, Graff, Martin, Vilensky, Zussman: Unusual electrorheological response of low concentration suspensions subjected to simultaneous influence of electric and mechanical fields (Journal of Rheology 70, 383；机构库摘要页)",
+      "year": 2026,
+      "quote": "At sufficiently large strain amplitudes, the disruptive mechanical forces surpassed the structuring effect induced by the electric field, leading to the erosion and thinning of the assemblies and a subsequent decline in both storage and loss moduli.",
+      "supports": "2026 年仍在研究电场与剪切共同作用下的结构：剪切足够大时结构被破坏。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排）：electrorheological fluid；magnetorheological fluid shear structure；giant electrorheological；critical Mason number；magnetorheological suspension Mason number",
+    "tinyfish 6 次：巨电流变液稳定性与机理综述（2019 年起）；临界麦森数的剪切率依赖与标度；剪切层状结构与二流体模型；巨电流变机理与统一模型（2020–2026）；Morillas–de Vicente 综述；Vasilyev 等 2026 年低浓度电流变实验",
+    "lit.py fetch：IOP 2025 年综述摘要、RSC 2020 年综述全文、PRL 2010、PubMed 36363925、IOP aa6648"
+  ],
+  "notes": "判法：三条都抄自原文「尚未找到」「还得提高」「原因尚不清楚」的句子。第三条是「没有查到」，不是「有人写明仍未解决」，因此置信度记 medium。第一条里「没有人证明能连续过渡到传统情形」是检索后的推断。使用稠化最早由 Carlson 报道，综述称之为经典论文；归因于氧化的那篇文献的年份没有核，可能早于成书，所以没有写成成书后的发现。成书基线：巨电流变液（2003）、饱和表面极化模型和极化分子模型（2006–2007）早于成书；2010 年 7 月的分子动力学机制与成书同期。没有单列：「上述问题无论在实验还是理论上都有待于深入研究」是对前面几条特性的笼统总结；「在实验上要观察…结构稳定性就很困难」并进第二条；末段是展望。没读到正文的：2025 年综述只读到摘要；Engineering 2023 年综述只返回空页，都没有引用。"
+}

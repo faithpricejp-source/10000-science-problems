@@ -1,0 +1,92 @@
+{
+  "id": "physics-149",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "posed": "人们注意到，所有可解模型都是一维或是二维的，还没有一个是三维的",
+  "summary": "原文问：能不能像 Onsager 解二维 Ising 模型那样，精确解出一个三维多体模型，从而严格看到三维相变的新物理。还没有做到。最有代表性的三维 Ising 模型，2022 年的专门综述仍称它是统计物理最重要的未解问题之一。成书后有局部进展：2022–2023 年有人精确解出一个有连续相变的三维经典 Ising 模型，但部分耦合常数必须取虚数，不对应真实材料。2026 年 12 月 18 日有一篇预印本自称给出三维 Ising 模型的精确解，并附机器检查的证明；但它把「精确解」定义成一个系数可逐个有限计算的收敛级数，没有给出 Onsager 式的闭合公式或临界指数的确切值，发布次日就有读者指出按这个定义平凡的构造也算精确解。这里不把它算作原问题的解决。",
+  "frontier": "（1）三维 Ising 模型：2022 年 Entropy 上的综述列出有效解必须满足的条件，逐一说明此前的声称都不满足，仍称它未解决。（2）带真正三维相变的可解模型：Wang 与 Hazzard 精确解出一个三维格子上的经典 Ising 模型，得到两个相之间的三阶连续相变和一个临界指数，代价是部分耦合取虚数；同一篇论文说，此前没有哪个物理的三维模型在有真正三维相变的意义上被精确解出。（3）三维可积格点模型：Bazhanov 等人 2025 年底构造出一类新模型，每格点配分函数可在无限格子极限下精确算出，是成书前 Zamolodchikov 模型这条路线的延续。（4）2026 年 12 月 18 日的预印本（Li、Li、Qi、Sun）声称精确解出简单立方格子上的铁磁 Ising 模型：把压强写成对所有正温度和任意实磁场都收敛的级数，每个系数是可由有限大小立方体算出的整系数多项式，主要定理有 Lean 4 证明，作者自报通过内核检查。它还缺的是：没有同行评审，也没查到作者以外的专家确认；「精确解」是作者自己下的定义；临界温度写成极限，比热指数的公式要先假设幂律，仓库说明写明不给出指数的数值。发布次日有读者在代码仓库提出两点质疑：把不同大小盒子的压强逐项相减求和，也满足这个定义；同样的展开式 1983 年 Moussa 已经写出。截至核查日，这两条下面看不到作者回复。若有领域学者的综述或评审论文认可它就是人们要找的精确解，本条应改判。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/1099-4300/24/11/1665",
+      "title": "Viswanathan, Portillo, Raposo, da Luz: What Does It Take to Solve the 3D Ising Model? Minimal Necessary Conditions for a Valid Solution (Entropy 24, 1665)",
+      "year": 2022,
+      "quote": "To this day, it remains one of the most important unsolved problems in statistical physics.",
+      "supports": "2022 年综述：三维 Ising 模型配分函数的精确解析式仍未找到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.12357",
+      "title": "Viswanathan, Portillo, Raposo, da Luz: What Does It Take to Solve the 3D Ising Model? Minimal Necessary Conditions for a Valid Solution (Entropy 24, 1665)，arXiv 摘要",
+      "year": 2022,
+      "quote": "Exact solution of the Ising model on the simple cubic lattice is one of the long-standing open problems in rigorous statistical mechanics.",
+      "supports": "同上，摘要原话。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2202.11303",
+      "title": "Wang, Hazzard: Topological correlations in three-dimensional classical Ising models: an exact solution with a continuous phase transition (arXiv:2202.11303；Phys. Rev. Research 5, 013086, 2023)",
+      "year": 2022,
+      "quote": "Despite a long effort with some preliminary results [5–10], no physical 3D model has been exactly solved that displays a genuinely 3D phase transition",
+      "supports": "截至 2022 年，没有哪个物理的、带真正三维相变的模型被精确解出。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2202.11303",
+      "title": "Wang, Hazzard: Topological correlations in three-dimensional classical Ising models: an exact solution with a continuous phase transition (arXiv:2202.11303；Phys. Rev. Research 5, 013086, 2023)",
+      "year": 2022,
+      "quote": "We exactly solved a 3D classical Ising model on a special 3D lattice, which has some of its coupling constants fixed to imaginary values.",
+      "supports": "成书后的里程碑：一个三维经典 Ising 模型被精确解出，但部分耦合为虚数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.23338",
+      "title": "Bazhanov, Kashaev, Mangazeev, Sergeev: Quantum Dilogarithms and New Integrable Lattice Models in Three Dimensions (arXiv:2512.23338)",
+      "year": 2025,
+      "quote": "The partition function per site in these models can be exactly calculated in the limit of an infinite lattice by using the functional relations, symmetry and factorization properties of the transfer matrix.",
+      "supports": "2025 年的新一类三维可积格点模型，每格点配分函数可精确计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31314",
+      "title": "Li, Li, Qi, Sun: An exact solution to the three-dimensional Ising model: the arithmetic construction (arXiv:2612.31314v1，预印本)",
+      "year": 2026,
+      "quote": "We give an exact solution for the dimensionless pressure of the three-dimensional Ising model with ferromagnetic nearest-neighbour interactions on the simple cubic lattice.",
+      "supports": "2026 年 12 月预印本的声称。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.31314",
+      "title": "Li, Li, Qi, Sun: An exact solution to the three-dimensional Ising model: the arithmetic construction (arXiv:2612.31314v1，预印本)",
+      "year": 2026,
+      "quote": "By an exact solution we mean a convergent series for the pressure in which every coefficient is given by a finite formula in terms of the local Boltzmann weights.",
+      "supports": "该预印本对「精确解」的定义：系数可有限计算的收敛级数，不是闭合公式。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DavetheSlayer/3d-ising-formalization-evidence/main/README.md",
+      "title": "Li, Li, Qi, Sun: 预印本附带的 Lean 4 形式化仓库说明",
+      "year": 2026,
+      "quote": "They give no numerical value for $\\alpha$.",
+      "supports": "仓库说明自己写明：比热指数的两个公式不给出数值（且以幂律假设为前提）。"
+    },
+    {
+      "url": "https://github.com/DavetheSlayer/3d-ising-formalization-evidence/issues/3",
+      "title": "GitHub 仓库 issue #3：读者 Renko6626 对「精确解」定义的质疑（2026-12-19）",
+      "year": 2026,
+      "quote": "Would this qualify as an exact solution to the three-dimensional Ising model under your definition? If not, could you specify the additional criterion distinguishing the two constructions?",
+      "supports": "读者指出有限盒子压强的逐项相减求和也满足该定义。这是未经评审的网上质疑，只用来说明声称有争议。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1209.0731",
+      "title": "Perk: Erroneous solution of three-dimensional (3D) simple orthorhombic Ising lattices (arXiv:1209.0731)",
+      "year": 2012,
+      "quote": "A self-contained detailed rigorous proof is presented that the final expressions in this work are wrong and that the conjectures on which they are based consequently fail.",
+      "supports": "张志东 2007 年声称的三维 Ising 精确解及其后续工作被证明有误。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Ising model（无相关段落）",
+    "lit.py arxiv --sort date: three-dimensional Ising exact solution；tetrahedron equation solvable three-dimensional",
+    "lit.py arxiv: topological correlations three-dimensional classical Ising；three-dimensional Ising Zhang conjecture comment；3D Ising model minimal necessary conditions",
+    "tinyfish（research_paper，2019 年起）: exact solution of three-dimensional Ising model remains unsolved; claimed solution Zhang criticism",
+    "tinyfish（research_paper，2010 年起）: exactly solvable three-dimensional lattice model Zamolodchikov Baxter",
+    "tinyfish（2026 年专项）: 2612.31314 的独立评论与引用；tinyfish（research_paper，2019 年起）: exactly solved three-dimensional phase transition open problem",
+    "lit.py fetch: 2612.31314 PDF、Lean 仓库 README、PaperII.lean、comparator 记录、issues 1/3/4；引用它的 arXiv:2612.38610 和 hexagonmath 2612.05622、2612.06063"
+  ],
+  "notes": "判法：这是一个问题，不拆子问题。原文「还没有一个是三维的」按字面在成书时就不准确：Zamolodchikov 模型（1980）的配分函数成书前已由 Baxter 求出，Suzuki 1972 年也有「三维」可解模型；但 Wang–Hazzard 的脚注说明，早期那些有相变的例子配分函数可分解成二维系统的乘积，本质是二维相变。所以按原文的用意（从二维到三维的飞跃、三维相变的新概念）来判，标准是「物理的、带真正三维相变的模型被精确解出」。2026-12-18 的预印本为什么不记 claimed（这是最拿不准的一点）：我翻看了稿子引言和 Lean 命题文件，有限体积配分函数、无限体积压强和系数多项式都按标准方式从格子定义，不是倒推，级数定理本身看来是实质命题；但「精确解」这个词是作者自己定义的，机器证明的只是级数展开与收敛，不是「三维 Ising 模型已被精确解出」这个通常意义上的命题。规程说谓词由作者自造的形式化不算完整证明；稿中也没有说全文经人逐行核对，致谢写的是 GPT-6-pro 贡献主要推导、作者承担全部责任。引用它的稿件里，hexagonmath 两篇平台标注主要由 AI 生成，arXiv:2612.38610 正文沿用的是同一组作者的另一篇（2612.02396）的定理，都不算确认。Lean 证明我没有重跑，「通过检查」是作者自报。若二审认为应按作者的定义接受，改记 claimed。利益关系：同组作者的前一篇 2612.02396 致谢里写用了 Anthropic 的 Claude Opus 5.5 做形式化，核查者也是 Claude。张志东 2007 年的声称及 Wu、McCoy、Fisher、Chayes（2008）和 Perk 的否证基本在成书前，他此后仍续发相关论文，不影响判定。"
+}

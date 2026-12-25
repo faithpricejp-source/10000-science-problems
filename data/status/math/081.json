@@ -1,0 +1,140 @@
+{
+  "id": "math-081",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "复空间里的单位球之间有一类特殊的全纯映射（逆紧映射：把边界球面送到边界球面）。原文问三件事：映射在边界上要多光滑，才能断定它必是最简单的线性嵌入；要多光滑，才能断定它的分量必是有理函数（多项式之比），而且这个光滑程度不随维数差变化；如果已知是有理函数，它的次数最高能有多大。到 2026-12-25 三问都没有查到完整答案。前两问的门槛仍是成书前的老结果；第三问在低维和特殊情形有进展，2026 年 12 月 16 日有一份预印本构造出比通行猜想的次数更高的例子，并称次数在源维数为 2 时不可能被线性函数界住，与原文作者的预期相反，但刚贴出几天，最大次数是多少也仍不知道。",
+  "subproblems": [
+    {
+      "name": "问题 1：线性性所需的最低边界光滑度",
+      "statement": "是否存在正数 α<2，使得任何从 B^n 到 B^N（N ≤ 2n−2）、C^α 光滑到边界的逆紧全纯映射必为线性映射（全测地嵌入）？满足这一性质的最小 α 是多少？成书时已知 α=2 够用（黄孝军 1999）。",
+      "posed": "关于这方面有下面几个未解决的问题",
+      "status": "unsolved",
+      "progress": "没有查到把 α 降到 2 以下的一般定理，也没有查到最小 α 的结果。黄孝军等人 2013 年刊出的论文说，C^1 边界光滑度够不够，已经开放多年；2026 年 10 月 Hu–Shi–Yuan 的预印本回顾现状时，引用的仍是 C^2 条件下的 1999 年定理。已知的下限是只要求连续不够：Dor 1990 年造出从 B^n 到 B^{n+1}、连续到边界而不是有理的逆紧映射。加上很强的对称性假设时，光滑度可以降得更低：Huang、Park、Skenderi、Srimurthy、Wen、Zimmer 2026 年的预印本证明，若映射的对称群在 Aut(B^m) 中的投影是 Zariski 稠密的，边界上 Hölder 指数大于 1/2 就能推出线性。"
+    },
+    {
+      "name": "问题 2：与余维数无关的有理性条件",
+      "statement": "设 M_1 ⊂ C^n、M_2 ⊂ C^N 是球面上的两片开区域，f 是从 M_1 到 M_2（1<n<N）的 CR 映射。能否找到与 N−n 无关的常数 t，使得 f 在 M_1 上 C^t 光滑就必为有理映射？能否取 t=3 或 t=2？",
+      "posed": "下面这个长期悬而未决的的问题还是没有解决",
+      "status": "unsolved",
+      "progress": "没有查到一般的 t。2026 年 10 月的预印本回顾现状时，一般维数下引用的仍是 Forstnerič 1989 年的 C^{N−n+1} 条件（随余维数增大），C^2 只在 N ≤ 2n−1 时够用；黄孝军 2003 年的结果覆盖 N ≤ n(n+1)/2、三次可微的映射，都在成书前。成书后在附加条件下有进展：Gevorgyan、Wang、Zimmer 2023 年的预印本证明，若映射 C^2 光滑到边界且对称群非紧，则它等价于线性嵌入，对余维数没有限制。"
+    },
+    {
+      "name": "问题 3：有理逆紧映射的最大次数",
+      "statement": "设 f 是上述球面片之间的有理映射（1<n<N），它的次数最大是多少？原文作者相信次数能被一个关于 N−n 的线性函数界住。",
+      "posed": "关于这方面有下面几个未解决的问题",
+      "status": "unsolved",
+      "progress": "最大次数仍不知道。通行的猜想（D'Angelo）是 n=2 时次数 ≤ 2N−3，n≥3 时 ≤ (N−1)/(n−1)。成书后，Lebl 与 Peters 对 n≥3 的单项式映射（每个分量是一个单项式）证明了这个最优界；Ji 与 Yin 证明从 B^n 到 B^{4n−6}（n≥7）的映射次数不超过 3；Hu、Shi、Yuan 2026 年 9 月的预印本证明从 B^2 到 B^4 次数不超过 5。2026 年 12 月 16 日 Grundmeier 的预印本给出反方向的例子：B^3 到 B^11 的 6 次多项式映射（猜想的界是 5）、B^2 到 B^13 的 24 次映射（猜想的界是 23），并称 n=2 时次数沿一列 N 按 N^{3/2} 的量级增长，因此没有关于 N 的线性界。这份稿件才贴出 9 天，未经评审，按规程只记为进展。即便全部成立，它也只把 n=2 时最大次数的增长夹在 N^{3/2} 与 N^2 之间，没有给出确切值。"
+    }
+  ],
+  "frontier": "（1）线性性：C^2 光滑、N ≤ 2n−2 时必为线性（1999 年），把光滑度降到 2 以下的一般结果没有查到；只有假设映射有很多对称时，2026 年的预印本把要求降到 Hölder 指数大于 1/2。（2）有理性：一般情形仍要求 C^{N−n+1}，随余维数增大；没有查到与余维数无关的 t。（3）次数：单项式映射的最优界在成书后全部证明；一般有理映射只在若干维数组合下证明了 D'Angelo 猜想的界。2026 年 12 月 Grundmeier 的预印本用显式多项式映射说明这个界在一般情形不成立，并称 n=2 时不存在线性界；例子由 OpenAI 的 ChatGPT 找到，作者声明自己独立核对了证明和计算。还缺同行评审和别人的确认。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2609.15698",
+      "title": "Hu, Shi, Yuan: Sharp degree bound for rational proper maps from B^2 to B^4 (arXiv:2609.15698v2，2026-10-12)",
+      "year": 2026,
+      "quote": "is rational\nif it extends C N −n+1 -smoothly to the boundary",
+      "supports": "2026 年回顾现状：一般维数下有理性仍引用 Forstnerič 的 C^{N−n+1} 条件，随余维数变化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.15698",
+      "title": "Hu, Shi, Yuan（同上）",
+      "year": 2026,
+      "quote": "assuming only C 2 boundary regularity.",
+      "supports": "同一段回顾：线性性（n<N≤2n−2）引用的仍是黄孝军的 C^2 条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.15698",
+      "title": "Hu, Shi, Yuan（同上）",
+      "year": 2026,
+      "quote": "A fundamental problem in the study of rational proper holomorphic maps between balls is to",
+      "supports": "把求最优次数界称为这一领域的基本问题；该文只解决 B^2 到 B^4。"
+    },
+    {
+      "url": "https://sites.math.rutgers.edu/~huangx/huang-JI-Yin-02.pdf",
+      "title": "Huang, Ji, Yin: On the third gap for proper holomorphic maps between balls（Math. Ann.，作者主页稿）",
+      "year": 2013,
+      "quote": "While it has been open for many years to answer if the C 1 -boundary regularity is still enough for this super-rigidity to hold",
+      "supports": "原文作者本人成书后仍称：C^1 光滑度是否足够，多年未决（问题 1）。"
+    },
+    {
+      "url": "https://math.okstate.edu/people/lebl/homogmaps-26.pdf",
+      "title": "Lebl: Proper maps of balls and annuli and the general hyperplane rank（报告幻灯片，无日期；文件名带 26，检索摘录标 2026-01-07）",
+      "year": 2026,
+      "quote": "For every n, there exists a proper holomorphic f : 𝔹n → 𝔹n+1 extending continuously\nup to the boundary that is not rational.",
+      "supports": "只要求连续到边界不够（Dor 1990）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05795",
+      "title": "Huang, Park, Skenderi, Srimurthy, Wen, Zimmer: Rigidity of proper holomorphic maps between balls with Hölder boundary regularity (arXiv:2602.05795)",
+      "year": 2026,
+      "quote": "we prove a rigidity result for proper holomorphic maps between unit balls that have many symmetries and which extend to Hölder continuous maps on the boundary, with Hölder exponent strictly greater than 1/2.",
+      "supports": "附加对称性假设时，光滑度可降到 Hölder 指数大于 1/2。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.18590",
+      "title": "Gevorgyan, Wang, Zimmer: A rigidity result for proper holomorphic maps between balls (arXiv:2305.18590)",
+      "year": 2023,
+      "quote": "we prove a rigidity result for proper holomorphic maps between unit balls that have many symmetries and which extend to $\\mathcal{C}^2$-smooth maps on the boundary.",
+      "supports": "附加对称性假设、C^2 光滑时的刚性结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27049",
+      "title": "Grundmeier: A Note on Degree Estimates for Proper Holomorphic Maps Between Balls (arXiv:2612.27049，2026-12-16)",
+      "year": 2026,
+      "quote": "In each case the degree exceeds the sharp bound for monomial maps by one.",
+      "supports": "显式多项式映射的次数超过 D'Angelo 猜想的界（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.27049",
+      "title": "Grundmeier（同上）",
+      "year": 2026,
+      "quote": "Thus no linear bound in $N$ holds for $n=2$.",
+      "supports": "声称 n=2 时没有线性界，与原文作者的预期相反（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.27049",
+      "title": "Grundmeier（同上，全文）",
+      "year": 2026,
+      "quote": "D’Angelo lists finding the best bound as an open problem in the book [D21].",
+      "supports": "求最优次数界在 D'Angelo 2021 年的专著里列为公开问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.27049",
+      "title": "Grundmeier（同上，全文）",
+      "year": 2026,
+      "quote": "of a proper rational map B2 → B 𝑁 grows at least like 𝑁 3/2 and at most like 𝑁 2 .",
+      "supports": "即便该文成立，n=2 时最大次数也只夹在 N^{3/2} 与 N^2 之间。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.27049",
+      "title": "Grundmeier（同上，全文）",
+      "year": 2026,
+      "quote": "OpenAI’s ChatGPT Astra 6.2 found the maps in this",
+      "supports": "例子由 AI 找到；下一句说作者独立核对了证明和计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1105.2343",
+      "title": "Lebl, Peters: Polynomials constant on a hyperplane and CR maps of spheres (Illinois J. Math. 56 (2012), 155–175; arXiv:1105.2343)",
+      "year": 2011,
+      "quote": "The current work builds upon these results to settle the conjecture in all dimensions.",
+      "supports": "单项式映射的最优次数界在所有维数证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.11661",
+      "title": "Ji, Yin: D'Angelo conjecture in the third gap interval (arXiv:1904.11661)",
+      "year": 2019,
+      "quote": "We show the D'Angelo conjecture holds in the third gap interval.",
+      "supports": "第三间隙区间内次数不超过 3。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: proper holomorphic maps between balls；rational sphere maps degree；D'Angelo conjecture degree；proper holomorphic maps unit balls boundary regularity；sphere maps D'Angelo；gap conjecture proper holomorphic maps balls；holomorphic maps between spheres regularity rational 等（均按日期排序）；--id 1911.05559、0802.1739（基线）",
+    "tinyfish（research_paper，2015 年起）: minimal boundary regularity linearity N ≤ 2n−2；（2022 年起）D'Angelo conjecture degree counterexample survey；（2023 年起）Zimmer 对称性刚性（0 条）",
+    "tinyfish（web）: C^{N-n+1} lower regularity open question；2019 年以后的综述；2025-01-01 之后的新结果；限定 hexagonmath.org 查 2026 年预印本（没有相关稿件）",
+    "lit.py fetch: Huang–Ji–Yin 2013、黄孝军 1999 作者主页稿；arXiv 2612.27049、2602.05795、2305.18590、2609.15698、1911.05559 全文；Forstnerič 2022 年 Oslo 幻灯片；Lebl 2026 幻灯片；openai/math 的 CONTENTS.md（无相关稿件）",
+    "lit.py wiki: Proper holomorphic map ball（没有对应条目）"
+  ],
+  "notes": "判法：前两问记未解决，是因为没有查到解决，而且 2026 年的论文回顾现状时仍只引用成书前的条件；没有找到 2019 年以后直接写「问题 1、2 仍开放」的句子，这一点是我的推断，所以 confidence 记 medium。问题 3：Grundmeier 的稿件 12 月 16 日贴出，按「近几周的预印本不记 claimed」处理；它推翻的是 D'Angelo 的界和原文作者相信的线性界，原文问的「最大次数是多少」仍无答案。我用 sympy 对其中 B^3→B^11 的例子做了精确验算（1−‖F‖² 被 1−‖z‖² 整除，分量 11 个、次数 6），与该文一致。要说明：我读的是 PDF 抽出的文字，上标错位，第 8 个分量的指数是按该文第 3 节的构造推回来的（xy+xz³+y³z³），第一次按错位的文字代入时余式不为零，改正后才整除；没有对照排版页面。线性界那一条（次数按 N^{3/2} 增长）没有验算。AI 使用：该文写明例子由 OpenAI 的 ChatGPT 找到、作者独立核对；来源是大学学者的 arXiv 论文，不是公司公告；没有形式化验证。原文「我们相信这个次数能被一个关于 N−n 的线性函数界住」是作者的预期，并在问题 3 里，不另立；若该预印本日后获确认，这一预期在 n=2 时被否定，但问题 3 本身仍是未解决。「这些映射仍然有许多未知的几何结构值得我们去挖掘，这些将是解决问题 2 的关键」是方向性的话，并入问题 2，不另立。不另立的特例：单项式映射（n=2 成书前 2003 年已证，n≥3 成书后证）、几何秩 1、第三间隙、B^2→B^4，都不是原文点名的命题，写进进展。若有人把「单项式情形」看成有名字的弱形式单列，整篇会变成部分解决。基线：D'Angelo–Lebl 的一般次数界 2008 年 2 月贴出、2009 年刊出，黄孝军 2003 年的有理性定理也在成书前，都不算成书后的进展。tinyfish 用了 7 次，超过每篇 6 次的上限 1 次。"
+}

@@ -1,0 +1,363 @@
+id	date	model	ours	theirs	resolution
+math-001	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-005	2026-12-25	gemini-4-neon-high	solved	solved	agree
+math-010	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-011	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-012	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-014	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-008	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 整篇改为 unsolved。二审对 pcf 子问题同样判 claimed，分歧出在整篇取值：旧规程把只有声称的子问题也算部分解决，盲包定义不算；规程已改成后者并写进验收门。
+physics-242	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: 二审认为「实用化」没有清晰判据而判 open_direction；记录里的第二个子问题（选择性与流量能否兼得）有可判指标，按规程是 question / unsolved。
+physics-240	2026-12-25	gemini-4-neon-high	solved	partially_solved	adopted: 整篇由 solved 改为 partially_solved，拆成两个子问题：方法推广到形变势已做成（solved），推广后是否可靠适用（宽共振精度、自洽模型）未解决。依据是记录自己引的 2020 年对照：形变 ACCC 与格林函数、复标度基准差别明显。
+math-023	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-025	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-027	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-016	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-026	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-015	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 整篇改为 unsolved。泛类特例（Vasey 2017）文献自己称作 approximation、仍说猜想开放；规程写明「对某一类对象成立」不单列子问题、不算部分解决，特例移回 frontier。
+math-024	2026-12-25	gemini-4-neon-high	claimed	unsolved	adopted: 整篇由 claimed 改为 unsolved。三份稿子都没有完成完整的人工核对或形式化（原稿笔名，推广稿写明 verification pending）；规程的 claimed 门槛改写成三条可核的条件。
+math-035	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-041	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-013	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-017	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-029	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-009	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-004	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 第二个子问题与整篇改为 unsolved。新结果是把已知群类的边界外推，不是一个有名字的命题成了定理。
+math-019	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 整篇改为 unsolved。得证的是若干群类上的特例，综述原话 remains open in general。
+math-020	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 整篇改为 unsolved。新增的是若干 Hopf 代数类，属于进展。
+math-039	2026-12-25	gemini-4-neon-high	solved	partially_solved	adopted: 拆成两个子问题：提升算子公式 solved，顶点算子实现 partially_solved（只到特殊参数）；整篇由 solved 改为 partially_solved。
+math-036	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: 定向核实后维持 unsolved。Bezrukavnikov–Losev（JAMS 2023）的命题 8.25 只是其中一步且带前提；Hoang 2024 仍是预印本、主要做 C 型、没提 Lusztig 公式；Lusztig 自述里归给 Hoang 的是另一个猜想。二审所说「经典型已证并获 Lusztig 认可」对不上原文。
+physics-001	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: 删去「普朗克预言落空」子问题（作者的预言不立子问题），整篇由 partially_solved 改记 unsolved
+physics-002	2026-12-25	gemini-4-neon-high	partially_solved	open_direction	adopted: 删去靠计划指标立的两条子问题，整篇由 partially_solved 改记 unsolved。二审判 open_direction（零结果不能闭合），这一点维持 unsolved：原文自己把「微观粒子是否满足等效原理」当问题提出；已写进 notes
+physics-004	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	kept: 修订后整篇记 unsolved，比二审严。GW170817 改记里程碑（原文当时已说短暴来自并合「基本锁定」，不是原文说没解决的事）。二审把无超新星长暴一条判 partially_solved（GRB 211211A、230307A）；维持 unsolved，因 2024 年综述仍说这几例起源不清，另有坍缩星解释
+physics-005	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致；「在 1% 精度上修正峰位移动」两边都判 solved。我们删去了靠「预计测准到 1%」立的三条子问题
+physics-007	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇一致。原 claimed 子问题已撤（N2+ 空气激光不是原文说的原子相干体系），与二审的子问题判定一致
+physics-008	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致；斗篷的物理实现两边都判 partially_solved。「各向异性质量密度材料」我们单列 solved（原文称为难题并说当时尚未做到，2010 年起已有人工材料），二审把它并在斗篷一条里
+physics-014	2026-12-25	gemini-4-neon-high	partially_solved	open_direction	adopted: 整篇由 partially_solved 改记 direction / open_direction。探测器漏洞是原文举的例子，MDI-QKD 改记里程碑；余下那句出自结语设想段，不足以立可判的问题
+physics-016	2026-12-25	gemini-4-neon-high	partially_solved	open_direction	adopted: 删去两条子问题（「如果能够……模拟」是展望里的条件句），整篇由 partially_solved 改记 direction / open_direction
+physics-019	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+physics-017	2026-12-25	gemini-4-neon-high	solved	solved	agree: 整篇两边都判 solved。我们按原文的两种方案和总目标拆三条，二审合成一条，判定相同
+math-043	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-044	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-012	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-053	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+math-064	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-055	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-043	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-005	2026-12-25	gpt-6.3-astra	solved	solved	agree
+math-010	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-011	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-058	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-023	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-026	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+physics-242	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+math-045	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-046	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 两家的子问题逐条与我们一致（Birch–Tate 偶数部分 claimed，Lichtenbaum partially_solved）
+math-046	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: 两家的子问题逐条与我们一致（Birch–Tate 偶数部分 claimed，Lichtenbaum partially_solved）
+math-047	2026-12-25	gemini-4-neon-high	unsolved	unsolved	kept: Gemini 逐条一致。GPT 把「改进 Guruswami–Sudan 界」判 partially_solved，依据是 2026 年的两份预印本和预印本之间的引用；规程把只在预印本里的结果记 claimed，维持 claimed，整篇 unsolved
+math-047	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: Gemini 逐条一致。GPT 把「改进 Guruswami–Sudan 界」判 partially_solved，依据是 2026 年的两份预印本和预印本之间的引用；规程把只在预印本里的结果记 claimed，维持 claimed，整篇 unsolved
+math-050	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	adopted: 按 GPT 补 Herzog–Schönheim 猜想子问题（unsolved），孙智伟猜想补提出者本人承认反例的预印本；GPT 据此判该猜想 solved，规程把只在预印本里被复述的记 claimed，维持。整篇两家都一致
+math-050	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	adopted: 按 GPT 补 Herzog–Schönheim 猜想子问题（unsolved），孙智伟猜想补提出者本人承认反例的预印本；GPT 据此判该猜想 solved，规程把只在预印本里被复述的记 claimed，维持。整篇两家都一致
+physics-017	2026-12-25	gpt-6.3-astra	solved	solved	agree: 三个子问题逐条一致
+math-051	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: GPT 只列完整猜想一问，同为 claimed；长度 3 的情形是我们另列的已解决弱形式
+math-045	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: GPT 据特殊类上的定理（Gregory 2024 的曲面、Soudères 2018 等）把三个猜想判 partially_solved；规程把「又对几类对象成立」记 unsolved，维持。GPT 给的新来源还没有补进 frontier
+math-042	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: 两家逐条一致（GPT 把第一步拆成李代数和量子群两问，都是 solved）
+math-042	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 两家逐条一致（GPT 把第一步拆成李代数和量子群两问，都是 solved）
+math-052	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: 三个子问题逐条一致
+math-044	2026-12-25	gpt-6.3-astra	claimed	unsolved	adopted: 按 GPT 补「有没有 L ≥ 2 的三元组」子问题（原文写明还没有找到），整篇 claimed → unsolved，ABC 猜想一问仍 claimed；Gemini 没有列这一问
+math-001	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: 两个子问题同为 claimed
+math-008	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree: 整篇一致，pcf 猜想两边都是 claimed；总问题我们记开放方向、GPT 记 unsolved，不影响整篇
+math-014	2026-12-25	gpt-6.3-astra	claimed	unsolved	adopted: 按 GPT 补「∀∃ 形式的显式公理」子问题（原文写明没有人知道），整篇 claimed → unsolved，可判定性一问仍 claimed
+math-016	2026-12-25	gpt-6.3-astra	partially_solved	solved	kept: 原文明写「弄懂平凡强极小集依旧是很困难的悬而未决的问题」，我们单列为开放方向；GPT 只列具体问题（两边都判已否证）。整篇按规则是 partially_solved
+math-015	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: 与 Gemini 那次是同一个分歧点，规程已写明「对某一类对象成立」不算部分解决；Hanf 数版两边都是 claimed
+math-025	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: 两个子问题同为 claimed
+math-027	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: 整篇一致，望远镜猜想两边都是 solved；另两问 GPT 判 partially_solved，我们按规程记 unsolved 和开放方向
+math-035	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: 两个子问题同为 claimed
+math-039	2026-12-25	gpt-6.3-astra	partially_solved	solved	kept: GPT 把展开系数公式当作全部问题判 solved；原文写「本问题也被称为顶点算子实现」，而撰稿人后来的论文把顶点算子实现当作单独的问题、只做到特殊参数，维持第二个子问题 partially_solved
+math-036	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: 按 GPT 找到的 Boixeda Alvarez–Hoang 2026 把左胞腔个数公式由 unsolved 改 claimed（证明没有成文，不到 solved）；正特征 Lusztig 猜想被 Williamson 否证写进 frontier，没有单列（原文里是括号里的背景）。整篇仍 unsolved
+physics-005	2026-12-25	gpt-6.3-astra	partially_solved	solved	kept: GPT 把「需要精确测量」按 1% 当判据判 solved；原文那句没有给判据，1% 出现在计划巡天的指标里，按规程是里程碑，膨胀速度单个红移区间也还在 1.1%。维持开放方向，整篇 partially_solved
+math-041	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	adopted: 问题 3 按 GPT 补 Dotsenko 的 TriDend Gröbner 基（从 operad 到自由代数那一步来源没直接说，维持 partially_solved）；问题 1 GPT 据摘要判 solved，B_n 是否在内没有核到，维持。整篇一致
+physics-240	2026-12-25	gpt-6.3-astra	partially_solved	solved	adopted: partially_solved → solved。GPT 指出 2000 年已有论文把 ACCC 用到形变核，核对属实；Gemini 当初判 partially_solved，两家不同，按规程两条定：判原文说没解决的那件事、「能但有适用范围」记 solved
+physics-008	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: 整篇一致；子问题分法不同（GPT 按原文逐句拆成十问）
+math-053	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-057	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-054	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	adopted: 整篇一致。Gemini 把原文第一节的 Artin 猜想（Artin L 函数全纯）单列并判有解决声称，回原文核对后补列；两家都把一般可简约群的局部 Langlands 对应判部分解决（G2 的情形在文献里单独成名），已采纳。其余多列的几条（对称幂函子性、广义 Ramanujan、Lindelöf、几何 Langlands）在原文里是条件句或展望，没有另列
+math-062	2026-12-25	gemini-4-neon-high	open_direction	open_direction	agree
+math-057	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+math-054	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	adopted: 整篇一致。两家都把一般可简约群的局部 Langlands 对应判部分解决（G2 的情形在文献里单独成名），已采纳。其余多列的几条（对称幂函子性、广义 Ramanujan、Lindelöf、几何 Langlands）在原文里是条件句或展望，没有另列
+math-064	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-048	2026-12-25	gemini-4-neon-high	claimed	claimed	agree: 整篇与四个子问题两家都判有解决声称；GPT 多列一条弱形式（存在两个代数数的对数代数无关），已被对数代数无关性猜想一条覆盖，没有另列
+math-048	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: 整篇与四个子问题两家都判有解决声称；GPT 多列一条弱形式（存在两个代数数的对数代数无关），已被对数代数无关性猜想一条覆盖，没有另列
+math-049	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 两家都是猜想 I 已解决、猜想 II 未解决，与我们相同
+math-049	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: 两家都是猜想 I 已解决、猜想 II 未解决，与我们相同
+math-052	2026-12-25	gemini-4-neon-high	claimed	claimed	agree: 三个子问题逐条相同（Snevily 猜想已解决，DKSS 与调序相加猜想有解决声称）
+math-051	2026-12-25	gemini-4-neon-high	claimed	claimed	adopted: 整篇一致；Gemini 把原文写到的 Erdős 更强猜测（r_k(n) 小于 n 除以 log n 的任意次幂）单列并判有解决声称，回原文核对确有这句，已补列为子问题，整篇不变
+math-061	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 没有拆子问题、整篇判部分解决，依据同是全实域情形已解决而一般数域未解决
+math-056	2026-12-25	gemini-4-neon-high	claimed	claimed	agree: 用带判法全文的新材料重发后 Gemini 改判有解决声称，两个子问题与我们相同；上一次的分歧出在旧材料没有 claimed 的门槛说明
+math-060	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: 两家方向相反。Gemini 判开放方向，理由是原文说第九问题不是一个具体的猜想；但原文说还没有的非阿贝尔互反律在文献里有公认的确切表述（Langlands 互反猜想、强 Artin 猜想），可判定，维持未解决。GPT 判部分解决，依据是它补查到的 Wong 2017 年定理（一类近超可解伽罗瓦群上的强 Artin 猜想）；这属于又对一类对象成立，按规程不算部分解决。Wong 的结果待核实后补进 frontier
+math-060	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: 两家方向相反。Gemini 判开放方向，理由是原文说第九问题不是一个具体的猜想；但原文说还没有的非阿贝尔互反律在文献里有公认的确切表述（Langlands 互反猜想、强 Artin 猜想），可判定，维持未解决。GPT 判部分解决，依据是它补查到的 Wong 2017 年定理（一类近超可解伽罗瓦群上的强 Artin 猜想）；这属于又对一类对象成立，按规程不算部分解决。Wong 的结果待核实后补进 frontier
+math-063	2026-12-25	gemini-4-neon-high	unsolved	unsolved	adopted: 整篇与两个子问题一致；Gemini 多列 Olson 的有序 EGZ 猜测并凭记忆判未解决，原文确有这条猜测，已补列为子问题，因没有查到来源记未能判定，整篇不变
+math-059	2026-12-25	gemini-4-neon-high	unsolved	claimed	kept: Gemini 用新材料把 BSD2 判有解决声称，理由是 Colliot-Thélène 与 Skorobogatov 的预印本沿用了 OpenAI 的稿件（门槛 c）。回他们的论文核对：被引的 [OA1]、[OA2] 是 2 部分公式稿和 Selmer 逆定理稿，不是给出全部素因子公式的那份，所以被复述的不是 BSD2 要的完整公式，(c) 不成立，BSD2 维持未解决，整篇维持未解决。（12-25 曾一度采纳并提交，核对参考文献后撤回。）BSD1 与同余数两条一致
+physics-022	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致，形变核里有晕一条都判已解决；Gemini 多列巨晕和双中子关联两条，原文对它们没有说还没做到，没有另列
+physics-025	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 三个子问题逐条相同
+physics-026	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: Gemini 没有把氦精细结构偏差列为子问题、整篇判未解决；主会话在看它的答案前也这样判（那是引出问题的实例，查明是旧计算的错）。已把这一条降为里程碑，整篇由部分解决改为未解决
+physics-027	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致，「直接观测电子运动」都判已解决；Gemini 把关联运动的直接观测判部分解决，我们记未解决，不影响整篇
+physics-028	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致，反铁磁态一条都判已解决。主会话先判时曾认为它只是路线上的一步、应降为里程碑；子代理和 Gemini 都按原文明说首先要实现的任务单列，规程据此写明：有自己完成判据的任务可以单列
+physics-029	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: Gemini 判开放方向，理由是零结果永远不能宣布等效原理成立、负质量也没有闭合判据。两条都是能被一次发现回答的是非题，同题材的物理 002 也这样记，维持未解决
+physics-036	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇一致。Gemini 把突破标准量子极限和空间探测器的参考传感器合成一条仪器任务判部分解决，我们单列前者记已解决；主会话先判时曾认为它只是仪器路线的一步，处理同物理 028
+physics-039	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 九个子问题逐条相同（起源部分解决、暗暴已解决，其余未解决或开放方向）
+physics-040	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 三个子问题逐条相同；「直接探测到第一代恒星」两边都记有解决声称，理由同是作者断言而同行仍称候选体
+physics-041	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-042	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇与各子问题同判（直接探测已解决，突破标准量子极限与量子无损测量、宏观镜面量子行为部分解决）；它把更高精度的引力参考计记未解决、我们记开放方向（原文没有给出精度指标），不影响整篇
+physics-045	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇与七条子问题同判；逃逸黑洞一条主会话先判倾向未解决，Gemini 独立判 claimed 并同样指出反冲机制未证实，保留 claimed，statement 写明声称覆盖的是逃出星系的黑洞这类天体、不覆盖成因
+physics-053	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	adopted: 补列「行星系统是否普遍存在」为已解决子问题（原文那串问题的第一条，Cassan 2012 与 Zhu-Dong 2021 综述为据）；它另列的「发现宜居带类地行星」原文是预言，按里程碑留在 frontier；整篇不变
+physics-057	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: 它把三维结构、EUV 波两条判部分解决；前者是原文预言的里程碑且磁结构未定，后者是仍有两种解释的解释性问题，按规程记未解决，理由写进 notes
+math-058	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-065	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判，「磁重联是否存在」两边都记已解决；它把快慢之争、碰撞与无碰撞两条记部分解决，我们记未解决和开放方向（关键实验 2006 年已有、原文那条没有未决句），不影响整篇
+physics-066	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇与各子问题同判，质子加速的直接证据两边都记已解决
+physics-067	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	adopted: 白矮星碳氧是否分离改记已解决（综述与 MESA 已当既成知识）；中微子机制一条它判部分解决、记录记已解决、主会话先判未解决，与 physics-035 一并等联网审稿方回来再定，整篇不依赖它
+math-056	2026-12-25	kimi-code/k3.1-pro	claimed	claimed	agree: Kimi 整篇同判有解决声称；它另列的「至少一个奇点值超越」被全称命题蕴含，不单列
+math-061	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判部分解决（它不拆子问题，依据同为全实域情形）
+math-063	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	kept: Kimi 整篇同判；有序 EGZ 一条它判未解决，依据 Open Problem Garden 页面（2007 年发布，早于成书，回源核过），不能说明现状，维持判不了
+physics-028	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇与反铁磁态一条同判；主会话先判该降，暂维持，等 GPT
+physics-028	2026-12-25	glm-5.4	partially_solved	partially_solved	agree: GLM 整篇与反铁磁态一条同判已解决（Mazurenko 2017、Shao 2024、Xu 2025；原文的完成判据是那个态而不是皮开这个数字）；四方一致，主会话先判该降的意见撤回
+physics-029	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-022	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	adopted: Kimi 整篇同判；软模偶极共振一条按规程观测类判法改记有解决声称（2015 年 PRL 明说测到、2025 年综述称有争议），整篇不变
+physics-027	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判，「直接观测电子运动」两边都记已解决；其余两条它记开放方向、我们记未解决，不影响整篇
+physics-036	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判，「地面探测器突破标准量子极限」同判已解决（Jia 等 2024 Science）；它另列的 GRS 一条原文只说要求高，记录已在 notes 说明不立。子代理、Gemini、Kimi 三方一致，主会话先判该降的意见撤回
+physics-075	2026-12-25	glm-5.4	solved	solved	agree
+physics-039	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇与各子问题同判（暗暴一条同判已解决）
+physics-040	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 把「增加 [Fe/H]<-5 样本」单列记已解决、整篇判部分解决；原文说的未知是星族整体性质，样本是手段，不立，整篇维持未解决；它给的 Nordlander 2019 回源核过，补进证据。直接探测一条同判有解决声称
+physics-074	2026-12-25	glm-5.4	solved	solved	agree
+physics-075	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree
+physics-074	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree
+physics-067	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	kept: Kimi 整篇同判部分解决，碳氧是否分离同判已解决（联网一方确认）；它把中微子机制记已解决、Ia 型爆燃转爆轰记有解决声称，记录按综述说法不一和作者自述仍有假定两条维持未解决
+physics-080	2026-12-25	glm-5.4	partially_solved	partially_solved	agree: GLM 整篇与两条子问题同判
+physics-080	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: GLM 整篇与两条子问题同判
+physics-069	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: Gemini 盲审整篇同判未解决，各阶有限性一条同判有解决声称（改判后的结果得到确认）
+physics-074	2026-12-25	gemini-4-neon-high	solved	partially_solved	kept: Gemini 判部分解决（自由空间单原子未做成、预言未逐一验证）；原文的完成判据是用替代方法初步观测到，Kimi、GLM 联网同判已解决，维持；补进它举的 Han 等 2021（回 arXiv 核过）。GPT 若也判部分解决再改
+physics-082	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree
+physics-082	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+physics-041	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-086	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-096	2026-12-25	gemini-4-neon-high	open_direction	open_direction	agree
+physics-098	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-083	2026-12-25	gemini-4-neon-high	partially_solved	open_direction	adopted: Gemini 判开放方向、Kimi 判未解决，都不认矩形金属波导能把整篇抬成部分解决，与主会话先判一致；第二条和整篇改为未解决
+physics-083	2026-12-25	kimi-code/k3.1-pro	partially_solved	unsolved	adopted: Gemini 判开放方向、Kimi 判未解决，都不认矩形金属波导能把整篇抬成部分解决，与主会话先判一致；第二条和整篇改为未解决
+physics-075	2026-12-25	gemini-4-neon-high	solved	partially_solved	kept: Kimi、GLM 联网同判已解决；Gemini 判部分解决（只能小视场扫描、不是通用透镜），原文问的是能否实现，维持，等 GPT
+physics-069	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 把各阶有限性记已解决、基本表叙记部分解决；它举的别家说法（白皮书称弦论紫外有限）是成书前就有的通行说法，不算确认；Gemini 与记录同判，维持
+physics-080	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判
+physics-077	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇同判
+physics-042	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: 整篇同判
+physics-116	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-059	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: GLM 把 BSD2 判有解决声称，依据是 Colliot-Thélène–Skorobogatov 沿用低余秩结论，与此前 Gemini 的理由相同；已回该文核过，它引的两份稿只是公式的 2 部分和秩与有限性，不是完整公式，不成立。Kimi 把 BSD2 判部分解决（公式 p 部分的定理），带假设的弱化形式先不算，等 GPT
+math-059	2026-12-25	glm-5.4	unsolved	claimed	kept: GLM 把 BSD2 判有解决声称，依据是 Colliot-Thélène–Skorobogatov 沿用低余秩结论，与此前 Gemini 的理由相同；已回该文核过，它引的两份稿只是公式的 2 部分和秩与有限性，不是完整公式，不成立。Kimi 把 BSD2 判部分解决（公式 p 部分的定理），带假设的弱化形式先不算，等 GPT
+physics-067	2026-12-25	glm-5.4	partially_solved	partially_solved	kept: GLM 整篇同判、碳氧一条同判已解决；它与 Kimi 都把中微子机制记已解决，两家联网方同向，与 035 一并等 GPT 后复议
+physics-045	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 把逃逸黑洞一条判已解决，依据是 Islam 等（PRL 2026）和 Su–Faucher-Giguère 沿用；这两篇记录里已有，后者只说是迄今最强的证据，仍没有别的小组的独立观测，按观测类判法维持有解决声称（Gemini 同判），等 GPT
+physics-057	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 把 EUV 波与暗化一条判部分解决（暗化是物质排空造成的密度下降）；这一点成书前已有分光证据（2001、2007 年），不算成书后做成的有名字的命题，EUV 波本身它也判未闭合，维持未解决
+physics-103	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: Gemini 判开放方向（原文没有定量的完成判据）；原文有明说还没有做到的句子，近年文献也按尚未做到来写，按规程记未解决；两档都表示没有解决，差别只在归类
+physics-107	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: Gemini 判开放方向（原文没有定量的完成判据）；原文有明说还没有做到的句子，近年文献也按尚未做到来写，按规程记未解决；两档都表示没有解决，差别只在归类
+physics-118	2026-12-25	gemini-4-neon-high	solved	solved	agree
+physics-128	2026-12-25	gemini-4-neon-high	solved	solved	agree
+physics-132	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 整篇同判部分解决，Stobbs 因子一条同判已解决；它另把能量损失谱一条判部分解决、把冷冻电镜 2 埃单列，记录按原文说的是两者互相牵制、2 埃只是目标，不改
+physics-077	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 把介质中光子动量一条判已解决（Barnett 2010，Minenna 等称已解决）；这两篇记录里已有，但 Brevik 等 2021、Cahaya 2025 等专家仍称有争议，按规程维持有解决声称（Gemini 同判）
+physics-137	2026-12-25	gemini-4-neon-high	solved	solved	agree
+physics-085	2026-12-25	gemini-4-neon-high	unsolved	open_direction	adopted: Gemini、Kimi 都判开放方向（原文是研究计划，没有可被单项成果完成的命题）；第一条和整篇由未解决改记开放方向
+physics-085	2026-12-25	kimi-code/k3.1-pro	unsolved	open_direction	adopted: Gemini、Kimi 都判开放方向（原文是研究计划，没有可被单项成果完成的命题）；第一条和整篇由未解决改记开放方向
+physics-065	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判
+physics-066	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判
+physics-053	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 整篇同判
+physics-086	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-131	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-122	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 把两条都判部分解决（低密度层存在、连续介质适用到约 1 纳米）；前者成书前已有实验且 2016、2024 年的结果仍对不上，后者 2009 年 9 月的综述已给出，是成书时的基线，维持未解决
+physics-124	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: Gemini 把各条判开放方向（原文没有定量判据）；原文写的是具体的难点和尚待解决的问题，按规程记未解决，差别只在归类
+physics-116	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-096	2026-12-25	kimi-code/k3.1-pro	open_direction	open_direction	agree
+physics-109	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	adopted: Gemini、Kimi 都判未解决（连续说被否定，但共存区渐近结构、亚稳性和完整相图未定）；回一手核了 Duan 等 2026 年两篇预印本，第一条和整篇由部分解决改记未解决
+physics-109	2026-12-25	kimi-code/k3.1-pro	partially_solved	unsolved	adopted: Gemini、Kimi 都判未解决（连续说被否定，但共存区渐近结构、亚稳性和完整相图未定）；回一手核了 Duan 等 2026 年两篇预印本，第一条和整篇由部分解决改记未解决
+physics-146	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 整篇同判部分解决，成本一条同判已解决
+physics-145	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: Gemini 整篇同判未解决，超导体证据一条同判有解决声称
+physics-104	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini、Kimi 都把机理一条判已解决，但所举工作都不晚于成书，按成书基线的先例维持未解决（这个先例列入待拍板）；Kimi 举的 Zhang–Cheng 2021 只核到题录，写进 notes
+physics-104	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Gemini、Kimi 都把机理一条判已解决，但所举工作都不晚于成书，按成书基线的先例维持未解决（这个先例列入待拍板）；Kimi 举的 Zhang–Cheng 2021 只核到题录，写进 notes
+physics-098	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+physics-103	2026-12-25	kimi-code/k3.1-pro	unsolved	open_direction	adopted: Gemini、Kimi 都判开放方向（定不出完成判据），与 085 同样处理，第一条和整篇由未解决改记开放方向
+physics-149	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-107	2026-12-25	kimi-code/k3.1-pro	unsolved	open_direction	adopted: Gemini、Kimi 都判开放方向（没有可判定的完成判据），与 085、103 同样处理，由未解决改记开放方向
+physics-152	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-151	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 把信用度刻画拓扑相变、简并基态两项判已解决；前者的肯定例子在 2008 年到 2009 年初、成书前，属于「成书前已有答案」那一类（待用户拍板），先维持
+physics-158	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+physics-118	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree
+physics-159	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+physics-141	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-157	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 整篇同判部分解决
+physics-119	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: Gemini、Kimi 都把挑战 5 判部分解决（大 K 定理 Ding–Sly–Sun 2022 是已发表的特例，全 K 预印本仍是声称）；挑战 5 和整篇改记部分解决
+physics-119	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	adopted: Gemini、Kimi 都把挑战 5 判部分解决（大 K 定理 Ding–Sly–Sun 2022 是已发表的特例，全 K 预印本仍是声称）；挑战 5 和整篇改记部分解决
+physics-164	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-128	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree
+physics-165	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-166	2026-12-25	gemini-4-neon-high	claimed	unsolved	adopted: Gemini 判未解决（作者一派的模型成书同期已提出，别家综述只当成因之一），与主会话先判一致，由有解决声称改记未解决
+physics-154	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 把带隙一条判已解决、铟镓氮发光判部分解决；带隙修正在 2002 年、成书前，属于待用户拍板的那一类，先维持
+physics-153	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-134	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: Gemini、Kimi 都把模型存在性判已解决、整篇部分解决（笼目格子手征自旋液体的数值共识）；整篇改记部分解决，这一条取部分解决（原文点名的正方格子 J1–J2 仍无定论）
+physics-134	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	adopted: Gemini、Kimi 都把模型存在性判已解决、整篇部分解决（笼目格子手征自旋液体的数值共识）；整篇改记部分解决，这一条取部分解决（原文点名的正方格子 J1–J2 仍无定论）
+physics-132	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Gemini、Kimi 整篇都同判部分解决
+physics-137	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree
+physics-172	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-058	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+physics-029	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+math-059	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: GPT、Kimi 都把 BSD2 判部分解决；GPT 举的 Burungale–Flach 定理（复乘曲线 L(E,1)≠0 时的完整 BSD 公式，去掉 Rubin 结果里的 2^a3^b）已回 arXiv 摘要和全文核过，BSD2 改部分解决，整篇改部分解决。BSD1、同余数两条不动
+physics-025	2026-12-25	kimi-code/k3.1-pro	partially_solved	solved	adopted: Kimi、GPT 都按题名的亚 mK 判冷却一条已做到（甲醛 420 μK 在原文 3 mK–3 μK 温区内），Gemini 同原判。补了 Fitch–Tarbutt 2021 综述作旁证，这一条改已解决，整篇改已解决；notes 写明若把下端 3 μK 当必达指标仍是部分解决
+physics-025	2026-12-25	gpt-6.3-astra	partially_solved	solved	adopted: Kimi、GPT 都按题名的亚 mK 判冷却一条已做到（甲醛 420 μK 在原文 3 mK–3 μK 温区内），Gemini 同原判。补了 Fitch–Tarbutt 2021 综述作旁证，这一条改已解决，整篇改已解决；notes 写明若把下端 3 μK 当必达指标仍是部分解决
+math-063	2026-12-25	gpt-6.3-astra	unsolved	unsolved	adopted: GPT 给出 Open Problem Garden 条目，保序 EGZ 一条由未能判定改未解决，整篇不变
+math-056	2026-12-25	gpt-6.3-astra	claimed	claimed	agree: GPT 同判有解决声称，两条子问题相同
+math-061	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决
+physics-022	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决；它另立的 Borromean 双中子关联一条自称弹性最大，原文没有点名核表面局域性，不加
+physics-027	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决
+physics-028	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决
+physics-036	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决
+physics-041	2026-12-25	gpt-6.3-astra	unsolved	unsolved	agree
+physics-039	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 整篇同判部分解决；暗暴一条它判部分解决、Kimi 与我们判已解决，不影响整篇，维持
+physics-040	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: GPT 与 Kimi 一样把「增加 [Fe/H]<-5 样本」单列记已解决、整篇判部分解决，Gemini 同原判。原文说样本太小所以研究不了星族整体性质，增加数目是为了那件事，没有给数目；按「没有完成判据的指标只当里程碑」不立，星族整体性质一条仍未解决，整篇维持未解决。两家同向，已记入 STATUS 待复议
+physics-045	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: GPT 判部分解决，靠两条：巨型双黑洞判已解决（0402+379，它自己指出 2004–2006 年已认出，属成书前，按现行做法不算，归入待拍板）；逃逸黑洞判部分解决（Kimi 已解决、Gemini 与我们有解决声称，确认仍只来自发现者一方）。整篇维持未解决，notes 已写明
+physics-042	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 整篇同判部分解决；它把突破标准量子极限和宏观镜面量子行为两条判已解决（我们记部分解决），不影响整篇
+physics-053	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 整篇同判部分解决；直接成像与分光一条它判已解决（我们记部分解决），不影响整篇
+physics-057	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: 三家（Gemini、Kimi、GPT）都判部分解决且都点 EUV 波一条；原文说无法用快磁声波解释，2017 年多方评述里各方都承认较快成分是快磁声波（摘要回 arXiv 核过），这一条改部分解决，整篇改部分解决；三维结构、暗化两条不动
+physics-074	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-075	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-216	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-067	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	adopted: Kimi、GLM、GPT 三家联网方都判中微子机制一条已解决（是非问：能否引爆），记录里已有两家独立综述说已是共识，这一条由未解决改已解决；整篇仍是部分解决。Ia 型爆燃转爆轰维持未解决（GPT 同判）
+physics-146	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决，光伏成本一条同判已解决
+physics-140	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: Gemini、GPT 两家都把电流畴一条判部分解决（原文说未被实验证实的畴已被不同手段看到并被别家沿用；是否源于负电阻仍未定），由有解决声称改部分解决，整篇由未解决改部分解决
+physics-140	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: Gemini、GPT 两家都把电流畴一条判部分解决（原文说未被实验证实的畴已被不同手段看到并被别家沿用；是否源于负电阻仍未定），由有解决声称改部分解决，整篇由未解决改部分解决
+physics-144	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: Gemini、GPT 两家都把对称性与节点一条判部分解决（有无节点已有答案：因材料而异），采纳，整篇由未解决改部分解决；GPT 的能带一条、Gemini 的镍基一条各只有一家，不动
+physics-144	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: Gemini、GPT 两家都把对称性与节点一条判部分解决（有无节点已有答案：因材料而异），采纳，整篇由未解决改部分解决；GPT 的能带一条、Gemini 的镍基一条各只有一家，不动
+physics-155	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini、GPT 两家都把 p 型和 n 型一条判部分解决；先采纳，随后补查基线，Watanabe 等 1995 年的 BC₂N 薄膜霍尔测量已是 p 型（摘要已核），p 型不是成书后的进展，改回未解决，归入「成书前已做到」待拍板一类。GPT 指出的 2024 年 n 型报道已核并补进证据
+physics-155	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: Gemini、GPT 两家都把 p 型和 n 型一条判部分解决；先采纳，随后补查基线，Watanabe 等 1995 年的 BC₂N 薄膜霍尔测量已是 p 型（摘要已核），p 型不是成书后的进展，改回未解决，归入「成书前已做到」待拍板一类。GPT 指出的 2024 年 n 型报道已核并补进证据
+physics-166	2026-12-25	gpt-6.3-astra	unsolved	claimed	kept: GPT 判有解决声称（原文作者一派的非平衡偏聚理论），Gemini 判未解决；独立综述说成因多样且常不确定，按「只有作者一方、别家综述说原因不确定的记未解决」维持
+physics-118	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-128	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-137	2026-12-25	gpt-6.3-astra	solved	solved	agree
+physics-077	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: Kimi、GPT 两家联网方都判介质中光量子动量一条已解决；GPT 指出记录里 Brevik 那句引文指的是他们自己的度规分析，回缓存全文核对属实，原先读错。这一条由有解决声称改已解决，整篇由未解决改部分解决；GPT 另两条部分解决只有一家、未核，不采纳
+physics-122	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: GPT 把疏水壁低密度层的实验验证判已解决，但它自己写明关键实验在 2005–2008 年，原文的说法成书前就已落后；Gemini 也判部分解决。属「成书前已有答案」待拍板一类，现行做法维持未解决
+physics-124	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	kept: 三家三档（Gemini 开放方向，GPT 部分解决，记录未解决）。GPT 靠「高阶离散方法已构造出来」一条；原文写的是一串难点，没有哪一条有公认的做完判据，各只有一家，维持
+physics-220	2026-12-25	gpt-6.3-astra	partially_solved	partially_solved	agree: GPT 同判部分解决，三条已解决同判，固体中粒子一条同判未解决
+physics-159	2026-12-25	gpt-6.3-astra	claimed	claimed	agree
+physics-157	2026-12-25	gpt-6.3-astra	partially_solved	solved	kept: GPT 判整篇已解决，两条具体问题同判已解决，差别只在它不单列「各类准粒子是否都具有波粒二象性」；Gemini 同判部分解决。原文对这句总问明说「需要理论探讨和实验验证」，暂按单列维持；若不单列整篇就是已解决
+physics-158	2026-12-25	gpt-6.3-astra	claimed	partially_solved	kept: GPT 判部分解决（制备一条已解决：(In,Fe)Sb 两个独立小组；(Ga,Mn)N 起源未解决），Gemini 同判有解决声称。记录的 notes 已写明居里温度一条接近已解决，没闭合的是本征性（富铁纳米区、2025 年综述仍说难以实现），一比一，维持
+physics-140	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree
+physics-216	2026-12-25	gemini-4-neon-high	solved	solved	agree
+physics-267	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 同判
+physics-238	2026-12-25	gemini-4-neon-high	partially_solved	unsolved	kept: Gemini 认为 113–116、118 号元素的确认不宜单列；维持单列，原文明说「确认需待进一步的验证实验」，后由 IUPAC 2011、2015 确认，按补充判法国际机构承认一条。其余三条与 Gemini 同判未解决。等 GPT
+physics-220	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 同判
+physics-256	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 同判
+physics-263	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-269	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-150	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: Gemini、Kimi 都把非阿贝尔任意子一条判已解决、整篇部分解决；采纳整篇部分解决，这一条记部分解决（处理器上做成，原文点名的材料体系里没有）
+physics-150	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	adopted: Gemini、Kimi 都把非阿贝尔任意子一条判已解决、整篇部分解决；采纳整篇部分解决，这一条记部分解决（处理器上做成，原文点名的材料体系里没有）
+physics-166	2026-12-25	kimi-code/k3.1-pro	unsolved	claimed	adopted: Kimi 与 GPT 同判有解决声称，改回有解决声称；规程里据 166 立的那句已改
+physics-146	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: Kimi 同判
+physics-035	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-145	2026-12-25	gpt-6.3-astra	unsolved	partially_solved	adopted: GPT、Kimi 都把超导体直接证据一条判已解决、整篇部分解决；采纳整篇部分解决，这一条记部分解决（第三方对算不算直接证据说法不一，回缓存来源核过两句）
+physics-145	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	adopted: GPT、Kimi 都把超导体直接证据一条判已解决、整篇部分解决；采纳整篇部分解决，这一条记部分解决（第三方对算不算直接证据说法不一，回缓存来源核过两句）
+physics-157	2026-12-25	kimi-code/k3.1-pro	partially_solved	solved	adopted: Kimi 与 GPT 都不单列总问、判整篇已解决；按规程「总问不单列」去掉那一条，整篇改已解决
+physics-144	2026-12-25	kimi-code/k3.1-pro	partially_solved	unsolved	kept: Kimi 四条都判未解决；对称性与节点一条 Gemini、GPT 判部分解决，维持部分解决
+physics-155	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 也把 p 型和 n 型一条判已解决；p 型 1995 年已有（成书前基线），属待拍板一类，维持未解决
+physics-158	2026-12-25	kimi-code/k3.1-pro	claimed	solved	kept: Kimi 判已解决，GPT 判部分解决，Gemini 同判有解决声称；三家三档，维持
+physics-159	2026-12-25	kimi-code/k3.1-pro	claimed	solved	kept: Kimi 判已解决；Gemini、GPT 同判有解决声称，维持
+physics-170	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-171	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-222	2026-12-25	gemini-4-neon-high	open_direction	unsolved	adopted: 第一条（微观计算自发裂变寿命）改未解决，整篇改未解决；第二条（完全测定）没有完成判据，仍记开放方向
+physics-231	2026-12-25	gemini-4-neon-high	unsolved	solved	kept: Gemini 判已解决（2010 年逆哈密顿量法、2020 年 PCG-F）；事实与记录一致，差别在「成书前已有答案」的记法（1989、2007 年已做到），属待用户拍板的一类
+physics-236	2026-12-25	gemini-4-neon-high	unsolved	open_direction	kept: Gemini 判开放方向；原文问的是具体的计算难点，按同卷口径记未解决，差别只在归类
+physics-212	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 判部分解决（高密度超冷极性分子已实现）；首次实现在成书前（2008 年），属待用户拍板的「成书前已有答案」一类
+physics-176	2026-12-25	gemini-4-neon-high	partially_solved	solved	kept: Gemini（不联网）把「扩展态还是局域态」也判已解决；实验归因各组仍写「很可能」，斯坦福组说缺乏完整理解，没有综述宣布了结；等 GPT
+physics-176	2026-12-25	kimi-code/k3.1-pro	partially_solved	solved	kept: Kimi（联网）也把「扩展态还是局域态」判已解决，与 Gemini 同向；它的依据是对称类的理论分类加几组屏蔽水洼后变绝缘的实验，没有举出作者以外、评审过的来源把「真实石墨烯最终局域化」当既成事实说的原话，实验归因它自己也写「We believe」「只讨论可能起源」；理论分类成书前就有。暂维持，等 GPT，三家同向就改
+physics-184	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 四条都判部分解决，没有指出哪个原文点名的命题已做成；只有一家
+physics-188	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 判部分解决；第二定律在量子麦克斯韦妖下成立的论证成书前已有，属待用户拍板的一类
+physics-179	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 把制备与稳定性一条判部分解决，机制一条同判未解决；制备一条没有完成判据，仍记开放方向
+physics-151	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 判部分解决；属「成书前已有答案」一类，待用户拍板
+physics-154	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 判部分解决；属「成书前已有答案」一类，待用户拍板
+physics-122	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 判部分解决；属「成书前已有答案」一类，待用户拍板
+physics-149	2026-12-25	kimi-code/k3.1-pro	unsolved	claimed	kept: Kimi 判有解决声称，依据 arXiv:2612.31314（2026 年 12 月贴出，附 Lean）；按「近几周的预印本不记 claimed」仍记未解决，已在前沿里；Gemini 同判未解决
+physics-124	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 只把电动效应一条判部分解决，其余四条同判未解决；三家三档，维持
+physics-164	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 以「半导体里做出过自旋放大」判部分解决；原文要的是可级联的自旋晶体管，Kimi 自己也说没做到；Gemini 同判未解决
+physics-282	2026-12-25	glm-5.4	unsolved	open_direction	kept: GLM 判开放方向；「从第一性原理严格推导色禁闭」是具名难题，按同卷口径记未解决，差别只在归类
+physics-276	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判部分解决（希格斯粒子已发现，其余未解决）
+physics-228	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判部分解决
+physics-279	2026-12-25	glm-5.4	solved	solved	agree: GLM 联网后同判已解决（OPERA 看到 τ 型中微子出现）
+physics-177	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-167	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 以「典型电流 2009 年两组实验与理论相符」判部分解决；事实与记录一致，但原文问的是当年的实验为什么偏大（解释性问题），这一点没有公认答案，其中一组还是成书时的基线；只有一家
+physics-178	2026-12-25	gemini-4-neon-high	open_direction	open_direction	agree
+physics-203	2026-12-25	gemini-4-neon-high	open_direction	open_direction	agree
+math-071	2026-12-25	kimi-code/k3.1-pro	solved	claimed	agree: Kimi 联网判有解决声称；记录在看到 Kimi 之前已由已解决降为有解决声称，现在同判
+physics-189	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判部分解决
+physics-196	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判部分解决
+physics-184	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	adopted: 隧道结一条改部分解决、整篇改部分解决（Gemini 部分解决、Kimi 已解决，两家同向）；没有记已解决，因为独立小组说还缺变温测量、综述说法不一；相干时间一条仍记开放方向
+physics-174	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini（不联网）把「独立重复」单列已解决、机制判部分解决；原文把没有重复当作难题未解决的证据，不是问题本身，规程写明这类不单列；只有一家
+physics-221	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-255	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-069	2026-12-25	kimi-code/k3.1-pro	claimed	claimed	kept: 发给 Kimi 时记录还是有解决声称，自动记了 agree；之后记录已降为未解决，所以实际是不同。Kimi 的理由：Fu–Xiao 的预印本自己就是具名作者负责的完整证明（门槛 a）。维持未解决：这份预印本 12 月 17 日才贴出，按「近几周的纯文字预印本不记 claimed」处理，与 149（Kimi 同样判声称）、065、296 一致；过几周没有被指出问题就改记有解决声称
+physics-268	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+physics-246	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: 第二条（p+p 还是 PEP）改已解决、整篇改部分解决；走「成书后才有决定性实验」的例外（Borexino 2012、2014），与 176 一致；主会话回收时也这样倾向
+physics-210	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判部分解决，阿贝尔任意子一条同判已解决
+physics-253	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇同判未解决，K 核存在一条同判有解决声称
+physics-226	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇同判未解决；Gemini 把氧-16 四 α 一条判未解决（记录记有解决声称），不影响整篇，留待联网一方
+physics-286	2026-12-25	glm-5.4	partially_solved	solved	kept: GLM 判已解决：Θ⁺ 不存在（依据 2008 年 PDG，成书前基线，属待拍板一类）加隐粲五夸克态存在；隐粲态不满足原文自己的定义，GLM 自己也写了这一点；维持部分解决，等 Kimi
+physics-264	2026-12-25	gemini-4-neon-high	open_direction	open_direction	agree
+physics-273	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini（不联网）另列「奇异磁矩与早期预言不一致」并判已解决，其余四条同判未解决；记录把奇异磁矩并在自旋分布一条里，原文没有把它说成单独的未决问题；只有一家
+physics-275	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 把 η′ 一条判已解决（是普通二夸克态）；这个答案成书前就是通行看法，属待用户拍板的「成书前已有答案」一类，已在拍板清单里
+math-072	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-067	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-066	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-068	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-065	2026-12-25	gemini-4-neon-high	partially_solved	claimed	kept: Gemini 把问题 1 判有解决声称（Lean 形式化占门槛 b）。主会话打开了固定版本的仓库：机器检查的是多项式构造（强凸、行列式 Q 在零点集上非零），「Q 的零点就是 CR 脐点」等三步不在形式化范围内，Q 也是仓库自己的定义，不够门槛 (b)；稿件贴出才十天，问题 1 维持未解决，写进 notes，列入过几周复查
+math-070	2026-12-25	gemini-4-neon-high	unsolved	claimed	kept: Gemini 把推广形式读成线性形式并判声称；Kimi 把线性形式判声称、原文印的平方和形式因有反例判已解决。原书印的确是平方和。原文写的就是平方和形式，照字面成书前就有初等反例，属「成书前已有答案」一类，维持未解决并补进拍板清单
+math-070	2026-12-25	kimi-code/k3.1-pro	unsolved	claimed	kept: Gemini 把推广形式读成线性形式并判声称；Kimi 把线性形式判声称、原文印的平方和形式因有反例判已解决。原书印的确是平方和。原文写的就是平方和形式，照字面成书前就有初等反例，属「成书前已有答案」一类，维持未解决并补进拍板清单
+math-071	2026-12-25	gemini-4-neon-high	claimed	solved	kept: Gemini 判已解决（依据 Mathlib 收录和审阅）；规程写明 Mathlib 收录、形式化都不算已解决，Kimi 联网同判有解决声称，维持
+math-069	2026-12-25	gemini-4-neon-high	unsolved	claimed	kept: Gemini 判有解决声称，理由与 Kimi 相同（Fu–Xiao 的预印本是具名作者自带完整证明）。那份预印本只贴出 8 天，按「近几周的纯文字预印本不记声称」维持未解决；两家都不同意这条判法，已列为拍板项
+physics-238	2026-12-25	glm-5.4	partially_solved	unsolved	kept: GLM 判未解决，差别只在它没有把「113–116、118 号元素的确认」当子问题；原文把这几个元素写成有待确认，成书后 IUPAC 已确认，子问题保留；其余三条同判未解决
+math-067	2026-12-25	kimi-code/k3.1-pro	claimed	claimed	agree
+physics-296	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+physics-298	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-065	2026-12-25	kimi-code/k3.1-pro	partially_solved	claimed	kept: Kimi 也把问题 1 判有解决声称，依据是门槛 (a)（具名作者的完整证明），并同意 Lean 没有覆盖整个几何定理。Gemini、Kimi 两家同向；稿件贴出才十天，按「近几周的纯文字预印本不记声称」维持，这条判法已列为拍板项，065 在受影响清单里
+math-072	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 判部分解决，依据是 K3 曲面的 Tate 猜想（Charles 2012、Madapusi Pera 2015、Kim–Madapusi Pera 2016）和 Gushel–Mukai 簇（Fu–Moonen 2024）已发表；Gemini 同判未解决。原文没有点名 K3，记录按「对某一类对象成立的结果不单列」放在前沿里；一家对一家，维持，等 GLM
+physics-303	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: Gemini 同判部分解决
+physics-278	2026-12-25	glm-5.4	partially_solved	partially_solved	agree: GLM 同判部分解决
+math-082	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-084	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-080	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-066	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	agree
+math-094	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-035	2026-12-25	glm-5.4	unsolved	unsolved	agree
+math-090	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-068	2026-12-25	kimi-code/k3.1-pro	unsolved	partially_solved	kept: Kimi 判部分解决，理由是 Ionescu–Russo（Amer. J. Math. 2013）对二次方程定义的流形证明了完全交猜想，并称它是有名字的特例；记录已写明这一结果和另一种读法。按规程「对某一类对象成立」的结果不单列（原文未点名，同一篇文献仍说猜想 widely open），Gemini 也判未解决且明说它不构成部分解决。一对一，维持，等 GLM。
+physics-296	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree
+math-092	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+physics-263	2026-12-25	glm-5.4	unsolved	unsolved	agree
+math-089	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-107	2026-12-25	gemini-4-neon-high	solved	solved	agree
+math-101	2026-12-25	gemini-4-neon-high	claimed	claimed	agree
+math-098	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+physics-269	2026-12-25	glm-5.4	unsolved	unsolved	agree
+math-106	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-088	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree
+math-096	2026-12-25	gemini-4-neon-high	solved	solved	agree
+math-093	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+physics-278	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	
+math-085	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 判部分解决，把 S²×S² 上的正曲率度量和推广猜想都记已解决，理由是「被同行公认」：Brendle–Hung 之外另有三份独立证明、一份 Lean 形式化、Wang–Yau–Zheng 在校样附记里说 settling。记录已列全这些来源。主会话重抓了 Wang–Yau–Zheng 的 arXiv 摘要页：只有 2026-09-13 的提交日期，没有期刊信息。按规程，没有评审论文的结果要记已解决，须有评审刊物的论文当既成结果引用或领域综述写明；现有确认全是预印本，维持有解决声称，整篇按规则仍是未解决。该文或 Brendle–Hung 一旦见刊就改。
+math-079	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: Gemini 判部分解决，理由是薄层版（Lu–Rowlett 2012 的 Conjecture 1）已在 J. Math. Phys. 发表。记录把这一条记有解决声称，是按「原文作者自己是解法提出者，只有作者一方、已评审发表的记声称」（撰稿人陆志勤是该文作者之一）；Gemini 没有举出别的小组把它当既成结果使用的原话。维持。
+math-099	2026-12-25	gemini-4-neon-high	partially_solved	claimed	kept: Gemini 把光滑和拓扑两条都判有解决声称（Hu 2026-12-16 的预印本），整篇有解决声称。记录按「近几周的纯文字预印本不记声称」把该稿写进前沿，n=4 光滑情形（Crowley–Nagy）记已解决，整篇部分解决。属 STATUS 里待拍板的那条判法，维持。
+physics-298	2026-12-25	kimi-code/k3.1-pro	unsolved	open_direction	kept: Kimi 把五条都判开放方向，整篇开放方向；Gemini 同判未解决。差别只在「没有完成判据的总问」归哪一档，两种读法都是没有闭合。一对一，维持。
+physics-286	2026-12-25	kimi-code/k3.1-pro	partially_solved	solved	kept: Kimi 判已解决（GLM 此前也判已解决）：按题名「五夸克态是否存在」读，LHCb 的隐粲五夸克态已是定论。Kimi 自己写明这些态不满足原文的定义（反夸克味道须与其余四个不同）。记录已把隐粲五夸克态单列为已解决、原文定义的那一类记未解决，整篇部分解决，两种读法都写在说明里。两家同向，已列入 STATUS 待拍板。
+physics-263	2026-12-25	kimi-code/k3.1-pro	unsolved	claimed	kept: Kimi 判有解决声称（BESIII 2026 年预印本主张 X(2370) 以最轻赝标量胶子球为主；标量胶子球有 Klempt 等的解释）。Gemini、GLM 都同判未解决；Kimi 自己也写明同期综述只称其为最好的候选、要独立实验确认。原文问的是「确定无疑地找到」，维持未解决；属「实验发现套声称的判据」拍板项。
+math-083	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+physics-303	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-100	2026-12-25	gemini-4-neon-high	solved	solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+physics-279	2026-12-25	kimi-code/k3.1-pro	solved	solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-075	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-077	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-073	2026-12-25	gemini-4-neon-high	claimed	claimed	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-104	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+physics-267	2026-12-25	glm-5.4	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-114	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+math-091	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+physics-238	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。

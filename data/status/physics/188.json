@@ -1,0 +1,132 @@
+{
+  "id": "physics-188",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文的核心问题是：如果在量子世界里有一个能测量、能利用信息的「麦克斯韦妖」，热力学第二定律还成立吗，量子热机的效率会不会因此有本质改善，能不能靠提取信息让系统多做功？今天有通行答案：可以靠信息多做功，单看热机本身效率甚至能超过卡诺值，但把妖的测量和擦除记忆的代价算进去，第二定律照样成立。不过这个答案的主要理论在成书前（2008 年）就已发表，按本项目现行做法不算成书后解决，暂记未解决（怎么记正待拍板）。成书后的进展是实验做成了信息变功，量子系统里的妖也做出来了，2025 年又有人在更少的假设下证明了信息热力学第二定律对任何量子反馈和擦除都成立。原文另问的「测量和操纵的精度有没有更深的物理极限」是个大方向，已有一批具体的界，没有统一的终点。",
+  "frontier": "（1）成书时的基线：原文作者小组 2007 年发表的论文已经说，把妖正确计入工作介质后不违反第二定律；Sagawa 和 Ueda 2008 年发表了带量子反馈的第二定律不等式，写明有妖时做功可超过通常上限、两热源循环效率可高于卡诺循环，而妖处理信息需要做功，所以与第二定律一致；他们关于测量和擦除能耗下限的论文 2008 年 9 月贴出、2009 年发表。（2）第一次实验：Toyabe 等 2010 年用反馈控制一个布朗粒子，实现了信息到能量的转换。（3）量子系统里的妖：Camati 等 2016 年在自旋体系、Cottet 等 2017 年在微波腔与超导量子比特上做出。（4）原文作者孙昌璞的小组 2010 年也给出了量子麦克斯韦妖热机循环的完整模型。（5）理论补全：Minagawa 等（2025 年发表）去掉了以往的若干假设，证明信息热力学第二定律对任何量子反馈和擦除方案都成立；Ji、Gour、Wilde 2025 年把它推广到控制者手里是量子信息的情形，此前他们称这部分「仍不完整」。（6）还开着的：2026 年发表的量子热力学路线图把「量子信息有没有超出经典 Landauer 擦除能量的热力学价值」列为关键难题。（7）精度极限：Guryanova 等 2020 年证明用有限资源做不到理想的投影测量；2026 年 Berx 等给出量子信息热机里做功与涨落的权衡，精度越高代价越大。",
+  "subproblems": [
+    {
+      "name": "量子麦克斯韦妖、第二定律与做功能力",
+      "statement": "在量子领域有麦克斯韦妖（测量加反馈）时，第二定律是否仍成立；妖能否本质上改善量子热机的效率；能否通过提取信息提高系统对外做功的能力。",
+      "posed": "现在的问题是，如果在量子领域有麦克斯韦妖的存在，是否会本质上改善量子热机的效率？",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：Sagawa 和 Ueda 2008 年给出带量子反馈的第二定律，做功和效率可以超过没有反馈时的上限，计入妖处理信息的代价后仍符合第二定律。成书后，2010 年首次在实验上实现信息到能量的转换，2016 年和 2017 年在量子系统里做出麦克斯韦妖；2025 年发表的论文称这一结论已被同行广泛接受，并在更一般的条件下给出证明。"
+    },
+    {
+      "name": "测量和操纵量子态的精度极限",
+      "statement": "人类对量子态系统的测量和操纵，精度在原理上是否有更深层的物理极限。",
+      "status": "open_direction",
+      "progress": "原文没有限定哪一种测量、哪一种精度，定不出做完的标准。已有的具体结果包括：有限资源做不到理想投影测量（2020 年），量子信息热机中精度与热力学代价的权衡（2026 年）。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/quant-ph/0611275",
+      "title": "Quan, Liu, Sun, Nori: Quantum Thermodynamic Cycles and quantum heat engines（原文文献 [3]，Phys. Rev. E 76, 031105, 2007；读的是 arXiv 摘要）",
+      "year": 2006,
+      "quote": "We find that there is no violation of the second law, even in the existence of such a demon, when the demon is included correctly as part of the working substance of the heat engine.",
+      "supports": "原文作者小组成书前的结论：计入妖之后第二定律成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0710.0956",
+      "title": "Sagawa, Ueda: Second Law of Thermodynamics with Discrete Quantum Feedback Control（Phys. Rev. Lett. 100, 080403, 2008；读的是 arXiv 摘要）",
+      "year": 2007,
+      "quote": "This maximum work can exceed that in conventional thermodynamics and, in the case of a heat cycle with two heat baths, the heat efficiency can be greater than that of the Carnot cycle.",
+      "supports": "成书前已回答：有反馈时效率可超过卡诺循环。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0710.0956",
+      "title": "Sagawa, Ueda: Second Law of Thermodynamics with Discrete Quantum Feedback Control（Phys. Rev. Lett. 100, 080403, 2008；读的是 arXiv 摘要）",
+      "year": 2007,
+      "quote": "The consistency of our results with the second law of thermodynamics is ensured by the fact that work is needed for information processing of the feedback controller.",
+      "supports": "成书前已回答：计入妖的代价，第二定律仍成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0809.4098",
+      "title": "Sagawa, Ueda: Minimal Energy Cost for Thermodynamic Information Processing（Phys. Rev. Lett. 102, 250602, 2009；读的是 arXiv 摘要）",
+      "year": 2008,
+      "quote": "The fundamental lower bounds of the thermodynamic energy cost (work) needed for the measurement and the erasure of information are found.",
+      "supports": "测量和擦除的能耗下限，与成书同时。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.15558",
+      "title": "Minagawa, Mohammady, Sakai, Kato, Buscemi: Universal validity of the second law of information thermodynamics（npj Quantum Inf. 11, 18, 2025；读的是 arXiv 摘要）",
+      "year": 2023,
+      "quote": "Such studies have led to the conclusion, now widely accepted in the community, that Maxwell's Demon and the second law of thermodynamics can peacefully coexist because any gain provided by the demon must be offset by the cost of performing the measurement and resetting the demon's memory to its initial state.",
+      "supports": "另一组作者称这一答案已被广泛接受。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.15558",
+      "title": "Minagawa, Mohammady, Sakai, Kato, Buscemi: Universal validity of the second law of information thermodynamics（npj Quantum Inf. 11, 18, 2025；读的是 arXiv 摘要）",
+      "year": 2023,
+      "quote": "it must hold for any quantum feedback control and erasure protocol, regardless of the measurement process involved, as long as the protocol is overall compatible with thermodynamics",
+      "supports": "成书后在更一般条件下的证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1009.5287",
+      "title": "Toyabe, Sagawa, Ueda, Muneyuki, Sano: Information heat engine（Nature Physics 6, 988；arXiv 摘要）",
+      "year": 2010,
+      "quote": "Nevertheless, experimental demonstration of this information-to-energy conversion has been elusive. Here, we demonstrate that a nonequilibrium feedback manipulation of a Brownian particle based on information about its location achieves a Szilard-type information-energy conversion.",
+      "supports": "信息到能量转换的首次实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1605.08821",
+      "title": "Camati 等: Experimental rectification of entropy production by a Maxwell's Demon in a quantum system（Phys. Rev. Lett. 117, 240502；arXiv 摘要）",
+      "year": 2016,
+      "quote": "The demon is experimentally implemented as a spin-1/2 quantum memory that acquires information, and employs it to control the dynamics of another spin-1/2 system, through a natural interaction.",
+      "supports": "量子自旋体系里的麦克斯韦妖实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.05161",
+      "title": "Cottet 等: Observing a quantum Maxwell demon at work（PNAS 114, 7561；arXiv 摘要）",
+      "year": 2017,
+      "quote": "Here, we realize a Maxwell demon experiment that tracks the state of each constituent both in the classical and quantum regimes.",
+      "supports": "另一平台上的量子麦克斯韦妖实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1009.2672",
+      "title": "Dong, Xu, Sun: Quantum Maxwell's Demon in Thermodynamic Cycles（arXiv 摘要）",
+      "year": 2010,
+      "quote": "We study the physical mechanism of Maxwell's Demon (MD) helping to do extra work in thermodynamic cycles, by describing measurement of position, insertion of wall and information erasing of MD in a quantum mechanical fashion.",
+      "supports": "原文作者小组成书后的工作。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.09012",
+      "title": "Ji, Gour, Wilde: Fundamental limits for thermodynamic control with quantum feedback（arXiv 摘要）",
+      "year": 2025,
+      "quote": "However, its fully quantum formulation, where the controller holds quantum side information that cannot be treated as a classical record, remains incomplete.",
+      "supports": "全量子情形在 2025 年仍被认为没有补全。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ae1e27",
+      "title": "Campbell 等: Roadmap on quantum thermodynamics（Quantum Sci. Technol. 11, 012501）",
+      "year": 2026,
+      "quote": "The key challenging question is determining whether quantum information has a thermodynamic value beyond its classical Landauer erasure energy of",
+      "supports": "多位作者的路线图列出的关键难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.11899",
+      "title": "Guryanova, Friis, Huber: Ideal Projective Measurements Have Infinite Resource Costs（Quantum 4, 222, 2020；读的是 arXiv 摘要）",
+      "year": 2018,
+      "quote": "We show that it is impossible to perform ideal projective measurements on quantum systems using finite resources.",
+      "supports": "测量精度的一条原理性限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.14973",
+      "title": "Berx, Olander, Kirchberg: Pareto-optimal work extraction and the thermodynamic cost of precision in quantum information engines（arXiv 摘要）",
+      "year": 2026,
+      "quote": "we find a Pareto-optimal trade-off between extractable work and its fluctuations and show that reducing fluctuations entails higher thermodynamic costs",
+      "supports": "精度与热力学代价的权衡。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2015 年起）: review Maxwell's demon quantum thermodynamics information engines experiments second law feedback control",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: quantum Maxwell demon information engine quantum heat engine efficiency enhanced 2024 2025 2026 measurement energy cost second law holds",
+    "tinyfish（research_paper，2019 年起）: fundamental limits precision quantum measurement energy cost thermodynamic resource ideal projective measurement infinite review quantum control",
+    "lit.py arxiv: second law thermodynamics quantum feedback control demon；information to energy conversion generalized Jarzynski Toyabe；Landauer principle quantum experimental（按日期）；Observing a quantum Maxwell demon at work；ideal projective measurements infinite resource costs；thermodynamic cost quantum measurement precision limit（按日期）；Heisenberg limit quantum metrology noise review；Roadmap on quantum thermodynamics；Impact of information on quantum heat engines；编号 0710.0956、0809.4098",
+    "lit.py wiki: Maxwell's demon（称已有的实验版本都没有违反第二定律）；中文 麦克斯韦妖（没有成书后的内容）；arxiv: Maxwell demon thermodynamic cycle superconducting；Quan quantum thermodynamic cycles heat engines；Quan Wang Liu Sun Nori Maxwell（找原文文献 [5]）"
+  ],
+  "notes": "（1）待拍板的一类：第一条子问题的关键理论是 Sagawa 和 Ueda 2008 年的 Phys. Rev. Lett. 100, 080403（arXiv 2007 年 10 月）以及 2009 年的 102, 250602（arXiv 2008 年 9 月；期刊发表月份凭记忆是 2009 年 6 月，与成书大致同时），更早还有原文自己引的 Bennett 论证，以及原文作者小组 2005–2007 年关于量子热机循环的论文（文献 [5]，2006 年发表，研究麦克斯韦妖协助的奥托型量子热机；文献 [3]，2007 年发表，摘要写明把妖正确计入工作介质后不违反第二定律；两篇都只读了 arXiv 摘要）。若按今天有没有公认答案判，这条是 solved，整篇会变成 partially_solved（另一条是 open_direction）。（2）原文三句问话「对真正的微观世界麦克斯韦妖的作用如何，热力学第二定律是否仍然成立？」「是否会本质上改善量子热机的效率？」「可否通过信息的提取，改进各种人工系统对外做功的能力？」问的是同一件事（测量加反馈能带来什么、代价算在哪里），合成一条，不拆开。最后一句若单列，并按「首次实验演示」判，2010 年的实验在成书后，会是 solved；但原文把它列在「更基本的物理问题」里，问的是原理上可否，而原理上的答案成书前已有，所以没有用这个实验去抬整篇，只记作里程碑。「能量与信息的关系如何？」是这几问的总起，不单列。（3）没有单列的还有：Landauer 原理和摩尔定律的终结（原文当既成道理讲）；Scully 的相干热库热机看似超过卡诺效率（原文自己已给出三条解释）；末段黑洞、霍金辐射与纠缠（作为另一重要方面提及，没有提出具体的未决命题）。（4）精度极限一条只查了与测量和热力学代价有关的结果，没有系统综述量子计量学，所以 confidence 记 medium。（5）证据里标 arXiv 摘要的都没有读全文；年份写的是摘要所在预印本首版的年份，期刊年份写在标题里。"
+}

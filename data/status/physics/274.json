@@ -1,0 +1,109 @@
+{
+  "id": "physics-274",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "这是一篇介绍方法的短文：强相互作用在低能区太强，不能用逐级近似的办法算，于是把时空切成格点，在超级计算机上直接模拟，这就是格点量子色动力学。原文只说这一研究「将大大加深」人们对强相互作用的了解，没有提出可以判定做完没做完的问题，所以按研究方向记。成书后这个方向进展很大：中子与质子的微小质量差、K 介子衰变的一个老谜、μ 子磁矩中的强作用部分都已由格点算出，后者的精度约 0.9%，并被 2025 年的标准模型预言采用。没有解决的有：高密度物质的模拟仍受「符号问题」所困，衰变到多个粒子的情形还算不了或算得不准，夸克禁闭也还没有解析证明。",
+  "frontier": "基线：轻强子（质子、中子等）质量的第一次完全受控计算2008 年已发表（Science 322 卷），早于成书。成书后的里程碑：（1）2015 年发表的计算同时放进强作用和电磁作用，得出中子比质子重，以 5 个标准偏差区别于零，精度 0.3 MeV。（2）2020 年算出 K 介子衰变到两个 π 介子的振幅和直接 CP 破坏参数，与实验相符，说明「ΔI=1/2 规则」来自标准模型。（3）μ 子反常磁矩：2025 年的理论白皮书改用格点平均值（精度约 0.9%）作强作用真空极化项，标准模型预言随之上移，与实验不再有偏离。（4）常规化：各家结果由 FLAG 定期评审汇总，读到的是 2024 年版；粒子数据组 2026 年版说，轻的重子八重态质量已有完全受控的结果，而重子十重态共振、矢量介子共振和 η、η′ 还没有做到完全受控。（5）仍难的：有限重子密度的模拟受「符号问题」限制、尚不成熟；衰变到多个多粒子道的情形还没有系统的方法；许多原则上能算的量受计算资源所限。禁闭：格点数值上清楚看到夸克间的线性势，但还没有解析证明。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0906.3599",
+      "title": "Dürr et al.: Ab-initio Determination of Light Hadron Masses (Science 322, 1224, 2008)",
+      "year": 2009,
+      "quote": "Our results completely agree with experimental observations and represent a quantitative confirmation of this aspect of the Standard Model with fully controlled uncertainties.",
+      "supports": "基线：轻强子质量的完全受控计算（发表于 2008 年，arXiv 版 2009 年 6 月）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1406.4088",
+      "title": "Borsanyi et al.: Ab initio calculation of the neutron-proton mass difference (Science 347, 1452)",
+      "year": 2014,
+      "quote": "computed the neutron-proton mass-splitting with an accuracy of $300$ kilo-electron volts, which is greater than $0$ by $5$ standard deviations.",
+      "supports": "格点 QCD 加 QED 算出中子—质子质量差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.09440",
+      "title": "RBC/UKQCD: Direct CP violation and the ΔI=1/2 rule in K→ππ decay from the Standard Model (Phys. Rev. D 102, 054509)",
+      "year": 2020,
+      "quote": "The first agrees well with the experimental result of ${\\rm Re}(\\varepsilon'/\\varepsilon)=16.6(2.3)\\times 10^{-4}$.",
+      "supports": "「The first」指格点得出的 Re(ε′/ε)=21.7(2.6)(6.2)(5.0)×10⁻⁴；与实验相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.09440",
+      "title": "RBC/UKQCD: Direct CP violation and the ΔI=1/2 rule in K→ππ decay from the Standard Model (Phys. Rev. D 102, 054509)",
+      "year": 2020,
+      "quote": "demonstrates the Standard Model origin of this \"$ΔI = 1/2$ rule\" enhancement.",
+      "supports": "ΔI=1/2 规则来自标准模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.21476",
+      "title": "Aliberti et al.: The anomalous magnetic moment of the muon in the Standard Model: an update (Phys. Rept. 1143, 1)",
+      "year": 2025,
+      "quote": "the attainable precision of lattice-QCD calculations has increased substantially and allows for a consolidated lattice-QCD average of the LO HVP contribution with a precision of about 0.9%. Adopting the latter in this update has resulted in a major upward shift of the total SM prediction",
+      "supports": "μ 子磁矩的标准模型预言改用格点平均值，精度约 0.9%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.21476",
+      "title": "Aliberti et al.: The anomalous magnetic moment of the muon in the Standard Model: an update (Phys. Rept. 1143, 1)",
+      "year": 2025,
+      "quote": "which implies that there is no tension between the SM and experiment at the current level of precision.",
+      "supports": "改用格点结果后，理论与实验没有偏离。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.04268",
+      "title": "FLAG Review 2024",
+      "year": 2024,
+      "quote": "We review lattice results related to pion, kaon, $D$-meson, $B$-meson, and nucleon physics with the aim of making them easily accessible to the nuclear and particle physics communities.",
+      "supports": "格点结果由 FLAG 定期评审汇总。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The present status for light hadrons is that fully controlled results are available for the masses of the octet light baryons, while results with less than complete control are available for the decuplet baryon resonances, the vector meson resonances and the η and η",
+      "supports": "强子谱计算的现状：八重态重子已完全受控，共振态和 η、η′ 尚未（引文截在 η′ 的上标之前）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "suffer from a “sign problem”",
+      "supports": "上下文：有限化学势（高密度）下的模拟受符号问题所困，尚不成熟。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "While a systematic extension to decays with many multi-particle channels, e.g., hadronic B decays, has yet to be formulated",
+      "supports": "多个多粒子衰变道还没有系统的方法。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "there are many calculations that could be done in principle but are not yet mature due to limitations in computational resources.",
+      "supports": "许多计算受资源所限尚不成熟。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "title": "Lattice Quantum Chromodynamics (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "Confinement can be seen as a linearly rising potential between heavy quark and anti-quark in the absence of quark loops.",
+      "supports": "格点上看到禁闭：重夸克之间的线性势（不计夸克圈）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Color_confinement",
+      "title": "Wikipedia: Color confinement",
+      "year": 2026,
+      "quote": "There is not yet an analytic proof of color confinement in any non-abelian gauge theory.",
+      "supports": "禁闭还没有解析证明。"
+    }
+  ],
+  "searches": [
+    "tinyfish: lattice QCD review 2025 status achievements challenges hadron spectrum precision muon g-2 FLAG",
+    "lit.py arxiv --id: 0906.3599、1406.4088、2004.09440、2411.04268、2505.21476、2002.12347、2212.11107；lit.py arxiv: FLAG review 2024；confinement mechanism status review（按日期，无可用综述）",
+    "lit.py fetch: 粒子数据组 2025、2026 年版格点 QCD 综述（查 confinement、sign problem、resonance、exascale 等）",
+    "lit.py wiki: Lattice QCD；Color confinement；中文「格点量子色动力学」（落到「量子色動力學」条目）"
+  ],
+  "notes": "【为什么记研究方向】全文是方法介绍，结尾只有预期（「将大大加深我们对于强相互作用基本特性的了解」），没有可判定完成的目标。唯一带「难题」二字的是「这使得解释量子色动力学的低能区禁闭成为著名的世界难题」：它用来说明为什么需要非微扰方法，是动机，不单列（physics-262 对色禁闭也是这样处理的）。另一种读法：若把解释禁闭当成本篇的问题，整篇应记 question / unsolved；粒子数据组综述说格点「已证明 QCD 禁闭颜色」，指的是强耦合极限下的解析结果和连续极限的数值计算，不是连续理论的解析证明，所以那种读法下也不会是已解决。【基线】轻强子质量的计算（Science 322 卷，2008 年）早于成书，原文没有提到，不算成书后的进展。【没有展开的】格点上的部分子分布、核力、有限温度转变、胶球各有进展，部分子分布见 physics-019，本篇没有逐一核查；里程碑是挑选的，不是清点的全集。"
+}

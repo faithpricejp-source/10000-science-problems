@@ -1,0 +1,108 @@
+{
+  "id": "physics-176",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "单层石墨烯在载流子应当耗尽的那一点（狄拉克点）仍能导电，电导率约 4e²/h。原文问两件事：这个最小值从哪里来，那里的电子到底是扩展的还是局域的。第一件已有公认答案：真实样品里，附近的带电杂质把石墨烯分成一块块电子区和空穴区（「电子-空穴水洼」），载流子其实没有耗尽；所以最小值随样品而变，不是普适常数。第二件没有完全闭合：把水洼屏蔽或清除后，多个小组看到低温下变成绝缘，但这是不是安德森局域化，实验论文只说「相信」「很可能」，也有人提出别的解释。",
+  "subproblems": [
+    {
+      "name": "最小电导率的物理起源",
+      "statement": "石墨烯在狄拉克点的电导率为什么有一个约 4e²/h 的非零最小值？",
+      "posed": "目前对于石墨中电子是否处于扩展态，以及最小电导率的物理起源还没有定论，是一个需要进一步深入研究的难题。",
+      "status": "solved",
+      "progress": "答案是带电杂质造成的电子-空穴水洼：狄拉克点附近各处总有剩余载流子，最小电导率由这部分载流子决定，因而随杂质浓度变化，4e²/h 只是早期较脏样品的典型值。这个解释由 Adam、Das Sarma 等人在 2007 年提出（成书前，当时未成共识）。成书后的关键检验来自 2011 年曼彻斯特小组：用邻近的第二层石墨烯把水洼屏蔽掉，最小金属电导率就消失，电阻在低温下发散。此后作者以外的论文都把水洼当既成事实使用（斯坦福 2013 年、土耳其萨班哲大学 2021 年、印度科学理工学院 2025 年）。极干净、尺寸有限的样品则趋近另一个值 4e²/πh，来自弹道输运。"
+    },
+    {
+      "name": "狄拉克点附近的电子是扩展态还是局域态",
+      "statement": "零温下，二维石墨烯狄拉克点附近的电子处于扩展态还是局域态？",
+      "posed": "目前对于石墨中电子是否处于扩展态，以及最小电导率的物理起源还没有定论，是一个需要进一步深入研究的难题。",
+      "status": "unsolved",
+      "progress": "理论分类清楚，而且大体在成书前就有：不考虑电子相互作用时，杂质若能把电子从一个能谷散射到另一个能谷，电子最终总会局域化；若能谷对称性保持，势场无序反而使系统保持金属性。实验上，2011 年以来曼彻斯特、斯坦福、萨班哲大学的小组在水洼被屏蔽或样品很干净时都看到中性点变绝缘，2025 年曼彻斯特小组用近距离石墨栅极再次看到。但归因没有统一：曼彻斯特小组的说法是「相信」、「很可能」是安德森型；斯坦福小组测到幂律而非指数的温度依赖，归因于能谷对称性破缺，并写明对这种绝缘行为还缺乏完整理解。没有查到综述宣布实验问题已了结。"
+    }
+  ],
+  "frontier": "（1）最小电导率的来源已有共识：带电杂质引起的电子-空穴水洼。2011 年《现代物理评论》综述称，定量上可以接受的理论解在此前几年才出现。（2）局域化：2011、2013、2021、2025 年几组实验都在抑制水洼或引入短程杂质后看到绝缘行为，萨班哲大学的悬浮样品在 20 mK 时电导降到约 0.01e²/h。（3）2025 年，近距离石墨栅极把电荷不均匀性压低两个量级，到每平方厘米几个 10⁷。（4）相关但不同的一个量：2025 年《自然·物理》论文从电导和热导合起来提取出电子流体的「量子临界电导率」，约为 (4±1)e²/h，各器件一致；同一篇论文指出，直接测到的最小电导率明显不普适，随无序迅速增大。它不是原文问的最小电导率。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0705.1540",
+      "title": "Adam, Hwang, Galitski, Das Sarma: A self-consistent theory for graphene transport（PNAS 2007）",
+      "year": 2007,
+      "quote": "We find that, contrary to common perception, these properties are not universal but depend on the concentration of charged impurities",
+      "supports": "水洼/带电杂质解释的提出（成书前）：最小电导率不普适，随杂质浓度变化。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1003.4731",
+      "title": "Das Sarma, Adam, Hwang, Rossi: Electronic transport in two-dimensional graphene（Rev. Mod. Phys. 83, 407；综述，作者即理论提出者）",
+      "year": 2010,
+      "quote": "An acceptable and reasonably quantitatively successful theoretical solution of the minimum conductivity problem has only emerged in the last couple of years, where the theory has to explicitly incorporate carrier transport in the highly inhomogeneous electron-hole landscape of extrinsic graphene",
+      "supports": "理论一方的综述：最小电导率问题已有定量上可接受的解，关键是电子-空穴不均匀分布。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1107.0115",
+      "title": "Ponomarenko, Geim, Zhukov, Jalil, Morozov et al.: Tunable metal-insulator transition in double-layer graphene heterostructures（Nature Physics 7, 958）",
+      "year": 2011,
+      "quote": "the adjacent layer no longer exhibits a minimum metallic conductivity at the neutrality point, and its resistivity diverges at low temperatures.",
+      "supports": "关键检验：屏蔽水洼后，最小金属电导率消失。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1107.0115",
+      "title": "Ponomarenko, Geim, Zhukov, Jalil, Morozov et al.: Tunable metal-insulator transition in double-layer graphene heterostructures（Nature Physics 7, 958）",
+      "year": 2011,
+      "quote": "We believe that the observed localization is intrinsic for neutral graphene with generic disorder if metallic electron-hole puddles are screened out.",
+      "supports": "对局域化的归因，作者用的是「相信」。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2006.11797",
+      "title": "Yanik, Sazgari, Canatar, Vaheb, Kaya: Strong localization in suspended monolayer graphene by intervalley scattering（Phys. Rev. B 103, 085437）",
+      "year": 2021,
+      "quote": "it is the saturated carrier density around the Dirac point due to the presence of electron-hole puddles that determines the minimum of conductance in graphene.",
+      "supports": "独立小组把水洼决定最小电导当作既成事实使用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.11797",
+      "title": "Yanik, Sazgari, Canatar, Vaheb, Kaya: Strong localization in suspended monolayer graphene by intervalley scattering（Phys. Rev. B 103, 085437）",
+      "year": 2021,
+      "quote": "A gate induced insulating behavior at zero magnetic field is observed in a high mobility suspended monolayer graphene near the charge neutrality point.",
+      "supports": "悬浮单层石墨烯在中性点附近变绝缘，作者归因于谷间散射。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.03193",
+      "title": "Majumdar, Chadha, Pal, Gugnani, Ghawri et al.: Universality in quantum critical flow of charge and heat in ultra-clean graphene（Nature Physics 2025）",
+      "year": 2025,
+      "quote": "clearly non-universal and increases rapidly with disorder",
+      "supports": "2025 年：测到的最小电导率明显不普适，随无序增大（原句主语是 σ_min）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1209.6364",
+      "title": "Amet, Williams, Watanabe, Taniguchi, Goldhaber-Gordon: Insulating behavior at the neutrality point in dual-gated, single-layer graphene（Phys. Rev. Lett. 110, 216601）",
+      "year": 2013,
+      "quote": "indicating that the insulating behavior we observe at zero magnetic field is a result of broken valley symmetry. Finally we discuss the possible origins of this effect.",
+      "supports": "斯坦福小组对中性点绝缘行为给出不同的归因。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.21997",
+      "title": "Domaretskiy, Wu, Nguyen, Hayward, Babich et al.: Proximity screening greatly enhances electronic quality of graphene（Nature 644, 646；含补充材料）",
+      "year": 2025,
+      "quote": "indicates a metal-insulator transition, probably of Anderson type, as previously observed in double-layer graphene heterostructures",
+      "supports": "2025 年：超干净石墨烯低温下在中性点变绝缘，「很可能」是安德森型。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.27341",
+      "title": "Brouwer, Foster, Pixley et al.: Disordered Dirac-Weyl Fermions（综述，arXiv:2612.27341）",
+      "year": 2026,
+      "quote": "including intervalley scattering) always Anderson localizes",
+      "supports": "2026 年 12 月综述：只要有谷间散射，只保留时间反演对称的石墨烯在大尺度上总会安德森局域化（不计相互作用；引文因双栏交错截断）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id / fetch: 1003.4731、1007.2849（Peres 综述）、1107.0115、1209.6364、2006.11797、2501.03193、2507.21997、2612.27341、0705.1540",
+    "lit.py arxiv: graphene minimum conductivity Dirac point（429 限流，未返回结果）",
+    "lit.py search: graphene minimum conductivity charge puddles（2010 年起）；石墨烯 最小电导率（2010 年起）。OpenAlex 限流，退到 Crossref，没有可用结果",
+    "tinyfish（research_paper，2010 年起）: graphene minimum conductivity Dirac point electron-hole puddles charged impurity origin settled review localization",
+    "tinyfish（research_paper，2024 年起）: graphene charge neutrality minimum conductivity hydrodynamic Dirac fluid quantum critical conductivity 2024 2025 2026",
+    "tinyfish（research_paper，2024 年起）: Universality in quantum critical flow of charge and heat in ultraclean graphene",
+    "tinyfish（research_paper，2012 年起）: origin of graphene minimum conductivity charge puddles hBN neutrality point insulating Amet Goldhaber-Gordon",
+    "tinyfish（research_paper，2019 年起）: Anderson localization graphene Dirac point theory review intervalley scattering experiment"
+  ],
+  "notes": "二审情况（2026-12-25）：Gemini、Kimi 都把第二条（扩展态还是局域态）也判已解决，理由是无序对称类的理论分类加上 2011–2025 年几组屏蔽水洼后变绝缘的实验。这里暂时维持未解决：那套理论分类 2006–2008 年就有（成书前，原文作者知道仍说没有定论）；成书后的实验归因并不统一，曼彻斯特组写「We believe」「probably of Anderson type」，斯坦福组归因于能谷对称性破缺并说只是讨论可能的起源；说「总会安德森局域化」的综述是 2026 年 12 月刚贴出的预印本，只管不计相互作用的情形。两家同向，这一条改判的可能性不小，等联网的第三家（GPT）再定；若改，整篇变为已解决。\n整篇的「部分解决」只靠「最小电导率的物理起源」一条。它算原文自己提出的未决问题：题目就是「电导率极小问题」，结尾句明说「最小电导率的物理起源还没有定论」，与电子是否扩展并列，不是背景或里程碑。成书时的基线：水洼解释由 Adam 等人 2007 年提出（arXiv 2007 年 5 月，PNAS 同年），原文没有提到，只引了相近的长程带电杂质散射计算（Nomura、MacDonald 2007）并说没有确定值；记 solved 依据的是成书后的屏蔽实验（2011 年）和作者以外多个小组的沿用，不是把 2007 年的理论当成书后的进展。《现代物理评论》综述的作者就是理论提出者，不能单独当作外部确认，所以另用了 Yanik 等 2021 年和 Majumdar 等 2025 年的原话。第二条记 unsolved 是取保守一边：若把 2026 年综述的理论分类和几组绝缘实验合起来看，也可以主张已基本回答（真实石墨烯有谷间散射，最终局域化），但实验归因仍是「很可能」，且综述那一句只针对不计相互作用的情形。原文引用的 Herbut 等人「源于电子-电子相互作用」的说法，没有查到成为主流解释的证据。Nature 2025 年论文网页 503，读的是 arXiv 版。"
+}

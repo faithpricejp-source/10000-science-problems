@@ -1,0 +1,114 @@
+{
+  "id": "physics-104",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这篇问的是：低频声音（尤其是水下 1000 赫兹以下）波长很长，按老办法要用几米厚的材料才吸得掉、挡得住，能不能用很薄的材料在一段较宽的频率上做到。到 2026 年仍没有解决：当年一篇船舶降噪综述写明，1 千赫以下的宽频高效吸声「仍是亟待攻克的技术难点」。成书后弄清了一条底线：吸声频带定了，材料厚度就有一个由因果律决定的最小值，空气中和水下几千赫以上的样品都已做到接近这个最小值。原文还说「小结构为什么能控制大波长」的机理不很清楚；这一点现在有通行的解释，但主要工作在 2000–2009 年就已发表，不算成书后的进展。",
+  "subproblems": [
+    {
+      "name": "低频、宽带的吸声和隔声（水中 1000 Hz 以下）",
+      "statement": "原文：现有的黏弹损耗、波型转换与散射、共振吸收三种机理都难以解决低频、宽带吸声，必须寻求新的机理和实现途径；局部共振型材料隔声虽强，却只在有限的窄带上有效，离实用还远。",
+      "posed": "上述任何一种吸声机理都难以解决低频、宽带吸声问题",
+      "status": "unsolved",
+      "progress": "有了新办法，频段还没全到位。（1）理论底线：2016–2017 年 Yang、Sheng 等由因果律给出吸声频谱与最小厚度的关系，并在空气中做出 12 厘米厚、约 400 赫兹以上近乎全吸收的结构（理论最小值 11.5 厘米）。（2）水下：2021–2022 年 Qu 等的样品平均厚 8.9 毫米，在 4–20 千赫高吸收，也接近最小厚度，但频段远高于 1000 赫兹。（3）往低频走：据 2026 年综述，十二振子结构在 0.5 兆帕水压下 600 赫兹–2 千赫的吸声系数可达 0.78；2026 年 9 月一篇预印本用理论和有限元计算给出约 5 厘米厚、409 赫兹到至少 2000 赫兹吸收率高于 0.9 的设计。（4）隔声：2026 年普渡大学的可折叠材料在水下 1.5–15 千赫平均降噪约 29 分贝，仍不到 1000 赫兹以下。同一篇综述的结论是 1 千赫以下宽频高效吸声仍待攻克，而且多数测试只用小试样、只测正入射。"
+    },
+    {
+      "name": "局部共振结构「小尺度控制大尺度」的物理机理",
+      "statement": "原文：局部共振型周期结构用毫米级的单元控制几十厘米波长的声波，其物理机理仍然不是非常清楚。",
+      "posed": "特别是局部共振型周期结构“小尺度”(空间周期)控制“大尺度”(低频声波波长)的物理机理仍然不是非常清楚。",
+      "status": "unsolved",
+      "progress": "这里记未解决，是指没有查到成书之后才闭合它的结果，不是说今天仍没有答案。通行的解释是：单元的共振频率只由自身的质量和恢复力决定，所以对应的波长可以比单元大几个数量级；在共振附近，等效质量密度变成负值，声波传不过去。前半见于综述，后半的解析模型由提出者小组在 2005 年发表；2026 年的综述把负等效质量密度形成机理的系统阐明归到 Huang 等 2009 年的论文。这些都在成书前或与成书同时。"
+    }
+  ],
+  "frontier": "（1）厚度底线：因果律给出一定吸声频带所需的最小厚度，空气中 12 厘米（最小值 11.5 厘米）、水下 8.9 毫米（最小值 8.2 毫米）的样品都接近它。（2）水下频段：实测宽带吸声做到 4–20 千赫；多振子耦合把 600 赫兹–2 千赫的吸声系数做到 0.78；409–2000 赫兹、厚约 5 厘米的设计目前只有计算结果。（3）隔声：水下 1.5–15 千赫平均降噪约 29 分贝。（4）机理：负等效质量密度的解释已是通行说法，2000–2009 年间形成。（5）还缺：1 千赫以下的宽频高效吸声、高静水压下性能不衰减、斜入射性能，以及大尺寸试样在接近真实海洋环境下的测试。",
+  "evidence": [
+    {
+      "url": "https://www.sciengine.com/doi/10.19693/j.issn.1673-3185.05011",
+      "title": "Huang W. 等: Acoustic metamaterials for ship vibration and noise control: progress and future prospects（中国舰船研究，综述，正文为中文）",
+      "year": 2026,
+      "quote": "在低频段（尤其1 kHz以下）实现宽频高效吸声，仍是亟待攻克的技术难点。",
+      "supports": "2026 年综述：原文主问题仍未解决。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.19693/j.issn.1673-3185.05011",
+      "title": "Huang W. 等: Acoustic metamaterials for ship vibration and noise control: progress and future prospects（中国舰船研究，综述，正文为中文）",
+      "year": 2026,
+      "quote": "600 Hz～2 kHz频带吸声系数可达0.78",
+      "supports": "多振子强耦合结构在 0.5 MPa 静水压下的低频吸声指标。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/10.19693/j.issn.1673-3185.05011",
+      "title": "Huang W. 等: Acoustic metamaterials for ship vibration and noise control: progress and future prospects（中国舰船研究，综述，正文为中文）",
+      "year": 2026,
+      "quote": "系统阐明了负等效质量密度的形成机理及其波动表征方式，为深入理解局域共振型声学超构材料奠定了理论支撑。",
+      "supports": "作者以外的综述把机理的阐明归到 Huang 等 2009 年的工作（所引句的主语为「Huang等[21]」，上文写明是 2009 年）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.1068833/full",
+      "title": "Zhu 等: A review of underwater acoustic metamaterials for underwater acoustic equipment (Front. Phys.)",
+      "year": 2022,
+      "quote": "Due to the limitation of the inherent characteristics of the local resonance theory, the sound absorption band of SAM is narrow and the sound absorption capacity for underwater use scenarios still needs to be improved.",
+      "supports": "局部共振吸声材料频带窄的问题在 2022 年仍在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.09561",
+      "title": "Yang, Chen, Fu, Sheng: Optimal Sound Absorbing Structures (arXiv:1609.09561；Mater. Horiz. 2017)",
+      "year": 2016,
+      "quote": "we have realized a 12 cm-thick structure that exhibits broadband, near-perfect flat absorption spectrum starting at around 400 Hz. From the causal relation, the calculated minimum sample thickness is 11.5 cm for the observed absorption spectrum.",
+      "supports": "因果律给出的最小厚度，以及接近该厚度的空气声宽带吸声结构。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.02075",
+      "title": "Qu 等: Underwater metamaterial absorber with impedance-matched composite (arXiv:2111.02075；Sci. Adv. 2022)",
+      "year": 2021,
+      "quote": "an underwater acoustic absorber exhibiting high absorption from 4 to 20 kHz, measured in a 5.6m times 3.6m water pool with the time-domain approach.",
+      "supports": "水下宽带吸声的实测频段是 4–20 kHz，高于原文说的 1000 Hz。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2609.07171",
+      "title": "Duan, Peng, Qian, Lu: Boundary-induced medium mapping enables air-equivalent acoustic propagation and perfect absorption in water (arXiv:2609.07171)",
+      "year": 2026,
+      "quote": "Both analytical predictions and fully coupled acoustic–structure FE simulations confirm the broadband performance.",
+      "supports": "409–2000 Hz 的宽带设计由解析模型和有限元仿真支持，未见实验。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/3j5q-66c3",
+      "title": "Zhang 等: Foldable acoustic metamaterial for underwater broadband low-frequency noise mitigation (Phys. Rev. Applied 25, 024029)",
+      "year": 2026,
+      "quote": "an average insertion loss of 29.108 dB and a maximum noise reduction of 60.362 dB across the predicted band gap from 1.5 to 15 kHz over more than three octaves.",
+      "supports": "水下宽带隔声的实测指标，频段在 1.5 kHz 以上。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4771441",
+      "title": "Ma, Sheng: Acoustic metamaterials: From local resonances to broad horizons (Sci. Adv. 2, e1501595，综述)",
+      "year": 2016,
+      "quote": "Because the resonant frequency of a unit depends only on its inertia (for example, the mass) and the restoring force (for example, that of the spring), the relevant wavelength at the resonant frequency can be orders of magnitude larger than the physical dimension of the resonant unit.",
+      "supports": "「小尺度控制大尺度」的通行解释（作者之一是局部共振材料的提出者）。"
+    },
+    {
+      "url": "https://doi.org/10.1103/physrevb.71.014103",
+      "title": "Liu, Chan, Sheng: Analytic model of phononic crystals with local resonances (Phys. Rev. B 71, 014103，摘要)",
+      "year": 2005,
+      "quote": "We show that the effective mass densities can turn negative close to the local resonances.",
+      "supports": "负等效质量密度的解析模型，成书前已发表。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/11/1/013003",
+      "title": "Huang, Sun: Wave attenuation mechanism in an acoustic metamaterial with negative effective mass density (New J. Phys. 11, 013003)",
+      "year": 2009,
+      "quote": "most of the work done by the external force on the lattice system is stored by the internal mass if the forcing frequency is close to the local resonance frequency.",
+      "supports": "2009 年 1 月从能量角度说明衰减机理，与成书同时。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起）: underwater low-frequency broadband sound absorption metamaterials review challenge remains subwavelength thickness",
+    "tinyfish（research_paper，2012 年起）: locally resonant sonic materials physical mechanism negative effective mass density review acoustic metamaterials low frequency attenuation mass density law",
+    "tinyfish（research_paper，2017 年起）: causality constraint minimum thickness broadband sound absorption low frequency underwater absorber causal-optimal",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: low-frequency broadband underwater sound absorption insulation metamaterial below 1000 Hz hydrostatic pressure 2025 2026 review remaining challenges",
+    "tinyfish: Ma Sheng Acoustic metamaterials: From local resonances to broad horizons 全文；energy cycle mechanism negative effective mass density locally resonant…",
+    "lit.py arxiv: optimal sound-absorbing structures causality；underwater sound absorption low-frequency broadband；causality underwater sound absorption 等",
+    "lit.py search: Analytic model of phononic crystals with local resonances；negative effective mass density acoustic metamaterials Huang Sun（多次被限流，退到 Crossref）"
+  ],
+  "notes": "二审情况（2026-12-25）：Gemini、Kimi 盲审都把机理一条判已解决、整篇判部分解决。两家举的关键工作（Liu、Chan、Sheng 2005 年，Huang、Sun 2009 年）与本记录相同，都不晚于成书，分歧只在「成书前就有的答案算不算」；按本仓库的先例（见下面第 1 点）维持未解决，这个判法是否合适已列入待用户拍板的事项。Kimi 另把吸声一条判部分解决，依据是 Zhang 与 Cheng 2021 年的水下超薄吸声体（Int. J. Mech. Sci. 210, 106732）：据 Kimi 转述，415 赫兹吸声系数超过 0.97、厚度为波长的 1.7%，优化后 500–2000 赫兹超过 0.9，有实验验证。这篇的题录在 Crossref 核过属实，摘要和正文没读到（出版社页面和学校页面都被拦），数字未经核实，所以没有写进进展和证据；按「特例演示只算进展」，即使属实也不改判。1) 机理一条拿不准怎么判，取舍如下。今天的综述和通行做法都已把「局部共振加负等效质量密度」当既成知识，单看这一点该记 solved；但解释的来源都不晚于成书：Liu 等 2000 年（Science，原文自己引了）、Liu、Chan、Sheng 2005 年（PRB 71, 014103），以及 Huang、Sun 2009 年 1 月（New J. Phys. 11, 013003）和 Huang、Sun、Huang 2009 年（Int. J. Eng. Sci.，网上 DOI 为 2008.12），后两篇与成书同时。没有查到成书后的哪项结果被当作闭合它的关键。按「成书前已有的结果不算成书后的进展」以及 physics-013、088、100 的先例记 unsolved，不拿它把整篇抬成部分解决。如果复审认为应按今天有没有公认解释来判，这一条改 solved，整篇随之变为 partially_solved，且只靠这一条撑着。整篇可信度因此记中。2) 「只是在某些有限频率的窄带上，频带有限」「对低频声的吸收必须寻求新的机理和实现途径」「一直是……尚未解决的难题」都是同一主问题的表现，并进第一条。3) 因果律最小厚度是新的理论约束，说明「任意薄」做不到，但没有给出 1000 Hz 以下的实用材料，所以算进展，不算解决。4) 十二振子结构（综述文献 [67]，Gu 等）的数字转引自 2026 年综述，没有读原文。5) 2026 年 9 月预印本的 409–2000 Hz、α>0.9 和约 5 厘米厚读自 ar5iv 正文；没有看到实验，也未经同行评审。另有 2026 年 12 月的预印本（arXiv:2612.31263）用假想的材料参数算出 100 Hz–10 kHz 近乎全吸收，属数值设计，没有写进进展。6) NSR 2023、Science 官网、JASA 2026 等页面被拦，没有读到。"
+}

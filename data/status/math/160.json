@@ -1,0 +1,67 @@
+{
+  "id": "math-160",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "一类描述波传播的方程组，光滑的解有时会在有限时间内「破裂」。原文问：当破裂是由方程组的特征向量（而不是波速）随解变化引起的，能不能把会破裂和永不破裂的情形完全分开，这种破裂又有什么本质特点。到 2026 年底没有查到完整的分类。成书后只有针对特殊结构方程组的部分结果；2026 年有一份由 AI 系统完成的稿件宣布，波速全是常数时也可能出现「解本身有界、导数却趋于无穷」的破裂，与原文列举的特点不同，但还没有见到同行确认。",
+  "searches": [
+    "lit.py search（限流，退到 Crossref）: Singularity caused by eigenvectors for quasilinear hyperbolic systems；Mechanism of singularity formation … linearly degenerate characteristic fields Qu；Blow-up of periodic solutions to linearly degenerate quasilinear hyperbolic systems；blow-up linearly degenerate hyperbolic system constant characteristic speeds eigenvectors",
+    "lit.py arxiv: linearly degenerate hyperbolic system blow-up large data；quasilinear hyperbolic systems constant eigenvalues blow-up；gradient blow-up hyperbolic conservation laws Majda；totally linearly degenerate gradient estimate counterexample（都是 0 条，其间有限流）",
+    "tinyfish: singularity caused by eigenvectors, Li Ta-tsien, Liu Fagui, ODE singularity",
+    "tinyfish（2024 年起）: constant eigenvalues strictly hyperbolic large data blow-up, dependence of eigenvectors, Jeffrey example, classification",
+    "tinyfish: totally linearly degenerate, Majda conjecture, counterexample, one space dimension",
+    "tinyfish（2011 年起）: Peng Qu ODE singularity, singularity caused by eigenvectors",
+    "tinyfish（2019 年起）: caused by eigenvectors, constant characteristics, complete classification（0 条）",
+    "tinyfish: Li Ta-tsien, Mechanism of the formation of singularities, IJNAM 2009",
+    "lit.py show: OpenAI 数学成果目录，没有相关条目"
+  ],
+  "evidence": [
+    {
+      "url": "https://global-sci.com/ijnam/article/view/9930",
+      "title": "T. Li, Mechanism of the Formation of Singularities for Quasilinear Hyperbolic Systems, IJNAM 6(3)",
+      "year": 2009,
+      "quote": "the mechanism and the character of the formation of singularities caused by eigenvalues or (and) eigenvectors, respectively, will be discussed for 1-D quasilinear hyperbolic systems",
+      "supports": "原文作者 2009 年 8 月发表的文章讨论同一问题，摘要没有说已得到完全分类。"
+    },
+    {
+      "url": "https://ejde.math.txstate.edu/Volumes/2005/124/abstr.html",
+      "title": "W. Neves, D. Serre, Ill-posedness of the Cauchy problem for totally degenerate system of conservation laws",
+      "year": 2005,
+      "quote": "does not exist global smooth solution for any 2X2 totally degenerated system of conservation laws",
+      "supports": "成书前已知：特征全部线性退化的方程组也会没有整体光滑解。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.36492",
+      "title": "M. Gao, Y. Lu, F. Tao, H. Yin, A counterexample to 3D Majda conjecture",
+      "year": 2026,
+      "quote": "a uniform bound on the solution itself over a finite time interval can control its first derivatives",
+      "supports": "2026 年 12 月的稿件综述一维情形时，仍只列出带特殊分块结构的方程组的结果（引李大潜等 2008、2009 年的文章）。"
+    },
+    {
+      "url": "https://github.com/BermudaScope-AI/MajdaGradientBlowup",
+      "title": "BermudaScope-AI, MajdaGradientBlowup（稿件与 Lean 形式化的仓库说明）",
+      "year": 2026,
+      "quote": "Even when all characteristic speeds are constant, the solution can stay in a fixed compact set while its spatial gradient becomes unbounded in finite time.",
+      "supports": "宣布构造出特征值全为常数、解有界而导数无界的例子；这是仓库自己的说法。"
+    }
+  ],
+  "frontier": "查到的结果都只管特殊情形。李大潜、彭跃军、杨永富、周忆（2007 年网上发表）和李大潜（2009 年）对具有特定分块结构的线性退化方程组，证明解本身有界就能控制一阶导数；瞿鹏 2011、2012 年有几篇论文继续讨论分块线性退化方程组和周期初值下的破裂。2026 年 BermudaScope 仓库宣布，对一般的有界 C¹ 初值，这种控制不成立，即使特征值全是常数。没有查到哪篇文章给出特征向量「会」与「永不会」引发奇性的一般判别条件。",
+  "subproblems": [
+    {
+      "name": "按是否引发奇性对特征向量作完全分类",
+      "statement": "给出特征向量对 u 的依赖性的完全分类：哪些会使 Cauchy 问题的 C¹ 解在有限时间内产生奇性，哪些使它永不产生奇性？",
+      "posed": "怎样的特征向量会导致 Cauchy 问题 $C^1$ 解的奇性形成, 而怎样的特征向量使相应的 Cauchy 问题永不产生奇性?",
+      "status": "unsolved",
+      "progress": "没有查到完全分类，也没有查到文献宣布得到了它。已有的是个别例子和特殊类型方程组的充分条件，例如带分块结构的线性退化方程组。"
+    },
+    {
+      "name": "特征向量引发的奇性的本质特性",
+      "statement": "由特征向量引发的奇性具有什么本质上的特性？",
+      "posed": "由特征向量引发的奇性具有什么本质上的特性？",
+      "status": "open_direction",
+      "progress": "这是求认识的问题，没有明确的完成标准。原文从 Jeffrey 的例子总结出「解本身与导数同时无界」等特点。2026 年 BermudaScope 仓库宣布了一个特征值为常数、解始终有界而导数无界的例子；若成立，「解本身无界」就不是这类奇性的普遍特点。仓库的 Lean 部分把四条分析结果当作输入，不是完整的形式化，也没有查到同行评审。"
+    }
+  ],
+  "notes": "第二问没有可判定的完成标准，记为开放方向；第一问的「完全的分类」有明确判据（给出充分必要条件），记为未解决，整篇随它。\nBermudaScope 的结果不记为已宣布解决：仓库页面上只见「mathematicians used BermudaScope」，没有具名作者；页面写明数学推导和证明全部由该 AI 系统完成；Lean 证明带四条外部输入；而且它只给出一个例子，没有回答完全分类。稿件 PDF 没有打开，它的方程组是否满足原文的严格双曲条件没有核对。\n核查者自己的推断，未经人核对：它用的初值类（有界 C¹）与原文的初值类一致，所以若其方程组严格双曲，它与原文总结的特点 (3) 直接相关。\nGao 等人的稿件 2026 年 12 月 22 日才贴出，讲的是三维 Majda 猜想，这里只用它引言里对一维结果的叙述，不用它的主要结论。\n「没有完全分类」是检索没有查到，不是有近年文献明说仍未解决，因此把握程度只给中等。\n瞿鹏的几篇论文只见到题目和书目信息，正文没有读到。没读到的页面：sciencedirect.com（403）、onlinelibrary.wiley.com 的一篇（403）、zbmath.org（403），阅读接口当日额度用完；arXiv 接口间歇限流，arXiv 检索 0 条不能当作没有论文。"
+}

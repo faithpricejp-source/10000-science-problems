@@ -1,0 +1,99 @@
+{
+  "id": "math-118",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "任取一个正整数，是奇数就乘 3 加 1，是偶数就除以 2，这样反复做下去，是不是总会到 1？这就是 3n+1 猜想（又称考拉兹猜想）。原文介绍了把它改写成复变函数问题的两条路。到 2026 年底猜想仍没有被证明，也没有反例。成书后最重要的进展是陶哲轩证明「几乎所有」的起点都会降到很小的数；计算机已验证到 2 的 71 次方；如果存在另外的循环，它必须极长。复变函数这条路上，Opfer 2011 年宣布过一个证明，一个月左右就因论证不完整撤回。",
+  "subproblems": [
+    {
+      "name": "3n+1 猜想",
+      "statement": "设 f(n)=3n+1（n 为奇数）、f(n)=n/2（n 为偶数）。对每个正整数 n，存在正整数 k 使 f 的 k 次迭代 f^{∘k}(n)=1。",
+      "posed": "对于函数 $f$，有如下既有趣而又长期悬而未决的困难问题。",
+      "status": "unsolved",
+      "progress": "仍然开放。陶哲轩（2019 年预印本，Forum Math. Pi 2022）证明：对任何趋于无穷的函数 F，在对数密度意义下几乎所有 n 的轨道最小值不超过 F(n)。Barina 2025 年发表的计算验证到 2^71。复分析路线：Opfer 2011 年的证明宣告同年 6 月 17 日撤回；Efrem 2025 年把 Berg–Meinardus 的函数方程推广到更一般的映射和高维，并写明猜想仍未解决。"
+    },
+    {
+      "name": "没有非平凡循环",
+      "statement": "3n+1 函数在正整数上只有一个周期循环 {4,2,1}。原文转述 Eliahou 的充分条件：方程 (3+1/n_1)…(3+1/n_s)=2^p（n_i 为两两不同的正奇数）只有平凡解 s=1、p=2、n_1=1 时，这一结论成立。",
+      "posed": "解的状况是一件极为困难的事情",
+      "status": "unsolved",
+      "progress": "仍然开放。Hercher（2023 年发表）证明非平凡循环至少有 92 个局部极小点；按 Barina 验证到 2^71 的结果，非平凡循环的长度至少是 355504839929。两者都只是把可能的循环推得更长，没有排除它。"
+    }
+  ],
+  "frontier": "（1）几乎所有起点：陶哲轩的定理（Forum Math. Pi 2022）说，几乎所有轨道会降到任意慢增长的界以下，但「几乎所有」不是「所有」，也不保证到 1。（2）计算验证：Barina 2025 年发表的结果到 2^71，这时非平凡循环的长度下界升到 355504839929。（3）循环：Hercher 证明局部极小点不超过 91 个的非平凡循环不存在。（4）复变函数路线：Berg–Meinardus 的函数方程仍只是等价改写；Opfer 2011 年据此宣布的证明因一处论证不完整而撤回；Berg 与 Opfer 2013 年把方法用到负的起点；Efrem 2025 年把函数方程推广到一般的同类映射。整函数迭代路线：2026 年 11 月一份预印本证明，换用另一个整函数插值时，每个整数循环都是吸引循环，但写明「每个正整数是否都落入平凡循环的吸引区域」仍未解决。网上常见自称证明全猜想的稿件，没有查到一份得到确认。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1909.03562",
+      "title": "Tao: Almost all orbits of the Collatz map attain almost bounded values (arXiv:1909.03562; Forum Math. Pi 10 (2022), e12)",
+      "year": 2019,
+      "quote": "for almost all $N \\in \\mathbb{N}+1$ (in the sense of logarithmic density)",
+      "supports": "成书后最强的「几乎所有」结果：对任何趋于无穷的 f，几乎所有 N 的轨道最小值不超过 f(N)。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+      "title": "Barina: Improved verification limit for the convergence of the Collatz conjecture (J. Supercomputing, 2025)",
+      "year": 2025,
+      "quote": "The conjecture has never been proven. There is, however, experimental evidence and heuristic arguments that support it.",
+      "supports": "2025 年评审论文写明猜想从未被证明。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0",
+      "title": "Barina（同上）",
+      "year": 2025,
+      "quote": "This is the moment when the length of a non-trivial cycle rises to 355 504 839 929",
+      "supports": "验证到 2^71 之后，非平凡循环的长度下界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.00406",
+      "title": "Hercher: There are no Collatz-m-Cycles with m≤91 (arXiv:2201.00406; J. Integer Seq. 26 (2023), 23.3.5)",
+      "year": 2022,
+      "quote": "In this paper, we prove $m \\geq 92$.",
+      "supports": "m 是非平凡循环中局部极小点的个数；循环问题的最新下界。"
+    },
+    {
+      "url": "https://preprint.math.uni-hamburg.de/public/papers/hbam/hbam2011-09.pdf",
+      "title": "Opfer: An analytic approach to the Collatz 3n+1 Problem（汉堡大学预印本 2011-09，作者 2011-06-17 加注）",
+      "year": 2011,
+      "quote": "Thus, the statement “that the Collatz conjecture is true” has to be withdrawn, at least temporarily.",
+      "supports": "沿原文介绍的 Berg–Meinardus 函数方程路线宣布的证明，由作者自己撤回。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.06736",
+      "title": "Efrem: Functional Equations for Generalized Collatz Dynamics (arXiv:2510.06736)",
+      "year": 2025,
+      "quote": "rather than proving or disproving the Collatz conjecture, which nevertheless remains unsolved",
+      "supports": "复分析路线的最新工作写明猜想仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.06736",
+      "title": "Efrem（同上）",
+      "year": 2025,
+      "quote": "A similar complex-analytic approach was followed by Berg and Opfer [4] to investigate the shortened 3n + 1 problem for nonpositive starting values.",
+      "supports": "该文 1.1 节回顾复分析路线：Berg–Meinardus 的等价命题之后，Berg 与 Opfer 2013 年处理的是负的起点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.11641",
+      "title": "Dağlı 等: Spectral Stability, Fatou Basin Contraction, and Machine-Checked Multipliers in Holomorphic Extensions of Generalized Syracuse Dynamics (arXiv:2611.11641)",
+      "year": 2026,
+      "quote": "leaving open whether every $n_0 \\in \\mathbb{N}^+$ lies in",
+      "supports": "2026 年 11 月的整函数迭代路线预印本，自己写明关键一步仍开放。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+      "title": "Wikipedia: Collatz conjecture",
+      "year": 2026,
+      "quote": "but no general proof has been found",
+      "supports": "条目 2026 年仍写没有一般证明。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Collatz conjecture",
+    "lit.py arxiv: Collatz conjecture；Collatz holomorphic；Collatz holomorphic dynamics；Collatz functional equations analytic；Collatz m-cycles；3x+1 problem cycles length lower bound（均按日期排序，看到 2026-12）；--id 1909.03562",
+    "tinyfish（2026-06-01 之后）: Collatz conjecture proof 2026 verified Lean OR counterexample OR \"remains open\"",
+    "tinyfish: Berg Meinardus functional equation Collatz problem Opfer gap in proof withdrawn incomplete",
+    "tinyfish（research_paper，2022 年起）: Collatz conjecture verification limit 2^71 Barina nontrivial cycle length lower bound",
+    "tinyfish（research_paper，2010 年起）: Letherman Schleicher Wood 3n+1 problem entire function wandering domain"
+  ],
+  "notes": "子问题取舍：Berg–Meinardus 的函数方程命题与猜想等价，并入第一条；末段「如果能证明存在整函数 h(z)……那么由此可推出 3n+1 猜想成立」是条件句，也并入第一条，不单列。循环一条单列，因为原文专门说弄清那个方程的解「是一件极为困难的事情」。\n此条按「有没有非平凡循环」判未解决。没有查 Eliahou 原文是怎样写的。\n原文「收敛到 1」按收敛到循环 {1,2} 理解。\n\nHamburg 预印本的撤回日期为 2011-06-17，预印本编号标 2011 年 5 月。Berg–Opfer 2013 年论文只见到题录和检索摘录，frontier 里提到它依据 Efrem 论文 1.1 节的介绍。\nDağlı 等的预印本贴出约七周，未经评审，只作近况引用。Lean 相关的博客和网页稿没有一份声称证完全猜想，或没有得到确认，未列入证据。"
+}

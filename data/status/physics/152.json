@@ -1,0 +1,128 @@
+{
+  "id": "physics-152",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文要的是：对水溶液里的真实蛋白质，不用可调参数、算上全部电子、用接近充分的基函数组，从量子力学直接算出电子结构；它列出两个困难，计算量太大，以及水的影响难以放进计算。成书后计算规模大大提高：到 2025–2026 年已能对连同溶液在内、含 1.5 亿个电子的整个噬菌体做全电子计算。但那用的是最小的一档基组，作者自己说只求定性准确；基组更好的全电子计算只做到几百个原子的小蛋白质片段。还没有查到同时满足原文全部条件的通用做法。至于直接模拟蛋白质折叠这类结构变化，目前靠的是用量子数据训练的机器学习模型，不是原文要的从头计算。",
+  "subproblems": [
+    {
+      "name": "计算量：对整个蛋白质做全电子、基组接近充分的第一性原理计算",
+      "statement": "原文：溶液中蛋白质分子的电子结构计算必须是第一性原理、全电子、从头计算，无可调参数，且所用基函数组接近充分；传统算法的计算量与电子数的三次方成正比，远超现有和可预见将来的超级计算机。",
+      "posed": "这样的计算极其困难，原因如下: ① 计算量太大。",
+      "status": "unsolved",
+      "progress": "规模上去了，但没有查到规模和精度同时达标的。Rudberg 2011–2012 年用全电子高斯基组程序（6-31G**）算了 17 个蛋白质类分子（73 个到几百个原子），发现不含精确交换的常用泛函往往不收敛。2016 年综述说，靠线性标度方法，几千个原子的体系已能算。Wieners 与 Garcia 2025–2026 年用全电子 Hartree–Fock 加分块方法算到上百万原子，用的是最小基组 STO-3G，Hartree–Fock 本身也不含电子关联。Stocks 等 2024 年把生物分子体系分片后，用含电子关联的 MP2 方法突破一百万个电子，靠的是分片近似。"
+    },
+    {
+      "name": "水溶液的影响：把水放进蛋白质电子结构计算",
+      "statement": "原文：水溶液对蛋白质电子结构的影响未知，且难以放入计算；不可能直接把大量水分子加进去，也没有适用于新算法的等效势，必须构造一个简单易用的等效势。",
+      "posed": "② 水溶液对蛋白质电子结构的影响未知，且难以放入计算中。",
+      "status": "unsolved",
+      "progress": "两条路都有进展，都没有收尾。直接加水：全电子程序已用显式和隐式溶剂算过蛋白质；Rudberg 发现，把近处水分子放进量子计算、外圈水用点电荷表示，原来不收敛的小体系就能收敛。2025 年的百万原子计算也把溶液包括在内。等效势：郑浩平小组继续逐个构造氨基酸的水等效势，2010 年做了甘氨酸，2011–2012 年做了精氨酸，论文称可直接用于溶液中蛋白质的计算；没有查到 20 种全部完成、并用到整个蛋白质上的报告。"
+    },
+    {
+      "name": "涉及蛋白质空间结构改变的过程（如折叠）的从头模拟",
+      "statement": "原文：由于计算量仍然太大，对涉及溶液中蛋白质分子空间结构改变的生物学过程的第一性原理、从头模拟计算仍将十分困难。",
+      "posed": "由于计算量仍然太大，对涉及溶液中蛋白质分子空间结构改变的生物学过程的第一性原理、从头模拟计算仍将十分困难。",
+      "status": "unsolved",
+      "progress": "仍做不到直接的从头模拟。2024 年 Nature 上的 AI2BMD 说明密度泛函等量子方法无法扩展到大的生物分子，改用机器学习力场，在接近量子计算的精度下模拟上万原子的蛋白质，并探索了折叠与去折叠过程；这是用量子数据拟合出来的模型，不是对每一步直接解电子结构。2025 年的百万原子计算论文把整体的第一性原理分子动力学列为将来的方向。"
+    }
+  ],
+  "frontier": "（1）能算多大：成书时原文记的是四个孤立蛋白质分子（团簇埋入自洽计算法）；现在全电子 Hartree–Fock 加分块已做到含溶液、1.5 亿多个电子的噬菌体（最小基组），含电子关联的 MP2 分片方法突破一百万个电子。（2）算得多准：全电子、中等基组（6-31G**）查到的是几百个原子的体系；大体系靠小基组、分片或赝势来换规模。（3）水：显式水分子和点电荷混合的办法可行，水会明显影响小体系计算能否收敛。（4）动力学：蛋白质结构变化的模拟由机器学习力场接手，直接从头计算仍是将来的目标。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458572/",
+      "title": "Wieners, Garcia: Bridging Quantum Mechanics and Biology at the Million-Atom Scale（预印本，PMC12458572；同行评审版见 Communications Chemistry 2026，s42004-026-02038-y）",
+      "year": 2025,
+      "quote": "We apply this approach to entire proteins and large biomolecular assemblies, including a complete bacteriophage1 in a solution containing over 150 million electrons.",
+      "supports": "2025 年：全电子 Hartree–Fock 算到含溶液、1.5 亿多个电子的完整噬菌体。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458572/",
+      "title": "Wieners, Garcia: Bridging Quantum Mechanics and Biology at the Million-Atom Scale（预印本，PMC12458572；同行评审版见 Communications Chemistry 2026，s42004-026-02038-y）",
+      "year": 2025,
+      "quote": "To make this scale of computation possible, we used the STO-3G basis set, which offers a favourable trade-off between qualitative accuracy and computational efficiency.",
+      "supports": "达到这个规模靠的是最小基组 STO-3G，精度是定性的，不满足「基函数组接近充分」。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458572/",
+      "title": "Wieners, Garcia: Bridging Quantum Mechanics and Biology at the Million-Atom Scale（预印本，PMC12458572；同行评审版见 Communications Chemistry 2026，s42004-026-02038-y）",
+      "year": 2025,
+      "quote": "future directions include first-principles molecular dynamics without QM/MM partitioning",
+      "supports": "整体的第一性原理分子动力学仍是将来的方向。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.21888",
+      "title": "Stocks, Galvez Vallejo, Yu et al.: Breaking the Million-Electron and 1 EFLOP/s Barriers: Biomolecular-Scale Ab Initio Molecular Dynamics Using MP2 Potentials (SC24；arXiv:2410.21888)",
+      "year": 2024,
+      "quote": "Combining molecular fragmentation with MP2 perturbation theory, this study presents an innovative approach that enables biomolecular-scale ab initio molecular dynamics (AIMD) simulations at WF theory level.",
+      "supports": "2024 年：分片加 MP2 的生物分子尺度从头分子动力学，依赖分片近似。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.21888",
+      "title": "Stocks, Galvez Vallejo, Yu et al.: Breaking the Million-Electron and 1 EFLOP/s Barriers (SC24；arXiv:2410.21888)",
+      "year": 2024,
+      "quote": "our method enables us to break the million-electron and 1 EFLOP/s barriers for AIMD simulations with quantum accuracy.",
+      "supports": "同上：体系规模。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1110.6096",
+      "title": "Rudberg: Difficulties in applying pure Kohn-Sham density functional theory electronic structure methods to protein molecules (arXiv:1110.6096；J. Phys.: Condens. Matter 24, 072202, 2012)",
+      "year": 2011,
+      "quote": "The Gaussian basis set 6-31G** was used. The most important conclusion from the results shown in Table I is that in many cases,",
+      "supports": "全电子高斯基组 6-31G** 的蛋白质类分子计算（后半句是：纯泛函对几百个原子以上的分子常不收敛）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1110.6096",
+      "title": "Rudberg: Difficulties in applying pure Kohn-Sham density functional theory electronic structure methods to protein molecules (arXiv:1110.6096；J. Phys.: Condens. Matter 24, 072202, 2012)，摘要",
+      "year": 2011,
+      "quote": "It is found that in many cases such calculations do not converge due to vanishing HOMO-LUMO gaps.",
+      "supports": "常用泛函算蛋白质类分子时往往不收敛。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1609.00252",
+      "title": "Ratcliff, Mohr, Huhs, Deutsch, Masella, Genovese: Challenges in Large Scale Quantum Mechanical Calculations（综述，arXiv:1609.00252；WIREs Comput. Mol. Sci. 2017）",
+      "year": 2016,
+      "quote": "It has been applied to protein calculations, using both explicit and implicit solvents",
+      "supports": "综述：全电子程序 ErgoSCF 已用显式和隐式溶剂计算过蛋白质。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.00252",
+      "title": "Ratcliff, Mohr, Huhs, Deutsch, Masella, Genovese: Challenges in Large Scale Quantum Mechanical Calculations（综述，arXiv:1609.00252；WIREs Comput. Mol. Sci. 2017），摘要",
+      "year": 2016,
+      "quote": "quantum-mechanical calculations of systems up to many thousands of atoms are nowadays possible.",
+      "supports": "2016 年综述：几千个原子的量子力学计算已可行。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20383651/",
+      "title": "Peng, Zheng: Equivalent potential of water for the electronic structure of glycine (J. Mol. Model. 17, 111, 2011)",
+      "year": 2010,
+      "quote": "The equivalent potential obtained can be applied directly to electronic structure calculations of proteins in solution using the SCCE method.",
+      "supports": "原文作者小组成书后继续构造氨基酸的水等效势（甘氨酸）。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21625899/",
+      "title": "Wang, Zheng: Ab initio simulation of the effect of the potential of water on the electronic structure of arginine (J. Mol. Model. 18, 859, 2012)",
+      "year": 2011,
+      "quote": "As a part of the task of constructing the equivalent potential of water in order to obtain a reliable electronic structure for a protein, the equivalent potential of water for an arginine molecule was constructed",
+      "supports": "精氨酸的水等效势，仍被称为整个任务的一部分。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39506110/",
+      "title": "Wang, He, Li et al.: Ab initio characterization of protein molecular dynamics with AI2BMD (Nature 635, 1019)",
+      "year": 2024,
+      "quote": "Quantum chemistry methods such as density functional theory can reach chemical accuracy but cannot scale to support large biomolecules",
+      "supports": "2024 年：量子化学方法无法扩展到大生物分子的动力学，改用机器学习力场。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper）: Zheng Haoping equivalent potential of water electronic structure protein in solution self-consistent cluster-embedding",
+    "tinyfish（research_paper，2010 年起）: first-principles entire protein explicit water all-electron linear scaling DFT；同上限定 2010 年后的郑浩平整蛋白计算（0 条）",
+    "tinyfish（2024–2026 年专项，research_paper）: ab initio quantum chemistry protein explicit water million electrons exascale；ab initio molecular dynamics protein folding",
+    "tinyfish（research_paper）: Rudberg difficulties applying pure Kohn-Sham DFT protein molecules explicit water",
+    "lit.py arxiv: linear-scaling density functional protein explicit solvent（0 条）；Kohn-Sham protein molecules vanishing gap；AI2BMD（0 条）",
+    "lit.py search: Kohn-Sham DFT proteins in explicit water（OpenAlex 限流，退到 Crossref，无摘要）",
+    "lit.py fetch: PubMed 检索页两次（郑浩平小组后续论文）；nature.com/articles/s42004-026-02038-y（503，没读到同行评审版，改读 PMC 上的预印本）；Cole–Hine 2016 年综述的 Warwick 存档（超时，没读到）"
+  ],
+  "notes": "判法：原文自己给了判据（第一性原理、全电子、无可调参数、基函数组接近充分、在溶液中），所以记 question，按「通用、可信地算出来」判，不按「首次算过」判；依据是原文这句「要想得到有意义的、可信的计算结果，溶液中蛋白质分子的电子结构计算必须是……」。查到的计算各缺一两项：大体系用最小基组或分片，中等基组只做到小体系，线性标度密度泛函的主流做法用赝势（不是全电子，此处是我对这类程序的了解，没有单独引证）。按规程「在有限范围内能用只算进展」，三条都记 unsolved。最拿不准的是前两条：若二审认为中等基组加分片已经算「接近充分」，或者「水能放进计算」本身已经做到，可以改记 partially_solved。基线：原文作者 2003 年的论文（Phys. Rev. E 68, 051908，原文文献 [4]）题目就叫「溶液中蛔虫胰蛋白酶抑制剂的电子结构」，用全电子的团簇埋入自洽法算了 62 个残基、912 个原子，但据本文，那是孤立分子的计算，用的是溶液中测得的结构；谷氨酸、天冬氨酸、赖氨酸、组氨酸、丙氨酸、苏氨酸、丝氨酸的水等效势在 2007–2009 年已发表，也算成书前后。第三条在原文里带预言口气（「仍将十分困难」），但开头一段把它列为要做的计算，所以单列。没有单列的：「水溶液中的多肽链怎样折叠」「蛋白质为何具有某种性质功能」是背景大问题。本篇用了 5 次有效的 tinyfish 检索，另有一次因参数写错被拒，没有执行。"
+}

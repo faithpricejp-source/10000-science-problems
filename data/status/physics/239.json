@@ -1,0 +1,78 @@
+{
+  "id": "physics-239",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "这一篇讲强脉冲离子束（IPIB，几十到几百纳秒、每平方厘米几十到几百安的离子束）打在材料表面引起的熔化、烧蚀、冲击和改性。文章没有给出可以判真假的命题或要达到的指标，只指出两处认识不足：束流参数靠蒙特卡罗加热力学计算只能粗估，最优参数要逐种材料做实验去找；IPIB 混合（膜与基体互熔成合金）涉及二元、多元体系，认识不全面。所以记为开放方向。成书后的进展是：有限元热场计算在个别体系上已能与实测熔深对上；烧蚀产物对后续束流的屏蔽被实验确认，成为计算能量沉积时的新难点；IPIB 混合在 Ti/钢、Cr/Ti 等体系上做了出来。到 2025–2026 年，文献仍是逐材料、逐参数的实验研究，没有查到通用的预测模型。",
+  "subproblems": [
+    {
+      "name": "束流参数的理论预测",
+      "statement": "原文：蒙特卡罗模拟和热力学计算对束流参数的选择只能给出粗略估计，实际应用中仍要针对各种具体材料通过实验找最优束流参数。能否把计算做到可以代替逐材料试验，原文没有给判据。",
+      "status": "open_direction",
+      "progress": "计算方法从一维热传导估算发展到有限元热场（部分工作加上应力场），在个别体系上与实验对上：Xu 等 2023 年对 Cr 膜/Ti 基体算出的熔深 1.18 μm，实测 1.15 μm。新暴露的困难是烧蚀：张世健等 2020 年用红外成像测到，在高分子靶上超过一定能量密度后，烧蚀产物把同一脉冲后续的大部分束流挡在靶外，按量热原理推算能量沉积会有较大误差。2026 年的实验论文仍然靠扫描束流密度和脉冲数来找最优条件。"
+    },
+    {
+      "name": "IPIB 混合（二元、多元体系）",
+      "statement": "原文：IPIB 混合涉及二元甚至多元系统，对它的认识还不够全面和深入，有待进一步的理论和实验研究。",
+      "status": "open_direction",
+      "progress": "成书后在若干膜/基体体系上实现了熔融混合并做了表征：Ti/钢体系一个脉冲后即得到约 2 μm、含 FeTi 和 Fe2Ti 相的混合层，混合效率取决于束流功率和脉冲数（Cherenda 等 2021）；Cr/Ti 体系得到成分连续渐变的 Ti-Cr 合金涂层，20 个脉冲后硬度 4.8 GPa（Xu 等 2023）。但 2023 年的这篇论文仍写明，辐照过程中微观组织的演变及其对力学性能的影响没有被系统研究过。"
+    }
+  ],
+  "frontier": "（1）模拟：束流在靶内的能量沉积加有限元热场计算已是常规做法，个别体系上算出的熔深与实测相符（Cr/Ti：计算 1.18 μm，实测 1.15 μm，2023 年）。（2）烧蚀：2020 年北京航空航天大学的实验（BIPPAB-450 加速器，450 kV、150 A/cm²、1.5–1.8 J/cm²、80 ns）用红外成像直接测到高分子靶中心的能量沉积反而低于周边，说明烧蚀产物屏蔽了后续束流；作者指出这使高能量密度下的能量沉积分析和束流诊断变难。（3）IPIB 混合：Ti/钢（2021）、Cr/Ti（2023）等体系做出了合金层，但组织演变的系统研究仍缺。（4）2024–2026 年检索到的论文（多数出自哈萨克斯坦纳扎尔巴耶夫大学的 INURA 加速器）基本是对具体材料（碳钢、FTO、ZnO、TiO2、WO3 薄膜）扫描束流密度和脉冲数的实验，其中一篇给出「最优束流密度 15 A/cm²」这样靠试验得到的结论。没有查到声称可以不经试验、对任意材料预测最优束流参数的通用模型，也没有查到对多元体系混合的统一理论。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/1996-1944/16/8/3028",
+      "title": "Xu, Yu, Zhang, Yan, Tarbokov, et al.: Microstructure Formation and Mechanical Properties of Metastable Titanium-Based Gradient Coating Fabricated via Intense Pulse Ion Beam Melt Mixing (Materials 16, 3028)",
+      "year": 2023,
+      "quote": "Previous studies have demonstrated that IPIBMM is a viable surface alloying approach for some material systems. However, the evolution of the microstructure during irradiation proceeding and its effect on the mechanical properties of the coatings have not been systematically investigated.",
+      "supports": "2023 年：IPIB 熔融混合在一些体系上可行，但辐照过程中组织的演变及其对力学性能的影响还没有被系统研究（对应原文「对 IPIB 混合的认识还不够全面和深入」）。"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1944/16/8/3028",
+      "title": "Xu, Yu, Zhang, Yan, Tarbokov, et al.: Microstructure Formation and Mechanical Properties of Metastable Titanium-Based Gradient Coating Fabricated via Intense Pulse Ion Beam Melt Mixing (Materials 16, 3028)",
+      "year": 2023,
+      "quote": "The experimental results reveal that the melting depth is 1.15 μm under IPIB irradiation, which is in close agreement with the calculation value (1.18 μm).",
+      "supports": "有限元热场计算在 Cr 膜/Ti 基体这一个体系上与实测熔深相符，说明计算已不止于「粗略估计」，但只是个例。"
+    },
+    {
+      "url": "https://researching.cn/ArticlePdf/m30013/2020/69/11/20200212.pdf",
+      "title": "张世健, 喻晓, 钟昊玟, …, 颜莎, Remnev, 乐小云: 烧蚀对强脉冲离子束在高分子材料中能量沉积的影响（物理学报 69, 115202）",
+      "year": 2020,
+      "quote": "Ablation effect plays a great role in the interaction between IPIB and material and may affect the energy deposition of IPIB, thus further influencing the beam application and diagnostics.",
+      "supports": "2020 年：烧蚀影响束流在靶中的能量沉积，进而影响应用和束流诊断，是当时仍在研究的问题。"
+    },
+    {
+      "url": "https://researching.cn/ArticlePdf/m30013/2020/69/11/20200212.pdf",
+      "title": "张世健, 喻晓, 钟昊玟, …, 颜莎, Remnev, 乐小云: 烧蚀对强脉冲离子束在高分子材料中能量沉积的影响（物理学报 69, 115202）",
+      "year": 2020,
+      "quote": "the polymer material can start to be ablated at the initial stage of IPIB irradiation which will consume partial energy and the products of ablation may act as shielding to block the energy deposition in the same pulse.",
+      "supports": "实验加模拟的结论：高分子靶在脉冲初期即开始烧蚀，烧蚀产物屏蔽同一脉冲后续的能量沉积。"
+    },
+    {
+      "url": "https://doi.org/10.1615/hightempmatproc.2021042087",
+      "title": "Cherenda, Shymanski, Leyvi, Uglov, Yalovets: Mixing in Ti/steel system under high-intensity pulsed ion beam impact (High Temperature Material Processes)",
+      "year": 2021,
+      "quote": "The findings showed that mixing efficiency was dependent on the power of the ion beam and the number of pulses. The synthesis of the mixed layer with a thickness of ~ 2 μm containing FeTi and Fe 2 Ti phases was observed just after one pulse of treatment",
+      "supports": "Ti/钢二元体系的 IPIB 混合：一个脉冲后得到约 2 μm 的含金属间化合物混合层，混合效率取决于束流功率和脉冲数（引自 OpenAlex 收录的摘要）。"
+    },
+    {
+      "url": "https://doi.org/10.26577/phst2014340326",
+      "title": "Ganiyeva, Karim: High-Current Intense Pulsed Ion Beam interaction with FTO coatings: application in SERS (Physical Sciences and Technology)",
+      "year": 2026,
+      "quote": "An optimum ion beam current density of 15 A/cm2 produced uniformly distributed Au nanoparticles while maintaining the integrity of the underlying FTO layer.",
+      "supports": "2026 年的实验论文仍是对具体材料扫描束流密度、由实验给出最优值（引自 OpenAlex 收录的摘要）。"
+    }
+  ],
+  "searches": [
+    "lit.py search: intense pulsed ion beam irradiation material surface modification review (2010+)（OpenAlex 429，未返回）",
+    "lit.py search: intense pulsed ion beam irradiation thermal stress simulation ablation (2019+)",
+    "lit.py search: intense pulsed ion beam energy deposition thermal field model experimental validation infrared (2012+)",
+    "lit.py search --from-year 2024 --sort date: intense pulsed ion beam IPIB irradiation surface（2024–2026 专项，返回 9 条，均为具体材料的实验研究或学位论文）",
+    "lit.py arxiv --sort date: intense pulsed ion beam irradiation materials",
+    "lit.py wiki: intense pulsed ion beam（没有对应条目）",
+    "tinyfish (research_paper, 2022+): \"intense pulsed ion beam\" irradiation materials damage simulation review",
+    "tinyfish (2019-01-01 之后): 强脉冲离子束 辐照 材料 研究进展 综述 烧蚀 热力学模拟 机理 尚不清楚"
+  ],
+  "notes": "1) 题名是问句（「有何特点」），但全文没有可判真假的命题，也没有要达到的指标，所以 kind 记 direction；两个 subproblems 是原文末段点名的两处「认识不足」，各自也没有完成判据。3) 「没有通用预测模型」是推断：依据是 2020–2026 年检索到的论文都逐材料做实验、没有一篇声称有通用模型，并非某篇综述的原话。没有找到 2019 年以后专讲 IPIB 与材料相互作用现状的综述；2026 年 Arabian Journal for Science and Engineering 有一篇钛合金离子束/电子束处理综述（Springer 页面 503，没读到正文），2025 年 Surfaces and Interfaces 一篇碳钢 IPIB 论文的机构库 PDF 连接超时，都没有引用。4) confidence 记 medium：方向性的判定本身把握大，frontier 的细节只建立在几篇具体论文上。"
+}

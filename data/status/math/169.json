@@ -1,0 +1,95 @@
+{
+  "id": "math-169",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "同一个四维空间上，数学家先后造出两套用来分辨光滑结构的数：先有的 Donaldson 不变量很难算，后来的 Seiberg-Witten 不变量容易算得多。物理学家认为两套数其实等价，Witten 1994 年还写出了用后者算前者的明确公式（Witten 猜想），问题是数学上能不能证明。成书后不久，Göttsche、Nakajima、Yoshioka（2010 年预印、2011 年发表）对复射影曲面（由多项式方程定义的那一类四维流形）严格证明了这个公式。对一般的光滑四维流形，Feehan 与 Leness 的论文已经在评审刊物发表，但证明依赖一条至今没有证出的技术假设，所以一般情形仍未解决，整篇记「部分解决」。",
+  "frontier": "（1）射影曲面：Göttsche、Nakajima、Yoshioka 2010 年 1 月贴出、2011 年发表的论文把 Mochizuki 的公式与 Nekrasov 的瞬子计数配分函数接起来，对满足 b₁=0、p_g>0 的复射影曲面无条件地证明 Witten 猜想，后来的文献称之为「代数曲面的 Witten 猜想」并当定理使用。同一论文指出，只要他们的公式对一般的单型四维流形也成立，Witten 猜想就随之成立，但这一步是猜想。（2）一般光滑四维流形：Feehan 与 Leness 用 SO(3) 单极子的模空间把两套不变量连起来，主要论文分别发表于 2015 年（JEMS）、2018 年（Mem. AMS）、2019 年（Adv. Math.），结论覆盖 b₁=0、b⁺≥3 为奇数、Seiberg-Witten 单型的全部流形，但都要假设局部粘合映射的一条性质（专著中的 Hypothesis 7.8.1）；作者 2025 年 12 月修订的稿子仍说它是技术假设。补上这条假设，或另给一个不靠它的证明并经评审，即可改成 solved。（3）相关：He、Li、Wang 2026 年 12 月 11 日的预印本称证明了「单型猜想」（b⁺>1 的流形都是 Seiberg-Witten 单型），它没有证明两套不变量相等，而且只贴出两周。",
+  "subproblems": [
+    {
+      "name": "Donaldson 不变量与 Seiberg-Witten 不变量的等价（Witten 猜想）",
+      "statement": "设 X 是闭的、定向的光滑四维流形，b₁(X)=0，b⁺(X)≥3 且为奇数，并且是 Seiberg-Witten 单型。Witten 猜想：X 的 Donaldson 级数等于 2^{2−χ_h+c₁²}·exp(Q/2)·Σ_K ±SW(K)·e^{⟨K,·⟩}，其中 K 取遍 Seiberg-Witten 基本类，χ_h=(χ+σ)/4，c₁²=2χ+3σ，Q 是相交形式；即 Donaldson 不变量由 Seiberg-Witten 不变量按明确公式决定。（原文没有写公式，这是文献里的通行表述。）",
+      "posed": "从数学上看, 两者之间的关系至今仍然十分神秘, Nakajima[4] 等在此方向已经取得一些重要进展, 但距离问题的解决还很远.",
+      "status": "partially_solved",
+      "progress": "有自己名字的情形「代数曲面的 Witten 猜想」（X 为 b₁=0、p_g>0 的复射影曲面；原文未点名）已由 Göttsche、Nakajima、Yoshioka 证明（2010 年预印，Publ. RIMS 2011）。一般光滑四维流形的情形只有条件证明：Feehan–Leness 的证明假设 SO(3) 单极子局部粘合映射的一条性质，2025 年作者仍称之为技术假设。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1001.5024",
+      "title": "Göttsche, Nakajima, Yoshioka: Donaldson = Seiberg-Witten from Mochizuki's formula and instanton counting（arXiv:1001.5024v1；Publ. RIMS 47 (2011) 307–359）",
+      "year": 2010,
+      "quote": "hence we prove Witten’s conjecture for a 4-manifold X of simple type under Conjecture 4.5, and under no assumption for a complex projective surface X.",
+      "supports": "一手来源：射影曲面情形无条件证明，一般情形依赖他们自己的猜想 4.5。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1001.5024",
+      "title": "同上，引言",
+      "year": 2010,
+      "quote": "However, no mathematician succeeded to make Witten’s argument rigorous.",
+      "supports": "成书时的基线：Witten 的物理论证没有数学证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1001.5024",
+      "title": "同上，引言",
+      "year": 2010,
+      "quote": "under a certain technical assumption on a prop- erty of SO(3)-monopole moduli spaces, Feehan-Leness [8]",
+      "supports": "成书时的基线：Feehan–Leness 的结果当时已有，但带技术假设。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.02288",
+      "title": "van Bree, Gholampour, Jiang, Kool: A virtual PGLr–SLr correspondence for projective surfaces（arXiv:2308.02288v2）",
+      "year": 2025,
+      "quote": "conjecture, proved by Göttsche-Nakajima-Yoshioka [28] in the algebro-geometric setup, expresses Donaldson invariants in terms of Seiberg-Witten invariants",
+      "supports": "作者以外的学者把射影曲面情形当定理使用（文中列为 Theorem 5.8，条件为 H₁=0、h^{2,0}>0）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2109.13144",
+      "title": "Göttsche: Blowup formulas for Segre and Verlinde numbers of surfaces and higher rank Donaldson invariants（arXiv:2109.13144，预印本）",
+      "year": 2021,
+      "quote": "it is the Witten conjecture for algebraic surfaces with pg > 0 and b1 = 0, which was proven in [GNY2].",
+      "supports": "这一情形在文献里有自己的名字，并被称作 Witten 猜想的一个情形（作者是证明者之一）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2109.13144",
+      "title": "同上，引言",
+      "year": 2021,
+      "quote": "(modulo a technical assumption) for all differentiable 4-manifolds M",
+      "supports": "一般情形的证明带技术假设。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1408.5085",
+      "title": "Feehan, Leness: Superconformal simple type and Witten's conjecture（arXiv:1408.5085v4；Adv. Math. 356 (2019) 106821）",
+      "year": 2019,
+      "quote": "Let X be a standard four-manifold of Seiberg–Witten simple type and as- sume Hypothesis 3.1. Then X satisfies Witten’s Conjecture 1.1.",
+      "supports": "一般情形的条件定理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.13809",
+      "title": "Feehan, Leness: Almost Hermitian structures on moduli spaces of non-Abelian monopoles（arXiv:2410.13809v5，2025 年 12 月 18 日）",
+      "year": 2025,
+      "quote": "the latter gluing theorem remains a technical assumption [106, Hypothesis 7.8.1, p. 126] in our articles and monograph [106, 105, 108, 107] giving our proof of that conjecture",
+      "supports": "作者自己 2025 年底仍说所需的粘合定理是未证的假设。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19395",
+      "title": "He, Li, Wang: The Seiberg–Witten Simple Type Conjecture（arXiv:2612.19395，2026 年 12 月 11 日，预印本）",
+      "year": 2026,
+      "quote": "As an application, we prove the Seiberg--Witten simple type conjecture.",
+      "supports": "2026 年的相关进展（另一个猜想）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Witten conjecture Donaldson Seiberg-Witten；Donaldson invariants Seiberg-Witten invariants four-manifolds（按日期）；SO(3) monopoles（按日期）；non-Abelian monopoles gluing（按日期）；Mochizuki invariants moduli of stable sheaves projective surface；按编号取 2612.19395、2612.40427",
+    "lit.py wiki: Donaldson theory Witten's conjecture Seiberg-Witten（只命中 Edward Witten 条目，没有用）",
+    "lit.py fetch: arXiv 1408.5085、math/0203047、math/0609530、1001.5024、2410.13809、2308.02288、2109.13144、1801.01878、2612.15810、2610.03874、2612.19395；hexagon 2612.02547；bwuebben.github.io；Cambridge FMS 页面",
+    "tinyfish（research_paper，2019 年起）: Witten's conjecture relating Donaldson and Seiberg-Witten invariants proof status SO(3) monopole cobordism gluing hypothesis",
+    "tinyfish（2022 年起）: \"Witten's conjecture\" Donaldson invariants determined by Seiberg-Witten invariants Feehan Leness proved OR open 2023 2024 2025 2026",
+    "tinyfish（research_paper，2019 年起）: Donaldson invariants Seiberg-Witten invariants simple type equivalence Witten conjecture algebraic surfaces proved Göttsche Nakajima Yoshioka",
+    "tinyfish（2024-06 之后）: SO(3) monopole gluing theorem Feehan Leness proof of hypothesis local gluing maps Witten's conjecture 2025 2026",
+    "tinyfish（2025-06 之后，限 hexagonmath.org、arxiv.org、mathoverflow.net）: proof of Witten's conjecture Donaldson series Seiberg-Witten simple type four-manifolds unconditional 2026",
+    "tinyfish: Donaldson 不变量 Seiberg-Witten 不变量 等价 Witten 猜想 证明 进展（中文检索，结果全不相关）"
+  ],
+  "notes": "原文没有写出公式，也没有用「Witten 猜想」这个名字，只说物理上「应该是等价的」、数学上「距离问题的解决还很远」。核查者把它读作文献里通行的 Witten 猜想；若认为原文只是泛说「弄清两者关系」，没有完成判据，整篇应是 open_direction。\n整篇的部分解决只靠射影曲面这一情形撑着。它算数的理由：这是原文唯一一个未决问题的一个情形，文献里有自己的名字（the Witten conjecture for algebraic surfaces），被明确称作原猜想的情形，而且正是原文点到的 Nakajima 那条路线做成的；原文未点名这个情形。另一种读法：把它看作「只对一类对象成立」（数学 068 的先例），则整篇记 unsolved。与 068 不同的是，那里同一篇文献仍称整个猜想 widely open、部分结果只是特殊簇类；这里的情形被后续论文单列成定理使用。\n一般情形不记 solved 也不记 claimed：论文虽已在 Mem. AMS、Adv. Math. 发表，但定理写明以粘合映射的性质为假设，属条件结果，作者 2025 年 12 月仍这样说。\n成书时的基线：Feehan–Leness 的 math/0203047（2002 年）和 math/0609530（2006 年 9 月）早已贴出，都带同一条假设；Mochizuki 用模空间表示射影曲面 Donaldson 不变量的公式也早于 GNY，但其中的系数写成希尔伯特概形上等变积分的留数，由 GNY 才算成封闭形式并推出 Witten 猜想。GNY 2010 年 1 月 27 日贴出，晚于成书（2009 年 5 月）八个月，算成书后的进展。\nstatement 里的公式是核查者按文献的通行写法整理的，符号约定以 Feehan–Leness 和 GNY 为准。\nHe–Li–Wang 的预印本只贴出两周，证明的是单型猜想，不影响判档；核查者自己的推断（未经人核对）：若它成立，Witten 猜想里的单型条件就自动满足。检索中另见 Wuebben 2026 年 9 月自行公布的预印本，自称处理了最低一层的粘合邻域，只读了摘要，没有列为依据；Manolescu 贴出的 hexagon:2612.02547 给出两种不变量各自的算法，不涉及两者相等。"
+}

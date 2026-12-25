@@ -1,0 +1,120 @@
+{
+  "id": "physics-002",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文自己说还没做到或还不清楚的两件事都没有闭合。一是微观粒子是否满足等效原理：原文说实验困难、精度较低（1976 年中子实验只到 3×10⁻⁴），到 2020 年原子干涉仪把检验做到 10⁻¹² 量级，未见破坏，离原文预计的 10⁻¹⁵–10⁻¹⁷ 还差三个量级以上。二是转动物体（陀螺）等效原理的空间实验：原文说还处于规划之中，查到的仍是仪器研制，没有查到上天的结果。成书后最大的里程碑是原文提到的 MicroSCOPE 卫星计划实现了：2022 年的最终结果把弱等效原理检验到 10⁻¹⁵ 量级，未见破坏，比成书时地面扭秤的 10⁻¹³ 提高约两个量级；这是计划指标的实现，没有闭合哪个问题。「等效原理在更高精度上到底破不破坏」没有终点，所有检验至今都是零结果。",
+  "subproblems": [
+    {
+      "name": "微观粒子是否满足等效原理",
+      "statement": "原文：上面的实验用的都是宏观物体，自然的问题是微观粒子是否满足等效原理；实验相当困难，精度也较低，1976 年中子自由落体实验的精度只有 η ≤ 3×10⁻⁴。原文接着说冷原子干涉仪预计精度可达 10⁻¹⁵ 甚至 10⁻¹⁷，那是预计，这里不拿它当判据。微观粒子的等效原理现在检验到什么程度，有没有答案？",
+      "posed": "自然的问题是:微观粒子是否满足等效原理？由于微观粒子(在低速情况下)需要用量子力学来描写，这会面临一些概念性问题。从20世纪60年代以来，人们就在理论和实验两个方面对微观粒子在引力场中的自由落体运动进行了许多研究。当实验相当困难，精度也较低。",
+      "status": "unsolved",
+      "progress": "没有闭合：检验精度提高了很多，但都是零结果。查到的最好结果是斯坦福组（Asenbaum 等，2020 年，Phys. Rev. Lett. 125, 191101）：⁸⁵Rb/⁸⁷Rb 双组分原子干涉仪，自由下落 2 秒，η = [1.6 ± 1.8(统计) ± 3.4(系统)]×10⁻¹²，与不破坏相容。2023 年的 STE-QUEST 论文仍把这个数当作地面量子检验的现有水平；原文预计的 10⁻¹⁵–10⁻¹⁷ 没有达到，被寄望于尚在提案阶段的空间任务。按规程，界的改进不算解决。"
+    },
+    {
+      "name": "转动物体（陀螺）等效原理的空间实验",
+      "statement": "原文：转动物体与非转动物体的自由落体对比，地面实验在 10⁻⁷ 精度内未见破坏；高精度实验需要在卫星上用陀螺-加速度计进行，有关空间实验还处于规划之中。空间实验做了没有？",
+      "posed": "由于机械陀螺的摩擦力难于克服，高精度的实验需要在空间卫星上使用陀螺-加速度计进行，有关的空间实验还处于规划之中。",
+      "status": "unsolved",
+      "progress": "没有查到已实施的空间实验或其结果。查到的是这条线上的方案与仪器研制：2014 年的空间检验方案、2016–2017 年的差分静电加速度计设计（只看到题录和检索摘要，未读全文），以及 2020 年一篇在地面样机上解决静电电机转速控制的仪器论文，文中仍把这类器件说成检验「新等效原理」所必需。"
+    }
+  ],
+  "frontier": "成书后各类检验都推进了，但全部是零结果：（1）弱等效原理（原文提到的计划，后来实现了，是里程碑不是子问题）：原文说地面扭秤的 10⁻¹³「几乎是地面方法的极限」，法国 MicroSCOPE 小卫星计划「拟在 10⁻¹⁵ 精度上检验弱等效原理」。MICROSCOPE 合作组（Touboul、Métris、Rodrigues 等）2022 年在 Phys. Rev. Lett. 129, 121102 发表最终结果：钛合金与铂合金检验质量对的 Eötvös 参数 η(Ti,Pt) = [−1.5 ± 2.3(统计) ± 1.5(系统)]×10⁻¹⁵，未见破坏。做法是无拖曳卫星上的超灵敏差分静电加速度计，两个同心、成分不同的检验质量绕地球自由下落，比较维持它们平衡所需的静电力；任务持续两年半，累计约五个月的自由落体科学数据。2023 年的后续论文把它当作经典检验质量的最好结果引用。（2）微观粒子：原子干涉仪 2020 年到 10⁻¹² 量级，原文预计的 10⁻¹⁵ 甚至 10⁻¹⁷ 没有达到；空间量子检验（STE-QUEST）目标 10⁻¹⁷，仍是提案。（3）引力自能（原文所称甚强等效原理）：除月球激光测距外，多了强场检验——三星系统脉冲星 PSR J0337+1715 的计时给出破坏参数 Δ = (+0.5 ± 1.8)×10⁻⁶（95% 置信）。（4）局部位置不变性：两颗误入椭圆轨道的伽利略导航卫星把引力红移检验比 1976 年的 GP-A 提高 5.6 倍，偏离为 (+0.19 ± 2.48)×10⁻⁵；原文提到的「精细结构常数早期略小」的报道，后来 ESPRESSO 光谱仪（激光频率梳定标）对单个吸收体测得 Δα/α = 1.3 ± 1.3 ± 0.4 ppm，与其他已消除波长定标误差的 28 个测量合并为 −0.5 ± 0.5 ± 0.4 ppm，即没有测到变化。（5）原文提到的 GP-B 陀螺实验 2011 年发表最终结果，测地线进动与参考系拖曳都与广义相对论相符（原文已说明这与等效原理无关）。（6）转动物体的空间实验未见实施。等效原理在哪一精度上破坏、是否破坏，仍然没有答案。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2209.15487",
+      "title": "Touboul, Métris, Rodrigues et al.: MICROSCOPE mission: final results of the test of the Equivalence Principle (Phys. Rev. Lett. 129, 121102)",
+      "year": 2022,
+      "quote": "We found no violation of the WEP, with the Eötvös parameter of the Titanium and Platinum pair constrained to $\\eta({\\rm Ti, Pt})~=~ [-1.5 \\pm 2.3~{\\rm (stat)} \\pm 1.5~{\\rm (syst)}]~\\times 10^{-15}$ at $1\\sigma$ in statistical errors.",
+      "supports": "MICROSCOPE 最终结果：在 10⁻¹⁵ 量级未见弱等效原理破坏。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.15487",
+      "title": "Touboul, Métris, Rodrigues et al.: MICROSCOPE mission: final results of the test of the Equivalence Principle (Phys. Rev. Lett. 129, 121102)",
+      "year": 2022,
+      "quote": "The MICROSCOPE mission was designed to test the Weak Equivalence Principle (WEP), stating the equality between the inertial and the gravitational masses, with a precision of $10^{-15}$ in terms of the Eötvös ratio",
+      "supports": "任务的设计指标就是原文说的 10⁻¹⁵：把结果与原文给的指标对上的那句话。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.15487",
+      "title": "Touboul, Métris, Rodrigues et al.: MICROSCOPE mission: final results of the test of the Equivalence Principle (Phys. Rev. Lett. 129, 121102)",
+      "year": 2022,
+      "quote": "Its experimental test consisted of comparing the accelerations undergone by two collocated test masses of different compositions as they orbited the Earth, by measuring the electrostatic forces required to keep them in equilibrium. This was done with ultra-sensitive differential electrostatic accelerometers onboard a drag-free satellite. The mission lasted two and a half years, cumulating five-months-worth of science free-fall data, two thirds with a pair of test masses of different compositions -- Titanium and Platinum alloys -- and the last third with a reference pair of test masses of the same composition -- Platinum.",
+      "supports": "MICROSCOPE 的方法（无拖曳卫星上的差分静电加速度计）、任务时长和数据量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.04212",
+      "title": "Struckmann, Corgier, Loriani et al.: Platform and environment requirements of a satellite quantum test of the Weak Equivalence Principle at the 10⁻¹⁷ level (arXiv:2310.04212v1; Phys. Rev. D 109, 064010)",
+      "year": 2023,
+      "quote": "Today the best result with classical test masses has been obtained with the MICROSCOPE space mission at the level of",
+      "supports": "后续论文把 MICROSCOPE 的结果当作经典检验质量的最好结果引用（句后即 η = [−1.5 ± 2.3 ± 1.5]×10⁻¹⁵）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2310.04212",
+      "title": "Struckmann, Corgier, Loriani et al.: Platform and environment requirements of a satellite quantum test of the Weak Equivalence Principle at the 10⁻¹⁷ level (arXiv:2310.04212v1)",
+      "year": 2023,
+      "quote": "Indeed, long free fall interrogation times already enable a Q-WEP on ground at the level of",
+      "supports": "2023 年仍以 Asenbaum 等的 10⁻¹² 结果（句后即 η = [1.6 ± 1.8 ± 3.4]×10⁻¹²）作为地面量子检验的现有水平；同段说 10⁻¹⁵–10⁻¹⁷ 要靠空间里更长的自由下落时间。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.11624",
+      "title": "Asenbaum, Overstreet, Kim, Curti, Kasevich: Atom-interferometric test of the equivalence principle at the 10⁻¹² level (Phys. Rev. Lett. 125, 191101)",
+      "year": 2020,
+      "quote": "We use a dual-species atom interferometer with $2\\,\\text{s}$ of free-fall time to measure the relative acceleration between $^{85}$Rb and $^{87}$Rb wave packets in the Earth's gravitational field. Systematic errors arising from kinematic differences between the isotopes are suppressed by calibrating the angles and frequencies of the interferometry beams. We find an Eötvös parameter of $η= [1.6\\; \\pm\\; 1.8\\; \\text{(stat)}\\; \\pm \\; 3.4 \\; \\text{(sys)}] \\times 10^{-12}$, consistent with zero violation of the equivalence principle.",
+      "supports": "原子干涉仪检验等效原理的最好结果在 10⁻¹² 量级，未到原文预计的 10⁻¹⁵。"
+    },
+    {
+      "url": "https://doi.org/10.1063/1.5114679",
+      "title": "Liu, Wang, Han, Wu: Rotation control of a variable-capacitance electrostatic motor for space equivalence principle tests with rotating masses (Review of Scientific Instruments)",
+      "year": 2020,
+      "quote": "Variable-capacitance electrostatic motors are ideal for driving the test mass in ultra-low-noise electrostatic accelerometers. Such devices are essential for testing the new equivalence principle (NEP) with rotating extended masses.",
+      "supports": "转动物体等效原理（文中称新等效原理 NEP）的空间检验到 2020 年仍在研制所需器件。"
+    },
+    {
+      "url": "https://doi.org/10.1063/1.5114679",
+      "title": "Liu, Wang, Han, Wu: Rotation control of a variable-capacitance electrostatic motor for space equivalence principle tests with rotating masses (Review of Scientific Instruments)",
+      "year": 2020,
+      "quote": "Experiments on a ground-test NEP instrument prototype show that the proposed closed-loop excitation scheme can spin-up the rotor synchronously and maintain stable constant-speed operation of this macroscale variable capacitance motor operated in a high-vacuum environment.",
+      "supports": "2020 年报道的是地面样机上的转速控制实验，不是空间实验结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.01388",
+      "title": "Voisin, Cognard, Freire, Wex, Guillemot et al.: An improved test of the strong equivalence principle with the pulsar in a triple star system (A&A 638, A24)",
+      "year": 2020,
+      "quote": "We obtain a violation parameter $Δ= (+0.5 \\pm 1.8) \\times 10^{-6}$ at 95\\% confidence level, which is compatible with and improves upon the previous study by 30\\%.",
+      "supports": "引力自能对等效原理的检验扩展到强场：三星系统脉冲星给出 Δ = (+0.5 ± 1.8)×10⁻⁶。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.03711",
+      "title": "Delva, Puchades, Schönemann et al.: A gravitational redshift test using eccentric Galileo satellites (Phys. Rev. Lett. 121, 231101)",
+      "year": 2018,
+      "quote": "we measure the fractional deviation of the gravitational redshift from the prediction by general relativity to be $(+0.19 \\pm 2.48)\\times10^{-5}$ at 1 sigma, improving the best previous test by a factor~5.6. To our knowledge, this represents the first reported improvement on one of the longest standing results in experimental gravitation, the Gravity Probe A hydrogen maser rocket experiment back in 1976.",
+      "supports": "引力红移（局部位置不变性）的空间检验在成书后第一次超过 1976 年的 GP-A。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.05819",
+      "title": "Murphy, Molaro, Leite et al.: Fundamental physics with ESPRESSO: Precise limit on variations in the fine-structure constant towards the bright quasar HE 0515−4414 (A&A 658, A123)",
+      "year": 2021,
+      "quote": "Combining our ESPRESSO result with 28 measurements, from other spectrographs, in which wavelength calibration errors have been mitigated, yields a weighted mean $\\Delta\\alpha/\\alpha = -0.5 \\pm 0.5_{\\rm stat} \\pm 0.4_{\\rm sys}\\,$ppm at redshifts 0.6-2.4.",
+      "supports": "消除波长定标误差后的类星体吸收线测量没有测到精细结构常数的变化（ppm 量级）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1105.3456",
+      "title": "Everitt, DeBra, Parkinson et al.: Gravity Probe B: Final Results of a Space Experiment to Test General Relativity (Phys. Rev. Lett. 106, 221101)",
+      "year": 2011,
+      "quote": "Analysis of the data from all four gyroscopes results in a geodetic drift rate of -6,601.8+/- 18.3 mas/yr and a frame-dragging drift rate of -37.2 +/- 7.2 mas/yr, to be compared with the GR predictions of -6,606.1 mas/yr and -39.2 mas/yr, respectively",
+      "supports": "原文提到的 GP-B 陀螺实验的最终结果：测地线进动和参考系拖曳与广义相对论预言相符。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id 2209.15487（MICROSCOPE 最终结果）、2005.11624（原子干涉仪 10⁻¹²）、2005.01388、1812.03711、2112.05819、1105.3456",
+    "tinyfish（research_paper，2024 年起）: atom interferometer test weak equivalence principle Eötvös parameter 10^-12 best atomic bound review",
+    "tinyfish（research_paper，2012 年起）: equivalence principle test rotating extended bodies gyroscope free fall space experiment spin-gravity coupling result",
+    "tinyfish（research_paper，2018 年起）: \"new equivalence principle\" rotating test masses differential accelerometer space station OR satellite experiment result",
+    "lit.py search: Rotation control of a variable-capacitance electrostatic motor for space equivalence principle tests with rotating masses（OpenAlex 限流，退到 Crossref）",
+    "lit.py fetch: arXiv 2310.04212（STE-QUEST 要求分析，PDF 与 ar5iv）、2401.13908（自旋-引力耦合的原子干涉检验）、2606.13318（自旋相关相互作用综述）、2512.06333"
+  ],
+  "notes": "两个子问题的 posed 都抄自原文。微观粒子一条抄的是原文提问并说「实验相当困难，精度也较低」的那一段；这一条原先的判据是原文「预计精度高达 10⁻¹⁵，甚至 10⁻¹⁷」，那是预计，按规程不能立子问题，现在改成原文问的那件事，10⁻¹⁵–10⁻¹⁷ 只在 frontier 里作对照，这一改带有判断。陀螺一条抄的是「有关的空间实验还处于规划之中」：这句说的是还没有做，不是给指标。原先单列过「MicroSCOPE 在 10⁻¹⁵ 精度检验弱等效原理」，那是原文提到的计划，按规程是里程碑，写在 frontier（1）里，不立子问题。原文还有一句「有待」的话没有立子问题：「最近有报道说精细结构常数在宇宙早期的数值比今天的数值略小，这一新结果对等效原理有何影响还有待进一步研究」；后来的测量写在 frontier（4）里，只查了 ESPRESSO 一篇。几处是我的推断或没有核到的：（a）MICROSCOPE 的 1σ 总不确定度约 2.7×10⁻¹⁵ 是我把统计与系统误差平方相加算的；原文说的是「拟在 10⁻¹⁵ 精度上检验」，按量级算达到，若按「不确定度小于 1×10⁻¹⁵」的严格读法则差一点。（b）微观粒子一条：2024–2026 年专门搜过，没有看到好于 10⁻¹² 的原子干涉弱等效原理结果，2024 年武汉组的论文（arXiv:2401.13908）还在说要把自己的检验推进到 10⁻¹¹；这是「没搜到」，不是来源明说「至今最好」。（c）转动物体一条：结论靠的是「搜不到上天的结果」加一篇 2020 年的仪器论文，2021 年以后有没有搭载实验没有核到，所以整篇 confidence 记 medium。（d）引力红移、GP-B、脉冲星检验不是原文说还没解决的事，只写进 frontier。ACES 空间冷原子钟的现状没有取到可引用的页面，未写入。 二审（Gemini 盲审，2026-12-25，看到的是修订前的记录所引的来源）判整篇 open_direction，理由是等效原理的检验没有完成判据：广义相对论预言的破坏严格为零，任何有限精度的零结果都不能证明它普遍成立。这里维持 unsolved：原文自己把「微观粒子是否满足等效原理」当问题提出，陀螺的空间实验原文说还没有做；两种记法都不进已解决索引。"
+}

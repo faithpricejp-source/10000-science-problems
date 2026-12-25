@@ -1,0 +1,91 @@
+{
+  "id": "physics-224",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原子核的形状会随质子数、中子数改变，有时加两个中子就从球形突然变成椭球形，这叫形状相变。原文说以往多用唯象模型描述，要问它的微观机制（核子一级的原因）是什么，并说还需要深入的微观研究。这是一项没有终点标准的研究，记为研究方向。成书后有明显进展：锆同位素在中子数 60 附近的突变，2016 年用大规模壳模型计算归因于大量质子被激发到一个特定轨道；中子数 90 附近稀土核的突变，成书前后的微观计算已能重现。但各模型强调的原因不完全一样，稀土变形核里一些低激发态究竟是振动还是另一种形状，2026 年的综述仍说没有定论。",
+  "subproblems": [
+    {
+      "name": "原子核形状相变的微观机制",
+      "statement": "原文：形状相变的微观机制是什么？能否利用更微观的模型分析形状随核子数的变化规律，进而探讨这种机制？文献 [5]~[7] 已作了一定程度的尝试，还需要深入的微观研究。",
+      "posed": "但是,我们还需要深入的微观研究,以更好地回答这个问题。",
+      "status": "open_direction",
+      "progress": "锆同位素：2016 年蒙特卡罗壳模型计算把中子数 60 附近的突变归因于「第二类壳演化」，即大量质子激发到 0g9/2 轨道并反过来改变壳层结构；2024 年另有工作用带组态混合的玻色子模型，把它描述为两种组态交叉与其中一种组态自身形变两个相变交织。总的原因：2023 年的综述认为质子—中子相互作用起关键作用，这个答案可追溯到 1977 年，早于成书。稀土区：2009 年 4 月（与成书同时）的微观计算已重现中子数 90 处的突变；2026 年的综述说，变形核里第一激发 0⁺ 态是振动还是形状共存，仍是核心难题之一。"
+    }
+  ],
+  "frontier": "（1）中子数 90 附近：2009 年 4 月的相对论能量密度泛函计算重现了钕、钐、钆同位素的结构突变，近似符合原文说的 X(5) 临界点（与成书同时，算基线）。（2）中子数 60 附近的锆：2016 年的壳模型计算在同一框架内算出能级和跃迁概率，与实验符合，并给出具体的微观原因（第二类壳演化）；2022 年同一学派的综述把它推广到锡、汞同位素；2024 年用玻色子模型的工作给出「交织的量子相变」图像。（3）综述的说法：2023 年 Bonatsos 等认为形状相变与形状共存同出一源，都由质子—中子相互作用引起。（4）仍有争议处：2026 年的综述说，强变形核里是否有形状共存仍在争论，区分振动与形状共存是核心难题之一。（5）2023 年 Otsuka 等的预印本主张重变形核普遍有轻重不等的三轴形变，连一向当作轴对称典型的 154Sm 也不例外，与原文「球形—轴对称变形」的图像不同。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0904.1487",
+      "title": "Li, Nikšić, Vretenar, Meng, Lalazissis: Microscopic Analysis of Nuclear Quantum Phase Transitions in the N=90 region (Phys. Rev. C 79, 054301)",
+      "year": 2009,
+      "quote": "there is an abrupt change of structure at N=90 that can be approximately characterized by the X(5) analytic solution at the critical point of the first-order quantum phase transition between spherical and axially deformed shapes.",
+      "supports": "成书同时的基线：微观计算重现 N=90 的突变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.09056",
+      "title": "Togashi, Tsunoda, Otsuka, Shimizu: Quantum Phase Transition in the Shape of Zr isotopes (Phys. Rev. Lett. 117, 172502)",
+      "year": 2016,
+      "quote": "The rapid shape change in Zr isotopes near neutron number $N$=60 is identified to be caused by type II shell evolution associated with massive proton excitations to its $0g_{9/2}$ orbit, and is shown to be a quantum phase transition.",
+      "supports": "锆同位素形状突变的具体微观原因。"
+    },
+    {
+      "url": "https://www.mdpi.com/2624-8174/4/1/18",
+      "title": "Otsuka: Emerging Concepts in Nuclear Structure Based on the Shell Model (Physics 2022, 4 卷 1 期)",
+      "year": 2022,
+      "quote": "plays crucial roles in various phenomena including the first-order quantum phase transition (Zr isotopes",
+      "supports": "同一学派的综述：第二类壳演化在锆、锡、汞同位素的相变中起作用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.03200",
+      "title": "Gavrielov: Intertwined quantum phase transitions in the zirconium and niobium isotopes (Phys. Scr. 99, 075310)",
+      "year": 2024,
+      "quote": "the occurrence of intertwined quantum phase transitions (IQPTs) in both chains.",
+      "supports": "另一种描述：组态交叉与形状演化两个相变交织。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-2004/11/9/117",
+      "title": "Bonatsos et al.: Shape Coexistence in Even–Even Nuclei: A Theoretical Overview (Atoms 11, 117)",
+      "year": 2023,
+      "quote": "In relation to the microscopic origin of SPTs, the crucial role played by the proton–neutron interaction in the creation of deformation in medium-mass and heavy nuclei, clarified by Federman and Pittel in 1977",
+      "supports": "2023 年综述：形状相变的微观来源归于质子—中子相互作用，答案的主体 1977 年已提出。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-2004/11/9/117",
+      "title": "Bonatsos et al.: Shape Coexistence in Even–Even Nuclei: A Theoretical Overview (Atoms 11, 117)",
+      "year": 2023,
+      "quote": "SC and SPT from spherical to deformed nuclei are one and the same effect, caused by the proton–neutron interaction.",
+      "supports": "该综述作者的看法：形状共存与形状相变是同一效应。"
+    },
+    {
+      "url": "https://indico.cern.ch/event/839985/contributions/3986294/attachments/2123455/3574533/Jolos_Nucleus2020.pdf",
+      "title": "Jolos, Kolganova: Phase Transitions in Atomic Nuclei（2020 年 10 月会议报告幻灯片）",
+      "year": 2020,
+      "quote": "In microscopic mechanism responsible for shape transition from spherical to deformed shape the main role plays proton-neutron interaction of nucleons filling strongly overlapping single particle orbits (Federman-Pittel mechanism).",
+      "supports": "另一小组也把主要原因归于质子—中子相互作用。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-8994/18/5/812",
+      "title": "Aprahamian, Lee, Lesher, Bijker: Quantum Choreography of the Nucleus: Rotations, Vibrations, and Emergent Structure (Symmetry 18, 812)",
+      "year": 2026,
+      "quote": "Distinguishing between β vibration and shape coexistence remains one of the central challenges in understanding collective excitations in atomic nuclei.",
+      "supports": "2026 年综述：变形核低激发 0⁺ 态的本质仍未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.11299",
+      "title": "Otsuka, Tsunoda, Shimizu, Utsuno, Abe et al.: Prevailing Triaxial Shapes in Atomic Nuclei（预印本）",
+      "year": 2023,
+      "quote": "An example of the former is 154Sm, a typical showcase of axial symmetry but is now suggested to depict a modest yet finite triaxiality.",
+      "supports": "对稀土变形核「轴对称」传统图像的挑战。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2015 年起）: microscopic origin of shape phase transition nuclei N=90 Nd Sm Zr type II shell evolution quantum phase transition review",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026）: nuclear shape quantum phase transition microscopic mechanism 2024 2025 2026 rare-earth N=90 debate shape coexistence beta vibration",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: origin of onset of deformation N=60 N=90 nuclei open question mechanism shell model energy density functional",
+    "lit.py arxiv: shape phase transition nuclei microscopic（按日期）；quantum phase transition shape Zr isotopes Monte Carlo shell model；microscopic analysis nuclear quantum phase transitions N=90 region；Zr isotopes intertwined quantum phase transitions（按日期）；Prevailing triaxial shapes heavy nuclei",
+    "lit.py fetch: Bonatsos 等 2023、Otsuka 2022、Aprahamian 等 2026（均为 MDPI 正文）；Jolos 与 Kolganova 2020 年报告幻灯片（indico.cern.ch，只作背景）"
+  ],
+  "notes": "今天已有通行答案，但主要工作在成书前（边缘情形，我按「只说弄清机理」记了方向）：2023 年的综述把形状相变的微观来源归于质子—中子相互作用，并说这在 1977 年已由 Federman 和 Pittel 说明；Jolos 与 Kolganova 2020 年的报告幻灯片也说主要作用是质子—中子相互作用（Federman-Pittel 机制），两家说法一致；其期刊版（Physics–Uspekhi 2021）的页面只抓到摘要页，没有讲机制的文字。若按今天有没有公认答案判，这条可以算 solved、整篇会变成已解决；我没有这样记，理由有两条：关键工作早在成书前三十年，原文作者知道仍说需要深入研究；原文要的是「更好地回答」机制问题，没有说到什么程度算完。归类也有两可之处：题名点了具体现象，也可记 unsolved；按现行从严的分法（只说弄清机理的记方向）记 open_direction，置信度记中等。「能否利用更微观的模型分析」没有单列：原文自己说文献 [5]~[7] 已作尝试（2005—2007 年），2009 年 4 月 Li 等的论文又与成书同时，且与 [5]、[7] 的作者有重合，都是基线；它是回答机制问题的手段，单列会把整篇抬高。锆同位素的「第二类壳演化」解释出自一个学派，Otsuka 2022 年综述的作者也在其中，所以不当作独立确认，只作里程碑。「各模型强调的原因不完全一样」是我对比几篇来源后的归纳。不列的原文内容：X(5)、E(5) 对称性和候选核（150Nd、152Sm）是背景介绍。Togashi 2016、Gavrielov 2024、Li 2009 只读到摘要。"
+}

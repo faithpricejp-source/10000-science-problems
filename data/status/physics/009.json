@@ -1,0 +1,192 @@
+{
+  "id": "physics-009",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文说声孔效应（超声加包膜微泡使细胞膜暂时开孔）的物理机理不清楚、物理模型没有建立，并点了几件具体的事：空化与微声流切应力各起什么作用；声压低于惯性空化阈值时微泡为什么仍会破裂；黏滞性（非牛顿）液体中的微声流理论和壁面切应力怎么算；怎样控制超声参数在不损伤细胞的前提下得到最高通透性并提高效率；怎样无损检测细胞膜通透性的增加。核心的机理问题到 2026 年仍没有公认答案：美国超声医学会 2024 年的综述仍写「空化产生瞬时孔被假设为主要机制」「成孔的确切机制仍在研究」。成书后最实的一步是 2016 年用每秒 2500 万帧的显微摄影把单个微泡的振动和单个细胞的开孔对应起来，得到千帕量级的切应力阈值。其余几项是没有判据的研究方向，各有进展。",
+  "subproblems": [
+    {
+      "name": "声孔效应的物理机理与物理模型",
+      "statement": "包膜微泡在超声下使细胞膜开孔，起主要作用的物理过程是什么（稳态空化的微声流切应力、惯性空化的冲击波和射流等各占多少），能否建立说明机理的物理模型？",
+      "posed": "由此可见声孔效应的一系列的问题还没有得到很好的解决，声孔效应的物理机理还不是十分清楚,声孔效应的物理模型没有得到很好的建立。",
+      "status": "unsolved",
+      "progress": "2016 年 Helfield 等把超高速显微摄影与实时共聚焦显微结合，直接对应单个微泡振动与细胞开孔：存在一个千帕量级的微泡致切应力阈值，超过它内皮细胞膜通透性才增加，阈值与振荡周期数成反平方根关系、与频率近似成正比；法向应力没有明确阈值。但 2020 年的专家综述说，微泡振荡类型与具体生物效应之间是否有直接对应关系仍待阐明；2024 年美国超声医学会的综述仍把空化成孔称作「假设的主要机制」，说成孔的确切机制仍在研究，稳态空化的微声流切应力和惯性空化的冲击波、射流都可能有贡献，分子随后怎样进入细胞质也没有完全弄清（非选择性开孔、内吞被激活、大的膜伤口几种假说并存）。"
+    },
+    {
+      "name": "声压低于惯性空化阈值时微泡破裂的原因",
+      "statement": "许多实验表明超声压力低于惯性空化阈值时包膜微泡仍然会破裂，原因是什么？",
+      "posed": "许多实验结果表明,当超声波压力低于惯性空化阈值时,微泡仍然会破裂,其原因仍不十分清楚。",
+      "status": "undetermined",
+      "progress": "读到的来源把超声下包膜微泡的消失归到几条途径上：成像用的脉冲序列下，脉冲作用期间表面活性剂（脂质）从壳层脱落、脉冲间歇期气体向外扩散，2020 年一篇论文的引言称成像条件下的微泡行为已有充分描述；Sarkar 2025 年的综述回顾其衰减实验时说，激励较低时微泡的溶解受声场影响，激励高过某一阈值时壳层破坏、游离气泡迅速溶解，并说壳层屈曲后的脂质脱落仍在被深入研究。这些来源都没有直接按原文的问法（低于惯性空化阈值时为何破裂）作答，也没有读到写明「已有公认解释」或「仍有争议」的近年综述，判不了。"
+    },
+    {
+      "name": "黏滞性（非牛顿）液体中的微声流理论与壁面切应力计算",
+      "statement": "原有微声流理论只适用于牛顿流体；需要发展黏滞性、非牛顿液体中单个和成簇包膜微泡的微声流理论，并算出微泡与邻近血管壁之间的切应力。",
+      "posed": "有待进一步分析研究在黏滞性液体当中,单个胶囊包裹的微泡和一簇微泡之间产生的微声流,并且计算在微泡表面和邻近血管壁之间产生的切变应力的值。有研究发现,由于黏滞性液体的非线性黏滞效应，声流的方向同用牛顿流体理论计算得出的结果相反。这表明先前关于微声流的理论仅仅适合符合牛顿力学的液体,也许并不能解释存在于黏滞性液体中的现象,这一方面的理论还有待于进一步研究和完善。",
+      "status": "open_direction",
+      "progress": "壁面附近的微声流：2019 年 Mobadersany 和 Sarkar 给出壁面附近脉动气泡（自由或包膜）微声流的解析解，按 Sarkar 2025 年综述的转述，70 千帕、3 兆赫下半径 1.6 微米的自由气泡给出 12.8 帕，包膜气泡降到 6 帕。血液的非牛顿性：2023 年 Hersey 等用 Carreau 模型描述血液，结论是非牛顿性不明显改变气泡动力学，但改变近场应力；2026 年 Manmi 用幂律流体模型处理弹性微血管里的包膜微泡，摘要里仍说现有模型通常把血液当牛顿流体。这些是径向振动模型，专门针对非牛顿液体中微声流（定常流）的理论没有检索到。"
+    },
+    {
+      "name": "超声参数的控制与声孔效率的提高",
+      "statement": "如何控制超声强度、作用时间、微泡浓度等参数，在不损坏细胞膜的前提下获得最高的细胞膜通透性，并有效提高声孔效应的效率？",
+      "posed": "但对如何有效地控制有关参数(如超声作用强度、作用时间或超声造影剂中微气泡的浓度等)，在不损坏细胞膜的前提下获得最高的细胞膜通透性，还无明确的结论。",
+      "status": "open_direction",
+      "progress": "单细胞层面有了定量判据：Helfield 等 2016 年给出切应力阈值随周期数和频率变化的经验关系。体内层面仍无统一方案：2020 年的综述说各研究组用的超声参数差别很大，对起作用的微泡振荡方式没有共识；2024 年美国超声医学会的综述说 2012 年以来声孔效应的临床采用进展很少，新的应用方向包括 mRNA 和 DNA 疫苗递送。"
+    },
+    {
+      "name": "细胞膜通透性增加的无损检测方法",
+      "statement": "需要一种无损的方法检测细胞膜通透性的增加。",
+      "posed": "另外，细胞膜通透性增加的无损检测方法也是迫切需要解决的关键问题。",
+      "status": "open_direction",
+      "progress": "体外已能实时看到：活细胞显微成像显示了膜孔开合的动力学（小于 30 平方微米的孔一分钟内闭合，大于 100 平方微米的不再愈合）。体内监测靠被动空化检测实时监听微泡的空化行为，2020 年的综述称其仍在发展中；这监测的是微泡而不是细胞膜本身。"
+    }
+  ],
+  "frontier": "机理：单泡—单细胞实验把「开孔」和微泡振动幅度、切应力直接对应起来（2016，千帕量级的切应力阈值），活细胞成像看到了孔的开合和细胞间隙的打开；但空化的哪种形式（稳态空化的微声流切应力，还是惯性空化的冲击波、射流）在何种条件下主导，2020 年和 2024 年的专家综述都说没有定论，分子进入细胞的途径（膜孔、内吞、膜伤口）也并存几种假说。理论：壁面附近微声流有了解析解（2019），血液非牛顿性开始进入微泡动力学模型（2023、2026），但 2026 年仍说现有模型通常按牛顿流体处理。应用：体内所用参数各组差别很大、没有共识，被动空化检测作为实时监测手段仍在发展；临床采用自 2012 年以来进展很少。原文期望的「说明机理的物理模型」没有建成。",
+  "evidence": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jum.16611",
+      "title": "Bader, Padilla, Haworth et al.: Overview of Therapeutic Ultrasound Applications and Safety Considerations: 2024 Update (J. Ultrasound Med., first published 11 Nov 2024)",
+      "year": 2024,
+      "quote": "The generation of transient pores in cells via cavitation is hypothesized to be the primary mechanism of action for sonoporation.",
+      "supports": "2024 年的专家综述：空化成孔仍被表述为「假设的」主要机制。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jum.16611",
+      "title": "Bader, Padilla, Haworth et al.: Overview of Therapeutic Ultrasound Applications and Safety Considerations: 2024 Update",
+      "year": 2024,
+      "quote": "The precise mechanisms of pore formation are under investigation.",
+      "supports": "成孔的确切机制仍在研究。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jum.16611",
+      "title": "Bader, Padilla, Haworth et al.: Overview of Therapeutic Ultrasound Applications and Safety Considerations: 2024 Update",
+      "year": 2024,
+      "quote": "Beyond the physical mechanisms responsible for pore generation, the resulting increased penetration of molecules into the cell cytoplasm is also not fully understood.",
+      "supports": "分子怎样进入细胞质同样没有完全弄清。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jum.16611",
+      "title": "Bader, Padilla, Haworth et al.: Overview of Therapeutic Ultrasound Applications and Safety Considerations: 2024 Update",
+      "year": 2024,
+      "quote": "There have been few updates to clinical adoption of sonoporation since 2012, though several new applications have emerged.",
+      "supports": "声孔效应的临床采用自 2012 年以来进展很少。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jum.16611",
+      "title": "Bader, Padilla, Haworth et al.: Overview of Therapeutic Ultrasound Applications and Safety Considerations: 2024 Update",
+      "year": 2024,
+      "quote": "Multiple studies have investigated sonoporation for mRNA and DNA vaccines delivery.",
+      "supports": "新的应用方向：mRNA 和 DNA 疫苗递送。"
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1606915113",
+      "title": "Helfield et al.: Biophysical insight into mechanisms of sonoporation (Proc. Natl. Acad. Sci. Vol. 113, No. 36, 2016)",
+      "year": 2016,
+      "quote": "We show that there exists a microbubble oscillation-induced shear-stress threshold, on the order of kilopascals, beyond which endothelial cellular membrane permeability increases. The shear-stress threshold exhibits an inverse square-root relation to the number of oscillation cycles and an approximately linear dependence on ultrasound frequency from 0.5 to 2 MHz.",
+      "supports": "成书后的里程碑：单泡—单细胞实验得到千帕量级的切应力阈值及其对周期数、频率的依赖。"
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1606915113",
+      "title": "Helfield et al.: Biophysical insight into mechanisms of sonoporation (Proc. Natl. Acad. Sci. Vol. 113, No. 36, 2016)",
+      "year": 2016,
+      "quote": "Whereas there was no clear normal stress threshold, microbubble-induced shear stress was found to be a threshold indicator of sonoporation occurrence",
+      "supports": "法向应力没有明确阈值，切应力才是声孔发生的阈值指标。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189181",
+      "title": "Ultrasound-Responsive Cavitation Nuclei for Therapy and Drug Delivery（综述，PMC7189181；作者、刊期未能从缓存页核到，见 notes）",
+      "year": 2020,
+      "quote": "Whether or not there is a direct relationship between the type of microbubble oscillation and specific bio-effects remains to be elucidated, although more insight has been gained through ultrahigh-speed imaging of the microbubble behavior in conjunction with live cell microscopy.",
+      "supports": "2020 年的专家综述：微泡振荡类型与具体生物效应的对应关系仍待阐明。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189181",
+      "title": "Ultrasound-Responsive Cavitation Nuclei for Therapy and Drug Delivery（综述，PMC7189181；作者、刊期未能从缓存页核到，见 notes）",
+      "year": 2020,
+      "quote": "The ultrasound parameters used in in vivo studies highly vary between research groups, and no consensus was found on the oscillation regime that is believed to be responsible for the observed effects",
+      "supports": "体内研究所用参数差别很大，对起作用的振荡方式没有共识。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189181",
+      "title": "Ultrasound-Responsive Cavitation Nuclei for Therapy and Drug Delivery（综述，PMC7189181；作者、刊期未能从缓存页核到，见 notes）",
+      "year": 2020,
+      "quote": "For sonoporation, real-time membrane pore opening and closure dynamics were revealed with pores <30 µm2 closing within 1 min, while pores >100 µm2 did not reseal (Hu et al. 2013)",
+      "supports": "体外活细胞成像已能实时看到膜孔的开合。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7189181",
+      "title": "Ultrasound-Responsive Cavitation Nuclei for Therapy and Drug Delivery（综述，PMC7189181；作者、刊期未能从缓存页核到，见 notes）",
+      "year": 2020,
+      "quote": "passive cavitation detection to monitor microbubble cavitation behavior in real time is currently under development",
+      "supports": "体内实时监测手段（被动空化检测）2020 年仍在发展中。"
+    },
+    {
+      "url": "https://www.sarkarkausik.com/pdf/sar_93874_1264.pdf",
+      "title": "Sarkar: Dynamics of bubbles and ultrasound: Diagnostic imaging to blood pressure monitoring and tissue engineering (Phys. Rev. Fluids 10, 030501, 2025)",
+      "year": 2025,
+      "quote": "The analytical solution predicted 12.8 Pa for a free bubble of radius 1.6 µm, oscillating due to an acoustic excitation of 70 kPa and 3 MHz situated above the wall twice the bubble radius away, considerably reducing to 6 Pa for a coated bubble with properties estimated for Sonazoid [106].",
+      "supports": "壁面附近微声流的解析解及其给出的应力量级（[106] 为 Mobadersany–Sarkar 2019）。"
+    },
+    {
+      "url": "https://www.sarkarkausik.com/pdf/sar_93874_1264.pdf",
+      "title": "Sarkar: Dynamics of bubbles and ultrasound (Phys. Rev. Fluids 10, 030501, 2025)",
+      "year": 2025,
+      "quote": "At higher excitations, the attenuation decreased, independent of excitation strengths above a threshold excitation level, signaling shell destruction and subsequent rapid dissolution of the free air bubbles.",
+      "supports": "激励高过某一阈值时：壳层破坏，随后游离气泡迅速溶解（这是阈值以上的情形）。"
+    },
+    {
+      "url": "https://www.sarkarkausik.com/pdf/sar_93874_1264.pdf",
+      "title": "Sarkar: Dynamics of bubbles and ultrasound (Phys. Rev. Fluids 10, 030501, 2025)",
+      "year": 2025,
+      "quote": "However, at lower excitations, the attenuation was excita- tion dependent indicating acoustic effects on the dissolution",
+      "supports": "较低声激励下微泡的消失表现为声场影响下的溶解（引文里的连字符是 PDF 断行）。"
+    },
+    {
+      "url": "https://www.sarkarkausik.com/pdf/sar_93874_1264.pdf",
+      "title": "Sarkar: Dynamics of bubbles and ultrasound (Phys. Rev. Fluids 10, 030501, 2025)",
+      "year": 2025,
+      "quote": "There are additional complications of lipid shedding postbuckling being studied extensively by the Borden group [51,61,62].",
+      "supports": "壳层屈曲后的脂质脱落 2025 年仍在被研究。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.00137/full",
+      "title": "Pouliopoulos et al.: Temporal stability of lipid-shelled microbubbles during acoustically-mediated blood-brain barrier opening (Frontiers in Physics, 2020)",
+      "year": 2020,
+      "quote": "MB behavior during such sequences is dominated by surfactant shedding during the on-time of μs-long pulses and by gas diffusion during the off-time at kHz pulse repetition frequencies (PRF) [12].",
+      "supports": "成像脉冲序列下微泡的行为由脉冲期间的表面活性剂脱落和间歇期的气体扩散主导（论文引言的概括，不是综述）。"
+    },
+    {
+      "url": "https://doi.org/10.1063/5.0336320",
+      "title": "Manmi: Radial oscillations of a lipid-shelled microbubble in shear-thinning blood inside a cylindrical elastic microvessel (Physics of Fluids 38, 071910, 2026)",
+      "year": 2026,
+      "quote": "Existing models typically treat blood as Newtonian, neglecting its shear-thinning character, which is significant in microvessels where the shear rate varies by orders of magnitude.",
+      "supports": "2026 年：现有微泡模型通常仍把血液当牛顿流体。"
+    },
+    {
+      "url": "https://doi.org/10.1121/10.0017342",
+      "title": "Hersey, Rodriguez, Johnsen: Dynamics of an oscillating microbubble in a blood-like Carreau fluid (J. Acoust. Soc. Am. 153, 1836, 2023)",
+      "year": 2023,
+      "quote": "As a result, non-Newtonian effects do not significantly modify the bubble dynamics but do give rise to variations in the near-field stresses as non-Newtonian behavior is observed at distances 10–100 initial bubble radii away from the bubble wall.",
+      "supports": "2023 年：血液的非牛顿性不明显改变气泡动力学，但改变近场应力。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonoporation",
+      "title": "Wikipedia: Sonoporation",
+      "year": 2026,
+      "quote": "The exact mechanism of sonoporation-mediated membrane translocation remains unclear, with a few different hypotheses currently being explored.",
+      "supports": "条目现状：跨膜转运的确切机制仍不清楚（只作旁证）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Sonoporation",
+    "tinyfish (research_paper, 2024+): sonoporation mechanisms review microbubble cell interaction \"not fully understood\" OR \"remain unclear\" OR \"poorly understood\" pore formation microstreaming shear stress jetting",
+    "tinyfish (research_paper, 2015+): acoustic microstreaming oscillating bubble viscoelastic OR non-Newtonian OR shear-thinning fluid theory shear stress on wall blood microbubble",
+    "tinyfish (research_paper, 2012+): ultrasound contrast agent microbubble destruction below inertial cavitation threshold mechanism lipid shedding acoustically driven dissolution fragmentation low pressure review",
+    "lit.py fetch: J. Ultrasound Med. 2024 Update 全文、PNAS 2016（Helfield 等）、PMC7189181（Kooiman 等 2020）、Sarkar 2025 综述 PDF",
+    "lit.py search (Crossref): Dynamics of an oscillating microbubble in a blood-like Carreau fluid；Radial oscillations of a lipid-shelled microbubble in shear-thinning blood（取摘要）",
+    "lit.py fetch: Frontiers in Physics 2020（Pouliopoulos 等，微泡稳定性）；Roovers 等 2019 Langmuir 综述 PDF（403，未读到）；JASA 2023、Phys. Fluids 2026 两篇的出版商页面（被拦，改用 Crossref 摘要）",
+    "lit.py wiki --lang zh: 声孔效应（中文维基没有对应条目，落到「寒蟬效應」，未用）"
+  ],
+  "notes": "整篇按规程由子问题取值：机理一项 unsolved，阈下破裂一项 undetermined，其余三项是没有完成判据的方向，合起来记 unsolved。阈下微泡破裂一项：把「脂质脱落、气体扩散溶解」这些途径对应到原文「低于惯性空化阈值时仍会破裂」的问题，是我的推断，读到的来源没有这样直接表述；原文自己引的 Chomas 等 2001 年文献 [17] 题名就是造影剂的碎裂阈值，成书前对此已有研究，这一句凭的是原文参考文献和我的了解，没有缓存来源。想读的 Roovers 等 2019 年 Langmuir 综述（特文特大学仓储 PDF）403 没读到。机理一项里，2016 年实验得到的千帕量级切应力阈值，比原文引用的 18–92 帕微声流应力估计高一到两个量级，这个比较是我的推断，来源没有这样说。PMC7189181 这篇综述的缓存页不含题录，凭记忆它是 Kooiman 等 2020 年发表在 Ultrasound Med. Biol. 的综述（正文自述覆盖 2014–2019 年的研究，并引用了 2020 年的文献），作者和刊期没有从工具输出核到。非牛顿微声流一项只找到非牛顿流体中气泡径向动力学的工作，没有检索到专门的非牛顿微声流理论，不等于没有。2024–2026 年检索未见声称已建立完整声孔效应物理模型的工作。"
+}

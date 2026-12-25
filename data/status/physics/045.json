@@ -1,0 +1,220 @@
+{
+  "id": "physics-045",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文把星系中心超大质量黑洞的形成和演化拆成五组问题，到 2026 年底没有一组闭合。种子黑洞从哪来，领域综述仍称「未解决的问题」；气体云直接坍缩成黑洞只有有争议的候选体；至今没有得到确认的亚秒差距巨型双黑洞；黑洞质量与核球质量为什么相关、宇宙再电离主要靠恒星还是靠黑洞吸积，都还在争论。最接近答案的一项是被踢出星系的黑洞：2026 年有小组用韦布望远镜的数据宣布确认了一个（RBH-1），但还没有别的小组独立观测证实。",
+  "subproblems": [
+    {
+      "name": "原始气体云能否直接坍缩成黑洞",
+      "statement": "原文问原始气体云如何坍缩、可以直接坍缩成黑洞吗；角动量会阻止坍缩，康普顿阻尼是可能途径之一，还没有定论。",
+      "posed": "但是由于涉及很多宇宙学问题，有待进一步观测和理论突破。",
+      "status": "unsolved",
+      "progress": "理论上直接坍缩是「重种子」的几条途径之一，观测上只有候选体。红移约 10 的 UHZ1 曾被当作证据，2026 年的复核发现其硬 X 射线超出只有 2.0–2.9σ，原先的 4.2–4.4σ 不能稳定重现。2025 年报告的「无穷」星系（红移 1.14）里，中央黑洞与周围气体速度相差不到约 50 km/s，作者说这加强了它是新近坍缩形成的假说，没有说已经证实。"
+    },
+    {
+      "name": "稠密星团的 N 体演化能否形成大质量黑洞",
+      "statement": "原文：星团演化牵涉恒星演化、超新星、致密天体吸积和引力波辐射，研究几乎不可能得到答案；这是一条需要长期推进的模拟和观测路线。",
+      "posed": "这些不可忽略的问题，使得研究几乎变得不可能得到答案。",
+      "status": "open_direction",
+      "progress": "模拟已能把恒星演化与 N 体动力学合在一起算：2024 年的综述认为恒星连锁碰撞这条路看来可行，但结果对星团初始条件敏感。观测上，半人马座 ω 星团中心的高速恒星支持那里有中等质量黑洞，2026 年 12 月的预印本把质量下限推到约 1.66×10⁴ 倍太阳质量。原文寄望的 LISA 到 2024 年 1 月才正式立项，仍在研制。"
+    },
+    {
+      "name": "寻找巨型双黑洞",
+      "statement": "原文：星系并合使巨型双黑洞不可避免，寻找它们是艰巨的观测任务。",
+      "posed": "寻找巨型双黑洞是一个艰巨的观测任务。",
+      "status": "unsolved",
+      "progress": "相距秒差距到千秒差距的双活动核已看到一批候选，但真正绕转、靠引力波收缩的亚秒差距双黑洞至今没有一个得到确认，2026 年的文献明说如此。间接证据有进展：六个脉冲星计时阵都报告了纳赫兹引力波背景的证据，来源是否就是巨型双黑洞仍在研究，单个双黑洞的连续引力波也还没有探测到。2026 年用 GRAVITY 干涉仪查了 20 个近邻活动星系核，只有 NGC 3783 一个候选，也可能只是尘埃发射不对称。"
+    },
+    {
+      "name": "寻找被反冲踢出星系的孤立黑洞",
+      "statement": "原文：双黑洞并合时引力波辐射各向异性，并合后的黑洞可能被踢到星系以外成为孤立黑洞，需要去寻找。（被声称找到的是逃出星系的超大质量黑洞这一类天体；它是不是原文说的并合反冲造成的，作者只说更有可能。）",
+      "posed": "并合后的黑洞受到反冲作用，可能运动到星系以外，形成孤立黑洞，毫无疑问，寻找这类黑洞具有重要意义。",
+      "status": "claimed",
+      "progress": "van Dokkum 等 2026 年在《天体物理学杂志通讯》发表韦布望远镜的光谱：红移 0.96 处一条 62 千秒差距长的线状结构顶端有约 600 km/s 的速度突变，符合一个以约 954 km/s 飞行的超大质量黑洞推出的弓形激波，作者称之为「确认」。已有别的小组沿用：一篇算出它的前身双黑洞的质量比和自旋，一篇用流体模拟说明光靠黑洞引力做不出这样的激波，还要有随行的风。还缺：别的小组的独立观测；逃逸方式也没有定，作者只说引力波反冲比三体弹射更有可能。早先有人主张那条线是侧看的无核球星系或被撕碎的星系，作者认为新数据已不支持。"
+    },
+    {
+      "name": "黑洞质量为什么与核球质量相关，黑洞如何控制星系形成",
+      "statement": "原文：黑洞与核球尺度相差极大，质量却密切相关，背后的物理机制是什么；巨型黑洞如何控制星系的形成。",
+      "posed": "尺度相差如此之大的两个质量如此密切相连，背后的物理机制是什么？",
+      "status": "unsolved",
+      "progress": "通行图像是活动星系核反馈使黑洞与星系共同调节，另有一种解释说反复并合本身就会让关系变紧。2026 年的综述认为反馈模型能重现很多观测特征，但能量怎样耦合到星际介质「很不清楚」，各家模拟对反馈在何时何处压低恒星形成也互不一致，还有大量未决问题。"
+    },
+    {
+      "name": "宇宙再电离的能源是什么",
+      "statement": "原文：再电离的能源是什么？小型类星体（10³–10⁶ 倍太阳质量的黑洞吸积）可能是能源。",
+      "posed": "电离的能源是什么？",
+      "status": "unsolved",
+      "progress": "仍在争论。韦布望远镜发现大量暗弱活动星系核后，黑洞的份额重新成为问题：辐射转移模拟支持它们只占少量、由黑洞主导难以符合莱曼 α 森林数据；2025 年另一篇预印本却估计它们提供 31%–75% 的电离光子。恒星一侧，暗弱星系的贡献是可忽略还是主导，也有两派。"
+    },
+    {
+      "name": "最早的（种子）黑洞如何形成",
+      "statement": "原文：再电离若靠黑洞，黑洞形成就要推到红移 17 以前，那么最初的黑洞如何形成？既缺模型又缺观测。",
+      "posed": "那么原初黑洞如何形成的？目前既缺乏合理的物理模型，又没有观测提供参考。",
+      "status": "unsolved",
+      "progress": "模型和观测都比成书时多得多：恒星遗迹、星团内连锁碰撞、超大质量恒星直接坍缩、大爆炸初期的原初黑洞都有定量模型；韦布望远镜看到红移 9 以上的活动黑洞，若质量可信，可以排除「轻种子加持续亚爱丁顿增长」。但哪条途径为主仍不知道：2024 年的综述开头就说这是未解决的问题，2026 年《自然·天文学》的综述仍说诞生和增长机制所知甚少。"
+    }
+  ],
+  "frontier": "（1）种子黑洞：韦布望远镜把活动黑洞的观测推到红移 9 以上，对最远的几个可以排除轻种子加持续亚爱丁顿增长；直接坍缩的候选体（UHZ1、「无穷」星系）都没有定论。（2）双黑洞：六个脉冲星计时阵报告了纳赫兹引力波背景的证据，但亚秒差距双黑洞没有一个得到确认。（3）逃逸黑洞：RBH-1 由发现者宣布确认，同行称为迄今最强的证据。若有别的小组独立观测证实，或综述把它当作既成事实，这一条应改为 solved；要回答原文说的「反冲」，还需要排除三体弹射。（4）质量关系：反馈模型能重现很多特征，耦合方式不清。（5）再电离：普朗克卫星测得的电子散射光深降到 0.054±0.007；活动星系核贡献的估计从少量到 31%–75% 不等。（6）LISA 2024 年 1 月正式立项。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2405.17975",
+      "title": "Regan, Volonteri: Massive Black Hole Seeds (Open Journal of Astrophysics)",
+      "year": 2024,
+      "quote": "The pathway(s) to seeding the massive black holes (MBHs) that exist at the heart of galaxies in the present and distant Universe remains an unsolved problem.",
+      "supports": "综述：星系中心大质量黑洞的种子途径仍是未解决的问题。"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.17975",
+      "title": "Regan, Volonteri: Massive Black Hole Seeds（全文）",
+      "year": 2024,
+      "quote": "does appear viable and hence this route to heavy seeds appears plausible (although sensitive to cluster initial conditions)",
+      "supports": "星团里恒星连锁碰撞的途径看来可行，但对星团初始条件敏感。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.18263",
+      "title": "Übler: Massive black holes in the first billion years with JWST (Nature Astronomy)",
+      "year": 2026,
+      "quote": "yet their birth and growth mechanisms remain poorly understood",
+      "supports": "2026 年综述：超大质量黑洞的诞生和增长机制所知甚少。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.18263",
+      "title": "Übler: Massive black holes in the first billion years with JWST (Nature Astronomy)",
+      "year": 2026,
+      "quote": "For the most distant black holes discovered so far, an origin from light seeds and continuous sub-Eddington growth can be ruled out.",
+      "supports": "最远的几个黑洞可以排除轻种子加持续亚爱丁顿增长（前文以质量测量可信为条件）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.24893",
+      "title": "Zou et al.: Revisiting the Claim for a Direct-Collapse Black Hole in UHZ1",
+      "year": 2026,
+      "quote": "the originally reported $4.2-4.4\\sigma$ detection is sensitive to the specific astrometric alignment adopted and is not robustly reproducible",
+      "supports": "UHZ1 的直接坍缩证据在复核中不能稳定重现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.15619",
+      "title": "van Dokkum et al.: Further Evidence for a Direct-Collapse Origin ... Infinity Galaxy (ApJ Letters, accepted)",
+      "year": 2025,
+      "quote": "these results strengthen the hypothesis that the object at the center of the $\\infty$ galaxy is a newly formed SMBH",
+      "supports": "「无穷」星系：作者只说加强了直接坍缩的假说。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17784",
+      "title": "Goold et al.: Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri",
+      "year": 2026,
+      "quote": "This expanded sample of fast-moving stars strengthens the dynamical evidence for an intermediate-mass black hole at the centre of Omega Centauri.",
+      "supports": "星团里的中等质量黑洞：半人马座 ω 的动力学证据加强。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+      "title": "Wikipedia: Laser Interferometer Space Antenna",
+      "year": 2026,
+      "quote": "The mission was selected by ESA in 2017 and formally adopted in January 2024.",
+      "supports": "原文寄望的 LISA 于 2024 年 1 月正式立项，尚未发射。"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.25715",
+      "title": "Houlden, Thrane, Auchettl: The properties of the first continuous gravitational waves",
+      "year": 2026,
+      "quote": "however, there are no confirmed SMBHB systems with sub-parsec separations",
+      "supports": "至今没有得到确认的亚秒差距巨型双黑洞。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.13643",
+      "title": "Mingarelli et al.: Pulsar timing arrays: the emerging gravitational-wave landscape",
+      "year": 2026,
+      "quote": "Pulsar Timing Array (PTA) experiments have found evidence for a nanohertz gravitational wave (GW) background (GWB). The challenge is now to turn evidence for a GWB into an understanding of the sources and physics that produce it.",
+      "supports": "脉冲星计时阵有纳赫兹引力波背景的证据，来源仍待弄清。"
+    },
+    {
+      "url": "https://www.aanda.org/articles/aa/abs/2026/12/aa62831-26/aa62831-26.html",
+      "title": "GRAVITY+ Collaboration: Searching for nearby supermassive black hole binaries with GRAVITY (A&A 716, A131)",
+      "year": 2026,
+      "quote": "only one candidate of the 20, NGC 3783, showed a persistent compact asymmetry",
+      "supports": "20 个近邻活动星系核里只有一个双黑洞候选。"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.04166",
+      "title": "van Dokkum et al.: JWST Confirmation of a Runaway Supermassive Black Hole via its Supersonic Bow Shock (ApJ Letters 2026)",
+      "year": 2026,
+      "quote": "These results confirm that the wake is powered by a supersonic runaway supermassive black hole, a long-predicted consequence of gravitational-wave recoil or multi-body ejection from galactic nuclei.",
+      "supports": "作者明说确认了一个逃逸的超大质量黑洞；反冲与多体弹射两种来源并列。"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.04166",
+      "title": "van Dokkum et al.: JWST Confirmation of a Runaway Supermassive Black Hole via its Supersonic Bow Shock (ApJ Letters 2026)",
+      "year": 2026,
+      "quote": "it suggests that gravitational wave recoil is a more likely escape mechanism than a three-body interaction",
+      "supports": "逃逸机制：作者只说反冲更有可能。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.21738",
+      "title": "Su, Faucher-Giguère: Shocks and Trails in the CGM Driven by Runaway Supermassive Black Holes",
+      "year": 2026,
+      "quote": "provides the strongest evidence yet for a runaway SMBH",
+      "supports": "别的小组：称 RBH-1 为迄今最强证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.18986",
+      "title": "Islam, Venumadhav, Wadekar: Progenitor of the recoiling super-massive black hole RBH-1 (Phys. Rev. Lett. 2026)",
+      "year": 2026,
+      "quote": "Assuming the runaway black hole was the outcome of the gravitational-wave-driven merger of two black holes",
+      "supports": "别的小组以「反冲」为前提反推前身双黑洞，并没有证明反冲。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.25560",
+      "title": "Beckmann, Smethurst: Massive black holes and their galaxies",
+      "year": 2026,
+      "quote": "it is very unclear how the energy couples to the interstellar medium",
+      "supports": "反馈能量如何耦合到星际介质很不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.25560",
+      "title": "Beckmann, Smethurst: Massive black holes and their galaxies",
+      "year": 2026,
+      "quote": "are able to reproduce many features of the observed population of MBH and galaxies, plentiful open questions remain",
+      "supports": "反馈模型能重现很多特征，但未决问题很多。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.26990",
+      "title": "Singha, Malhotra, Rhoads: Faint active galactic nuclei supplied 31-75% of hydrogen-ionizing photons at z>5",
+      "year": 2025,
+      "quote": "The origin of the ionizing photons that completed hydrogen reionization remains debated.",
+      "supports": "再电离光子的来源仍有争论；该文估计活动星系核占 31%–75%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.15453",
+      "title": "Asthana et al.: The impact of faint AGN discovered by JWST on reionization (MNRAS 2025)",
+      "year": 2024,
+      "quote": "Our results suggest that a modest AGN contribution to reionization aligns with the Lyman-$α$ forest data, whereas an AGN dominated scenario is difficult to reconcile.",
+      "supports": "模拟：活动星系核只占少量才符合数据，主导则难以符合。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.12004",
+      "title": "Chakraborty, Choudhury: Reionization and its sources",
+      "year": 2025,
+      "quote": "the long-standing debate about the contribution of low-luminosity galaxies to the ionizing photon budget for reionization",
+      "supports": "暗弱星系对再电离的贡献长期有争论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.12004",
+      "title": "Chakraborty, Choudhury: Reionization and its sources",
+      "year": 2025,
+      "quote": "the latest measurement of the electron scattering optical depth at τel = 0.054 ± 0.007 reported by Planck Collaboration",
+      "supports": "普朗克卫星给出的电子散射光深。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 起）: review origin of supermassive black hole seeds JWST little red dots heavy seeds light seeds open question",
+    "tinyfish（research_paper，2024 起）: sources of cosmic reionization galaxies versus AGN faint quasars JWST review 2025 debate",
+    "tinyfish（research_paper，2024 起）: subparsec supermassive black hole binary confirmed detection ... 2025 2026 pulsar timing array",
+    "tinyfish（research_paper，2025 起）: van Dokkum JWST confirmation runaway supermassive black hole RBH-1 ... alternative explanation",
+    "tinyfish（research_paper，2023 起）: origin of black hole mass–bulge mass scaling relation AGN feedback ... still debated",
+    "tinyfish（research_paper，2023 起）: intermediate-mass black hole formation dense star clusters N-body ...",
+    "lit.py arxiv: runaway supermassive black hole JWST；direct collapse black hole Infinity galaxy；faint AGN JWST reionization contribution；omega Centauri intermediate-mass black hole；GW231123（按日期取最新，覆盖 2024–2026）",
+    "lit.py wiki: Supermassive black hole；中文 超大质量黑洞；Laser Interferometer Space Antenna"
+  ],
+  "notes": "GPT 二审（2026-12-25）：它把「寻找巨型双黑洞」判已解决，依据是 0402+379（两个射电核相距约 7 pc，后来测到相对运动，被 2024 年的多活动星系核目录列为已确认的双黑洞）；它自己也指出这个天体 2004–2006 年就已认出，早于成书。按现行做法（成书前已有的不算成书后进展）这一条维持未解决，归入待拍板的一类；若改按今天有没有答案判，这条是 solved、整篇变部分解决。它把逃逸黑洞一条判部分解决（找到了逃逸的巨型黑洞，但成因是不是引力波反冲没有定），Kimi 判已解决，Gemini 与本记录同记有解决声称；确认仍只来自发现者一方的后续观测，维持。GPT 举的来源没有逐篇回一手核。拿不准的一处：逃逸黑洞记 claimed。依据是作者在评审论文里明说「确认」，同行沿用但称「迄今最强的证据」，没有找到别的小组的独立观测；而原文说的是「反冲」造成的孤立黑洞，作者对反冲只说更有可能，从严可以记 unsolved。整篇状态不受影响。N 体途径那句是对研究难度的描述，没有完成判据，记 open_direction。不单列的句子：开头「这次涉及尚无直接观测证据黑洞」说的是 20 世纪 60 年代的情形；「大质量黑洞形成以后，黑洞如何增长」并入质量关系一条；「电离大约发生在红移约为 17 的时代」是成书时的观测背景，综述所引普朗克光深为 0.054±0.007，据此推断再电离主要发生在更低红移（这一步是我的推断，没有引到直接写红移的句子）。LISA 是计划，写进 frontier。没读到全文的：MNRAS 的 Asthana 等（403，改用 arXiv 摘要）、A&A 的 Paiella 等（被拦，未用）。 二审（2026-12-25）：主会话先判倾向把逃逸黑洞一条记 unsolved（作者对「反冲」只说更有可能）；Gemini 盲审独立判 claimed，理由相同的部分是作者在评审论文里明说确认了逃逸的超大质量黑洞、同行称最强证据而无独立重复，并同样指出反冲机制未证实。原文要找的是被踢出星系的孤立黑洞这类天体，反冲是它给的成因；声称覆盖前者，不覆盖后者，所以保留 claimed，并在子问题的 statement 里写明这一点。"
+}

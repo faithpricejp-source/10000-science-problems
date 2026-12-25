@@ -1,0 +1,174 @@
+{
+  "id": "physics-048",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问怎样从弦理论里做出粒子物理的标准模型。其中一个具体难点做成了重要的一类：成书时只有一个卡拉比—丘流形（弦论里卷起来的六维空间）确定满足全部条件，2011 年起研究者改用一类更简单的纤维丛（线丛之和），系统地造出两百多个，2013 年扩大到约 3.5 万个可导出正确粒子谱的模型。但这还不等于得到标准模型：费米子质量刚能在假设之下凑出来，额外维的形状怎么固定、超对称怎么破缺都没有一并解决。D 膜路线的模型已经穷举，只有一个有规范耦合统一。",
+  "subproblems": [
+    {
+      "name": "构造满足原文 (a)–(d) 各条件的卡拉比—丘流形和纤维丛",
+      "statement": "原文：要求丛多稳定且斜率为零、满足反常相消、第一陈类为零、第三陈类为 ±6（三代费米子），流形非单连通以便用威尔逊线破缺到标准模型；构造极难，数学家只做出一个。",
+      "posed": "上述 Calabi-Yau 流形的构造是一个非常困难的数学问题。目前数学家只构造出一个 Calabi-Yau 流形确定满足上述条件。",
+      "status": "partially_solved",
+      "progress": "在「线丛之和」这一有名字的特殊类里已能系统构造，原文设想的一般非阿贝尔丛还没有。Anderson、Gray、Lukas、Palti 2011 年用五个线丛之和作可见部分的丛，结构群 S(U(1)⁵) 嵌在 SU(5) 里；逐条满足第一陈类为零、反常可由缠绕五膜消去、斜率全为零，再除以自由作用的离散对称并加威尔逊线，得到二百多个恰有最小超对称标准模型粒子谱、无奇异粒子的模型。2012 年整理为约 400 个，2013 年穷举约 10⁴⁰ 个丛得到 3.5 万个 SU(5) 大统一模型。这批模型被后来的费米子质量计算直接沿用。范围限制：原文设想的是非阿贝尔的 SU(4)、SU(5) 丛，线丛之和是它们模空间里的特殊点；2013 年在一个例子上做出了相应的多稳定非阿贝尔形变，但没有对全部模型逐一做到。"
+    },
+    {
+      "name": "D 膜模型的规范耦合统一与费米子质量、混合",
+      "statement": "原文：D 膜模型一般不具有规范耦合常数统一，很难解释费米子的质量和混合，只有一个模型例外。",
+      "posed": "一般来说，D 膜模型不具有规范耦合常数统一，并且很难解释费米子的质量和混合。",
+      "status": "unsolved",
+      "progress": "困难被查清了，但没有消除。He、李田军、孙锐 2021 年用确定性算法穷举 T⁶/(Z₂×Z₂) 上的三代超对称 Pati-Salam 相交 D6 膜模型，共 202752 个，归为 33 种独立模型，其中有且只有一种具有规范耦合统一。2024 年对 33 种逐个分析，只有 17 种的汤川耦合结构能容纳夸克和轻子的质量与混合。2025 年首次用刚性 D6 膜构造出三代模型，消除了多余的无质量伴随粒子。"
+    },
+    {
+      "name": "在弦理论里完整实现标准模型",
+      "statement": "原文：如何在超弦理论中构造标准模型或超对称标准模型是一个非常重要的课题。原文没有给出算作「实现」的判据。",
+      "status": "open_direction",
+      "progress": "粒子谱这一步已经不是瓶颈：除杂化弦外，2019 年用 F 理论给出约 10¹⁵ 个整体自洽、手征谱精确为标准模型且规范耦合统一的紧致化。瓶颈移到质量和动力学：2024 年用神经网络数值算出一个模型的物理汤川耦合；2025 年找到两个模型，在对模的合理假设下、在模空间某处重现夸克和带电轻子质量及夸克混合，但作者明说没有处理模稳定和超对称破缺，并说能重现全部味参数的具体弦论构造此前仍属未知。"
+    }
+  ],
+  "frontier": "（1）杂化弦：满足条件的模型从个位数到 2011 年的二百多个、2013 年约 3.5 万个 SU(5) 大统一模型；2026 年已用强化学习搜索。（2）质量：2024 年能数值计算物理汤川耦合；2025 年在给定的模取值下重现夸克、带电轻子质量和夸克混合；2026 年 11 月的预印本从数万个模型里找到唯一一个树图上夸克汤川矩阵满秩的光滑商流形，得到顶、粲、上、底夸克的现实质量等级。（3）D 膜：T⁶/(Z₂×Z₂) 上的三代 Pati-Salam 模型穷举完毕，33 种里 1 种有耦合统一、17 种能容纳费米子质量。（4）F 理论：约 10¹⁵ 个手征谱正确的整体构造。（5）还缺：把模稳定、超对称破缺、全部味参数在同一个具体模型里一并做到。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1106.4804",
+      "title": "Anderson, Gray, Lukas, Palti: Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds (Phys. Rev. D 84, 106005)",
+      "year": 2011,
+      "quote": "A systematic search over complete intersection Calabi-Yau manifolds with less than six Kahler parameters leads to over 200 such models which we present. Each of these models has precisely the matter spectrum of the MSSM, at least one pair of Higgs doublets, the standard model gauge group and no exotics.",
+      "supports": "系统搜索得到二百多个粒子谱正确、无奇异粒子的模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1311.1941",
+      "title": "Buchbinder, Constantin, Lukas: The Moduli Space of Heterotic Line Bundle Models",
+      "year": 2013,
+      "quote": "It has recently been realised that polystable, holomorphic sums of line bundles over smooth Calabi-Yau three-folds provide a fertile ground for heterotic model building. Large numbers of phenomenologically promising such models have been constructed for various classes of Calabi-Yau manifolds.",
+      "supports": "对应原文条件 (a)：这类线丛之和是多稳定的，已大量构造。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1106.4804",
+      "title": "Anderson, Gray, Lukas, Palti: Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds (Phys. Rev. D 84, 106005)",
+      "year": 2011,
+      "quote": "In this paper we adopt a different approach to constructing standard models",
+      "supports": "作者自己说换了做法：用阿贝尔的线丛，不用以往的非阿贝尔构造。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1106.4804",
+      "title": "Anderson, Gray, Lukas, Palti: Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds (Phys. Rev. D 84, 106005)",
+      "year": 2011,
+      "quote": "which allows for an anomaly-free supersymmetric completion by addition of an appropriate number of five- branes wrapping C.",
+      "supports": "对应原文条件 (b)：反常由缠绕五膜消去；同处式 (2.2) 要求第一陈类为零，即条件 (c)。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1106.4804",
+      "title": "Anderson, Gray, Lukas, Palti: Two Hundred Heterotic Standard Models on Smooth Calabi-Yau Threefolds (Phys. Rev. D 84, 106005)",
+      "year": 2011,
+      "quote": "to date, only 3 other smooth heterotic standard models have been produced in the literature",
+      "supports": "2011 年时文献里只另有 3 个光滑杂化弦标准模型，说明此前确实稀少。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1202.1757",
+      "title": "Anderson, Gray, Lukas, Palti: Heterotic Line Bundle Standard Models (JHEP 06 (2012) 113)",
+      "year": 2012,
+      "quote": "After removing redundancies we find about 400 downstairs models, each with the precise matter spectrum of the supersymmetric standard model, with one, two or three pairs of Higgs doublets and no exotics of any kind.",
+      "supports": "显式构造约 400 个商流形上的模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1307.4787",
+      "title": "Anderson, Constantin, Gray, Lukas, Palti: A Comprehensive Scan for Heterotic SU(5) GUT models",
+      "year": 2013,
+      "quote": "A total of 10^40 vector bundles are analysed leading to 35,000 SU(5) GUT models. All of these compactifications have the right field content to induce low-energy models with the matter spectrum of the supersymmetric standard model, with no exotics of any kind.",
+      "supports": "2013 年穷举得到约 3.5 万个模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1311.1941",
+      "title": "Buchbinder, Constantin, Lukas: The Moduli Space of Heterotic Line Bundle Models",
+      "year": 2013,
+      "quote": "we explore the embedding of the line bundle sum into the larger moduli space of non-Abelian bundles, both by means of constructing specific polystable non-Abelian bundles and by turning on VEVs in the associated low-energy theory",
+      "supports": "线丛模型可在具体例子上形变为多稳定的非阿贝尔丛。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.09632",
+      "title": "He, Li, Sun: The Complete Search for the Supersymmetric Pati-Salam Models from Intersecting D6-Branes",
+      "year": 2022,
+      "quote": "We find that there are $202752$ possible supersymmetric Pati-Salam models in total, and show that there are only $33$ independent models with different gauge coupling relations at string scale after modding out equivalent relations, such as T-dualities, etc. In particular, there is one and only one independent model which has gauge coupling unification.",
+      "supports": "D 膜模型穷举：33 种里只有一种有耦合统一。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.09110",
+      "title": "Sabir, Mansha, Li, Wang: Fermion masses and mixings in the supersymmetric Pati-Salam landscape (JHEP 10 (2024) 252)",
+      "year": 2025,
+      "quote": "We find that only 17 models contain viable Yukawa textures to explain quarks masses, charged-leptons' masses, neutrino-masses, quarks' mixings and leptons' mixings.",
+      "supports": "33 种里只有 17 种能容纳费米子质量和混合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.08590",
+      "title": "Mansha, Sabir, Li, Wang: Three family supersymmetric Pati-Salam model from rigid intersecting D6-branes (Phys. Rev. D 111, L121904)",
+      "year": 2025,
+      "quote": "We construct, for the first time, a three-family $\\mathcal{N}=1$ supersymmetric Pati-Salam model from rigid intersecting D6-branes",
+      "supports": "2025 年首个刚性 D6 膜三代模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.03664",
+      "title": "Mansha, Sabir, Li, Wang: Three-family supersymmetric Pati-Salam models from intersecting D6-branes on rigid cycles (Phys. Rev. D 112, 055006)",
+      "year": 2025,
+      "quote": "A viable solution involves utilizing rigid cycles, which eliminate these unwanted adjoint fields.",
+      "supports": "刚性闭链消除多余的伴随粒子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.00009",
+      "title": "Cvetič, Halverson, Lin, Liu, Tian: A Quadrillion Standard Models from F-theory",
+      "year": 2019,
+      "quote": "globally consistent string compactifications that realize the exact chiral spectrum of the Standard Model of particle physics with gauge coupling unification in the context of F-theory",
+      "supports": "F 理论的大批整体构造。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.01615",
+      "title": "Constantin, Fraser-Taliente, Harvey, Lukas, Ovrut: Computation of Quark Masses from String Theory",
+      "year": 2024,
+      "quote": "We present a numerical computation, based on neural network techniques, of the physical Yukawa couplings in a heterotic string theory compactification on a smooth Calabi-Yau threefold with non-standard embedding. The model belongs to a large class of heterotic line bundle models that have previously been identified",
+      "supports": "物理汤川耦合的数值计算，沿用线丛模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.03076",
+      "title": "Constantin, Leung, Lukas, Nutricati: Reproducing Standard Model Fermion Masses and Mixing in String Theory (Phys. Rev. D 2026)",
+      "year": 2025,
+      "quote": "a concrete string construction that reproduces the full set of observed SM flavour parameters remains unknown",
+      "supports": "能重现全部味参数的具体构造仍属未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.03076",
+      "title": "Constantin, Leung, Lukas, Nutricati: Reproducing Standard Model Fermion Masses and Mixing in String Theory (Phys. Rev. D 2026)",
+      "year": 2025,
+      "quote": "Subject to reasonable assumptions about the moduli, we show that these models reproduce the correct values of the quark and charged lepton masses, as well as the quark mixing parameters, at some point in their moduli spaces.",
+      "supports": "在假设之下重现部分味参数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.03076",
+      "title": "Constantin, Leung, Lukas, Nutricati: Reproducing Standard Model Fermion Masses and Mixing in String Theory (Phys. Rev. D 2026)",
+      "year": 2025,
+      "quote": "While the issues of moduli stabilisation and supersymmetry breaking are not addressed here, our main result constitutes a proof of principle",
+      "supports": "没有处理模稳定和超对称破缺。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.21751",
+      "title": "Chervonyi, Ruehle, Tomasev: From Top to Bottom: Quark Mass Hierarchies in Heterotic String Theory",
+      "year": 2026,
+      "quote": "we scan the existing databases of tens of thousands of complete intersection Calabi-Yau line bundle models and find a unique smooth quotient admitting a rank-three up-quark Yukawa matrix at tree level",
+      "supports": "2026 年 11 月：从数万个模型中找到唯一合适的流形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.00078",
+      "title": "Yip, Mininno, Shiu: Exploring Line Bundle Standard Models with Transformers",
+      "year": 2026,
+      "quote": "to search for heterotic line bundle standard models arising from compactifications on smooth Calabi-Yau (CY) threefolds",
+      "supports": "2026 年用强化学习搜索这类模型。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 起）: heterotic standard model Calabi-Yau exact MSSM spectrum SU(5) bundle Z2 Wilson line number of models constructed line bundles three generations no exotics",
+    "tinyfish（research_paper，2022 起）: review string phenomenology standard model from string theory status moduli stabilization Yukawa couplings no fully realistic model 2024 2025 2026",
+    "tinyfish（research_paper，2022 起，限 arXiv、Springer、IOP）: string model building review 2024 2025 heterotic F-theory intersecting branes ... not yet achieved",
+    "lit.py arxiv（按日期，看到 2026 年 11 月）: heterotic line bundle standard models Calabi-Yau；supersymmetric Pati-Salam models intersecting D6-branes；gauge coupling unification supersymmetric Pati-Salam intersecting D6-branes string scale",
+    "lit.py wiki: String phenomenology；中文 弦唯象学（条目只有一句话）"
+  ],
+  "notes": "拿不准的一处：第一个子问题记 partially_solved。原文 (a)–(c)、非单连通和威尔逊线这些条件，2011 年的论文都写明满足，结果已在评审刊物发表并被后续工作沿用；但它的结构群是 SU(5) 的阿贝尔子群 S(U(1)⁵)，不是原文假定的整个 SU(4) 或 SU(5)，所以算文献里有自己名字的特殊情形，不算整个问题解决。若认为 S(U(1)⁵) 已符合原意，可改记 solved，整篇状态不变。三代与第三陈类 ±6 的对应是我按「粒子谱恰为最小超对称标准模型」推断的，没有另引一句。原文说只有一个流形满足条件，2011 年的论文说此前文献有 3 个光滑杂化弦标准模型，两者计数口径不同，照录。D 膜一条：成书时已有一个例外模型，因此「某个模型能做到」不算成书后的进展。D 膜结论主要来自李田军（本文作者）合作组，没有找到别的组独立复核穷举数。第三个子问题是整个题目的方向，原文没有「还没做到」的句子，所以记 open_direction、不抄 posed。不单列：超弦理论「可能能统一到十一维的 M 理论」是背景；轨形模型「可能能退耦所有额外的奇异粒子」、费米弦模型是对已有成果的介绍，成书后的进展没有专门检索。没有找到 2022 年以后把各条路线放在一起评述现状的综述。原书 Donalson、Poincarex、Kahler 就是这样印的。"
+}

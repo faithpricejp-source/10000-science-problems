@@ -1,0 +1,156 @@
+{
+  "id": "physics-212",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文的核心目标是造出高密度、超低温的极性分子气体。这个目标今天早已达到，但第一次做到是在书出版之前：2008 年 8 月贴出、同年发表的实验已得到又冷又密的钾铷分子气体。本库只算成书之后的进展，所以按现行记法仍标「未解决」，并不是说它今天还没做到。成书后走得更远：2018 年起钾铷、钠钾分子先后被冷却到量子简并（量子效应主导整团气体的状态），2023 年起钠铯、钠铷分子做成了玻色–爱因斯坦凝聚。原文说对分子不再有效的激光冷却，2010 年也在分子上做成了。2026 年的综述说，过去的障碍近几年都已克服。原文另外两件事，提高转化效率和改进直接冷却法，没有说做到什么程度算完，按研究方向记。",
+  "subproblems": [
+    {
+      "name": "实现高密度的超冷极性分子气体",
+      "statement": "分子内部能级复杂，激光冷却难以直接套用。能不能造出温度低于 1 毫开、密度又高的极性分子气体？",
+      "posed": "因此实现高密度的超冷极性分子气体在目前对实验物理学家是一个巨大的挑战。",
+      "status": "unsolved",
+      "progress": "今天已有通行答案（能做到），但主要工作在成书前：Ni 等 2008 年 8 月贴出、同年在 Science 发表的实验，把钾铷分子转移到振动转动基态，峰值密度每立方厘米 10¹² 个，温度 350 纳开。成书后的进展是从「又冷又密」走到量子简并：De Marco 等 2018 年贴出的钾铷简并费米气体，温度低于费米温度的 0.3 倍；Schindewolf 等 2022 年用微波屏蔽抑制碰撞损失，把钠钾分子蒸发冷却到 21 纳开；Bigagli 等 2023 年贴出钠铯分子的玻色–爱因斯坦凝聚；2025 年另一个小组报告钠铷分子的凝聚。"
+    },
+    {
+      "name": "提高原子到低振动态分子的转化效率",
+      "statement": "间接法先造弱束缚分子，再转移到低能态，怎样提高整个过程的效率？",
+      "posed": "因此如何提高原子到低振动态分子的转化效率成为间接法中的一个迫切需要解决的问题。",
+      "status": "open_direction",
+      "progress": "原文没有说效率要多高，所以按方向记。转移到低能态这一步，2008 年 2 月（原文文献 [6]）是 84%，2026 年综述引用的单程最高值是光镊中铷铯分子的 98.7%。剩下的损失主要在原子拼成弱束缚分子那一步：同一综述说，光镊中整个拼装过程的效率约一半，主要受原子剩余热运动限制。"
+    },
+    {
+      "name": "让直接法得到的分子更冷更密",
+      "statement": "直接减速、冷却已有分子的办法，成书时温度在毫开以上、密度较低，怎样满足后续实验的要求？",
+      "posed": "但到目前为止，直接法所产生的分子气体通常都具有较高的温度(mK以上)和较低的密度，距离利用冷分子气体进行下一步实验的要求还有一定的差距。",
+      "status": "open_direction",
+      "progress": "原文只说有「一定的差距」，没有给出要达到的温度和密度，所以按方向记。温度一项已大幅改善：2010 年首次对氟化锶分子做激光冷却，2014 年做成分子的磁光阱，2018 年的预印本把分子冷到 5.4 微开；单个分子也能装进光镊里操控。密度仍是短板：2026 年综述说，装入光镊的成功率主要受初始分子密度限制。没有查到直接冷却的分子达到量子简并的报告。"
+    }
+  ],
+  "frontier": "（1）量子简并：钾铷（费米，2018 年预印本）、钠钾（费米，21 纳开）、钠铯（玻色凝聚，6 纳开，寿命近 2 秒）、钠铷（玻色凝聚，并看到量子液滴）。关键是用微波把分子挡在一定距离以外，不让它们碰撞后损失。（2）激光冷却：原文说对分子不再有效，2010 年起在氟化锶、氟化钙等分子上做成，最低到几微开。（3）转化效率：单程转移最高 98.7%。（4）单分子操控：综述说分子现在可以像原子一样操控，能在光晶格和光镊里逐个探测，并用偶极相互作用产生纠缠。（5）还没做到的：同一综述把量子计算等应用列为下一阶段，说纠缠保真度受分子剩余热运动限制，仍需提高；直接冷却分子的密度仍低。原文展望的偶极 BCS 配对和用分子找电子电偶极矩，这次没有逐项核查。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0802.1093",
+      "title": "Ospelkaus 等: Ultracold dense gas of deeply bound heteronuclear molecules（原文文献 [6]，arXiv 摘要）",
+      "year": 2008,
+      "quote": "However, high-density clouds of ultracold polar molecules have so far not been produced.",
+      "supports": "2008 年 2 月时，高密度超冷极性分子气体还没做成，与原文一致。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0802.1093",
+      "title": "Ospelkaus 等: Ultracold dense gas of deeply bound heteronuclear molecules（原文文献 [6]，arXiv 摘要）",
+      "year": 2008,
+      "quote": "we achieve a transfer efficiency of 84%.",
+      "supports": "成书前的转移效率。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0808.2963",
+      "title": "Ni 等: A High Phase-Space-Density Gas of Polar Molecules (Science 322, 231，arXiv 摘要)",
+      "year": 2008,
+      "quote": "The polar molecular gas has a peak density of 10^12 cm^-3, and an expansion-determined translational temperature of 350 nK.",
+      "supports": "成书前（2008 年 8 月）已做出又冷又密的极性分子气体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.00028",
+      "title": "De Marco 等: A Fermi Degenerate Gas of Polar Molecules（Science 363, 853，arXiv 摘要）",
+      "year": 2018,
+      "quote": "we produce molecules at temperatures below 0.3 times the Fermi temperature.",
+      "supports": "钾铷分子的简并费米气体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.00028",
+      "title": "De Marco 等: A Fermi Degenerate Gas of Polar Molecules（Science 363, 853，arXiv 摘要）",
+      "year": 2018,
+      "quote": "has made reaching degeneracy an outstanding experimental challenge over the past decade.",
+      "supports": "成书前后十年里，简并一直是没有做到的难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.05143",
+      "title": "Schindewolf 等: Evaporation of microwave-shielded polar molecules to quantum degeneracy（Nature 607, 677，arXiv 摘要）",
+      "year": 2022,
+      "quote": "allows us to cool the molecular gas down to 21 nanokelvin, corresponding to 0.36 times the Fermi temperature.",
+      "supports": "钠钾分子蒸发冷却到简并。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.10965",
+      "title": "Bigagli 等: Observation of Bose-Einstein Condensation of Dipolar Molecules（Nature 2024，arXiv 摘要）",
+      "year": 2023,
+      "quote": "BECs with a condensate fraction of 60(10) % and a temperature of 6(2) nK are created and found to be stable with a lifetime close to 2 seconds.",
+      "supports": "钠铯极性分子的玻色–爱因斯坦凝聚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.20518",
+      "title": "Shi 等: Bose-Einstein condensate of ultracold sodium-rubidium molecules with tunable dipolar interactions（Nature Physics 2026，arXiv 摘要）",
+      "year": 2025,
+      "quote": "we report the production of a Bose-Einstein condensate of ground-state sodium-rubidium molecules via high efficiency evaporative cooling",
+      "supports": "另一个小组、另一种分子的凝聚。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.25519",
+      "title": "Gregory, Mortlock, Ruttley, Cornish: Experiments with interacting ultracold polar molecules（综述，arXiv:2607.25519）",
+      "year": 2026,
+      "quote": "All the obstacles that have hampered progress have been overcome in the last few years. As we have shown, molecules can now be manipulated with the same level of control as atoms. Collisions can be controlled and gases of molecules can be cooled to quantum degeneracy.",
+      "supports": "综述把量子简并的分子气体当既成事实。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.25519",
+      "title": "Gregory, Mortlock, Ruttley, Cornish: Experiments with interacting ultracold polar molecules（综述，arXiv:2607.25519）",
+      "year": 2026,
+      "quote": "The assembly efficiency is approximately half.",
+      "supports": "光镊中铷铯分子整个拼装过程的效率。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.25519",
+      "title": "Gregory, Mortlock, Ruttley, Cornish: Experiments with interacting ultracold polar molecules（综述，arXiv:2607.25519）",
+      "year": 2026,
+      "quote": "have been reported for RbCs molecules trapped in optical tweezers",
+      "supports": "单程转移效率最高 98.7(1)%（数字在引文前，因公式重复渲染没有引入）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.25519",
+      "title": "Gregory, Mortlock, Ruttley, Cornish: Experiments with interacting ultracold polar molecules（综述，arXiv:2607.25519）",
+      "year": 2026,
+      "quote": "primarily limited by the initial molecular densities.",
+      "supports": "直接冷却的分子装入光镊时，成功率受初始密度限制。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2607.25519",
+      "title": "Gregory, Mortlock, Ruttley, Cornish: Experiments with interacting ultracold polar molecules（综述，arXiv:2607.25519）",
+      "year": 2026,
+      "quote": "Enhancing these entanglement fidelities will be critical to future work towards quantum computing with ultracold molecules.",
+      "supports": "纠缠保真度还需提高。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1103.6004",
+      "title": "Shuman, Barry, DeMille: Laser cooling of a diatomic molecule (Nature 467, 820, 2010，arXiv 摘要)",
+      "year": 2011,
+      "quote": "Here we experimentally demonstrate laser cooling of the molecule strontium monofluoride (SrF).",
+      "supports": "激光冷却在分子上首次做成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.5680",
+      "title": "Barry 等: Magneto-optical trapping of a diatomic molecule（Nature 512, 286，arXiv 摘要）",
+      "year": 2014,
+      "quote": "Here, we demonstrate three-dimensional magneto-optical trapping of a diatomic molecule, strontium monofluoride (SrF), at a temperature of approximately 2.5 mK.",
+      "supports": "2014 年做成分子的三维磁光阱，当时温度约 2.5 毫开。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.07926",
+      "title": "Caldwell 等: Deep laser cooling and efficient magnetic compression of molecules (Phys. Rev. Lett. 123, 033202，arXiv 摘要)",
+      "year": 2018,
+      "quote": "We demonstrate and characterise the method experimentally, reaching a temperature of 5.4(7) $μ$K.",
+      "supports": "直接冷却的分子到 5.4 微开。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id 0802.1093、0808.2963、1808.00028、2201.05143、2312.10965、2508.20518、2607.25519",
+    "lit.py arxiv: Ni high phase-space-density gas of polar molecules；laser cooling of a diatomic molecule SrF；CaF molecules laser cooling microkelvin optical trap；sympathetic cooling laser-cooled molecules degeneracy phase-space density（按日期排，0 条）",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 进展）: review ultracold polar molecules quantum degenerate gases direct laser cooling assembly status challenges 2024 2025 2026",
+    "tinyfish（research_paper，2024 年起）: directly laser-cooled molecules CaF SrF optical trap phase-space density toward quantum degeneracy evaporative or sympathetic cooling 2025 2026",
+    "tinyfish（research_paper，2024 年起）: Bose-Einstein condensate dipolar molecules second species NaRb 2025 2026 degenerate; ground-state molecule formation efficiency STIRAP association lattice filling",
+    "lit.py fetch: Gregory 等 2026 年综述全文（ar5iv 2607.25519）",
+    "lit.py search（中文）: 超冷极性分子（OpenAlex 限流，退到 Crossref，没有相关结果）"
+  ],
+  "notes": "第一条是「答案在成书前」的类推套用，等拍板：原文说没做到的事，关键工作是 Ni 等 2008 年 8 月贴出、同年 Science 322 卷发表的钾铷基态分子气体，早于本书 2009 年 5 月出版，原文只引到同一小组 2008 年 2 月的前一步工作（文献 [6]）。若按今天有没有公认答案判，这条是 solved，整篇会变成 partially_solved（另两条是 open_direction）。另一种读法是把「高密度」理解成量子简并，那么 2018 年以后才由几个小组分别做到，也应记 solved，整篇同样是 partially_solved；没有这样记，是因为原文没有写「简并」，不替它加指标。原文要的是「首次实现」（「离最终实现超冷极性分子的目标变得更近」），不是通用方案。后两条记 open_direction 的理由：原文没有给出效率、温度、密度要到多少；括号里的「mK以上」是在描述当时的现状，不是目标。第三条原文要「更冷」和「更密」两样，温度低于 1 毫开后来已经做到；若把它看成「两样里做成了一样」，这条应记 partially_solved，整篇也变成 partially_solved。没有这样记，因为原文没给目标值，与第一条不替原文加「简并」是同一把尺子。没有单列的句子：「激光冷却技术不再有效」是解释为什么难，后来被推翻，写成里程碑；「能够预见到的现象包括」以下（偶极效应、BCS 配对、强关联量子相、量子计算、电子电偶极矩）是展望，不立子问题，也没有逐项核查。原文作者与 2025 年钠铷凝聚论文的作者之一 Su Yi 很可能是同一人（拼音相同、领域相同，这是推断），该文是实验合作，另有钠铯凝聚（哥伦比亚大学一方）和独立综述支撑，不影响判定。De Marco、Schindewolf、Bigagli、Shi 等文只核到 arXiv 摘要，正式发表信息取自 2026 年综述的文献表或检索结果。"
+}

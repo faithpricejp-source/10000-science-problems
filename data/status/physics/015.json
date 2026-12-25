@@ -1,0 +1,164 @@
+{
+  "id": "physics-015",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这是一篇讲解性的文章：先讲量子态和不可克隆，再讲量子隐形传送。它提出并自己否定了一个问题——能否在不远的将来传送比原子更大、更复杂的东西（分子、病毒、细胞乃至人），理由是当时的实验只是以一定概率传走光子的偏振、把光场的一个边带模式传送约 1 米、把离子的态传送几微米，对一个对象只完成了「一对参数」。到 2026 年，原文说做不到的事仍然没有做到：没有查到把一个原子、分子或更大对象的完整量子态传送走的实验，被传送的仍是较大对象上的单个量子比特或单个集体模式。原文列的几项限制则都有量级上的进展：距离从 1 米到光纤 100 公里、地面到卫星 1400 公里；一次传送的自由度从 1 个到 2 个（2015）、三维态（2019）、5 个边带模式（2026）；载体从光子和离子扩展到原子系综、纳米机械振子、分子内的电子自旋和纠错编码的逻辑量子比特。",
+  "subproblems": [
+    {
+      "name": "完整传送一个原子乃至更复杂对象的量子态",
+      "statement": "原文：描写一个原子至少需要成百上千个参数（描写一个人约需 10 的 29 次方对），而实验只是部分地实现了一对参数对应的量子态的隐形传送；像孙悟空那样把自己传走「仍然还是一个神话」。原文前面的设问是：能否实现比原子更大、更复杂的东西（分子、病毒、细胞乃至人）的量子隐形传送。判的是：有没有实验把一个原子或更复杂对象的完整量子态（而不是其中一两个自由度）隐形传送走。",
+      "posed": "对一个原子，要粗略地描写它至少也需要成百上千的参数。而美国 NIST 和奥地利 Innsbruck 的实验只是部分地实现了一对参数对应的量子态的隐形传送。要实现象孙悟空那样，在某个地方消失，在另外一个地方突然把自己再变出来，那仍然还是一个神话。",
+      "status": "unsolved",
+      "progress": "没有做到。检索中没有发现把一个原子、分子或更大对象的完整量子态隐形传送走的实验；被传送的仍是对象上的一两个自由度或一个集体模式。一次能传送的参数个数有进展，但仍是个位数：2015 年以前所有实验都只传送单个自由度；2015 年中国科大首次同时传送单个光子的自旋和轨道角动量两个自由度；2019 年首次传送三维量子态（qutrit），保真度 0.75；连续变量方面，原文作者所在的山西大学光电研究所 2026 年报道在 24 MHz 带宽内同时确定性地传送 5 个边带模式，保真度约 70%（原文时是一个边带模式、保真度 0.61–0.70）；2024 年在离子阱量子计算机上传送了用纠错码编码的逻辑量子比特（最多用到 30 个离子），过程保真度 0.975。离原文说的描写一个原子所需的成百上千个参数仍差几个量级。成书后确有比单个原子大得多的对象参与了隐形传送，但被传送的只是它们身上的一个量子比特或一个集体模式：两团室温原子系综之间传送集体自旋态（Krauter 等 2013），把光子的偏振态传到一对纳米机械振子的联合态上（Fiaschi 等 2021），在给体—受体—自由基分子内部传送电子自旋态（2026 年报道保真度 98%）。"
+    },
+    {
+      "name": "传送距离",
+      "statement": "原文：加州理工、东京大学和山西大学的实验只是把光场某个频率分量的量子态传送到一米开外；NIST 和 Innsbruck 的原子态传送距离不过几个微米。（原文没有给目标值。）",
+      "posed": "人们只是把一束相干光场中某个振动频率分量的量子态隐形传送到一米开外的地方；而在美国NIST和奥地利Innsbruck的原子态的隐形传送中，被传递的距离不过是几个微米",
+      "status": "open_direction",
+      "progress": "光子：2017 年从地面到「墨子号」卫星，最远 1400 公里；光纤中做到 100 公里量级；2024 年在同时承载 400 Gbps 经典通信的 30.2 公里光纤上完成。物质量子比特：2013 年在两个相距遥远的实验室里的单原子之间传送，保真度 88%；2022 年在三节点固态自旋网络中实现非相邻节点之间的传送。"
+    }
+  ],
+  "frontier": "（1）距离：光场量子态的隐形传送从原文所说的「一米开外」，做到光纤 100 公里和地面到卫星 1400 公里（2017）；2024 年首次在承载常规通信业务的光纤（30.2 公里、400 Gbps）里完成。（2）被传送态的复杂度：2015 年首次传送两个自由度（单光子的自旋和轨道角动量），2019 年首次传送三维态，2026 年连续变量一次传送 5 个边带模式；2023 年的综述把 2015 年以来的趋势概括为「从简单量子态到复杂量子态」。（3）载体：原子系综的集体自旋（2013）、相距遥远的单原子（2013）、纳米机械振子（2021）、三节点网络的非相邻节点（2022）、纠错编码的逻辑量子比特（2024）、分子内的电子自旋（2026）。（4）没有做到的：任何一个原子、分子或更大对象的全部状态的传送；检索中没有发现这样的实验，也没有发现声称接近这一目标的工作。现有实验一次传送的参数是个位数，原文估计描写一个原子需要成百上千个、一个人需要 10 的 29 次方对。",
+  "evidence": [
+    {
+      "url": "https://www.nature.com/articles/s42254-023-00588-x",
+      "title": "Hu, Guo, Liu, Li, Guo: Progress in quantum teleportation (Nature Reviews Physics 5, 339–353)",
+      "year": 2023,
+      "quote": "Since 2015, experimental quantum teleportation has moved from simple to complex quantum states (multiple degrees of freedom, high-dimensional quantum states) and from proof-of-principle demonstrations to real-world applications.",
+      "supports": "2023 年综述：2015 年以来实验从简单量子态走向复杂量子态（多自由度、高维），从原理演示走向应用。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s42254-023-00588-x",
+      "title": "Hu, Guo, Liu, Li, Guo: Progress in quantum teleportation (Nature Reviews Physics 5, 339–353)",
+      "year": 2023,
+      "quote": "Long-distance quantum teleportation has been realized over a 100-km optical fibre channel and a 1,400-km satellite-to-ground free space channel, respectively.",
+      "supports": "距离：光纤 100 公里，星地自由空间 1400 公里。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s42254-023-00588-x",
+      "title": "Hu, Guo, Liu, Li, Guo: Progress in quantum teleportation (Nature Reviews Physics 5, 339–353)",
+      "year": 2023,
+      "quote": "In practice, a single particle has many degrees of freedom, forming a complex quantum state. Quantum teleportation of such states requires more complex entanglement preparation and Bell-state measurements.",
+      "supports": "单个粒子就有许多自由度；传送这样的复杂态需要更复杂的纠缠制备和贝尔态测量——复杂度仍是限制。"
+    },
+    {
+      "url": "http://quantum.ustc.edu.cn/web/index.php/node/104",
+      "title": "中国科大量子物理与量子信息研究部：量子信息实验研究取得重大突破：中国科大首次实现多自由度量子体系隐形传态",
+      "year": 2015,
+      "quote": "以往所有的实验实现都存在着一个根本的局限，即只能传输单个自由度的量子状态",
+      "supports": "2015 年以前所有隐形传态实验都只传送单个自由度；该工作（Wang 等，Nature 518, 516）首次传送单光子的自旋和轨道角动量两个自由度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.09697",
+      "title": "Luo, Zhong, Erhard, Wang, Peng, Krenn, …, Lu, Zeilinger, Pan: Quantum teleportation in high dimensions (Phys. Rev. Lett. 123, 070505; arXiv:1906.09697v2)",
+      "year": 2019,
+      "quote": "We report the first experimental teleportation of a qutrit, which is equivalent to a spin-1 system. Measurements over a complete set of 12 states in mutually unbiased bases yield a teleportation fidelity of 0.75(1)",
+      "supports": "2019 年首次传送三维量子态（qutrit），保真度 0.75。"
+    },
+    {
+      "url": "https://news.sxu.edu.cn/jxky/a57468b7cb094ed29cadb5e52d01e982.htm",
+      "title": "山西大学新闻网：光电研究所苏晓龙教授团队在量子隐形传态方面取得重要进展",
+      "year": 2026,
+      "quote": "目前为止，大多数连续变量量子隐形传态仅限于一次隐形传输光场的一个边带量子模式。",
+      "supports": "到 2026 年，多数连续变量隐形传态仍是一次传送光场的一个边带模式——与原文所述限制相同。"
+    },
+    {
+      "url": "https://news.sxu.edu.cn/jxky/a57468b7cb094ed29cadb5e52d01e982.htm",
+      "title": "山西大学新闻网：光电研究所苏晓龙教授团队在量子隐形传态方面取得重要进展",
+      "year": 2026,
+      "quote": "研究团队在24 MHz频率带宽内同时实现了5个边带量子模式的确定性连续变量量子隐形传态，输出边带量子模式的保真度均在70%左右，超越了量子不可克隆极限（2/3）。",
+      "supports": "2026 年：一次确定性传送 5 个边带模式，保真度约 70%（论文发表于 Science Bulletin）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16728",
+      "title": "Ryan-Anderson, Brown, Baldwin, et al.: High-fidelity and Fault-tolerant Teleportation of a Logical Qubit using Transversal Gates and Lattice Surgery on a Trapped-ion Quantum Computer (arXiv:2404.16728)",
+      "year": 2024,
+      "quote": "The circuits use up to 30 trapped ions at the physical layer qubits and employ real-time quantum error correction - decoding mid-circuit measurement of syndromes and implementing corrections during the protocol.",
+      "supports": "2024 年：传送纠错编码的逻辑量子比特，物理层最多用到 30 个离子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16728",
+      "title": "Ryan-Anderson, Brown, Baldwin, et al.: High-fidelity and Fault-tolerant Teleportation of a Logical Qubit using Transversal Gates and Lattice Surgery on a Trapped-ion Quantum Computer (arXiv:2404.16728)",
+      "year": 2024,
+      "quote": "we measure the logical process fidelity of the transversal teleportation circuit to be 0.975(2)",
+      "supports": "逻辑量子比特隐形传送的过程保真度 0.975。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.00934",
+      "title": "Ren, Xu, Yong, Zhang, Liao, Yin, et al.: Ground-to-satellite quantum teleportation (Nature 549, 70–73; arXiv:1707.00934)",
+      "year": 2017,
+      "quote": "Here, we report the first quantum teleportation of independent single-photon qubits from a ground observatory to a low Earth orbit satellite - through an up-link channel - with a distance up to 1400 km.",
+      "supports": "2017 年：地面到低轨卫星的单光子量子比特隐形传送，最远 1400 公里。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.10738",
+      "title": "Thomas, Yeh, Chen, Mambretti, Kohlert, Kanter, Kumar: Quantum teleportation coexisting with classical communications in optical fiber (Optica 11, 1700–1707; arXiv:2404.10738v4)",
+      "year": 2024,
+      "quote": "Quantum state transfer is achieved over a 30.2-km fiber carrying 400-Gbps C-band classical traffic with a Bell state measurement performed at the fiber's midpoint.",
+      "supports": "2024 年：在承载 400 Gbps 经典通信的 30.2 公里光纤上完成隐形传送。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.6746",
+      "title": "Krauter, Salart, Muschik, Petersen, Shen, Fernholz, Polzik: Deterministic quantum teleportation between distant atomic objects (Nature Physics 9, 400; arXiv:1212.6746v2)",
+      "year": 2013,
+      "quote": "The objects are macroscopic atomic ensembles at room temperature. Entanglement required for teleportation is distributed by light propagating from one ensemble to the other. Quantum states encoded in a collective spin state of one ensemble are teleported onto another ensemble using this entanglement and homodyne measurements on light.",
+      "supports": "2013 年：两团室温宏观原子系综之间的确定性隐形传送；被传送的是编码在集体自旋上的态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.02080",
+      "title": "Fiaschi, Hensen, Wallucks, Benevides, Li, Alegre, Gröblacher: Optomechanical quantum teleportation (Nature Photonics 15, 817; arXiv:2104.02080v2)",
+      "year": 2022,
+      "quote": "Here we demonstrate quantum teleportation of a polarization-encoded optical input state onto the joint state of a pair of nanomechanical resonators.",
+      "supports": "把光子的偏振态传送到一对纳米机械振子的联合态上（被传送的仍是一个量子比特）。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-70654-2",
+      "title": "Duan, Nakamura, Greene, Tyndall, et al.: High-Fidelity quantum teleportation mediated by hole transfer in an acceptor–donor–radical molecular triad (Nature Communications)",
+      "year": 2026,
+      "quote": "Here, we report electron spin teleportation through an unexplored hole-transfer mechanism within an ensemble of covalently linked acceptor–donor–stable radical (A–D–R•) molecules.",
+      "supports": "2026 年：分子内的电子自旋隐形传送（在共价连接的给体—受体—自由基分子内部，不是传送整个分子）。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-026-70654-2",
+      "title": "Duan, Nakamura, Greene, Tyndall, et al.: High-Fidelity quantum teleportation mediated by hole transfer in an acceptor–donor–radical molecular triad (Nature Communications)",
+      "year": 2026,
+      "quote": "A fidelity of 98% is achieved due to high entanglement purity, small Larmor frequency mismatch between sender and receiver radicals, as well as minimized delay between state preparation and teleportation.",
+      "supports": "分子内电子自旋隐形传送的保真度 98%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1212.3127",
+      "title": "Nölleke, Neuzner, Reiserer, Hahn, Rempe, Ritter: Efficient Teleportation between Remote Single-Atom Quantum Memories (Phys. Rev. Lett. 110, 140403; arXiv:1212.3127v2)",
+      "year": 2013,
+      "quote": "We demonstrate teleportation of quantum bits between two single atoms in distant laboratories. Using a time-resolved photonic Bell-state measurement, we achieve a teleportation fidelity of (88.0+/-1.5)%",
+      "supports": "2013 年：两个不同实验室里的单原子之间的量子比特隐形传送，保真度 88%（原文时原子态只传送了几微米）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.11373",
+      "title": "Hermans, Pompili, Beukers, Baier, Borregaard, Hanson: Qubit teleportation between non-neighboring nodes in a quantum network (Nature 605, 663–668, 2022; arXiv:2110.11373)",
+      "year": 2021,
+      "quote": "Here we realize quantum teleportation between remote, non-neighboring nodes in a quantum network. The network employs three optically connected nodes based on solid-state spin qubits.",
+      "supports": "三节点固态自旋量子网络中非相邻节点之间的隐形传送。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_teleportation",
+      "title": "Wikipedia: Quantum teleportation",
+      "year": 2026,
+      "quote": "As of 2015, the quantum states of single photons, photon modes, single atoms, atomic ensembles, defect centers in solids, single electrons, and superconducting circuits have been employed as information bearers.",
+      "supports": "被传送过量子态的载体清单（截至 2015 年）：没有分子或更大的整体对象（二手来源，作线索）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Quantum teleportation",
+    "lit.py fetch（arXiv 摘要页，arXiv API 当时限流）: 1707.00934、2404.16728、2404.10738、1212.6746、2104.02080、1906.09697、2110.11373、1212.3127",
+    "lit.py fetch: Nature Reviews Physics 2023 综述页（读到摘要、要点和文献表）；Nature 518, 516 页面（503，未读到）；中国科大 2015 年新闻；山西大学 2026 年新闻；Nature Communications 2026 分子三联体论文",
+    "tinyfish (research_paper, 2022+): \"quantum teleportation\" review progress challenges complex systems larger objects molecules not yet demonstrated",
+    "tinyfish (research_paper, 2025+): quantum teleportation experiment 2025 2026 record first demonstration teleported state between（2024–2026 专项）",
+    "tinyfish (2022-01-01 之后): quantum teleportation largest most complex object teleported so far molecule not yet atoms ensembles physicist explains limits",
+    "tinyfish (zh, 2024-06-01 之后): 量子隐形传态 最新进展 2025 2026 实验 首次 综述 多自由度 高维 距离 纪录",
+    "tinyfish (research_paper, 2023+): experimental quantum teleportation of a molecule quantum state \"teleportation\" molecules optical tweezers OR \"molecular qubits\" demonstration"
+  ],
+  "notes": "1) 这篇是科普式讲解，题名不是问句。原文自己说还没做到的是这几句：描写一个原子至少需要成百上千个参数，而实验只是部分地实现了一对，像孙悟空那样把自己传走「仍然还是一个神话」；据此立一个可判的子问题（完整传送一个原子乃至更复杂对象的量子态）并判 unsolved。原文另写了当时的传送距离（一米、几个微米）、没有给目标，记为开放方向子问题。confidence 记 medium，因为否定性结论来自检索不到（见 2）。本条记录 2026-12-25 按规程新增的子问题判据修订过：原先另列的「一次能传送多少个参数」和子问题 1 说的是同一件原文所说没做到的事，已并入它的进展；整篇状态不变。2) 「没有传送过分子或任何对象的完整量子态」是否定性结论，依据是三次针对性检索（英文两次、中文一次）没有发现这样的实验，以及 2015–2026 年的来源都说实验限于单个或少数自由度；没有找到哪篇综述逐字说「分子尚未被隐形传送」，这一句是推断。同理，按原文的标准（把对象的全部参数传走）连单个原子也没有被完整传送过，也是推断；分子内电子自旋传送「发生在分子内部」是据论文摘要的描述，具体距离没有核对。3) 没有把「2015 年首次传送两个自由度」当作部分解决：原文没有把它点名为问题，它离原文说的成百上千个参数只是从一对到两对，写进了子问题 1 的进展。4) 原文说光子实验是「以一定的概率」成功；确定性（无条件）传送在连续变量和离子体系里成书前就有，成书后扩展到其他体系，没有单列。5) Wang 等 2015 年 Nature 原文页面 503，改引中国科大的新闻稿（机构自己的发布）和 2023 年综述的文献表；山西大学 2026 年的结果引的是学校新闻稿，Science Bulletin 原文没有读。6) Fiaschi 等读到的是 arXiv v2（2022 年 11 月修订），期刊版 2021 年发表；Hermans 等读到的是 2021 年的 arXiv 版，期刊版 2022 年发表。Ren 等、Hermans 等的期刊卷页取自 2023 年综述的文献表。"
+}

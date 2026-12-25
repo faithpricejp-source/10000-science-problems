@@ -1,0 +1,149 @@
+{
+  "id": "physics-155",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文说，硼碳氮（B-C-N）薄膜有四件基本的事没解决：做出稳定的结构、控制成分、弄清发光机理、做出 p 型和 n 型半导体结构。都还没有了结：2025 年的综述说至今没有合成出纯的硼碳氮晶相，多数样品会分成石墨烯和氮化硼两种小区域；发光是带间跃迁还是缺陷造成，说法不一。p 型硼碳氮薄膜其实 1995 年就有报道，成书后最大的进展是 2026 年 9 月《自然》报道在 2 英寸晶圆上长出单层 p 型硼碳氮并做成高性能晶体管，但 n 型一半和 p-n 结构没有查到对等的结果，这项工作也还没有查到别的小组重复。",
+  "subproblems": [
+    {
+      "name": "稳定结构的制备",
+      "statement": "怎样制备出结构稳定、确定的 B-C-N 材料，而不是分相或无序的混合物。",
+      "posed": "尽管 B-C-N 薄膜材料研究已经受到了很多的关注，但是一些基本的科学问题仍然没有得到解决，如稳定结构的制备问题、化学成分的可控制问题、发光机理问题等",
+      "status": "unsolved",
+      "progress": "主要困难是分相：硼—氮键和碳—碳键更稳，材料倾向分成氮化硼和石墨烯两种纳米区域，2025 年的论文称这种分离「几乎不可避免」。2025 年的综述说，理论预言了多种硼碳氮晶体结构，但还没有合成出纯的晶相。局部突破：用单一分子前体可在铱表面长出成分均匀的单层；2026 年东京大学等在铜表面长出 2 英寸连续单层，但晶格有局部畸变，本质上是碳替代进氮化硼晶格。"
+    },
+    {
+      "name": "化学成分的可控制",
+      "statement": "怎样按需要控制 B、C、N 的比例和原子分布。",
+      "posed": "尽管 B-C-N 薄膜材料研究已经受到了很多的关注，但是一些基本的科学问题仍然没有得到解决，如稳定结构的制备问题、化学成分的可控制问题、发光机理问题等",
+      "status": "unsolved",
+      "progress": "部分工艺能调比例和区域大小，例如用甲烷、氢气流量比和衬底温度控制碳区域的尺寸和密度。但 2019 年的综述说均匀成分很难得到，2025 年的论文说对合成样品里三种原子究竟怎样分布仍缺乏实际了解；2026 年《自然》论文的团队也把进一步控制碳替位列为下一步工作。"
+    },
+    {
+      "name": "发光机理",
+      "statement": "B-C-N 材料的发光来自带间跃迁，还是来自缺陷或杂质能级。",
+      "posed": "尽管 B-C-N 薄膜材料研究已经受到了很多的关注，但是一些基本的科学问题仍然没有得到解决，如稳定结构的制备问题、化学成分的可控制问题、发光机理问题等",
+      "status": "unsolved",
+      "progress": "两种说法并存。2019 年综述转述的实验认为发光本身来自带间跃迁，缺陷能级只起干扰和展宽作用，碳越多发光越红移；2025 年关于硼碳氮纳米片（由分开的氮化硼和石墨烯区域组成）的论文则把可见光发射归到掺碳引入的缺陷能级。样品结构各不相同，两者未必矛盾，但没有查到统一的解释。"
+    },
+    {
+      "name": "设计并制备 p 型和 n 型 B-C-N 半导体结构",
+      "statement": "为光电器件设计并做出 p 型和 n 型的 B-C-N 半导体结构。",
+      "posed": "在光电信息器件的应用方面，设计并制备 p 型和 n 型 B-C-N 半导体结构是关键的基础问题",
+      "status": "unsolved",
+      "progress": "p 型早已做到，主要工作在成书前：1995 年 Watanabe 等用化学气相沉积做的 BC₂N 薄膜，霍尔测量就是 p 型。成书后的 p 型结果见下，n 型只有一个小组的报道。p 型一侧进展很大：2014 年有溅射硼碳氮薄膜呈 p 型并与 n 型氧化锌纳米棒做成异质结的报道；2026 年《自然》论文在 2 英寸晶圆上做出单层 p 型硼碳氮，带隙约 1.90 eV，空穴迁移率约 100 cm²/(V·s)，开关比约 10^8。n 型一侧：2024 年吉林大学一方报道溅射硼碳氮薄膜的霍尔测量呈 n 型（迁移率 226 cm²/(V·s)），并与 p 型硅做成异质结，只有这一个小组，没有查到重复。同一材料体系的 p-n 结构还没有查到；新闻稿写明完整的互补电路还没有演示。"
+    }
+  ],
+  "frontier": "（1）2026 年 9 月 30 日，东京大学 Vincent Tung 等在《自然》发表晶圆级单层 p 型硼碳氮：三批样品做成的晶体管性能一致，带隙约 1.90 eV，空穴迁移率约 100 cm²/(V·s)。这是器件级硼碳氮半导体的重要一步，尚缺独立重复、n 型对应材料和完整互补电路。（2）均匀单层：以带有硼、碳、氮的单一分子为前体，在铱表面得到有序单层。（3）2025 年综述：没有纯晶相的硼碳氮，连「什么算硼碳氮」都缺一致定义。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/2673-706X/5/2/6",
+      "title": "Castilla-Martinez et al.: Borocarbonitrides for Decarbonization: From CO2 Utilization to Renewable Fuel Synthesis (Nanoenergy Advances 5, 6, 综述)",
+      "year": 2025,
+      "quote": "no pure crystalline phase of a BCN has yet been experimentally synthesized.",
+      "supports": "2025 年综述：还没有合成出纯的硼碳氮晶相。"
+    },
+    {
+      "url": "https://www.mdpi.com/2673-706X/5/2/6",
+      "title": "Castilla-Martinez et al.: Borocarbonitrides for Decarbonization: From CO2 Utilization to Renewable Fuel Synthesis (Nanoenergy Advances 5, 6, 综述)",
+      "year": 2025,
+      "quote": "Although numerous studies have been published, there is still a significant gap in the fundamental understanding of BCN properties.",
+      "supports": "对硼碳氮基本性质的理解仍有明显缺口。"
+    },
+    {
+      "url": "https://pubs.acs.org/jpccck/article/129/1/638/3652149",
+      "title": "O'Sullivan, Grobert, Swart: Density functional theory investigation of 2D phase separated graphene/hexagonal boron nitride monolayers (J. Phys. Chem. C 129, 638)",
+      "year": 2025,
+      "quote": "As graphene/h-BN segregation is almost unavoidable, much effort has instead been focused on controlling relative domain sizes and concentration in the films.",
+      "supports": "石墨烯与氮化硼分相几乎不可避免，只能转而控制区域大小和密度。"
+    },
+    {
+      "url": "https://pubs.acs.org/jpccck/article/129/1/638/3652149",
+      "title": "O'Sullivan, Grobert, Swart: Density functional theory investigation of 2D phase separated graphene/hexagonal boron nitride monolayers (J. Phys. Chem. C 129, 638)",
+      "year": 2025,
+      "quote": "the lack of practical knowledge regarding the distribution of B, C, and N within synthesized h-BCN materials",
+      "supports": "对合成样品中三种原子的分布缺乏实际了解。"
+    },
+    {
+      "url": "https://academic.oup.com/bcsj/article-abstract/92/2/441/7333280",
+      "title": "Rao, Pramoda: Borocarbonitrides, BxCyNz, 2D Nanocomposites with Novel Properties (Bull. Chem. Soc. Jpn. 92, 441, 综述)",
+      "year": 2019,
+      "quote": "While uniformly homogeneous compositions of borocarbonitrides may be hard to generate, there have been efforts to synthesize them by solid state as well as gas phase routes.",
+      "supports": "均匀成分难以得到。"
+    },
+    {
+      "url": "https://academic.oup.com/bcsj/article-abstract/92/2/441/7333280",
+      "title": "Rao, Pramoda: Borocarbonitrides, BxCyNz, 2D Nanocomposites with Novel Properties (Bull. Chem. Soc. Jpn. 92, 441, 综述)",
+      "year": 2019,
+      "quote": "Highly ordered continuous monolayers of BCN are obtained on Ir (111) substrate at elevated growth temperature",
+      "supports": "单一分子前体在铱表面长出有序单层。"
+    },
+    {
+      "url": "https://academic.oup.com/bcsj/article-abstract/92/2/441/7333280",
+      "title": "Rao, Pramoda: Borocarbonitrides, BxCyNz, 2D Nanocomposites with Novel Properties (Bull. Chem. Soc. Jpn. 92, 441, 综述)",
+      "year": 2019,
+      "quote": "This study concludes that the defect levels interfere and broaden PL bands even though luminescence in BCN layers stems from a band-to-band transition.",
+      "supports": "发光机理的一种说法：带间跃迁，缺陷只展宽。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.5c10767",
+      "title": "Lee, Kim, Kim: Direct Synthesis of BCN Nanoflakes Using Nickelocene as a Remote Floating Catalyst (ACS Appl. Mater. Interfaces，摘要)",
+      "year": 2025,
+      "quote": "Structural analysis reveals that the synthesized nanoflakes consist of spatially separated h-BN and graphene domains. Photoluminescence measurements confirmed that the defect levels introduced by carbon doping extend the emission spectrum of BCN into the visible region.",
+      "supports": "发光机理的另一种说法：掺碳缺陷能级；同时说明 2025 年的样品仍是分相的。"
+    },
+    {
+      "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/111200/1/192104_1_online.pdf",
+      "title": "Qian et al.: High quality boron carbon nitride/ZnO-nanorods p-n heterojunctions based on magnetron sputtered boron carbon nitride films (Appl. Phys. Lett. 105, 192104)",
+      "year": 2014,
+      "quote": "BCN films show p-type conductivity with an optical band",
+      "supports": "2014 年：溅射的非晶硼碳氮薄膜呈 p 型，与氧化锌纳米棒做成 p-n 异质结。"
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-7416428/v1",
+      "title": "Tung et al.: High-Mobility P-Type Boron Carbon Nitride with Wafer-Scale Uniformity（预印本，2026-09-30 正式发表于 Nature）",
+      "year": 2025,
+      "quote": "The result is a wafer-scale, monolayer 2D BCN with atomically substituted carbon and dimers interspersed between continuously crystallized and locally distorted boron nitride lattices, leading to a sizable bandgap of 1.90 eV.",
+      "supports": "晶圆级单层 p 型硼碳氮：碳替代进有局部畸变的氮化硼晶格，带隙 1.90 eV。"
+    },
+    {
+      "url": "https://www.eurekalert.org/news-releases/1150744",
+      "title": "东京大学新闻稿: Carbon engineering turns insulating boron nitride into a wafer-scale semiconductor（介绍 Nature 2026 论文，DOI 10.1038/s41586-026-11047-9）",
+      "year": 2026,
+      "quote": "although a complete complementary circuit has not yet been demonstrated",
+      "supports": "p 型硼碳氮虽已做出，完整互补电路还没有演示。"
+    },
+    {
+      "url": "https://www.eurekalert.org/news-releases/1150744",
+      "title": "东京大学新闻稿: Carbon engineering turns insulating boron nitride into a wafer-scale semiconductor（介绍 Nature 2026 论文，DOI 10.1038/s41586-026-11047-9）",
+      "year": 2026,
+      "quote": "The team’s future research will focus on refining control over carbon substitution, lowering growth temperatures, integrating BCN with n-type devices",
+      "supports": "碳替位的控制、与 n 型器件的集成仍是下一步工作。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38624113/",
+      "title": "Liu, Chen, Yin: Optical and electronic properties of BCN films deposited by magnetron sputtering (J. Chem. Phys. 160, 151102, 摘要)",
+      "year": 2024,
+      "quote": "Hall effect measurements reveal an n-type conductivity with an improved hall mobility of 226 cm",
+      "supports": "2024 年一个小组报道 n 型硼碳氮薄膜（霍尔测量），只有一方。"
+    },
+    {
+      "url": "https://doi.org/10.1063/1.360029",
+      "title": "Watanabe, Itoh, Mizushima, Sasaki: Electrical properties of BC2N thin films prepared by chemical vapor deposition (J. Appl. Phys., 摘要)",
+      "year": 1995,
+      "quote": "The experimental results indicated that the BC2N films were p-type semiconductors on both substrates",
+      "supports": "成书前的基线：1995 年 BC₂N 薄膜的霍尔测量已是 p 型。"
+    }
+  ],
+  "searches": [
+    "tinyfish（论文，2019 年起）: borocarbonitride BCN review synthesis composition control phase separation challenges photoluminescence origin",
+    "tinyfish（论文，2010 年起）: boron carbon nitride p-type n-type doping p-n junction BCN film",
+    "tinyfish（论文，2024 年起，专查近年进展）: hexagonal boron carbon nitride BCN thin film band gap tunable semiconductor synthesis challenges",
+    "tinyfish（论文，2015 年起）: homogeneous BCN monolayer epitaxial growth direct band gap photoluminescence h-BC2N；photoluminescence mechanism of BCN nanosheets",
+    "tinyfish（网页，2026 年 8 月起）: Nature 2026 p-type boron carbon nitride wafer-scale epitaxy",
+    "lit.py arxiv: boron carbon nitride；BC2N monolayer；BCN monolayer synthesis；hexagonal BNC graphene domains（近年无直接相关结果）",
+    "lit.py search: boron carbon nitride p-type n-type field effect transistor nanotube Bai Wang（2006 年起，查成书时基线；退到 Crossref，无相关结果）；lit.py arxiv: BCN nanotubes field effect transistor semiconducting"
+  ],
+  "notes": "二审后的处置（2026-12-25，改过又改回）：先按 Gemini、GPT 两家的意见把第四条改成部分解决，随后补查成书前的基线，查到 Watanabe 等 1995 年的 BC₂N 薄膜霍尔测量已是 p 型（摘要已核，补进证据），「p 型已做出」不是成书后的进展，于是改回未解决，整篇仍是未解决。这一条归入「成书前已做到」待拍板一类：若按今天有没有做到判，p 型一半早已做到、n 型只有一方报道，这条是部分解决，整篇部分解决。两家审稿人都没有查这个基线。以下是第一次改判时写的理由，留作记录：第四条由未解决改部分解决，整篇由未解决改部分解决。Gemini 与 GPT 两家盲审都这样判；本记录原先的 notes 也写明这是最可能被改判的地方。依据：原文要「p 型和 n 型」两样，p 型一样已由不同小组（2014 年溅射薄膜、2026 年晶圆级单层）做出，符合「原文要的两样东西里有一样已被不同小组做出」。GPT 另指出核查漏了 2024 年的 n 型薄膜报道，摘要已回 PubMed 核过并补进证据；它只有一个小组，GPT 记有解决声称，这里只写进进展。整篇的部分解决只靠这一条；它算原文自己的未决问题，因为原文称之为「关键的基础问题」。作者单位「吉林大学」凭记忆，未核。（1）前三条子问题的 posed 是同一句话，因为原文在一句里并列了三件事。（2）p 型一条为什么不记部分解决：原文要的是「p 型和 n 型」两种结构，用于光电器件；p 型在 2014 年和 2026 年由不同小组用不同材料做出，但 2014 年的是溅射薄膜，2026 年的是碳替位的氮化硼单层，发表不到三个月，没有查到独立重复，n 型没有查到，所以按「特例上做成」算进展。若复审认为 p 型可以单独算原文点名的命题，这一条和整篇应改为部分解决，这是本篇最可能被改判的地方。（3）原文列的光发射材料、激光二极管、场发射等用途是展望，不单列。（4）《自然》正式版没有读到：PubMed 编号页（42816622）被拦，发表信息来自预印本页面和东京大学新闻稿，数据引自预印本。（5）Carbon 2021（h-BC2N 薄膜）、New J. Chem. 2023、Accounts of Materials Research 2026、Adv. Sci. 2024 几篇被站点拦截，没有读到。（6）成书时的基线：专门查过原文作者小组 2006 年以后有没有 p 型或 n 型硼碳氮器件，检索被限流退到 Crossref，没有查到相关结果，所以不能排除成书前已有同类 p 型薄膜。（7）推断：从检索到的综述看，近年硼碳氮研究多在催化、储能和二维材料方向，这是核查者的印象。"
+}

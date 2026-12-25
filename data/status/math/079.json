@@ -1,0 +1,102 @@
+{
+  "id": "math-079",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "取三维空间里一张无限延伸、在远处越来越平的曲面，把它加厚成一层薄壳，让一个粒子只能在壳里运动。问题是：只要曲面不是平面、总的弯曲量有限，粒子是不是一定会被弯曲「困住」，出现能量最低的束缚状态（基态）？原文说总曲率不为正的情形已证，剩下总曲率为正的情形。成书后，原文作者陆志勤与 Rowlett 在 2012 年发表的论文里证明：对每一张这样的曲面，只要层足够薄（薄到什么程度随曲面而定），束缚态一定存在。但如果层的厚度只要求不自相重叠，正总曲率的一般情形仍没有证明，只有高斯曲率处处非负、曲面旋转对称等情形做成了。书上把结论印成「基态不存在」，是笔误，应为「存在」。",
+  "subproblems": [
+    {
+      "name": "正总曲率、厚度只受不自交限制的情形（猜想本身）",
+      "statement": "设 Σ 是三维欧氏空间中完备非紧的嵌入曲面，不是平面，第二基本形式在无穷远处趋于零，高斯曲率 K 绝对可积，且 K 的积分为正。设 Ω 是到 Σ 距离不超过 a 的点组成的层，a 小于主曲率绝对值上确界的倒数，层不自交。则 Ω 上带 Dirichlet 边界条件的拉普拉斯算子有低于本性谱的特征值，即基态存在。",
+      "posed": "所以我们现在只要证明正总曲率的情形就可以了.",
+      "status": "unsolved",
+      "progress": "没有查到完整证明，也没有查到反例。Lu–Rowlett（2012）证明高斯曲率处处非负时，对一切容许的厚度成立，去掉了林–陆 2007 年对凸曲面的附加条件；他们另外提出，厚度上界能否只依赖第二基本形式的上确界（文中猜想 2），并写明不能完全证明，困难在于平均曲率可以一直正负振荡到无穷远。陆志勤 2019 年的报告仍把原猜想列为猜想，并宣布了几个加条件的结果：曲率的三阶导数在无穷远趋于零，或第二基本形式按距离的倒数衰减时成立；与 Hua、Wang 合作的结果说总曲率不是 2π 的整数倍时有无穷多个束缚态。这几个 2016 年以后的结果没有查到论文。"
+    },
+    {
+      "name": "薄层情形（厚度上界可以随曲面而定）",
+      "statement": "条件同上，结论改为：存在只与 Σ 有关的正数 α，使得对一切小于 α 的 a，层 Ω 的离散谱非空。Lu–Rowlett 论文把它写作「猜想 1」。",
+      "posed": "所以我们现在只要证明正总曲率的情形就可以了.",
+      "status": "claimed",
+      "progress": "开头说明：对光滑一些的曲面（平均曲率的梯度局部平方可积，例如三阶连续可微的曲面），薄层情形成书前就已由 Carron、Exner、Krejčiřík 证明（2003 年预印本，2004 年发表）。成书后的进展是去掉这个光滑性条件：Lu–Rowlett（2011 年预印本，2012 年发表于《数学物理杂志》）证明，对一切二阶连续可微、远处趋平的抛物型曲面，只要层足够薄，离散谱就非空；高斯曲率可积的曲面一定是抛物型的，所以比猜想 1 更强。证明已经评审发表，但解法出自原文作者一方，没有查到别的小组明确复述或重证这条定理，按规程记「声称解决」。"
+    }
+  ],
+  "frontier": "（1）薄层情形：Lu–Rowlett 定理 1.5 已正式发表。还缺的是作者以外的综述或论文明确把这条定理当作已成立的结果引用；Krejčiřík 与 Kříž 2024 年发表的论文只笼统地说陆志勤等人的工作表明弯曲产生离散谱是普遍现象。查到这样的引用后应改为「已解决」，整篇随之改「部分解决」。（2）一般厚度：高斯曲率处处非负、含一个旋转对称的正总曲率的端、平均曲率平方积分无穷且梯度平方可积这几类已证（后两类在成书前）；正总曲率的一般曲面没有证明，难点是平均曲率在无穷远处反复变号。（3）相关模型：Krejčiřík–Kříž 对把硬壁换成一般约束势的「软层」，证明旋转对称且正总曲率时有无穷多个离散特征值。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1110.6807",
+      "title": "Lu, Rowlett: On the discrete spectrum of quantum layers（arXiv 全文第 3 版；J. Math. Phys. 53, 073519 (2012)）",
+      "year": 2012,
+      "quote": "The preceding result implies Conjecture 1 and is in fact a stronger result, because not all parabolic surfaces have integrable Gauss curvature.",
+      "supports": "一手来源：薄层形式的猜想 1 由定理 1.5 推出。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1110.6807",
+      "title": "Lu, Rowlett: On the discrete spectrum of quantum layers (arXiv:1110.6807)",
+      "year": 2011,
+      "quote": "We assume that the surface is asymptotically flat in the sense that the second fundamental form vanishes at infinity, and that the surface is not totally geodesic.",
+      "supports": "论文的设定与原文猜想的条件一致，并补上「不是平面」这一条。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1110.6807",
+      "title": "Lu, Rowlett: On the discrete spectrum of quantum layers（arXiv 全文第 3 版）",
+      "year": 2012,
+      "quote": "for the remaining cases, we must assume the layer is sufficiently thin to prove the existence of discrete spectrum.",
+      "supports": "一般情形只对足够薄的层证明，厚层仍未做到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1110.6807",
+      "title": "Lu, Rowlett: On the discrete spectrum of quantum layers（arXiv 全文第 3 版）",
+      "year": 2012,
+      "quote": "Although we are unable to completely prove the above conjecture, the following results imply the conjecture holds under certain geometric assumptions.",
+      "supports": "厚度上界只依赖第二基本形式上确界的加强形式（猜想 2）没有证明。"
+    },
+    {
+      "url": "https://lu.math.uci.edu/pdfs/talks/2019-AIM/2019-aim.pdf",
+      "title": "Lu: On the ground state of Quantum Layers（美国数学研究所研讨会报告，2019 年 6 月 19 日）",
+      "year": 2019,
+      "quote": "even through the topology of the surface is completely known, this is the most difficult case for the conjecture.",
+      "supports": "原文作者 2019 年仍把正总曲率情形说成猜想中最困难的情形。"
+    },
+    {
+      "url": "https://lu.math.uci.edu/pdfs/talks/2019-AIM/2019-aim.pdf",
+      "title": "Lu: On the ground state of Quantum Layers（美国数学研究所研讨会报告，2019 年 6 月 19 日）",
+      "year": 2019,
+      "quote": "For any Σ, there is an a > 0 such that the conjecture is true.",
+      "supports": "作者把与 Rowlett 的定理说成：对每张曲面，存在一个厚度使猜想成立，不是对一切厚度。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/math-ph/0302025",
+      "title": "Carron, Exner, Krejčiřík: Topologically non-trivial quantum layers（arXiv 全文；J. Math. Phys. 45 (2004), 774–784）",
+      "year": 2003,
+      "quote": "Consequently, if the surface Σ is not a plane but its curvatures vanish at infinity, then any of the conditions (a)–(d) is sufficient to guarantee",
+      "supports": "基线：条件 (b)「a 足够小且平均曲率梯度局部平方可积」就够，薄层情形对较光滑的曲面成书前已证。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.04919",
+      "title": "Krejčiřík, Kříž: Bound states in soft quantum layers（arXiv 全文；Publ. RIMS 60 (2024), 741–766）",
+      "year": 2023,
+      "quote": "have demonstrated that the existence of discrete spectra due to bending is indeed a robust phenomenon.",
+      "supports": "别的作者对陆志勤等人工作的概括，没有具体说薄层定理或猜想是否已证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.04919",
+      "title": "Krejčiřík, Kříž: Bound states in soft quantum layers (arXiv:2205.04919)",
+      "year": 2022,
+      "quote": "it is shown that the Schroedinger operator possesses an infinite number of discrete eigenvalues.",
+      "supports": "软层模型中旋转对称、正总曲率情形的结果。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: quantum layers discrete spectrum（按日期）、quantum layers ground state curvature（按日期）、Topologically non-trivial quantum layers、Dirichlet layers discrete spectrum curved surface、bound states Dirichlet layer surface curvature（后两条只命中 Lu–Rowlett）、Hua Lu Wang quantum layers bound states",
+    "lit.py arxiv --id: 0708.1563、1110.6807、2205.04919、math-ph/0302025；全文读 1110.6807（引言与第 5 节）、math-ph/0302025（主定理）、0708.1563（前半）、陆志勤 2019 年报告",
+    "lit.py wiki: Quantum layer conjecture（没有条目）",
+    "lit.py search（2016 年起）: quantum layers bound states infinitely many total curvature（无关结果）",
+    "tinyfish（research_paper，2008 年起）: quantum layer conjecture ground state asymptotically flat surface positive total curvature",
+    "tinyfish（research_paper，2020 年起）: bound states curved quantum layers conjecture 2024 2025 2026（0 条）",
+    "tinyfish（2019-01-01 之后）: quantum layers positive total Gauss curvature conjecture recent",
+    "tinyfish（research_paper，2013 年起）: Lu Rowlett quantum layers conjecture proved review（查作者以外的确认）",
+    "tinyfish（research_paper，2024 年起）: Dirichlet Laplacian in curved layer positive total curvature infinitely many bound states（没有闭合猜想的结果）"
+  ],
+  "notes": "书上猜想的结论印作「则 Ω 的基态不存在」，原文后面引的已证情形，以及作者自己 2007 年预印本里的同一猜想，结论都是基态存在；这里按「存在」判。原文还漏了「Σ 不是平面」的条件（平面层没有离散谱），statement 里补上。厚度怎么读是判定的关键：原文定义层时说「α 是一个很小的正数」，猜想里没有再说厚度。若读成「α 可以随曲面取得足够小」，剩下的情形在成书前对较光滑曲面已有答案（Carron–Exner–Krejčiřík），成书后由 Lu–Rowlett 完全证明，整篇会变成 claimed 或 solved；若读成「一切不自交的厚度」，仍未解决。取后一种读法作猜想本身，理由是作者在 2007 年预印本和 2019 年报告里用同样的话陈述猜想，2019 年还把「存在某个 a」列为部分结果；这是我的推断。因为两种读法都有依据，单列薄层一条，confidence 记 medium。Exner–Kovařík《Quantum Waveguides》（2015）第 4 章可能对薄层定理有评述，Springer 页面 503，没有读到；Exner 2024 年的综述只见到检索摘录，没有引用。Lu–Rowlett 的证明没有逐步核对。"
+}

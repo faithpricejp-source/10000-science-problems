@@ -1,0 +1,114 @@
+{
+  "id": "physics-107",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "posed": "声空化究竟是如何影响化学反应的？许多研究，对声空化与化学反应动力学的联系，对声学参数与化学参数之间的关联以及它们是如何关联的动力学问题，关心甚少。有少数研究，也只是肤浅地停留在宏观的层面，非常缺少介观、微观层面上的解释。",
+  "summary": "原文问：超声在液体里打出的气泡塌缩（声空化）究竟怎样改变化学反应，声学条件与反应速率之间是什么定量关系。没有闭合。成书后微观图像更细了：气泡塌缩时产生等离子体在成书前后已有报道，后来的光谱测量进一步定出它是非平衡的，不能只用一个「高温」来概括；同位素实验还显示电子隧穿等量子效应参与其中。但从单个气泡算到真实反应器里成群气泡的反应产率，2026 年的综述仍说关系没有建立完整，难以可靠预测。",
+  "frontier": "（1）气泡内部的微观过程：多气泡声致发光光谱显示气泡内是非平衡等离子体，除气体温度外还要计入振动激发和电离；水的超声分解中氢氘同位素效应显示电子隧穿贡献很大。这条路线主要由法国 Nikitenko 等人推动，光谱线展宽与等离子体电子密度的定量关系还有待建立。等离子体的证据本身是成书时的基线：2007 年已有硫酸中的报道，2010 年 Nikitenko 等人自己发表了水中的证据；成书后的新东西是振动温度与气体温度的分别测定和同位素效应。（2）单个气泡：数值模型已能估算一次振荡到塌缩过程中的温度、压力和化学产物。（3）多气泡和反应器：气泡群分布、声场空间分布与净反应产率之间的关系没有建立完整，2026 年的综述称不足以可靠预测不同反应器里的效果。（4）局部机制仍有争议，例如加盐为什么改变声化学产率。（5）工业化：2022 年的综述列出已有不少超声技术转入实际应用，如多国污水厂装设的超声设备，但大型声化学反应器的放大仍是难题。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/2076-3298/13/12/655",
+      "title": "Senevirathna, Cummings, Kondic et al.: Nanobubble Generation and Ultrasonic Cavitation Mechanisms: Part 2, Sonochemical Reactivity and Environmental Pollutant Remediation (Environments 13(12), 655)",
+      "year": 2026,
+      "quote": "Despite advances in sonochemistry, establishing quantitative relationships between acoustic operating conditions, bubble dynamics, bubble implosion-induced reactivity, and contaminant degradation remains challenging.",
+      "supports": "声学条件、气泡动力学与化学反应之间的定量关系仍难建立，正是原文所问。"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3298/13/12/655",
+      "title": "Senevirathna, Cummings, Kondic et al.: Nanobubble Generation and Ultrasonic Cavitation Mechanisms: Part 2, Sonochemical Reactivity and Environmental Pollutant Remediation (Environments 13(12), 655)",
+      "year": 2026,
+      "quote": "Although these processes have been investigated individually, their coupled behavior is not yet sufficiently characterized to reliably predict treatment performance across different reactor configurations and environmental matrices",
+      "supports": "各环节分别研究过，耦合行为还不足以可靠预测。"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3298/13/12/655",
+      "title": "Senevirathna, Cummings, Kondic et al.: Nanobubble Generation and Ultrasonic Cavitation Mechanisms: Part 2, Sonochemical Reactivity and Environmental Pollutant Remediation (Environments 13(12), 655)",
+      "year": 2026,
+      "quote": "Existing numerical models can estimate the thermodynamic and chemical conditions associated with individual bubble oscillations and up to the bubble implosions but translating these predictions to multibubble reactors remains difficult. In particular, the relationship between measured bubble populations, spatially distributed acoustic fields, and net chemical reaction yields is incompletely established.",
+      "supports": "单气泡能估算，推广到多气泡反应器仍困难；气泡群、声场与净产率的关系未建立完整。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)",
+      "year": 2025,
+      "quote": "Spectroscopic studies of sonoluminescence revealed the formation of nonequilibrium plasma during the collapse of cavitation bubbles. Therefore, intrabubble processes cannot be described by a single gas temperature; vibrational excitation and ionization must also be taken into account.",
+      "supports": "微观进展：气泡塌缩时形成非平衡等离子体，单一温度不够描述。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)",
+      "year": 2025,
+      "quote": "H/D KIE revealed a strong contribution of electron tunneling in the process of water sonolysis.",
+      "supports": "氢氘同位素效应显示电子隧穿对水的超声分解贡献很大。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)",
+      "year": 2025,
+      "quote": "further spectroscopic studies of sonoluminescence are needed to establish a quantitative relationship between line broadening and sonochemical plasma electron density.",
+      "supports": "谱线展宽与等离子体电子密度的定量关系还没有建立。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)",
+      "year": 2025,
+      "quote": "However, in most cases, it is difficult to distinguish between heterolytic and homolytic sonochemical processes because of the relatively high gas temperature inside the collapsing bubble.",
+      "supports": "多数情形下仍难区分化学键断裂的两种方式（异裂与均裂）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)，文献表",
+      "year": 2025,
+      "quote": "Evidence for a plasma core during multibubble sonoluminescence in sulfuric acid. J. Am. Chem. Soc. 2007;129:3838–3839.",
+      "supports": "基线：2007 年已报道硫酸中多气泡声致发光的等离子体证据（引自该综述的文献表）。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410442/",
+      "title": "Nikitenko: Sonochemistry in light of third reactivity paradigm (Ultrason. Sonochem. 121, 107523)，文献表",
+      "year": 2025,
+      "quote": "evidence for plasma formation during multibubble cavitation. Chem. Eur. J. 2010;16:11801–11803.",
+      "supports": "基线：2010 年同一条路线已发表水中等离子体形成的证据，与成书同时（引自该综述的文献表）。"
+    },
+    {
+      "url": "https://air.unimi.it/bitstream/2434/911641/6/Manuscript%2Bclean.pdf",
+      "title": "Meroni, Djellabi, Ashokkumar et al.: Sonoprocessing: from concepts to large-scale reactors (Chem. Rev. 122, 3219，2022 年刊出；读的是作者存档稿，无日期，文献表最晚 2021 年)",
+      "year": 2021,
+      "quote": "However, the mechanisms underlying these effects are still debated.",
+      "supports": "加盐对声化学产率的影响，机制仍有争议。"
+    },
+    {
+      "url": "https://air.unimi.it/bitstream/2434/911641/6/Manuscript%2Bclean.pdf",
+      "title": "Meroni, Djellabi, Ashokkumar et al.: Sonoprocessing: from concepts to large-scale reactors (Chem. Rev. 122, 3219，2022 年刊出；读的是作者存档稿，无日期，文献表最晚 2021 年)",
+      "year": 2021,
+      "quote": "However, the scale-up of ultrasonic processes with large-scale sonochemical reactors for industrial applications remains a challenge.",
+      "supports": "大型声化学反应器的工业放大仍是难题。"
+    },
+    {
+      "url": "https://air.unimi.it/bitstream/2434/911641/6/Manuscript%2Bclean.pdf",
+      "title": "Meroni, Djellabi, Ashokkumar et al.: Sonoprocessing: from concepts to large-scale reactors (Chem. Rev. 122, 3219，2022 年刊出；读的是作者存档稿，无日期，文献表最晚 2021 年)",
+      "year": 2021,
+      "quote": "Although there are now numerous examples of successful ultrasound-based technologies that have been transferred to real applications, further investigations must be considered from both the scientific and industrial communities",
+      "supports": "已有不少超声技术转入实际应用，但还要继续研究。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s43586-026-00535-x",
+      "title": "Nikitenko, Hamdaoui, Amaniampong et al.: Sonochemistry (Nature Reviews Methods Primers)",
+      "year": 2026,
+      "quote": "whereas standardization, energy efficiency, scale-up and predictive reactor design remain central challenges.",
+      "supports": "2026 年综述（只读到摘要）：可预测的反应器设计仍是核心难题。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2022 年起）: sonochemistry mechanism review acoustic cavitation chemical kinetics single bubble to multibubble quantitative prediction gap scale-up",
+    "tinyfish（research_paper，2024 年起）: sonochemistry open questions hot spot plasma theory non-equilibrium mechanism debate industrial scale-up 2024 2025 2026",
+    "tinyfish（research_paper，2014 年起）: nonequilibrium plasma in cavitation bubbles sonoluminescence spectroscopy beyond adiabatic hot spot model Nikitenko Pflieger review",
+    "tinyfish（中文）: 声化学 声空化 反应动力学 机理 研究进展 声化学反应器 综述（无改变判定的新结果）",
+    "lit.py wiki: Sonochemistry（只有基本原理）；--lang zh 声化学（没有对应条目）",
+    "lit.py search（2024 年起，按日期）: sonochemistry acoustic cavitation chemical kinetics mechanism review（OpenAlex 限流，退到 Crossref，结果不相关）",
+    "lit.py arxiv: sonochemistry（按日期）",
+    "lit.py fetch: Environments 2026 年两篇综述全文、Nikitenko 2025（PMC）、Meroni 等 2022 作者存档稿、Nature Reviews Methods Primers 2026 摘要页"
+  ],
+  "notes": "二审后改判（2026-12-25）：原记未解决。Gemini、Kimi 盲审都判开放方向，理由相同：原文要的是弄清声空化影响化学反应的机理并建立定量关联，没有可判定的完成判据。与 085、103 同样处理，改记开放方向。两档都表示没有解决，差别只在归类。成书时的基线：气泡内等离子体的证据 2006–2007 年（Flannigan、Eddingsaas 与 Suslick）和 2010 年（Pflieger、Brau、Nikitenko，Chem. Eur. J. 16, 11801，与成书同时）已经发表，只看到题录，不算成书后的进展。全篇只有一个未决问题，所以没有拆子问题，posed 写在顶层。原文「多数声化学研究还停留在实验室探索阶段」是这一难题的后果，「将为工业生产开辟道路」是展望，都不单列，现状写进 frontier 第 5 条。反面说法也记一笔：Meroni 等 2022 年的摘要说空化气泡生成、塌缩产生自由基这些机制途径「well documented」；那是定性图像，原文自己也已写明「普遍认为声空化是主要机理」，原文问的是它与反应动力学的定量联系和微观解释，所以不影响判定。等离子体这条证据出自主张者本人的综述，没有另找到独立综述逐条确认，frontier 里已写明是谁的路线。没读到的：Current Opinion in Chemical Engineering 2025 年的 Broadening the sonochemistry horizon（被站点拦截），Nikitenko 2014、2017 年两篇综述的全文（前者被拦截，后者只有 PubMed 页）。原文引的 Taleyarkhan 2002 年「声空化核发射」只在文献表里出现，正文没有讨论，不列。"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "physics-296",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文说，太阳系会不会永远稳定，在理论上没有解决，卡在一个数学问题上：受到微小扰动的可积系统里，轨道能不能慢慢漂得很远（Arnold 扩散）。成书后这个数学问题解决了一部分：对能量函数是凸的、扰动取光滑函数的系统，2016 年以来几组数学家证明了这种漂移普遍存在；Arnold 原来针对解析函数的猜想，在已发表的文献里仍是开放的。2022–2023 年还证明了四体的行星问题里确实有这种漂移，但用的是特殊构形，不是真实的太阳系。太阳系本身仍没有严格的理论结论；数值计算给出的说法是，水星在太阳主序阶段结束前失稳的概率约 1%。",
+  "subproblems": [
+    {
+      "name": "Arnold 扩散问题",
+      "statement": "原文：轨道即使落在拟周期轨道的充分小邻域内，在时间趋向无穷时仍可能离得充分远，这就是 Arnold 扩散；它在数学上仍未解决。",
+      "posed": "由于 Arnold 扩散问题在数学上仍未解决，太阳系稳定性问题实际上成了一个未决的数学问题。",
+      "status": "partially_solved",
+      "progress": "光滑凸系统的情形已证明，解析情形没有闭合。成书前：Mather 宣布过两个半自由度的结果并给出计划，部分证明已写出；另有「先验不稳定」系统（未受扰时已带双曲性）的证明。成书后：Bernard、Kaloshin、Zhang 2016 年在 Acta Mathematica 发表任意自由度「先验稳定」凸系统的一种形式；程崇庆 2017 年、Kaloshin 与 Zhang 2020 年的专著分别处理三个自由度和两个半自由度，后者实现了 Mather 的计划；程崇庆与薛金鑫把结果推到任意多自由度，称在光滑范畴里证明了 Arnold 的猜想。Clarke、Fejoz、Guardia 2022 年的论文把三个自由度的光滑情形当作已知结果引用，同时写明 Arnold 原来针对解析系统的猜想仍开放。2026 年 12 月 22 日有一份预印本声称证明了解析情形，刚贴出三天，没有同行确认。"
+    },
+    {
+      "name": "太阳系稳定性的理论证明",
+      "statement": "原文：级数展开不能证明太阳系稳定，KAM 定理要求的充分小条件真实行星不满足，所以太阳系稳定性在理论上仍未解决。",
+      "posed": "因此，太阳系稳定性问题在理论上仍未解决",
+      "status": "unsolved",
+      "progress": "没有严格结论。最接近的是 Clarke、Fejoz、Guardia 的两篇论文：在四体（一颗恒星加三颗行星）的空间行星问题里证明存在 Arnold 扩散，并证明存在外行星半长径大幅随机变化的轨道，作者称这推翻了拉普拉斯—拉格朗日关于半长径稳定的定理。但这些轨道要求内侧两颗行星互相倾斜得很厉害（始终在 55 度以上），行星间距依次拉大，不是真实太阳系。2022 年的论文说，不稳定性的数学理论仍处在婴儿期，天文学家看到的那些失稳机制仍然神秘。"
+    },
+    {
+      "name": "太阳系长期演化的数值探索",
+      "statement": "原文：数值探索上也有不少问题有待研究，没有列出具体问题。",
+      "posed": "而数值探索上也有不少问题有待研究",
+      "status": "open_direction",
+      "progress": "内太阳系：2023 年 Mogavero、Hoang、Laskar 算出内行星的整个李雅普诺夫谱，找到三个近似守恒量，它们约束了混沌扩散，解释了为什么李雅普诺夫时间只有 500 万年而轨道能稳定几十亿年。水星在太阳主序阶段结束前失稳的概率约 1%，2026 年的论文称这个问题在统计意义上已有定论；这一数字的主要来源是 2008–2009 年的计算，与成书同时。外太阳系：同一篇论文认为，太阳晚年若一团团地抛出物质，巨行星系统会比原先估计的早得多瓦解。"
+    }
+  ],
+  "frontier": "（1）Arnold 扩散：凸的光滑系统已证明（2016–2023 年，几组人、几条路线）；解析系统的原猜想在已发表文献里仍开放。（2）2026 年 12 月 22 日 Gulkanov 贴出 600 多页的预印本，声称对三个及以上自由度的一般解析系统证明了该猜想，不要求凸性；作者说明用了 OpenAI 的模型帮助推导，全部证明由本人核对。它只贴出三天，尚无同行确认；若经确认并发表，第一条应改为已解决。（3）天体力学：四体行星问题中存在 Arnold 扩散和半长径的大幅漂移（2022–2023 年预印本，2024–2025 年发表），条件是内侧两行星互倾角很大。（4）数值：水星失稳概率约 1%；2023 年用近似守恒量解释了内行星为何能稳定这么久。还缺：适用于太阳系真实质量和真实构形的稳定或不稳定定理。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2210.11311",
+      "title": "Clarke, Fejoz, Guardia: Why are inner planets not inclined? (arXiv:2210.11311v1；后发表于 Publ. Math. IHÉS)",
+      "year": 2022,
+      "quote": "show the typicality (in the cusped residual sense as defined by J. Mather) of Arnold diffusion in a priori stable Hamiltonian systems of 3 degrees of freedom.",
+      "supports": "作者以外的人把三个自由度光滑情形当作已证明的结果引用（所引为 Bernard–Kaloshin–Zhang 2016、Cheng 2017、Kaloshin–Zhang 2020）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.11311",
+      "title": "Clarke, Fejoz, Guardia: Why are inner planets not inclined? (arXiv:2210.11311v1；后发表于 Publ. Math. IHÉS)",
+      "year": 2022,
+      "quote": "the original Arnold conjecture on the typicality of Arnold diffusion for analytic non degenerate nearly integrable Hamiltonian systems of 3 or more degrees of freedom remains open",
+      "supports": "解析情形的原猜想仍开放。"
+    },
+    {
+      "url": "https://doi.org/10.1007/s11511-016-0141-5",
+      "title": "Bernard, Kaloshin, Zhang: Arnold diffusion in arbitrary degrees of freedom and normally hyperbolic invariant cylinders (Acta Mathematica 2016，摘要)",
+      "year": 2016,
+      "quote": "We prove a form of Arnold diffusion in the a-priori stable case.",
+      "supports": "成书后正式发表：先验稳定的凸系统中一种形式的 Arnold 扩散。"
+    },
+    {
+      "url": "https://arxiv.org/html/1212.1150v3",
+      "title": "Kaloshin, Zhang: Arnold diffusion for smooth systems of two and a half degrees of freedom (arXiv:1212.1150v3；专著 2020 年由普林斯顿大学出版社出版)",
+      "year": 2018,
+      "quote": "Our work realizes Mather’s general plan using weak KAM theory and Hamiltonian point of view.",
+      "supports": "成书前只有 Mather 的宣布和计划，成书后由别人完成证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1503.04153",
+      "title": "Cheng, Xue: Arnold diffusion in nearly integrable Hamiltonian systems of arbitrary degrees of freedom (arXiv:1503.04153v5，后发表于 Sci. China Math. 2023)",
+      "year": 2019,
+      "quote": "we prove the conjecture in the smooth category in the sense of cusp- residual genericity for nearly integrable convex Hamiltonian systems of n ≥ 3 degrees of freedom.",
+      "supports": "光滑凸系统、任意多自由度的情形。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.11311",
+      "title": "Clarke, Fejoz, Guardia: Why are inner planets not inclined? (arXiv:2210.11311v1；后发表于 Publ. Math. IHÉS)",
+      "year": 2022,
+      "quote": "We prove Arnold’s conjecture in the planetary spatial 4-body problem as well as in the corresponding hierarchical problem",
+      "supports": "四体行星问题里存在 Arnold 扩散。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2210.11311",
+      "title": "Clarke, Fejoz, Guardia: Why are inner planets not inclined? (arXiv:2210.11311v1；后发表于 Publ. Math. IHÉS)",
+      "year": 2022,
+      "quote": "The mathematical theory of instability remains in its infancy and the Astronomers’ instability mechanisms are still mysterious.",
+      "supports": "太阳系失稳的数学理论仍很初步。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.05979",
+      "title": "Clarke, Fejoz, Guardia: A counterexample to the theorem of Laplace-Lagrange on the stability of semimajor axes (摘要)",
+      "year": 2023,
+      "quote": "we prove the existence of orbits along which the semimajor axis of the outer planet undergoes large random variations",
+      "supports": "三颗行星的问题里，外行星半长径可大幅变化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.05979",
+      "title": "Clarke, Fejoz, Guardia: A counterexample to the theorem of Laplace-Lagrange on the stability of semimajor axes (arXiv:2303.05979v1；后发表于 Arch. Ration. Mech. Anal.)",
+      "year": 2023,
+      "quote": "The mutual inclination i12 always stays above 55 degrees.",
+      "supports": "这些轨道的内侧两行星互倾角始终大于 55 度，不是真实太阳系。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.05979",
+      "title": "Clarke, Fejoz, Guardia: A counterexample to the theorem of Laplace-Lagrange on the stability of semimajor axes (arXiv:2303.05979v1；后发表于 Arch. Ration. Mech. Anal.)",
+      "year": 2023,
+      "quote": "In our Solar System, semimajor axes seem very stable.",
+      "supports": "作者自己说明太阳系的半长径看来很稳定。"
+    },
+    {
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.13.021018",
+      "title": "Mogavero, Hoang, Laskar: Timescales of Chaos in the Inner Solar System: Lyapunov Spectrum and Quasi-integrals of Motion (Phys. Rev. X 13, 021018，摘要)",
+      "year": 2023,
+      "quote": "Strong evidence emerges that they effectively constrain the chaotic diffusion of the orbits, playing a crucial role in the statistical stability over the Solar System lifetime.",
+      "supports": "近似守恒量约束了内行星轨道的混沌扩散。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aea290/meta",
+      "title": "Batygin, Fuller, Adams: Terminal instability of the Solar System triggered by stochastic solar mass loss (ApJ Letters 2026)",
+      "year": 2026,
+      "quote": "this question is now statistically settled: Mercury’s orbit carries a ∼1% chance of destabilization before the Sun leaves the main sequence.",
+      "supports": "数值上，内太阳系的稳定性在统计意义上有了定论。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aea290/meta",
+      "title": "Batygin, Fuller, Adams: Terminal instability of the Solar System triggered by stochastic solar mass loss (ApJ Letters 2026)",
+      "year": 2026,
+      "quote": "The outer solar system’s dynamical lifetime thus collapses from",
+      "supports": "外太阳系：若太阳晚年分团抛出物质，动力学寿命远短于原先估计（引文截在公式之前，原句接着说从约 10¹⁸ 年缩短到白矮星形成后约十亿年）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0804.1946",
+      "title": "Batygin, Laughlin: On the Dynamical Stability of the Solar System (arXiv:0804.1946；ApJ 2008)",
+      "year": 2008,
+      "quote": "The experiments yielded one evolution in which Mercury falls onto the Sun at ~1.261Gyr from now, and another in which Mercury and Venus collide in ~862Myr.",
+      "supports": "成书前的基线：已算出水星可在十亿年量级内失稳的演化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.36634",
+      "title": "Gulkanov: The Arnold Diffusion Conjecture for Generic Analytic Hamiltonian Systems with Three or More Degrees of Freedom (arXiv:2612.36634v1，未经评审)",
+      "year": 2026,
+      "quote": "OpenAI’s Astra models assisted the author in resolving technical difficulties and developing proofs of certain theorems. All proofs were independently verified by the author",
+      "supports": "刚贴出的预印本，声称证明解析情形；作者披露用了 AI 协助。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2015 年起）: Arnold diffusion planetary problem proof solar system instability Clarke Fejoz Guardia semimajor axes",
+    "tinyfish（research_paper，2022 年起）: solar system long-term stability Mercury collision probability secular resonance chaos statistics 2024 2025 2026",
+    "tinyfish（research_paper，2012 年起）: Kaloshin Zhang Arnold diffusion two and a half degrees of freedom conjecture（0 条）",
+    "tinyfish（research_paper，2009 年起）: Mogavero Laskar long-term instability of the inner Solar System quasi-integrals timescale Mercury",
+    "tinyfish: Arnold diffusion conjecture nearly integrable Hamiltonian two and a half degrees of freedom proved, analytic case or higher dimension open, 2020 to 2026",
+    "lit.py arxiv --id: 2303.05979、2204.14135、1112.2773、1503.04153、2612.36634、2105.14976；lit.py search: On the dynamical stability of the solar system；Existence of collisional trajectories of Mercury, Mars and Venus with the Earth"
+  ],
+  "notes": "整篇的「部分解决」只靠第一条撑着。它算原文自己提出的未决问题：题名就是「轨道扩散与太阳系稳定性」，原文明说「Arnold 扩散问题在数学上仍未解决」。已做成的命题是「光滑凸近可积系统（三个自由度起）中 Arnold 扩散普遍存在」，由不同作者用不同方法证明并正式发表，也被第三方当既成结果引用。最易被反对的一点：可以说 Arnold 扩散只是太阳系稳定性的一步，不该单列；那样整篇应改为未解决。基线：先验不稳定情形（Cheng 与 Yan 2004 年等）和 Mather 的宣布都在成书前，不算成书后的进展；先验稳定情形的完整证明在成书后。Gulkanov 的预印本按「最近几周才贴出的预印本自称解决著名难题」处理，不记 claimed；只读了摘要、引言和 AI 说明，没有核对证明，它用的是 OpenAI 的模型。与太阳系的关系要说清：扩散定理证明的是「存在会漂走的轨道」，不能推出真实太阳系会失稳。原文说水星可能在 10¹²–10¹³ 年内与金星交会或撞太阳，成书前 2008 年的计算已给出十亿年量级的例子；Laskar 与 Gastineau 的 Nature 论文（459 卷 817 页，2009 年，月份凭记忆为 6 月，未核）与成书同时，按基线处理，只见题录。来源问题：Cheng 与 Xue 的 Science China Mathematics 正式版在 link.springer.com 返回 503，引文取自 arXiv 版，「把解析情形列为未决」一句读自期刊的 PDF（files.sciengine.com）；普林斯顿大学出版社页面返回 403，专著出版信息取自别的论文的文献表。Clarke 等两篇的发表信息取自检索结果。程崇庆、薛金鑫的中文名凭记忆。"
+}

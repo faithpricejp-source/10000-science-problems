@@ -1,0 +1,143 @@
+{
+  "id": "physics-200",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍量子计算，感叹 Shor 和 Grover 的算法之后「再没有激动人心的发现」，并说量子计算会不会改变人们对「什么是可计算的」的看法，现在回答为时尚早。这两点都是在说方向，没有做到什么算完成的标准，所以按研究方向记。成书后新的量子算法出了不少，有解线性方程组、模拟振子系统和求解某类优化问题的，但能在实际问题上带来大幅加速的仍然很少。量子计算机能算出来的函数并不比普通计算机多，这一点成书前就清楚；成书后新的认识是，彼此纠缠的量子证明者可以让验证者核实连停机问题都包括在内的不可判定问题。",
+  "frontier": "（1）新算法：Harrow、Hassidim、Lloyd 的线性方程组算法 2008 年 11 月贴出、2009 年发表，与成书同时，属基线。Gilyén 等 2018 年提出量子奇异值变换，把许多已知算法统一进一个框架。Babbush 等 2023 年给出模拟耦合经典振子的算法，证明经典算法需要指数多次查询。Regev 2023 年给出单次线路更小的因数分解算法，每次约 n 的 1.5 次方量级个门，要跑约根号 n 次，正确性依赖一个数论上的启发式假设。Jordan 等的解码量子干涉算法 2025 年发表于 Nature，对有限域上的多项式拟合，比已知经典算法有超多项式加速。（2）复杂性理论：Raz 和 Tal 2018 年证明，相对某个谕示，量子多项式时间类 BQP 不包含在多项式层级 PH 里；Bravyi、Gosset、König 2018 年发表无条件的证明，定深度的量子线路能做到定深度经典线路做不到的事；Yamakawa 和 Zhandry 2022 年证明，相对随机谕示，存在量子容易、经典困难、答案又可核验的 NP 搜索问题。没有谕示时，BQP 与 NP 的关系仍然未知。（3）可计算性：量子计算机可以被图灵机模拟，算不出停机问题，可计算函数的范围没有变。Ji、Natarajan、Vidick、Wright、Yuen 2020 年贴出 MIP*=RE：经典验证者与多个共享纠缠的证明者交互，能判定的语言恰好是全部递归可枚举语言，由此否定了 Connes 嵌入猜想；2026 年 10 月的第四版注明已被 Annals of Mathematics 接收。（4）现状：已有实验声称在特定任务上胜过经典计算机，但这些任务不一定有用。Google 团队 2026 年发表的展望文章说，找出真正有量子优势的具体问题实例、并把它们连到实际用途，仍是关键而投入不足的难点。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0811.3171",
+      "title": "Harrow, Hassidim, Lloyd: Quantum algorithm for solving linear systems of equations（Phys. Rev. Lett. 103, 150502；arXiv 摘要 v3）",
+      "year": 2009,
+      "quote": "Here, we exhibit a quantum algorithm for this task that runs in poly(log N, kappa) time, an exponential improvement over the best classical algorithm.",
+      "supports": "线性方程组算法，与成书同时。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.01838",
+      "title": "Gilyén, Su, Low, Wiebe: Quantum singular value transformation and beyond（arXiv 摘要）",
+      "year": 2018,
+      "quote": "is conceptually simple and efficient, and leads to a unified framework of quantum algorithms incorporating a variety of quantum speed-ups.",
+      "supports": "统一多种量子算法的框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.13012",
+      "title": "Babbush, Berry, Kothari, Somma, Wiebe: Exponential quantum speedup in simulating coupled classical oscillators（arXiv 摘要）",
+      "year": 2023,
+      "quote": "We show that any classical algorithm solving this same problem is inefficient and must make $2^{\\Omega(n)}$ queries to the oracle",
+      "supports": "振子模拟的指数加速。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.06572",
+      "title": "Regev: An Efficient Quantum Factoring Algorithm（arXiv 摘要 v3）",
+      "year": 2024,
+      "quote": "We show that $n$-bit integers can be factorized by independently running a quantum circuit with $\\tilde{O}(n^{3/2})$ gates for $\\sqrt{n}+4$ times, and then using polynomial-time classical post-processing.",
+      "supports": "新的量子因数分解算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.08292",
+      "title": "Jordan 等: Optimization by Decoded Quantum Interferometry（Nature 646, 831；arXiv 摘要 v5）",
+      "year": 2025,
+      "quote": "For approximating optimal polynomial fits over finite fields, DQI achieves a superpolynomial speedup over known classical algorithms.",
+      "supports": "优化问题上的超多项式加速。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BQP",
+      "title": "Wikipedia: BQP",
+      "year": 2026,
+      "quote": "In May 2018, computer scientists Ran Raz of Princeton University and Avishay Tal of Stanford University published a paper which showed that, relative to an oracle, BQP was not contained in PH.",
+      "supports": "Raz 和 Tal 2018 年的谕示分离。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/BQP",
+      "title": "Wikipedia: BQP",
+      "year": 2026,
+      "quote": "The relation between BQP and NP is not known.",
+      "supports": "BQP 与 NP 的关系仍未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.00690",
+      "title": "Bravyi, Gosset, Koenig: Quantum advantage with shallow circuits（Science 362, 308, 2018；arXiv 摘要）",
+      "year": 2017,
+      "quote": "We prove that constant-depth quantum circuits are more powerful than their classical counterparts.",
+      "supports": "无条件的量子与经典线路分离。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.02063",
+      "title": "Yamakawa, Zhandry: Verifiable Quantum Advantage without Structure（arXiv 摘要）",
+      "year": 2024,
+      "quote": "There are NP search problems solvable by quantum polynomial-time machines but not classical probabilistic polynomial-time machines.",
+      "supports": "相对随机谕示的可核验量子优势。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+      "title": "Wikipedia: Quantum computing",
+      "year": 2026,
+      "quote": "Quantum computers provide no computability power over classical computers. Thus, quantum computers cannot solve undecidable problems like the halting problem",
+      "supports": "量子计算不扩大可计算函数的范围。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.04383",
+      "title": "Ji, Natarajan, Vidick, Wright, Yuen: MIP*=RE（arXiv 摘要 v4）",
+      "year": 2026,
+      "quote": "We show that the class MIP* of languages that can be decided by a classical verifier interacting with multiple all-powerful quantum provers sharing entanglement is equal to the class RE of recursively enumerable languages.",
+      "supports": "纠缠证明者与可计算性的联系。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.04383",
+      "title": "Ji, Natarajan, Vidick, Wright, Yuen: MIP*=RE（arXiv 摘要页 v4 的说明）",
+      "year": 2026,
+      "quote": "v4: Final version, accepted to Annals of Mathematics.",
+      "supports": "已被 Annals of Mathematics 接收（作者自注）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+      "title": "Wikipedia: Quantum computing",
+      "year": 2026,
+      "quote": "Such tasks are not necessarily useful for real-world applications. As a result, as of 2026 demonstrations are best understood as scientific milestones rather than evidence for near-term deployment.",
+      "supports": "量子优势实验的现状。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.09124",
+      "title": "Babbush 等: The Grand Challenge of Quantum Applications（PRX Quantum 7, 020101, 2026；arXiv 摘要）",
+      "year": 2025,
+      "quote": "identifying concrete problem instances expected to exhibit quantum advantage, and connecting such problems to real-world use cases -- represent essential and currently under-resourced challenges.",
+      "supports": "找到有用的量子优势仍是难点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.00523",
+      "title": "Hoefler, Haener, Troyer: Disentangling Hype from Practicality: On Realistically Achieving Quantum Advantage（arXiv 摘要）",
+      "year": 2023,
+      "quote": "While most of the proposed quantum algorithms and applications do not achieve the necessary speedups to be considered practical, we already see a huge potential in material science and chemistry.",
+      "supports": "多数已提出的算法达不到实用所需的加速。"
+    }
+  ],
+  "searches": [
+    "lit.py fetch（arXiv 摘要页）：0811.3171、2001.04383、1806.01838、2408.08292、2308.06572、1511.04206、2307.00523、2209.06930、1704.00690、2303.13012、2310.03011、2204.02063",
+    "lit.py wiki: BQP；Quantum computing",
+    "lit.py arxiv: grand challenge of quantum applications；vast world of quantum advantage；MIP*=RE formalization Lean",
+    "tinyfish（research_paper，2024 年起）: quantum algorithms survey end-to-end complexities exponential speedup new algorithms 2025 2026 review",
+    "tinyfish（research_paper，2019 年起）: quantum computation Church-Turing thesis computability hypercomputation quantum computers cannot compute noncomputable functions BQP versus BPP open problem",
+    "tinyfish（research_paper，2026 年起）: new quantum algorithm superpolynomial speedup 2026 BQP verifiable quantum advantage breakthrough",
+    "lit.py fetch: eccc.weizmann.ac.il/report/2018/107（Raz–Tal 原文）返回 503 维护页，没读到，改用维基百科 BQP 条目",
+    "lit.py wiki --lang zh: 量子算法（条目名「量子演算法」，也写明不可判定问题仍无法用量子计算机判定）"
+  ],
+  "notes": "记 open_direction 的理由：原文只有两处说到没做到或不知道的事。一是「1997 年 Grover 数据库搜索算法的提出是一个重要进展，此后在这方面再没有激动人心的发现」，算不算激动人心没有判据；二是「量子计算的研究是否会对这一观念产生深远的影响？回答这个问题现在为时尚早」，「深远的影响」也定不出哪一天算有答案，所以两条子问题都记 open_direction。第二处另有一种更具体的读法：量子计算会不会改变可计算函数的集合。这个答案（不会，因为量子计算机可用图灵机模拟）在成书前就有，凭记忆是 Deutsch 1985 年的文章已说明，即原文参考文献 [3]，没有回查；若按这种读法、又按今天有没有公认答案判，这条是 solved，另一条仍是 open_direction，整篇会变成 partially_solved（只留这一条时整篇是 solved）；按现行做法则这条和整篇都是 unsolved。MIP*=RE 说的是有纠缠证明者时能验证什么，不是量子计算机能算出什么，所以只当里程碑。「可计算函数的范围没有变」和 Raz–Tal 结果的引文来自维基百科，没有读到一手文献。Harrow–Hassidim–Lloyd 算法 2008 年 11 月贴出，2009 年 9 月定稿，与成书同时，按基线处理。",
+  "subproblems": [
+    {
+      "name": "寻找更多有意义的量子算法",
+      "statement": "在 Shor 和 Grover 的算法之后，找到更多能发挥量子叠加优势的重要算法。",
+      "posed": "此后在这方面再没有激动人心的发现",
+      "status": "open_direction",
+      "progress": "没有完成判据。成书后有量子奇异值变换、耦合振子模拟、解码量子干涉等新算法，但能在实际问题上带来大幅加速的仍少。"
+    },
+    {
+      "name": "量子计算对可计算性观念的影响",
+      "statement": "量子计算的研究是否会对「可计算函数等同于递归函数」这一观念产生深远影响。",
+      "posed": "量子计算的研究是否会对这一观念产生深远的影响？回答这个问题现在为时尚早。",
+      "status": "open_direction",
+      "progress": "「深远的影响」没有判据。量子计算机可被图灵机模拟，不扩大可计算函数的范围；MIP*=RE 则显示共享纠缠的证明者能让经典验证者核实全部递归可枚举语言。"
+    }
+  ]
+}

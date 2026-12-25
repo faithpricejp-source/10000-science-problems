@@ -1,0 +1,93 @@
+{
+  "id": "physics-007",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文前半讲普通激光为什么要粒子数反转，后半讲无粒子数反转激光（靠原子相干让吸收和受激辐射不再对称），并指出当时的缺口：紫外和更短波段还没有观察到无反转光放大或激光振荡，可见波段的增益也很小，做不成实用的激光器。到 2026 年这个缺口没有补上。原子相干这条路上，达姆施塔特工业大学的汞蒸气方案（目标 253.7 nm）2022 年测到了所需的三光子相干，但探测光透过率最高 86.9%，还没有净放大；该组 2022 年底的论文写明，至今没有观察到波长明显短于驱动场的辐射。另一类体系里有一项有争议的说法：2018–2020 年两个组发表论文，认为强飞秒激光在空气中产生的氮分子离子 391 nm（近紫外）激射是无反转的。这不是原文讲的原子相干方案，机制到 2026 年仍在争论，这里只记在进展里，不算对原文问题的解决声称。",
+  "posed": "但是到目前为止，人们还没有观察到紫外和更短波段的无反转光放大或是激光振荡",
+  "frontier": "（1）原子相干路线（原文说的那条路）：连续波无反转激光只在铷、钠等体系的可见和近红外波段做成过（成书前），至今没有一个方案得到波长明显短于驱动光的激光。走得最远的是汞蒸气的四能级方案（激光跃迁 253.7 nm，驱动光 435.8 nm 和 546.1 nm，都比它长；用特定的光束夹角抵消多普勒展宽）。达姆施塔特工业大学 Walther 组 2022 年在 Physical Review A 报告在热汞蒸气里测到 253.7 nm 的无多普勒三光子相干，这是该方案的基础；加上非相干泵浦后探测光透过率最高 86.9%（泵浦功率 40 mW），没有超过 100%，即没有净放大。模拟预言泵浦功率大于 80 mW、谱宽不小于约 70 MHz 时才会出现无反转放大。同组 2022 年 12 月的论文说，已有的非相干泵浦不足以观察到无反转放大，文中讨论的是激光源的改进。2023–2026 年的检索没有查到该方案实现放大或激光振荡的报道。（2）另一类体系里的说法，没有得到公认：用 800 nm 强飞秒激光电离氮气（空气），氮分子离子 N2+ 在 391 nm（B→X 跃迁，近紫外）对种子光有很强的放大。Mysyrowicz、Danylo、Houard、Tikhonchuk、Y. Liu 等（预印本 2018，APL Photonics 2019）用「瞬态无反转激光」解释：起作用的是宏观相干而不是粒子数反转，800 nm 光场把 X 态与第三个能级 A 态耦合起来，构成 V 型三能级。Richter、Smirnova、Ivanov 等（Optica 2020）给出另一种无反转机制（电离加分子取向造成的转动量子拍）。Kleine 等 2022 年在 Physical Review Letters 用飞秒软 X 射线吸收谱直接测出 N2+ 各电子态的布居，X 态和 B 态几乎相等、A 态很低，与 V 型无反转模型相容，但论文正文承认也与「转动造成 B–X 反转」的模型相容，摘要自己说机制「争论激烈」；2025 年 Danylo 等用极紫外高次谐波吸收跟踪能级演化，再次报告 391 nm 的强增益和第三能级的作用；2026 年 Physical Review A 的一项理论计算仍称机制有争论，结论是放大由粒子数反转和转动相干共同驱动。这是强场电离后分子离子里的瞬态过程，无谐振腔、种子光单程放大，不是原文说的强激光场驱动的原子相干方案；研究原子相干无反转激光的人 2022 年底仍写「至今没有观察到波长明显短于驱动场的辐射」，没有把它算进去。若有领域综述明确把 N2+ 391 nm 的放大认定为无反转放大，原文那句话按字面就有了反例，届时应重判。（3）极紫外和 X 射线：只查到理论和方案，没有查到实验实现。（4）实用的无反转激光器不存在（这一句是本记录的推断，见备注）。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6455/aca8de",
+      "title": "Preißler, Eizenhöfer, Gumm, Walther: On identifying critical parameters in an amplification without inversion setup in mercury (J. Phys. B 55, 244001)",
+      "year": 2022,
+      "quote": "While the proof-of-principle of this scheme has been shown for several decades, so far no radiation at a significant shorter wavelength than the necessary drive fields has been observed.",
+      "supports": "2022 年 12 月：无反转激光的原理验证已有几十年，但至今没有观察到波长明显短于驱动场的辐射。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6455/aca8de",
+      "title": "Preißler, Eizenhöfer, Gumm, Walther: On identifying critical parameters in an amplification without inversion setup in mercury (J. Phys. B 55, 244001)",
+      "year": 2022,
+      "quote": "However, the available incoherent pump was not sufficient for the actual observation of amplification without inversion (AWI).",
+      "supports": "汞方案里已有的非相干泵浦不足以实际观察到无反转放大。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2111.03023",
+      "title": "Rein, Schmitt, Sturm, Walser, Walther: Toward lasing without inversion in the ultraviolet regime: Doppler-free three-photon coherence effects in mercury vapor (Phys. Rev. A 105, 023722；arXiv:2111.03023)",
+      "year": 2021,
+      "quote": "The feasibility of cw LWI has already been demonstrated in three-level schemes for rubidium [14] and sodium [15, 16], but until now there has been no LWI scheme where the laser transition had a significantly shorter wavelength than the coupling lasers.",
+      "supports": "连续波无反转激光只在铷、钠的三能级方案中演示过；还没有激光跃迁波长明显短于耦合光的方案做成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.03023",
+      "title": "Rein, Schmitt, Sturm, Walser, Walther: Toward lasing without inversion in the ultraviolet regime: Doppler-free three-photon coherence effects in mercury vapor (Phys. Rev. A 105, 023722；arXiv:2111.03023)（摘要）",
+      "year": 2021,
+      "quote": "Based on these results, we show by simulations that amplification without inversion in our setup is feasible, paving the way towards lasing without inversion in mercury.",
+      "supports": "汞 253.7 nm：测到无多普勒三光子相干；无反转放大只是模拟表明可行，尚未观察到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.05818",
+      "title": "Mysyrowicz, Danylo, Ding, Houard, Tikhonchuk, et al.: Lasing without population inversion in air (arXiv:1806.05818；后以 Lasing without population inversion in N2+ 发表于 APL Photonics 4, 110807, 2019)",
+      "year": 2018,
+      "quote": "Here we offer a consistent interpretation of all experimental facts by introducing a concept drawn from the field of quantum optics: transient lasing without inversion. Our experiments and simulations identify the crucial role of macroscopic coherence, instead of population inversion, in the nitrogen ions lasing system.",
+      "supports": "声称之一：氮离子在紫外的激射是「瞬态无反转激光」，起作用的是宏观相干而非粒子数反转。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08081",
+      "title": "Richter, Lytova, Morales, Haessler, Smirnova, Spanner, Ivanov: Rotational Quantum Beat Lasing Without Inversion (Optica 7, 586；arXiv:2001.08081)",
+      "year": 2020,
+      "quote": "Here we show that lasing without inversion arises naturally during propagation of intense femtosecond laser pulses in air.",
+      "supports": "声称之二：强飞秒脉冲在空气中传播时自然出现无反转激光（转动量子拍机制）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.123002",
+      "title": "Kleine, Winghart, Zhang, Richter, et al.: Electronic State Population Dynamics upon Ultrafast Strong Field Ionization and Fragmentation of Molecular Nitrogen (Phys. Rev. Lett. 129, 123002)",
+      "year": 2022,
+      "quote": "Air lasing from single ionized N2+ molecules induced by laser filamentation in air has been intensively investigated and the mechanisms responsible for lasing are currently highly debated.",
+      "supports": "2022 年：N2+ 空气激射的机制争论激烈。同一摘要给出测得的布居：A 态很低，X 态与 B 态几乎相等。"
+    },
+    {
+      "url": "https://doi.org/10.1364/ol.565942",
+      "title": "Danylo, Lambert, Redkin, Houard, Zhang, et al.: Measurement of optical amplification and population dynamics using ultrafast XUV spectroscopy of N2+ (Optics Letters, 2025)",
+      "year": 2025,
+      "quote": "We demonstrate a very strong laser gain in the near UV, at 391 nm, involving one- and two-photon transitions between initial and final levels of the transition.",
+      "supports": "2025 年：391 nm（近紫外）处很强的激光增益，由 800 nm 泵浦，涉及第三能级构成的 V 型结构（引自 Crossref 收录的摘要）。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/qmr9-nd3y",
+      "title": "Yang, Li, Yang, Guo, Ding, Xue, Du: Effects of molecule rotation in N2+ air-lasing generation (Physical Review A, 2026)",
+      "year": 2026,
+      "quote": "air lasing has attracted considerable attention owing to its promising applications in remote sensing and the ongoing debates regarding its underlying generation mechanisms.",
+      "supports": "2026 年：N2+ 空气激射的产生机制仍在争论。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/qmr9-nd3y",
+      "title": "Yang, Li, Yang, Guo, Ding, Xue, Du: Effects of molecule rotation in N2+ air-lasing generation (Physical Review A, 2026)",
+      "year": 2026,
+      "quote": "In the subsequent seed-induced propagation stage, lasing amplification is driven by the joint action of population inversion and rotational coherence.",
+      "supports": "2026 年的理论计算：放大由粒子数反转和转动相干共同驱动，即不是纯粹的无反转放大。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Lasing without inversion（条目很短，没有现状）",
+    "tinyfish (research_paper, 2012+): \"lasing without inversion\" ultraviolet experimental demonstration mercury 253.7 nm OR \"N2+\" 391 nm OR XUV",
+    "tinyfish (research_paper, 2019+): N2+ air lasing 391 nm mechanism \"lasing without inversion\" versus population inversion debate review",
+    "tinyfish (research_paper, 2024+，2024–2026 专项): \"lasing without inversion\" OR \"amplification without inversion\" experiment ultraviolet OR XUV OR x-ray observed 2024 2025 2026",
+    "tinyfish (research_paper, 2022+): mercury vapor 253.7 nm \"amplification without inversion\" OR \"lasing without inversion\" Walther Darmstadt experiment observed gain",
+    "lit.py arxiv: rotational quantum beat lasing without inversion；lasing without population inversion N2+；nitrogen ion lasing inversion（--sort date）；--id 2111.03023",
+    "lit.py fetch: ar5iv 2111.03023、IOP J. Phys. B 10.1088/1361-6455/aca8de、APS PRL 129.123002 摘要页与 PDF、APS PRA 10.1103/qmr9-nd3y 摘要页；nature.com s42005-026-02535-5（503，未读到）；Optica ol-50-19-6205 摘要页（只抓到检索表单）",
+    "lit.py search: Measurement of optical amplification and population dynamics using ultrafast XUV spectroscopy of N2 (2025+)（OpenAlex 429，退到 Crossref，取到 Danylo 2025 的摘要）"
+  ],
+  "notes": "1) 题名不是问句；原文末段有一句自己说还没做到的话（posed，从页面逐字抄的），所以 kind 记 question，整篇按这句话判，不拆子问题。原先拆成两条（「紫外或更短波段的无反转光放大是否已被观察到」记 claimed，「在短波段实现无反转激光振荡、做成实用的激光器」记 unsolved），复核后合并：两条对应的是原文同一句话。2) N2+ 391 nm 原先记为 claimed，复核后不算，理由三条。(a) 判的是原文说没解决的那件事：原文这句话后面接的是「这是因为实现无粒子数反转光放大对原子能级的特性有特别的要求」，全段讲的是「基于强激光场产生的原子相干」；N2+ 的激射是强场电离后分子离子里的瞬态过程，不是同一种体系。(b) 那两篇论文说的是「N2+ 空气激射可以用无反转激光来解释」，是对一个已有现象的机制解释，没有以解决原文这个问题为名。(c) 机制仍在争论（2022 年 PRL、2026 年 PRA 摘要原话；没有找到专讲这个问题的近年综述），做原子相干无反转激光的人 2022 年底仍写没有观察到波长明显短于驱动场的辐射。另一种读法没有采用：只按字面读「紫外的无反转光放大有没有观察到」，那两篇已在同行评审刊物发表的论文（APL Photonics 2019、Optica 2020）够得上 claimed 的门槛 (a) 和 (c)，391 nm 也短于 800 nm 的驱动光。3) Kleine 等 2022 的 PDF 是双栏交错文本，「与无电子态反转的模型相容」「也与转动造成反转的模型相容」两句在正文里读得到但无法作为连续引文，记录里引的是摘要；这两句是按正文转述的。4) 「2023–2026 年汞方案没有新结果」「没有极紫外或 X 射线的实验」是检索没有查到，不是文献的原话。「实用的无反转激光器不存在」是推断：依据是 2021–2022 年汞方案两篇论文说无反转激光几十年来只有原理验证，没有专门检索可见波段有没有做成实用器件。6) arXiv 接口当天多次 429，重试后取到。"
+}

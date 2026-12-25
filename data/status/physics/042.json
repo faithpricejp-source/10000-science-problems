@@ -1,0 +1,234 @@
+{
+  "id": "physics-042",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文写作时引力波还从未被直接探测到。这件事已经做成：2015 年 9 月 14 日，美国的 LIGO 首次直接测到两个黑洞并合发出的引力波，到 2026 年底目录里已有 490 个并合候选事件。原文提的另几件事进展不一：LIGO 用「压缩光」把量子噪声压到了标准量子极限以下，但总噪声里还有更大的经典噪声；40 千克镜面与光之间的量子关联已经测到，但宏观镜面还没有真正冷却到量子基态；太空探测器 LISA 所需的惯性参考技术已由探路者卫星验证，LISA 本身预计 2035 年前后发射。",
+  "subproblems": [
+    {
+      "name": "引力波的直接探测",
+      "statement": "原文：引力波是广义相对论的重要预言，直接探测它已经走到需要实现的阶段；当时的水平只是刚好能够探测到。",
+      "posed": "引力波作为广义相对论的重要预言，它的直接探测问题也自然地走到了需要实现的阶段",
+      "status": "solved",
+      "progress": "LIGO 的两台探测器在 2015 年 9 月 14 日同时记录到双黑洞并合信号（GW150914），信噪比 24，显著性超过 5.1σ，2016 年发表于《物理评论快报》。做法是用激光干涉仪测量臂长的微小变化，在两台探测器的数据里同时搜寻与广义相对论算出的并合波形相符的信号（匹配滤波）。2017 年 LIGO 与欧洲的 Virgo 又测到双中子星并合 GW170817，费米卫星在 1.7 秒后看到伽马射线暴，从引力波以外的途径印证了探测。2026 年 12 月发布的第 6 版目录累计 490 个候选（天体来源概率不低于 0.5）。"
+    },
+    {
+      "name": "测量精度突破标准量子极限、实现量子无损测量",
+      "statement": "原文：要进一步提高精度必须突破标准量子极限（用互不关联的光子测量镜面位置时，量子力学给出的噪声下限）；最终目标是找到实现量子无损测量的可行方案，还有相当长的路要走。",
+      "posed": "我们的最终目标是希望能找到一个可行的方案来实现量子无损测量(quantum nondemolition detection)，这自然还有相当长的一段路要走。",
+      "status": "partially_solved",
+      "progress": "已做成的是「量子噪声低于标准量子极限」：2020 年 LIGO 注入压缩光，在 30–50 Hz 的窄频段首次越过极限，但其他频段变差；加装 300 米滤波腔后，2024 年发表的结果是在 35–75 Hz 把量子噪声压到极限以下最多 3 dB，同时改善了大部分频段的灵敏度；2025 年的爱因斯坦望远镜量子技术综述把它当作已成立的里程碑引用。论文说明，在引力波探测的用语里，「量子无损测量」就是指量子噪声低于这一极限的测量。没有闭合的部分：这一频段的经典噪声幅度还高出一倍，低于极限的是扣除经典噪声后推得的量子噪声，不是总测量精度；按别的领域的严格定义（被测量完全不受量子反作用）也还没有做到，专为此设计的速度计方案仍在筹备宏观实验。完整的噪声分析只对两台探测器中的一台做过，另一台结果类似。"
+    },
+    {
+      "name": "在实验室展现宏观镜面的量子行为",
+      "statement": "原文：实验上首先要排除环境干扰，在实验室里让一个宏观镜面表现出量子行为，把理论预期的结果实现出来。",
+      "posed": "而在实验上，首先我们面对的是如何排除环境干扰，在实验室展现一个宏观镜面的量子行为，如何去把理论所预期的结果实现出来。",
+      "status": "partially_solved",
+      "progress": "光与宏观镜面之间的量子关联已经测到：2020 年的结果显示，LIGO 的激光相位与 40 千克镜面位置的联合量子不确定度比标准量子极限低 3 dB。把宏观物体制备到量子态只走到「接近」：2021 年的实验把 10 千克等效振子冷却到平均 10.8 个声子（77 nK），还没有到基态。2025 年的综述把「制备并研究镜面的宏观量子态」列为爱因斯坦望远镜将来的用途。"
+    },
+    {
+      "name": "怎样理解和描述宏观物体的量子行为（理论）",
+      "statement": "原文：如何理解宏观物体量子力学这个概念，如何用合理的数学形式描述宏观物体的量子行为，都尚待解决。",
+      "posed": "宏观物体量子力学无论在理论上还是实验上都存在着很多尚待解决的问题",
+      "status": "open_direction",
+      "progress": "这是没有明确完成判据的理论方向。讨论的焦点之一是引力要不要量子化：2026 年的预印本仍在计算，如果引力是经典场，宏观振子的量子态测量会与标准量子力学差在哪里，供将来的光力学实验区分。"
+    },
+    {
+      "name": "研制比 LISA 精度更高的引力参考计",
+      "statement": "原文：第二代 LISA 和大爆炸探测器对引力参考计（GRS，让测试质量自由下落并测量它与飞船相对运动的装置）要求更高，研制它是未来一二十年极具挑战的课题。",
+      "posed": "在未来的一二十年间，研制比LISA精度更高的GRS便成为一个极具挑战性的研究课题。",
+      "status": "open_direction",
+      "progress": "LISA 这一级的技术已经在太空验证：LISA 探路者 2018 年公布的最终结果，差分加速度噪声在 2 mHz 以上为 1.74 fm s⁻²/√Hz，满足 LISA 类任务的要求。没有查到比 LISA 更灵敏的 GRS 已经做成的报道；2026 年的论文还在分析 LISA 传感器里测试质量带电的噪声来源。"
+    }
+  ],
+  "frontier": "（1）探测：从零到 2026 年底 490 个并合候选。（2）标准量子极限：LIGO 的量子噪声在 35–75 Hz 低于极限最多 3 dB；A+ 升级的目标是宽频 6 dB 压缩，宇宙探索者和爱因斯坦望远镜设想做到 10 dB。（3）宏观量子：40 千克镜面与光的量子关联已测到，10 千克等效振子冷却到 10.8 个声子。（4）空间：LISA 探路者达标；LISA 2024 年 1 月由欧空局正式立项，臂长由原文所说的 500 万千米改为 250 万千米，预计 2035 年前后发射。原文预计 LISA「十几年内」发射，没有实现。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1602.03837",
+      "title": "LIGO, Virgo: Observation of Gravitational Waves from a Binary Black Hole Merger (Phys. Rev. Lett. 116, 061102)",
+      "year": 2016,
+      "quote": "This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.",
+      "supports": "2015 年 9 月 14 日的信号是首次直接探测到引力波。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.03837",
+      "title": "LIGO, Virgo: Observation of Gravitational Waves from a Binary Black Hole Merger (Phys. Rev. Lett. 116, 061102)",
+      "year": 2016,
+      "quote": "The signal was observed with a matched-filter signal-to-noise ratio of 24 and a false alarm rate estimated to be less than 1 event per 203 000 years, equivalent to a significance greater than 5.1 σ.",
+      "supports": "信噪比 24，显著性超过 5.1σ。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.05832",
+      "title": "LIGO, Virgo: GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral (Phys. Rev. Lett. 119, 161101)",
+      "year": 2017,
+      "quote": "The association with the gamma-ray burst GRB 170817A, detected by Fermi-GBM 1.7 s after the coalescence, corroborates the hypothesis of a neutron star merger",
+      "supports": "2017 年的双中子星并合有伽马射线对应体，从电磁波一侧印证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.29073",
+      "title": "LIGO, Virgo, KAGRA: GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+      "year": 2026,
+      "quote": "This update increases the number of merging binary systems of black holes and neutron stars with a probability of astrophysical origin $p_{astro} \\geq$ 0.5 to 490",
+      "supports": "截至 2025 年 11 月的观测累计 490 个并合候选。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "In the first proof-of-principle demonstration in 2020, we injected squeezed vacuum states in LIGO to demonstrate quantum correlations and surpass the SQL in a narrow frequency region of the detection band",
+      "supports": "2020 年首次在窄频段越过标准量子极限。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "The concept of quantum nondemolition measurements was introduced to describe measurements with quantum noise below the SQL",
+      "supports": "引力波领域里「量子无损测量」的含义；同一脚注说明别的领域的定义更严。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "With frequency-dependent squeezing, the LIGO A+ detectors now operate with quantum-limited sensitivity surpassing the SQL, as envisioned for the first time over two decades ago",
+      "supports": "频率相关压缩光使 LIGO 的量子噪声低于标准量子极限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "Here we show how the LIGO A+ upgrade reduced the detectors' quantum noise below the SQL by up to 3 dB while achieving a broadband sensitivity improvement, more than two decades after this possibility was first presented.",
+      "supports": "低于极限最多 3 dB，并带来宽频灵敏度改善。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "is complicated by the presence of non-quantum (“classical”) noises that are a factor of 2 higher in amplitude.",
+      "supports": "100 Hz 以下经典噪声幅度高出一倍，量子噪声是扣除后推得的。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/11",
+      "title": "Korobko: Quantum Technologies for the Einstein Telescope (Galaxies 13, 11)",
+      "year": 2025,
+      "quote": "These technologies, often referred to as quantum nondemolition (QND)",
+      "supports": "综述把越过标准量子极限的技术通称为量子无损技术（作者以外的来源）。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/11",
+      "title": "Korobko: Quantum Technologies for the Einstein Telescope (Galaxies 13, 11)",
+      "year": 2025,
+      "quote": "In 2024, Advanced LIGO successfully demonstrated sensitivity below the SQL using this technique",
+      "supports": "作者以外的综述把低于标准量子极限当作已做成的结果引用。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "with important insights that inform the next steps toward the A+ target of",
+      "supports": "A+ 升级的下一步目标（原句接着写 6 dB 宽频压缩，引文截在数字之前）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2404.14569",
+      "title": "Jia, Xu, Kuns, Nakano, Barsotti et al.: Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit (Science 385, 1318)",
+      "year": 2024,
+      "quote": "include the ambitious goal of 10 dB squeezing enhancement.",
+      "supports": "宇宙探索者、爱因斯坦望远镜等下一代探测器设想 10 dB 压缩。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.10070",
+      "title": "Inoue, Hazumi et al.: CHRONOS Science Program（白皮书，v2）",
+      "year": 2026,
+      "quote": "such a speed-meter response has not yet been experimentally demonstrated in combination with a macroscopic torsion-bar system",
+      "supports": "速度计式量子无损方案在宏观扭杆体系上尚未演示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.01519",
+      "title": "Yu, McCuller, Tse, Barsotti, Mavalvala et al.: Quantum correlations between the light and kilogram-mass mirrors of LIGO (Nature 583, 43)",
+      "year": 2020,
+      "quote": "the positions of the 40 kg mirrors of the Advanced LIGO detectors yield a joint quantum uncertainty a factor of 1.4 (3dB) below the SQL.",
+      "supports": "40 千克镜面与光的量子关联被测到。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/11",
+      "title": "Korobko: Quantum Technologies for the Einstein Telescope (Galaxies 13, 11)",
+      "year": 2025,
+      "quote": "The interaction between light and mirrors generates quantum correlations between the light and the motion of the mirrors, as recently observed by Advanced LIGO",
+      "supports": "作者以外的综述把光与镜面的量子关联当作已观测到的结果引用。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/13/1/11",
+      "title": "Korobko: Quantum Technologies for the Einstein Telescope (Galaxies 13, 11)",
+      "year": 2025,
+      "quote": "They will allow preparing and studying macroscopic quantum states of the mirrors",
+      "supports": "制备镜面的宏观量子态仍是对下一代探测器的展望。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.12665",
+      "title": "Whittle, Hall, Dwyer, Mavalvala, Sudhir et al.: Approaching the motional ground state of a 10 kg object (Science 372, 1333)",
+      "year": 2021,
+      "quote": "We prepare the center-of-mass motion of a 10 kg mechanical oscillator in a state with an average phonon occupation of 10.8.",
+      "supports": "10 千克等效振子冷却到 10.8 个声子，接近而未到基态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.06967",
+      "title": "Zhong, Liu, Chen, Miao, Ma: Tomography of a Macroscopic Quantum State influenced by Classical Self-Gravity",
+      "year": 2026,
+      "quote": "Macroscopic optomechanical systems offer a promising testbed for distinguishing whether gravity acts as a quantum interaction or as a classical field.",
+      "supports": "宏观量子力学的理论问题在 2026 年仍在研究。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.061101",
+      "title": "Armano et al.: Beyond the Required LISA Free-Fall Performance: New LISA Pathfinder Results down to 20 μHz (Phys. Rev. Lett. 120, 061101)",
+      "year": 2018,
+      "quote": "This performance provides an experimental benchmark demonstrating the ability to realize the low-frequency science potential of the LISA mission",
+      "supports": "LISA 探路者验证了 LISA 所需的自由下落性能。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.061101",
+      "title": "Armano et al.: Beyond the Required LISA Free-Fall Performance: New LISA Pathfinder Results down to 20 μHz (Phys. Rev. Lett. 120, 061101)",
+      "year": 2018,
+      "quote": "The final results from LISA Pathfinder show that the satellite’s technology meets the requirements for space-based gravitational-wave detection.",
+      "supports": "期刊同页的简介：技术满足空间引力波探测的要求。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.22979",
+      "title": "Dimiccoli et al.: Observations of Low-Energy-Electron Production and Experimental Characterization of the Test-Mass Charging Process in the LISA Gravitational Reference Sensor with the BART Experiment",
+      "year": 2026,
+      "quote": "LISA Pathfinder measurements showed that the Poissonian test mass charging noise was considerably larger than that in pre launch simulations, indicating missing physical processes in early models.",
+      "supports": "GRS 的带电噪声在 2026 年仍在研究。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+      "title": "Wikipedia: Laser Interferometer Space Antenna",
+      "year": 2026,
+      "quote": "As of 2026, LISA remains in the development and hardware-construction phase, with launch planned for approximately 2035 aboard an Ariane 6 launch vehicle.",
+      "supports": "LISA 在建，计划约 2035 年发射。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+      "title": "Wikipedia: Laser Interferometer Space Antenna",
+      "year": 2026,
+      "quote": "The mission was selected by ESA in 2017 and formally adopted in January 2024.",
+      "supports": "LISA 2024 年 1 月正式立项。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+      "title": "Wikipedia: Laser Interferometer Space Antenna",
+      "year": 2026,
+      "quote": "three spacecraft arranged in an equilateral triangle with each side 2.5 million kilometres long",
+      "supports": "现行方案臂长 250 万千米。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id: 1602.03837、2605.27225",
+    "lit.py arxiv: squeezing quantum noise below standard quantum limit；quantum correlations light kilogram-mass mirrors LIGO；motional ground state 10-kg object；quantum non-demolition speed meter；LISA definition study report；Armano LISA Pathfinder acceleration noise；GW170817",
+    "lit.py arxiv（查 2024–2026 年进展）: GWTC-4；GWTC-5.0；standard quantum limit gravitational wave；gravitational reference sensor；macroscopic quantum mechanics Schrodinger-Newton optomechanics（后三条按日期）",
+    "tinyfish（research_paper，2024 年起）: quantum non-demolition interferometer gravitational wave detector surpass standard quantum limit speed meter experimental demonstration status review",
+    "tinyfish（research_paper，2021 年起）: macroscopic quantum mechanics kilogram mirror quantum state preparation ground state gravitational-wave interferometer review open challenges 2025",
+    "tinyfish（research_paper，2018 年起）: LISA Pathfinder sub-femto-g free fall … gravitational reference sensor improvements beyond LISA acceleration noise future missions",
+    "tinyfish（research_paper，2024 年起）: LIGO quantum noise below standard quantum limit achieved review \"kilogram-scale mirrors\" quantum correlations demonstrated macroscopic optomechanics ground state cooling（3 条，无可用综述）",
+    "lit.py fetch: 2404.14569（ar5iv）、2603.10070（PDF）、Korobko 2025 综述、PRL 120, 061101 摘要页；lit.py wiki: Laser Interferometer Space Antenna、Quantum nondemolition measurement"
+  ],
+  "notes": "判法：（1）题名就是「引力波探测」，原文说直接探测「走到了需要实现的阶段」，据此立第一个子问题，记 solved。（2）突破标准量子极限和量子无损测量原文分两句说，领域里前者就是后者的定义，所以合为一条。原文要的是「测量精度」突破极限，而已做到的是量子噪声低于极限、总噪声仍被经典噪声压着，所以记 partially_solved 而不是 solved；「总测量精度尚未低于极限」是我由论文所说「经典噪声幅度高出一倍」推断的，论文没有直接这样写。（3）宏观镜面一条的「部分」指光与 40 千克镜面的量子关联；10 千克振子论文题目自称「接近」基态。整篇的 partially_solved 不依赖（2）（3）的判法，第一条 solved 就足以得出。按严格定义的量子无损测量「还没有做到」，是由速度计方案 2026 年仍未在宏观扭杆上演示推断的。LISA 探路者的论文题目叫「超出 LISA 要求」，但它检验的是 LISA 自己这一级的传感器，不是原文说的第二代 LISA 和大爆炸探测器所需的，所以不算原文的问题已做成。没有查到比 LISA 更灵敏的 GRS，检索面有限，不是全称结论。原文「即将于 2009 年发射的 LISA 探路者」「LISA 十几年内发射」是计划，写进 frontier。LISA 立项、臂长和发射时间引的是维基百科；LISA 定义报告只读到摘要页。 与 physics-036 的关系（2026-12-25）：两篇都提到突破标准量子极限，依据同是 LIGO 2024 年的结果，档位不同是因为原文问的不一样。036 的原文只说「地面探测器需要突破标准量子极限」，做到就算；本篇把它与「实现量子无损测量」这个最终目标写在一起，量子噪声越过极限只是其中一步，所以这一条记部分解决。"
+}

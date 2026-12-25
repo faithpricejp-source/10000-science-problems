@@ -1,0 +1,112 @@
+{
+  "id": "physics-250",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "题名问「低能离子的生物效应是不是直接打伤 DNA 造成的」，原文自己已经回答：不全是，间接损伤占很重要的位置。原文留下的问题是间接损伤里的「旁观者效应」：没有被照射的细胞也会受损，信号从哪里来、是什么分子、怎么传过去。这十几年找到了不少具体的信号分子，例如线虫里的蛋白酶 CPR-4（对应人的组织蛋白酶 B，2017 年）和神经递质酪胺（2026 年），人的细胞里的外泌体及其携带的微小 RNA；但它们来自不同的生物、不同的照射条件，拼不成一个公认的答案。2026 年发表的论文仍说介导分子和背后的线路没有完全弄清。",
+  "subproblems": [
+    {
+      "name": "旁观者效应怎么产生、信号分子是什么",
+      "statement": "原文：旁观者效应究竟是怎么产生的，这中间的信号传递因子究竟是什么。即被照射的细胞放出了什么，使没有被照射的细胞也出现损伤。原文没有限定生物、细胞或射线，也没有说查到什么程度算清楚。",
+      "posed": "旁观者效应究竟是怎么产生的？这中间的信号传递因子究竟是什么？",
+      "status": "open_direction",
+      "progress": "在个别体系里已经指认出具体分子。线虫：2017 年发现受照个体分泌的蛋白酶 CPR-4 是培养液里的主要信号因子，它激活胰岛素样生长因子受体 DAF-2；2026 年又发现神经元放出的酪胺也是介导分子。植物：原文作者所在单位的小组 2011 年报告活性氧和活性氮参与拟南芥种子的非靶效应。人的细胞：外泌体、肿瘤坏死因子、白介素、细胞色素 c 等都有报告。但 2018 年的综述说信号的确切身份仍待确定，2020 年的综述说机制仍不清楚，2026 年的论文仍说介导分子没有完全弄清。"
+    },
+    {
+      "name": "信号分子怎么传递",
+      "statement": "原文：这些信号分子究竟是怎么传递的。即信号从受照部位到未受照的细胞或远处组织走什么路。同样没有限定对象。",
+      "posed": "这些信号分子究竟是怎么传递的？",
+      "status": "open_direction",
+      "progress": "已知的路径有三类：可溶分子经培养液或体液扩散；相邻细胞经间隙连接直接传小分子（这两条成书前就有）；外泌体把信号分子包着送过去（近年研究较多）。2026 年在线虫里画出了一条从神经元到肠再到生殖细胞的完整传递轴。但外泌体这条路的分子机制，2025 年的论文仍说没有完全弄清；远处正常组织受损的信号因子是什么，2020 年的综述仍列为问题。"
+    }
+  ],
+  "frontier": "（1）低能离子本身（成书前的基线，原文作者自己小组 2008 年的实验）：把拟南芥种子的生长点遮住、只照种子中段，30 keV 氩离子照射后未受照的茎尖和根尖仍受抑制，说明植物体内有远距离的旁观者效应；2021 年的综述把它当作低能离子能起作用的有力证据。（2）信号分子：线虫的 CPR-4（2017 年）、酪胺（2026 年）是在整个动物体内指认出的介导分子。（3）传递：外泌体成为研究热点，2025 年的实验显示受照前列腺癌细胞放出的外泌体能在未受照细胞里引起 DNA 损伤标记。（4）原文说研究「主要还是集中在离体细胞水平」，上面两种线虫信号分子都是在整个动物体内找到的。（5）没有弄清的地方：各体系的信号分子不同，综述和最新论文都说机制没有完全弄清。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.1038/s41467-026-78815-z",
+      "title": "Huang et al.: Tyramine mediates radiation-induced bystander effects (Nature Communications，读到的是摘要)",
+      "year": 2026,
+      "quote": "Radiation-induced bystander effects (RIBEs) compromise radioprotection and radiotherapy by propagating damage to non-irradiated cells; however, the mediators and underlying circuitry remain incompletely defined.",
+      "supports": "2026 年：旁观者效应的介导分子和线路仍没有完全弄清。"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-026-78815-z",
+      "title": "Huang et al.: Tyramine mediates radiation-induced bystander effects (Nature Communications，读到的是摘要)",
+      "year": 2026,
+      "quote": "These findings reveal a neuro-intestinal-germline axis that orchestrates RIBEs and uncover an unanticipated role for adrenaline-like signalling.",
+      "supports": "在线虫里指认出酪胺和一条神经—肠—生殖细胞的传递轴。"
+    },
+    {
+      "url": "https://mednexus.org/doi/abs/10.1016/j.radmp.2020.04.001",
+      "title": "Hu, Shao: Research progress of radiation induced bystander and abscopal effects in normal tissue (Radiation Medicine and Protection)",
+      "year": 2020,
+      "quote": "However, the mechanisms of them are still obscure.",
+      "supports": "2020 年综述：旁观者效应和远隔效应的机制仍不清楚。"
+    },
+    {
+      "url": "https://mednexus.org/doi/abs/10.1016/j.radmp.2020.04.001",
+      "title": "Hu, Shao: Research progress of radiation induced bystander and abscopal effects in normal tissue (Radiation Medicine and Protection)",
+      "year": 2020,
+      "quote": "it was the main signaling factor in the conditioned medium that led to cell death and embryonic lethality in unirradiated animals.",
+      "supports": "综述转述 2017 年 Nature 论文：线虫的 CPR-4 是培养液里的主要信号因子。"
+    },
+    {
+      "url": "https://mednexus.org/doi/abs/10.1016/j.radmp.2020.04.001",
+      "title": "Hu, Shao: Research progress of radiation induced bystander and abscopal effects in normal tissue (Radiation Medicine and Protection)",
+      "year": 2020,
+      "quote": "some small signaling molecules can transfer through GJIC and further induce bystander responses including chromosome damage, genomic instability, mutations and malignant transformation.",
+      "supports": "传递途径之一：间隙连接。"
+    },
+    {
+      "url": "https://doi.org/10.3892/br.2018.1110",
+      "title": "Sokolov, Neumann: Changes in gene expression as one of the key mechanisms involved in radiation-induced bystander effect (Biomedical Reports，读到的是摘要)",
+      "year": 2018,
+      "quote": "Although the exact identity of bystander signal(s) is yet to be identified",
+      "supports": "2018 年综述：信号的确切身份仍待确定。"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330501",
+      "title": "Pszczółkowska-Kępa et al.: Exosome-mediated modulation of radioresistance (PLoS One)",
+      "year": 2025,
+      "quote": "These findings underscore the complex, context-dependent nature of exosome involvement, although the underlying molecular mechanisms remain incompletely understood.",
+      "supports": "2025 年：外泌体参与旁观者效应的分子机制仍没有完全弄清。"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330501",
+      "title": "Pszczółkowska-Kępa et al.: Exosome-mediated modulation of radioresistance (PLoS One)",
+      "year": 2025,
+      "quote": "This suggests that exosomes released by irradiated cells can induce RIBE in non-irradiated cells.",
+      "supports": "受照细胞放出的外泌体能在未受照细胞里引起旁观者效应。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2021.768071/full",
+      "title": "Ma et al.: From classical radiation to modern radiation: past, present, and future of radiation mutation breeding (Frontiers in Public Health)",
+      "year": 2021,
+      "quote": "After 30 KeV 40Ar irradiation, various postembryonic development endpoints of SAM and RAM were inhibited",
+      "supports": "低能离子只照种子中段，未受照的茎尖、根尖分生组织仍受影响（原始实验发表于 2008 年）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2021.768071/full",
+      "title": "Ma et al.: From classical radiation to modern radiation: past, present, and future of radiation mutation breeding (Frontiers in Public Health)",
+      "year": 2021,
+      "quote": "These results confirmed that long-distance bystander effects occur in plants.",
+      "supports": "2021 年综述：植物里存在远距离旁观者效应。"
+    },
+    {
+      "url": "https://doi.org/10.1269/jrr.10087",
+      "title": "Mei, Yang et al.: Oxidative Metabolism Involved in Non-targeted Effects Induced by Proton Radiation in Intact Arabidopsis Seeds (J. Radiat. Res.，读到的是摘要)",
+      "year": 2011,
+      "quote": "Metabolic products such as ROS and RNS are involved in the in vivo non-targeted effects.",
+      "supports": "2011 年：活性氧、活性氮参与拟南芥种子的非靶效应。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper）：radiation-induced bystander effect review mechanisms not fully understood exosomes 2024 2025（2023 年起，用作近年进展检索）；cathepsin B bystander signal C. elegans；low-energy ion beam biological effect mechanism plant seeds bystander（2010 年起）",
+    "lit.py search：Tyramine mediates radiation-induced bystander effects（2025 年起）；Cysteine protease cathepsin B mediates…（2017 年起）；radiation-induced bystander effect plants Arabidopsis review（2010 年起）",
+    "lit.py arxiv：bystander effect mechanism radiation（只有 2 条，不相关）；lit.py wiki：Bystander effect (radiobiology)",
+    "lit.py fetch：mednexus 2020 年综述全文、PLoS One 2025、Frontiers 2021 全文；nature.com、academic.oup.com、tandfonline.com 被拦或 503",
+    "tinyfish（中文）：低能离子注入 生物效应 机理 旁观者效应 直接损伤 间接损伤 综述（只命中成书前的《物理》文章和不相关页面）；lit.py wiki 中文「旁观者效应」（是社会心理学条目，不是本题）"
+  ],
+  "notes": "判法：题名的问题原文自己已回答（「有了一个比较明确的答案。间接损伤作用在低能离子生物效应中，占据了很重要的位置」，所引文献是 2007 年的），成书前已有答案，不立子问题；若要单列并按今天有没有公认答案判，它是 solved，整篇会变成 partially_solved。原文真正留下的是结尾三个问句；「究竟是怎么产生的」是总问，与「信号传递因子是什么」并成一条，「怎么传递」单列。记 open_direction 的理由：三个问句问的都是旁观者效应的一般机理，没有限定哪种生物、哪种射线、哪类细胞，指不出「哪一项结果发表了就算做完」；不同体系报告的信号分子又各不相同。按规程，原文只说要弄清机理的，即使近年文献说「没有完全弄清」也记 open_direction。拿不准的地方：第二、三个问句（信号因子是什么、怎么传递）也可以读成对一个有名字的现象提出的具体问题，那样两条子问题都记 unsolved，整篇变成 question / unsolved。线虫的 CPR-4 和酪胺只在一种动物里成立，2026 年的实验主要用紫外照射、X 射线只作辅助，按哪种读法都不能算解决。成书时的基线：间隙连接、活性氧、可溶因子这几种说法在 2009 年以前都有（2020 年综述所引文献年份可见）；低能重离子在完整拟南芥种子里引起旁观者效应的实验（Yang G 等，Radiat Res 2008, 170: 372）也在成书前，2011 年的后续论文自称「Previously, we have also demonstrated」，与它是同一小组。这个小组就是原文作者自己的小组：J-STAGE 文章页的作者表末位是 Yugang Wang，单位是北京大学核物理与核技术国家重点实验室。2017 年 Nature 原文（nature23284）没有读到（nature.com 503，网页存档 404），内容引自 2020 年综述的转述。中英文各搜了一次，没有查到专门讨论低能离子（keV 级）直接与间接损伤各占多少的近年综述；中文文献只用公开网页检索，没有查知网。"
+}

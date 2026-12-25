@@ -1,0 +1,120 @@
+{
+  "id": "physics-270",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文问的是量子场论能不能一般性地严格求解，也就是把泛函积分真正积出来；目前只有少数二维模型和四维 N=2 超对称理论能做，能否推广是「对人类智力的极大挑战」。到 2026 年一般性的求解仍远未做到。能精确算的范围大了不少：超对称局域化能把一大类超对称理论的配分函数等积出来，四维平面 N=4 超杨-米尔斯理论的能谱有了精确方程，但都限于特殊理论和特殊的可观测量。现实世界用到的量子色动力学没有严格解；2026 年 10 月有一份 AI 生成的证明声称构造出四维杨-米尔斯理论，受托审查组确认了它的形式化，尚未经期刊评审；即使成立，那也是证明理论存在，不是把它解出来。",
+  "subproblems": [
+    {
+      "name": "对量子场论实现一般性的精确求解",
+      "statement": "原文：如果能对量子场论实现一般性的精确求解，就能完整掌握其中的信息；目前人类远远做不到，只能靠近似计算或数值计算。原文没有指定哪个理论、哪些量。",
+      "posed": "目前人类远远做不到这一点，只能依靠诸如微扰展开等一些近似方法对量子场论进行近似计算，或采用计算机直接进行数值计算。",
+      "status": "open_direction",
+      "progress": "仍远未做到。即使是数学上最受关注的四维杨-米尔斯理论，也没有能谱或关联函数的显式解。二维非可积理论近年仍用变分和截断等方法求近似值。"
+    },
+    {
+      "name": "把已有的求解技巧用到更广泛的模型，或发展更有效的求解方法",
+      "statement": "原文：已解出的模型都可化为在某种特别处理下完成无穷重积分；能否把这些技巧应用到更广泛的量子场论模型，或能否发展出更有效的求解方法。",
+      "posed": "能否把这些技巧应用到更广泛的量子场论模型，或能否发展出更有效的求解方法是对人类智力的极大挑战。",
+      "status": "open_direction",
+      "progress": "有实质扩展，但没有可以叫作「做完」的界线。超对称局域化已成体系（2016 年 17 章综述卷），只适用于受超对称保护的一类算符。平面 N=4 超杨-米尔斯理论的能谱由量子谱曲线（2013 年）给出精确方程，但可积性在有限颜色数时有许多失效的迹象。二维上 TTbar 类形变（2016 年）让不可积理论的形变也在某种意义上可解。"
+    }
+  ],
+  "frontier": "（1）局域化：Pestun 用它证明了圆形威尔逊圈的矩阵模型猜想并算出四球面上 N=2 理论的配分函数（预印本 2007 年 12 月，2012 年发表，属成书时的基线）；到 2016 年已有 17 章的综述卷。它不能用于一般局域算符。（2）可积性：2010 年的综述说四维平面 N=4 理论里粒子物理学家的梦想「正在实现」；2013 年的量子谱曲线把能谱化成有限个函数的黎曼-希尔伯特问题，2019 年综述称它给出精确能谱。（3）二维：2016 年斯米尔诺夫与扎莫洛奇科夫的 TTbar 形变即使原理论不可积也「在某种意义上可解」。（4）数学存在性：2026 年 10 月公布的 AI 生成证明声称构造出四维纯杨-米尔斯理论，受托审查组 11 月确认其 Lean 形式化，尚未见期刊评审；存在性不等于求解，质量间隙和无穷体积极限的唯一性仍未证明。（5）一般的、非超对称、非可积的理论仍靠近似和数值，2025 年关于二维 φ⁴ 理论的工作仍是在做「受控估计」。",
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Supersymmetric_localization",
+      "title": "Wikipedia: Supersymmetric localization",
+      "year": 2026,
+      "quote": "Although the method cannot be applied to general local operators, it does provide the full nonperturbative answer for the restricted class of supersymmetric operators.",
+      "supports": "局域化的适用范围：只对受保护的超对称算符给出完整答案。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1608.02952",
+      "title": "Pestun, Zabzine et al.: Localization techniques in quantum field theories（综述卷前言，ar5iv 版）",
+      "year": 2016,
+      "quote": "quantum field theories” which contains 17 individual",
+      "supports": "局域化方法已形成 17 章的综述卷。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0712.2824",
+      "title": "Pestun: Localization of gauge theory on a four-sphere and supersymmetric Wilson loops (Commun. Math. Phys. 313, 71, 2012)",
+      "year": 2007,
+      "quote": "We prove conjecture due to Erickson-Semenoff-Zarembo and Drukker-Gross which relates supersymmetric circular Wilson loop operators in the N=4 supersymmetric Yang-Mills theory with a Gaussian matrix model.",
+      "supports": "成书时的基线：四维局域化的奠基工作 2007 年 12 月已贴出。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1012.3982",
+      "title": "Beisert et al.: Review of AdS/CFT Integrability: An Overview（ar5iv 版）",
+      "year": 2010,
+      "quote": "for scaling dimensions of local operators the particle physicist’s dream is coming true",
+      "supports": "平面 N=4 超杨-米尔斯理论的能谱问题在 2010 年前后接近解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1012.3982",
+      "title": "Beisert et al.: Review of AdS/CFT Integrability: An Overview（ar5iv 版）",
+      "year": 2010,
+      "quote": "There are many indications that integrability breaks down for finite number of colours",
+      "supports": "离开平面极限后可积性看来失效，说明范围限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1305.1939",
+      "title": "Gromov, Kazakov, Leurent, Volin: Quantum spectral curve for AdS_5/CFT_4 (Phys. Rev. Lett. 112, 011602, 2014)",
+      "year": 2013,
+      "quote": "It takes a concise form of a non-linear matrix Riemann-Hilbert problem in terms of a few Q-functions.",
+      "supports": "量子谱曲线：平面 N=4 理论能谱的精确方程。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.13065",
+      "title": "Levkovich-Maslyuk: A review of the AdS/CFT Quantum Spectral Curve",
+      "year": 2019,
+      "quote": "This is an integrability-based framework which provides the exact spectrum of planar N = 4 super Yang-Mills theory (and of the dual string model) in terms of a solution of a Riemann-Hilbert problem for a finite set of functions.",
+      "supports": "作者之外的综述把它当作能给出精确能谱的框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.05499",
+      "title": "Smirnov, Zamolodchikov: On space of integrable quantum field theories",
+      "year": 2016,
+      "quote": "are \"solvable\" in a certain sense, even if the original theory is not integrable",
+      "supports": "二维 TTbar 类形变的可解性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.08686",
+      "title": "Hutsalyuk, Lájer, Mussardo, Stampiggi: Variational Method in Quantum Field Theory (JHEP 05 (2026) 269)",
+      "year": 2025,
+      "quote": "we obtain controlled estimates of central physical quantities of the $\\varphi^4$ theory",
+      "supports": "连二维 φ⁴ 这样的非可积理论，近年仍是求受控近似而不是严格解。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Yang-MillsExistenceandMassGapProblem.html",
+      "title": "MathWorld: Yang-Mills Existence and Mass Gap Problem",
+      "year": 2026,
+      "quote": "It reported that the construction gives a quantum field theory satisfying the Wightman axioms as a scaling limit of four-dimensional Wilson lattice gauge theory for any compact simple gauge group",
+      "supports": "审查组对 OpenAI 构造（四维纯杨-米尔斯理论的存在性）的评估结论（MathWorld 转述）。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Yang-MillsExistenceandMassGapProblem.html",
+      "title": "MathWorld: Yang-Mills Existence and Mass Gap Problem",
+      "year": 2026,
+      "quote": "It leaves open whether the resulting theory has a positive mass gap and whether the infinite-volume limit is unique.",
+      "supports": "质量间隙和无穷体积极限的唯一性仍没有解决。"
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: Proof by OpenAI of the existence of Quantum Yang-Mills Theory, 4th Statement by the Shepherding Committee (2026-11-25)",
+      "year": 2026,
+      "quote": "we had to formulate stronger tests of our own, which the submission passed",
+      "supports": "审查组自己的话：原形式化命题偏弱，他们另立更强的检验，提交的证明通过了。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Supersymmetric localization；Yang–Mills existence and mass gap",
+    "lit.py arxiv --id: 1608.02952、1012.3982、1305.1939、1805.04405、0712.2824、1608.05499、1911.13065、1708.03648",
+    "lit.py arxiv --sort date: supersymmetric localization review；exactly solvable quantum field theory TTbar；integrability planar QCD exact solution；Yang-Mills existence construction Wightman axioms；variational method quantum field theory Mussardo（查 2024–2026 年的进展）",
+    "tinyfish（research_paper）: exactly solvable four-dimensional quantum field theory … 2025 review（返回 0 条）；exact solution planar N=4 … quantum spectral curve；non-perturbative quantum field theory exact results … 2024 2025",
+    "tinyfish: OpenAI Yang-Mills existence proof October 2026 David Gross verified mass gap remains；lit.py fetch: 审查组第一次、第四次声明，MathWorld 条目",
+    "lit.py wiki --lang zh: 可積系統"
+  ],
+  "notes": "判法：原文没有指定理论、可观测量或精度，「一般性的精确求解」和「更广泛的模型」都定不出哪一天算做完，所以两条都记 open_direction，整篇记 direction。拿不准的是第二条「能否把这些技巧应用到更广泛的模型」：按「有没有做成过」（首次演示）读，答案是「能」，局域化和可积性都推广到了更多理论，可以记 solved，整篇会变成 partially_solved；按「通用方案」读，只在超对称或可积的特例、对特殊的量做到，离原文「把泛函积分真正地积出来」还远。这里取后一种，依据是原文「一般性的精确求解」和「目前人类远远做不到这一点」。基线：Pestun 局域化预印本 2007 年 12 月（2012 年发表）；平面 N=4 理论的可积性研究在成书前已展开（这一句凭记忆，没有另查出处），量子谱曲线是 2013 年的。杨-米尔斯存在性证明针对的是另一个问题（理论在数学上是否存在），不当作严格求解，不立子问题。杨-米尔斯存在性证明的确认情况照实记：证明由 OpenAI 的模型生成，2026 年 10 月 26 日公布；审查组由格罗斯应 OpenAI 之请组建（维基写作「independent team」，《科学美国人》写作由该公司指定的专家），评估只针对 Lean 提交，没有用文字稿（MathWorld 转述）；审查组第四次声明说，原来的形式化命题偏弱，他们另立更强的检验后通过，并说前人工作没有得到恰当署名，其余材料未经评估就放出；没有查到期刊评审发表。审查组评估、MathWorld 转述都已读到；审查组最初的评估报告（GitHub 上的 PDF）没有读，证明稿本身没有读。原文第二段的模型举例和「数值计算受限于计算机的能力」是背景，不单列。"
+}

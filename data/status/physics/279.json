@@ -1,0 +1,181 @@
+{
+  "id": "physics-279",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "summary": "原文说：按振荡理论，τ 型中微子应当在飞行途中变出来，但所有振荡实验都没有探测到它，正在建设的大型探测器短时间内也难做到。这两点都已改变。OPERA 实验在 2015 年以超过 5 倍标准差看到 μ 型中微子变成 τ 型，2018 年的最终结果是 6.1 倍；超级神冈和 IceCube 在大气中微子里也各自看到。题名设想的那条路，即在来自宇宙的高能中微子里找 τ 型，IceCube 在 2024 年以 5 倍标准差做到，但目前只有这一家。",
+  "subproblems": [
+    {
+      "name": "在振荡实验中直接看到 τ 型中微子出现",
+      "statement": "原文：迄今为止，所有的中微子振荡实验观测中，都没有探测到 τ 子型中微子；这是对正统振荡理论的一个至关重要的判据性问题。",
+      "posed": "然而，迄今为止，所有的中微子振荡实验观测中，都没有探测到 $\\tau$ 子型中微子！",
+      "status": "solved",
+      "progress": "OPERA 用欧洲核子中心射向意大利的 μ 型中微子束，2010 年报告第一个候选，2015 年累计五个、显著性超过 5 倍标准差，2018 年最终结果为十个候选、6.1 倍。超级神冈用大气中微子看到 3.8 倍（2012 年）和 4.6 倍（2017 年）；IceCube 的低能子阵列 2019 年以 3.2 倍排除没有 τ 型中微子出现。结果与三种中微子的振荡理论相符。"
+    },
+    {
+      "name": "用大型中微子探测器看到大气中微子振荡出来的 τ 型中微子",
+      "statement": "原文：宇宙线与大气核产生的中微子流强微弱，正在建设的大型探测器灵敏度还不够，探测振荡中出现的 τ 子型中微子短时间内难于实现。",
+      "posed": "对于如此之微弱的流强，正在建设中的大型中微子探测器的灵敏度尚不足以很好地探测到，因而探测振荡中出现的 $\\tau$ 子型中微子仍然在短时间内难于实现。",
+      "status": "solved",
+      "progress": "两个独立的探测器都已看到。超级神冈在大气中微子里排除「没有 τ 型出现」的显著性，2012 年为 3.8 倍标准差，2017 年为 4.6 倍。成书时正在建设的 IceCube，用其低能子阵列在 2019 年给出 3.2 倍。用的是约 56 GeV 以下的中微子，不是原文说的 1 TeV 以上；诺贝尔奖背景文件说明，大气中微子只有在 100 GeV 以下才会振荡出 τ 型。KM3NeT 的 ORCA 用全规模约 5% 的阵列得到的结果相符，但自身还不显著。"
+    }
+  ],
+  "solution": {
+    "result": "μ 型中微子在飞行中变成 τ 型已被直接看到，加速器束流和大气中微子两条路都看到了。",
+    "authors": "OPERA 合作组；Super-Kamiokande 合作组；IceCube 合作组",
+    "year": "2015（OPERA 发现，2018 年最终结果）；2012–2019（大气中微子）",
+    "method": "OPERA 让 μ 型中微子束飞行 730 公里，在核乳胶里逐个找 τ 轻子衰变留下的折线径迹。超级神冈和 IceCube 的低能子阵列对大气中微子作统计拟合，看是否多出 τ 型中微子造成的事例。"
+  },
+  "frontier": "（1）加速器束流：OPERA 从 2010 年第一个候选到 2018 年十个候选、6.1 倍标准差。（2）大气中微子：超级神冈 4.6 倍，IceCube 3.2 倍，都与振荡理论相符。（3）来自宇宙的高能中微子：IceCube 2020 年认出首批候选；2024 年用 9.7 年数据找到七个，本底约 0.5 个，以 5 倍标准差排除没有天体 τ 型中微子；2026 年 12 月用另一种图样找到六个，其中两个与先前重合（初步结果）。诺贝尔奖背景文件已把 5 倍标准差的结果当作事实引述，但没有查到别的望远镜独立看到。（4）三种味道的比例：测得约 0.30:0.37:0.33，接近原文说的 1:1:1。（5）还缺的：IceCube 以外的重复，以及 10¹⁷ 电子伏以上的 τ 型中微子，专门的探测项目正在研制。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/hep-ex/0607059",
+      "title": "Super-Kamiokande 合作组: A Measurement of Atmospheric Neutrino Flux Consistent with Tau Neutrino Appearance (Phys. Rev. Lett. 97, 171801)",
+      "year": 2006,
+      "quote": "The hypothesis of no tau neutrino appearance is disfavored by 2.4 sigma.",
+      "supports": "成书前的基线：只有 2.4 倍标准差的迹象。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ex/0012035",
+      "title": "DONUT 合作组: Observation of Tau Neutrino Interactions (Phys. Lett. B 504, 218, 2001)",
+      "year": 2000,
+      "quote": "A decay search has found evidence of four tau neutrino interactions with an estimated background of 0.34 events.",
+      "supports": "成书前的基线：直接看到过 τ 型中微子，但不是振荡来的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1006.1623",
+      "title": "OPERA 合作组: Observation of a first ν_τ candidate in the OPERA experiment in the CNGS beam (Phys. Lett. B 691, 138)",
+      "year": 2010,
+      "quote": "we describe the topology and kinematics of a first candidate $ν_τ$ charged-current event satisfying the kinematical selection criteria",
+      "supports": "2010 年第一个候选。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.01417",
+      "title": "OPERA 合作组: Discovery of tau neutrino appearance in the CNGS neutrino beam with the OPERA experiment (Phys. Rev. Lett. 115, 121802)",
+      "year": 2015,
+      "quote": "allow assessing the discovery of $ν_μ\\rightarrow ν_τ$ oscillations in appearance mode with a significance larger than 5 $σ$",
+      "supports": "2015 年发现，超过 5 倍标准差。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.05591",
+      "title": "Mammen Abraham et al.: Tau Neutrinos in the Next Decade: from GeV to EeV（arXiv 第 2 版，多家合写的综述）",
+      "year": 2022,
+      "quote": "in 2018 they reported their final results with 6.1σ evidence for tau neutrino appearance with 10 observed candidate tau neutrino events",
+      "supports": "综述记述 OPERA 的最终结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.0328",
+      "title": "Super-Kamiokande 合作组: Evidence for the Appearance of Atmospheric Tau Neutrinos in Super-Kamiokande (Phys. Rev. Lett. 110, 181802, 2013)",
+      "year": 2012,
+      "quote": "excluding the no-tau-appearance hypothesis, for which the normalization would be zero, at the 3.8$σ$ level",
+      "supports": "另一个实验用大气中微子看到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.09436",
+      "title": "Super-Kamiokande 合作组: A Measurement of the Tau Neutrino Cross Section in Atmospheric Neutrino Oscillations with Super-Kamiokande (Phys. Rev. D 98, 052006, 2018)",
+      "year": 2017,
+      "quote": "The result excludes the hypothesis of no-tau-appearance with a significance level of 4.6$σ$.",
+      "supports": "显著性提高到 4.6 倍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.05366",
+      "title": "IceCube 合作组: Measurement of Atmospheric Tau Neutrino Appearance with IceCube DeepCore (Phys. Rev. D 99, 032007)",
+      "year": 2019,
+      "quote": "exclude the absence of tau neutrino oscillations at a significance of 3.2 sigma (2.0 sigma)",
+      "supports": "第三个实验看到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.05591",
+      "title": "Mammen Abraham et al.: Tau Neutrinos in the Next Decade: from GeV to EeV（arXiv 第 2 版，多家合写的综述）",
+      "year": 2022,
+      "quote": "The current measurements from OPERA, Super-Kamiokande, and IceCube are consistent with this expectation",
+      "supports": "综述：三家测量与振荡理论的预期相符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.02516",
+      "title": "IceCube 合作组: Observation of Seven Astrophysical Tau Neutrino Candidates with IceCube (Phys. Rev. Lett. 132, 151001)",
+      "year": 2024,
+      "quote": "Thus, we rule out the absence of astrophysical $ν_τ$ at the $5σ$ level.",
+      "supports": "天体 τ 型中微子，5 倍标准差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41336",
+      "title": "Chen, Zhang, Kiryluk (IceCube 合作组): Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "year": 2026,
+      "quote": "We identify six $ν_τ$ candidates in 13 years of double cascade data, in agreement with Monte Carlo simulations. Two of them were previously identified in other IceCube tau neutrino searches.",
+      "supports": "同一合作组用另一种图样得到的初步结果。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/9/273",
+      "title": "Spiering: Neutrino Astronomy at High Energies—An Experimental Review (Universe 12(9), 273)",
+      "year": 2026,
+      "quote": "The first tau neutrino candidates in IceCube data were identified in 2020",
+      "supports": "2020 年首批候选。"
+    },
+    {
+      "url": "https://nobelprize.org/uploads/2026/10/advanced-physicsprize2026.pdf",
+      "title": "瑞典皇家科学院: Nobel Prize in Physics 2026 – Scientific Background",
+      "year": 2026,
+      "quote": "The absence of an astrophysical tau neutrino flux is ruled out at 5σ level.",
+      "supports": "合作组以外的文件把天体 τ 型中微子的结果当作事实引述。"
+    },
+    {
+      "url": "https://nobelprize.org/uploads/2026/10/advanced-physicsprize2026.pdf",
+      "title": "瑞典皇家科学院: Nobel Prize in Physics 2026 – Scientific Background",
+      "year": 2026,
+      "quote": "High-energy tau neutrinos can be produced in the atmosphere due to the oscillation of muon neutrinos, but only for energies <100 GeV.",
+      "supports": "大气中微子只在 100 GeV 以下振荡出 τ 型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.01443",
+      "title": "KM3NeT 合作组: Study of tau neutrinos and non-unitary neutrino mixing with the first six detection units of KM3NeT/ORCA (JHEP 07 (2025) 213)",
+      "year": 2025,
+      "quote": "The result is consistent with the measurements of other experiments.",
+      "supports": "ORCA 早期阵列的结果与别的实验相符。"
+    },
+    {
+      "url": "https://indico.cern.ch/event/1466941/papers/6598403/files/16053-Proceedings_TAU2025_v2.pdf",
+      "title": "Geißelbrecht (KM3NeT 合作组): First detection of tau neutrinos with KM3NeT/ORCA6（TAU2025 会议文集）",
+      "year": 2025,
+      "quote": "The p-value for no-ντ appearance, i.e. Sτ = 0, is (5.9± 0.8)%.",
+      "supports": "ORCA6 对「没有 τ 型出现」的 p 值，自身不显著。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.05686",
+      "title": "OPERA 合作组: Final results on neutrino oscillation parameters from the OPERA experiment in the CNGS beam (Phys. Rev. D 100, 051301)",
+      "year": 2019,
+      "quote": "The OPERA experiment has conclusively observed the appearance of tau neutrinos in the muon neutrino CNGS beam.",
+      "supports": "OPERA 最终结论。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/9/273",
+      "title": "Spiering: Neutrino Astronomy at High Energies—An Experimental Review (Universe 12(9), 273)",
+      "year": 2026,
+      "quote": "the best fit for the broken power law yields a ratio 0.30:0.37:0.33",
+      "supports": "测到的三种味道比例。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/9/273",
+      "title": "Spiering: Neutrino Astronomy at High Energies—An Experimental Review (Universe 12(9), 273)",
+      "year": 2026,
+      "quote": "Several projects of this type are currently under development",
+      "supports": "更高能量 τ 型中微子的专门探测项目正在研制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.05170",
+      "title": "Bustamante, Liu: Constraining tau-sterile neutrino mixing with high-energy astrophysical neutrinos",
+      "year": 2026,
+      "quote": "Their sources make almost no $ν_τ$, but oscillations over cosmological distances turn about one third of them into $ν_τ$ before they reach Earth.",
+      "supports": "为什么天体 τ 型中微子可以看作振荡的产物。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Discovery of tau neutrino appearance CNGS OPERA；OPERA final results tau neutrino appearance；Super-Kamiokande atmospheric tau neutrino appearance；Observation of seven astrophysical tau neutrino candidates；IceCube atmospheric tau neutrino appearance DeepCore；astrophysical tau neutrino（按日期，看到 2026 年 12 月 24 日）；KM3NeT ORCA tau neutrino appearance（按日期，没有命中实测论文，后由 tinyfish 找到）；KM3NeT/ORCA tau neutrinos non-unitary；Super-Kamiokande tau neutrino cross section measurement atmospheric；另有 3 条整题名检索返回 0 条",
+    "lit.py wiki: 中文「τ中微子」、英文 Tau neutrino；lit.py search（2010 年起，按日期）: tau neutrino appearance atmospheric neutrinos measurement",
+    "lit.py arxiv --id: hep-ex/0607059、1006.1623、hep-ex/0012035、nucl-ex/0204008（前三条和这一条查成书前的基线）",
+    "lit.py fetch: arXiv 2203.05591 综述全文、2403.02516 全文；重读 Spiering 2026 年综述（MDPI）；2026 年诺贝尔物理学奖科学背景文件；TAU2025 会议文集（ORCA6）；Springer 的 JHEP07(2025)213 返回 503，改用 arXiv 摘要",
+    "tinyfish（research_paper）: astrophysical tau neutrinos IceCube observation 5 sigma … independent confirmation（2024 年起，查最新进展和别家重复，没有查到）；tau neutrino physics review OPERA discovery …（2019 年起）；KM3NeT/ORCA6 tau neutrino appearance …（2024 年起）"
+  ],
+  "notes": "原文两处「还没做到」各落一条，没有并掉的：「所有的中微子振荡实验观测中，都没有探测到 τ 子型中微子」落在第一条；末句「在短时间内难于实现」落在第二条。末句的上一句讲的是宇宙线在大气层里产生的中微子和它们微弱的流强，所以第二条按大气中微子判，不按来自宇宙的中微子判。两条都按「首次直接看到」判，依据是原文「都没有探测到」和「判据性问题」这两处，不要求精确测量。三种中微子比例应为 1:1:1，原文当作理论的推论，不列，测量结果写进 frontier。最容易被反对的一点：题名要的是用超高能宇宙线中微子实验来找，而 OPERA 是加速器实验，超级神冈和 IceCube 低能子阵列用的是低能大气中微子。若按题名读，对应的是 IceCube 2024 年的天体 τ 型中微子，论文已评审，但只有一个合作组，没有查到独立重复，按规程可记 claimed，整篇会变成 claimed；诺贝尔奖背景文件把它当事实引述，也可以支持记 solved。这里按规程「判原文说还没解决的那件事，不是题名的字面」记 solved。IceCube 在大气中微子里只有 3.2 倍标准差，第二条主要靠超级神冈的 4.6 倍与它互相印证。天体 τ 型中微子的能量在 10¹³–10¹⁵ 电子伏一带，按今天的习惯不到「超高能」。成书前的基线：2002 年 SNO 用中性流反应间接看到太阳中微子变成了非电子型，但分不出 μ 型和 τ 型；2006 年超级神冈只有 2.4 倍标准差的迹象；2000 年 DONUT 直接看到的 τ 型中微子不是振荡来的。成书时 OPERA 已在取数（2008 年起），原文把振荡实验分成反应堆、太阳、大气三类，漏了加速器长基线一类，而第一条正是由它先做到的。"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "math-101",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "claimed",
+  "confidence": "low",
+  "summary": "度量空间是能谈「距离」的空间。拓扑学家把「可度量化」的判别条件逐步放宽，得到三类更宽的空间 M₁、M₂、M₃（M₃ 又叫层空间），放宽一次范围至多变大一次。已经知道 M₂ 与 M₃ 是同一类；原文问的是：每个 M₃ 空间是不是都是 M₁ 空间？这个问题 1961 年由 Ceder 提出。2018 年Huaipeng Chen 与 Bosen Wang贴出 60 页预印本，声称造出一个是 M₃ 而不是 M₁ 的空间，即答案为否。八年过去，没有查到它正式发表，也没有查到别人确认；2026 年 8 月的一篇同行预印本仍写这个问题没有解决。所以记「有解决声称」，把握低。",
+  "posed": "是否成立是至今没有解决的难题",
+  "solution": {
+    "result": "声称的否定解决：存在一个拓扑空间，它是层空间（M₃ 空间），但不是 M₁ 空间。",
+    "authors": "Huaipeng Chen、Bosen Wang",
+    "year": 2018,
+    "method": "沿用 Chen 2008 年用 g 函数刻画层空间的办法：从有理数集上的一个度量拓扑和它的可数乘积出发，加细成新的拓扑，用 g 函数证明它是层空间（定理 1.a）；再用自然数列的无界族说明，某一点处的外基不可能闭包保持（命题 9.5），由此推出该空间没有 σ 闭包保持基（定理 1.b）。以上照稿件的说法概述，核查者没有逐步核对。"
+  },
+  "frontier": "（1）已有的确认：没有查到。稿件致谢里说 Gruenhage 看过初稿，认为有些部分太复杂、太难懂，作者准备从第 5 节起重写；arXiv 上只有 2018 年 9 月的两版，此后没有更新。（2）领域内仍当作未解决：Leibo 2026 年 8 月的预印本写明 M₁ 与 M₂ 两类是否相同仍未解决。（3）声称之外的进展：原文提到的反例候选（Gartside 与 Reznichenko 的函数空间）已被排除，Tamano 2008 年证明完备可分度量空间上带紧开拓扑的连续函数空间都是 M₁。肯定方向最好的部分结果是 Mizokami、Shimane、Kitamura 2001 年的：满足一个附加条件 (δ) 的层空间是 M₁，序列式的层空间都满足它；这两项都早于成书。（4）还缺：稿件的可读重写版和独立核对。若反例经评审发表，或被评审过的论文、领域综述当作既成结果引用，应改记已解决（否定）；若有人指出不能补的漏洞或作者撤回，应改记未解决。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1809.03763",
+      "title": "Chen, Wang: A negative answer to the problem: are stratifiable spaces M1? (arXiv:1809.03763v2)",
+      "year": 2018,
+      "quote": "There exists a space (X, τ ) which is a stratifiable space, and is not an M1 -space.",
+      "supports": "一手来源：声称的反例（定理 1）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1809.03763",
+      "title": "Chen, Wang（同上）",
+      "year": 2018,
+      "quote": "Is every M3 -space an M1 -space (Ceder [3] 1961)?",
+      "supports": "作者列出定理 1 否定回答的问题，头一条就是原文的问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1809.03763",
+      "title": "Chen, Wang（同上，致谢）",
+      "year": 2018,
+      "quote": "Professor Gary Gruenhage went through the primitive paper, and told us that some sections are too complicated and too hard to understand. So we are going to rewriting the paper from Section 5.",
+      "supports": "领域专家看过初稿但没有确认；作者说要重写。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21257",
+      "title": "Leibo: Coincidence of dimensions for stratifiable spaces (arXiv:2608.21257)",
+      "year": 2026,
+      "quote": "The question of whether the classes of M1 -spaces and of M2 -spaces coincide remains open.",
+      "supports": "声称贴出八年后，同行仍写未解决；M2 与 M3 是同一类，所以就是原文的问题。"
+    },
+    {
+      "url": "http://webhome.auburn.edu/~gruengf/papers/genmetricfinalb.pdf",
+      "title": "Gruenhage: Generalized metrizable spaces（作者主页稿，无日期，文献最晚到 2012 年；收入 Recent Progress in General Topology III）",
+      "year": 2012,
+      "quote": "whether or not stratifiable and M1 are the same is still an open question.",
+      "supports": "成书之后的专家综述：未解决，也说明成书前没有答案。"
+    },
+    {
+      "url": "http://webhome.auburn.edu/~gruengf/papers/genmetricfinalb.pdf",
+      "title": "Gruenhage（同上）",
+      "year": 2012,
+      "quote": "is not a counterexample to Ceder’s problem: Theorem 7.3. If X is Polish, then Ck (X) is M1 .",
+      "supports": "原文提到的反例候选已被 Tamano（2008）排除。"
+    },
+    {
+      "url": "http://webhome.auburn.edu/~gruengf/papers/merc2b.pdf",
+      "title": "Gruenhage, Nyikos: Mary Ellen's conjectures（作者主页稿，无日期，文献最晚到 2013 年）",
+      "year": 2013,
+      "quote": "The best partial result is the following, due to Mizokami, Shimane, and Kitamura [39]",
+      "supports": "肯定方向最好的部分结果（条件 (δ)）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.03763",
+      "title": "Chen, Wang（同上，arXiv 摘要页）",
+      "year": 2018,
+      "quote": "last revised 24 Sep 2018 (this version, v2)",
+      "supports": "此后没有新版，摘要页也没有期刊信息。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: stratifiable spaces M1（按日期）；M3 M1 stratifiable；M1-spaces M3-spaces；stratifiable closure-preserving、M_1-spaces、stratifiable space（math.GN，按日期）；Tamano stratifiable",
+    "lit.py wiki: stratifiable space（没有对应条目）",
+    "lit.py search: stratifiable spaces M1-spaces M3 implies M1 problem，2010 年起（退到 Crossref）",
+    "tinyfish（research_paper，2010 年起）: stratifiable spaces are M1 problem M3 implies M1 solved OR open Ceder question",
+    "tinyfish（2024-01-01 之后）: stratifiable M1 M3 problem Ceder 2025 2026 proof counterexample",
+    "tinyfish: Chen Wang \"A negative answer to the problem\" cited gap OR error",
+    "tinyfish: Tamano \"Stratifiable spaces every nowhere dense subset of which is M1\" still open",
+    "tinyfish（research_paper，2019 年起）: Peng mi-spaces M1-spaces open problem（0 条）",
+    "tinyfish（2019 年起，限定学术站点）: survey M3 versus M1 remains unsolved 2020 2022 2024 2026"
+  ],
+  "notes": "判法：占门槛 (a)，具名作者不带保留地断言已证，稿件全文公开；翻看了首尾和结论部分，否定的一步（命题 9.5 到定理 1.b）写了论证，不是只有断言，但行文很难跟，我没有核对它对不对。预印本八年未发表、领域内仍说未解决，所以把握记低。另一种读法：若把致谢里「准备重写」加上八年没有新版看作作者自己也没有定稿，应记未解决、稿件只写进 frontier；按规程「只有预印本」就是有解决声称的定义，没有取这种读法。与数学 012 的处理一致。\n没有查到引用这份稿件的论文，只限于检索到的范围；Leibo 2024、2026 两份预印本的文献表里没有它。\n原文说 M₂⇒M₁ 与 M₃⇒M₁ 都未解决，因为 M₂=M₃，两者是同一问题，不拆子问题。Rudin 的倾向和 Gartside–Reznichenko 的路线是背景，不单列。\n基线：没有查到 2009 年 5 月以前的答案；Tamano 排除 C_k(P) 的论文是 2008 年的（Topology Proc. 32），原文没有提。\n检索摘录里 Tamano 等 2021 年的论文（Topology Proc. 59，2022）也写 Ceder 的问题仍未解决，但全文没有读到（ResearchGate 403，期刊网站只给首页），没有当证据。Tamano 另有一篇 Topology and its Applications 2027 年的论文题为 Stratifiable spaces every nowhere dense subset of which is M1, μ, or in EM3，只见到题录。两个 doi.org 地址（10.1016/j.topol.2026.110039、10.1016/j.topol.2025.109493）抓回的是验证码页，没有引用。"
+}

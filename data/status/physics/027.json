@@ -1,0 +1,129 @@
+{
+  "id": "physics-027",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文说，到成书时还没有实验直接观测到原子分子内部电子的运动，也缺少直接揭示电子之间关联运动的方法，更说不清关联到底怎样协调多个电子。第一件事已经做到：2010 年用阿秒脉冲实时看到了氪离子里价电子的亚飞秒运动，阿秒光源获 2023 年诺贝尔物理学奖。后两件事没有解决：两个电子的关联运动只在氦的双激发态上测到，氢分子里拍到的是两电子关联的静态分布；分子里由关联驱动的电荷迁移，2024 年的论文仍说没有明确的实验观测；关联在其中起多大作用还有争论。",
+  "subproblems": [
+    {
+      "name": "直接观测原子分子内部电子的运动",
+      "statement": "电子在原子内的运动周期约 10⁻¹⁷–10⁻¹⁸ 秒。能不能用实验直接看到原子或分子内部电子的运动？",
+      "posed": "迄今，没有实验直接观测到原子分子内部电子的运动。",
+      "status": "solved",
+      "progress": "Goulielmakis 等 2010 年（Nature 466, 739）用阿秒极紫外脉冲的瞬态吸收，实时观测到氪离子价电子的亚飞秒运动，并完整测出它的密度矩阵。2021 年有组用 X 射线自由电子激光的阿秒脉冲，在一氧化氮分子里跟踪了芯空穴激发后的相干电子运动。2023 年诺贝尔物理学奖授予产生阿秒脉冲的实验方法。看到的是激发或电离后形成的电子波包；处在基态的原子是定态，没有随时间变化的密度可看。"
+    },
+    {
+      "name": "直接揭示电子之间关联运动的实验方法",
+      "statement": "不只是看到一个电子在动，而是直接测出两个或多个电子怎样相互关联着运动。原文设想的办法是在亚飞秒时间内「撕碎」体系，并测出全部碎片的动量。",
+      "posed": "另一方面，实验也缺乏直接揭示这些内部关联运动的方法。",
+      "status": "unsolved",
+      "progress": "两电子体系上有了突破。海德堡 Pfeifer 组在氦的双激发态上测到约 1.2 飞秒的量子拍，2014 年在 Nature 516, 374 发表了两电子波包的重建和控制。2017 年法兰克福 Dörner 组用高能光子打碎氢分子并符合探测碎片，直接成像了两电子关联波函数的平方，走的正是原文说的「撕碎」路线，但测的是静态分布，作者把随时间变化的关联成像列为以后的事。更多电子的原子和分子还没有做到：2024 年的论文说，关联驱动的电荷迁移至今没有明确的实验观测。"
+    },
+    {
+      "name": "电子关联是什么、怎样协调多个电子的运动",
+      "statement": "把 Hartree-Fock 近似处理不了的现象都叫「关联效应」，并没有说明关联运动是有序还是混乱、背后有没有别的变量，也没有说明它如何影响超导、化学键等现象。",
+      "posed": "在这些关联运动的背后是否还有隐藏的变量才能够揭示它们的多体动力学？一方面理论上对于多体关联的处理面临极大的挑战",
+      "status": "unsolved",
+      "progress": "没有查到公认的答案。2024 年关于阿秒科学中量子现象的综述说，仍需要新的理论方法来处理电子之间的关联以及电子与原子核运动的耦合。2026 年的论文说电荷迁移的基本机制还没有完全弄清，尤其不清楚关联起什么作用；该文自己的计算认为迁移的时间尺度主要由跃迁偶极矩决定，而不是由关联决定，这与长期以来「关联驱动」的看法不同。"
+    }
+  ],
+  "frontier": "（1）看单个电子波包：氪离子（2010）、一氧化氮分子（2021，X 射线阿秒脉冲），方法已成熟，2023 年获诺贝尔奖。（2）看两个电子的关联：氦双激发态的两电子波包（2012 年预印本，2014 年 Nature）；氢分子两电子波函数平方的成像（2017，静态）。（3）异丙醇分子里由关联引起的空穴动力学已有时间和位置都能分辨的信号（2021）。（4）还差的：多电子原子和分子里关联运动的明确实时观测，以及用阿秒 X 射线脉冲把两个光电子成对测出来的实验；2023 年的论文把后者写成「将能做到」。理论上，连小分子的电荷迁移由关联还是由偶极矩主导都没有定论。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20686571/",
+      "title": "Goulielmakis et al.: Real-time observation of valence electron motion (Nature 466, 739)",
+      "year": 2010,
+      "quote": "which allows us to observe in real time the subfemtosecond motion of valence electrons over a multifemtosecond time span. We are able to completely characterize the quantum mechanical electron motion and determine its degree of coherence in the specimen of the ensemble.",
+      "supports": "原子离子内部价电子运动的首次实时观测。"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/",
+      "title": "Press release: The Nobel Prize in Physics 2023",
+      "year": 2023,
+      "quote": "The laureates’ contributions have enabled the investigation of processes that are so rapid they were previously impossible to follow.",
+      "supports": "阿秒脉冲使观测电子运动成为可能，已获公认。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.08854",
+      "title": "Li et al.: Attosecond Coherent Electron Motion in Auger-Meitner Decay",
+      "year": 2021,
+      "quote": "Here we exploit the first attosecond soft x-ray pulses produced by an x-ray free-electron laser to induce a coherent core-hole excitation in nitric oxide. Using an additional circularly polarized infrared laser pulse we create a clock to time-resolve the electron dynamics",
+      "supports": "分子内部电子运动的时间分辨观测。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.0519",
+      "title": "Ott et al.: Quantum Interferometry and Correlated Two-Electron Wave-Packet Observation in Helium",
+      "year": 2012,
+      "quote": "Here, we measure a 1.2-femtosecond quantum beating among low-lying doubly-excited states in helium to evidence a correlated two-electron wave packet.",
+      "supports": "氦双激发态上测到两电子关联波包。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25519135?dopt=Abstract",
+      "title": "Ott et al.: Reconstruction and control of a time-dependent two-electron wave packet (Nature 516, 374)",
+      "year": 2014,
+      "quote": "Here we show that a correlated two-electron wave packet can be reconstructed from a 1.2-femtosecond quantum beat among low-lying doubly excited states in helium.",
+      "supports": "两电子波包的重建，已正式发表；同一摘要说此前两电子运动的同类实验还做不到。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29273745/",
+      "title": "Waitz et al.: Imaging the square of the correlated two-electron wave function of a hydrogen molecule (Nat. Commun. 8, 2266)",
+      "year": 2017,
+      "quote": "Such correlations have escaped direct observation by imaging techniques so far. Here, we implement an imaging scheme which visualizes correlations between electrons by coincident detection of the reaction fragments after high energy photofragmentation.",
+      "supports": "用打碎分子、符合探测碎片的办法直接看到氢分子里的两电子关联。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29273745/",
+      "title": "Waitz et al.: Imaging the square of the correlated two-electron wave function of a hydrogen molecule (Nat. Commun. 8, 2266)",
+      "year": 2017,
+      "quote": "Our study paves the way for future time resolved correlation imaging at FELs and laser based X-ray sources.",
+      "supports": "随时间变化的关联成像仍是以后的事。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.06507",
+      "title": "Barillot et al.: Correlation Driven Transient Hole Dynamics Resolved in Space and Time in the Isopropanol Molecule (Phys. Rev. X 11, 031048)",
+      "year": 2021,
+      "quote": "We record the signature of transient hole dynamics and make the first observation of dynamics driven by frustrated Auger-Meitner transitions.",
+      "supports": "多原子分子里由关联引起的空穴动力学信号。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.09755",
+      "title": "Chattopadhyay et al.: Two-electron interference in two-photon attosecond double ionization of neon",
+      "year": 2023,
+      "quote": "The pump-probe experiments enabled by X-ray free-electron lasers (XFEL) will allow us to directly observe correlated electronic motion with attosecond time resolution by detecting photoelectron pairs in coincidence.",
+      "supports": "到 2023 年底，成对探测光电子来直接看关联运动仍是将来时。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.04978",
+      "title": "Guiot du Doignon et al.: Correlation-Driven Charge Migration Triggered by Infrared Multi-Photon Ionization",
+      "year": 2024,
+      "quote": "Despite significant accomplishments, the unambiguous experimental observation of this quantum beating remains elusive.",
+      "supports": "分子里关联驱动的电荷迁移，2024 年仍无明确实验观测。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2403.05482",
+      "title": "Cruz-Rodriguez et al.: Quantum phenomena in attosecond science (Nature Reviews Physics 综述)",
+      "year": 2024,
+      "quote": "correlations or the coupling between the electron",
+      "supports": "综述称需要新的理论方法来处理电子关联以及电子与原子核自由度的耦合（双栏排版，引文只能取到一行）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.23615",
+      "title": "Dubey, Neufeld: Attosecond charge migration timescales are dominated by transition dipoles, not correlations",
+      "year": 2026,
+      "quote": "the fundamental physical and chemical mechanisms of CM remain not fully understood. Especially, a deeper insight into the role correlations play in the dynamics, and which chemical attributes determine CM timescales, is needed.",
+      "supports": "2026 年：关联在电子动力学里起什么作用仍不清楚。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期，看 2024–2026）: attosecond charge migration molecules；attosecond real-time observation valence electron motion；charge migration correlation-driven observation",
+    "lit.py arxiv: correlated electron dynamics attosecond helium two-electron wave packet；attosecond correlated electron motion double ionization；attosecond review electron correlation atoms molecules",
+    "lit.py arxiv: attosecond coherent electron motion Auger-Meitner；attosecond delays X-ray molecular ionization electron correlation",
+    "lit.py fetch: PubMed 20686571、25519135、29273745；诺贝尔奖 2023 新闻稿；arXiv 2403.05482；Borrego-Varillas 等 2022 年综述",
+    "tinyfish（research_paper，2022 年起）: real-time observation of correlated electron dynamics in atoms and molecules attosecond review open challenge",
+    "tinyfish: Goulielmakis Real-time observation of valence electron motion Nature 2010",
+    "tinyfish: Waitz imaging the square of the correlated two-electron wave function of a hydrogen molecule",
+    "tinyfish: Ott Pfeifer Reconstruction and control of a time-dependent two-electron wave packet Nature 2014"
+  ],
+  "notes": "判法：第一条按原文字面「没有实验直接观测到……电子的运动」判 solved；它是单电子波包意义上的观测，不等于题名说的「关联动力学」。第二条可以争：氦和氢分子这两个两电子体系已有直接方法，若把它们当作「两电子情形」可记 partially_solved；但测到的是双激发态或静态分布，也没有查到文献把它称作原问题的部分解决，按「拿不准记 unsolved」处理，两种判法整篇都是 partially_solved。第三条是解释性问题，没有清楚的完成判据；「它们是有序关联的、还是混乱的」「电子间的关联是什么，电子间的运动通过关联是如何协调的」「却无法说明……具有怎样的影响」几句都并在这一条里。原文「同时测量碎裂过程产生的所有碎片的动量，这是实验技术面临的极大挑战」是对方法的要求，并入第二条，没有单列。文末「有可能……作出贡献」是展望。基态是定态、没有随时间变化的密度可看，这句是推断。"
+}

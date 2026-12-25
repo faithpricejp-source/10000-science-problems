@@ -1,0 +1,121 @@
+{
+  "id": "math-111",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "一个大的对称群有许多基本的「表示」；把它限制到一个小的子群上，会拆成子群的哪些表示、各出现几次？这就是分歧律。原文说，群紧致时，答案由一个凸多面体给出，问题是怎样确定它的各个面，并称除少数经典例子外结果很少。其实这个问题在成书前已有一般答案：Berenstein 与 Sjamaar 1998 年的预印本（2000 年发表）给出了充分必要的判据，Ressayre 2007 年的预印本又去掉了多余的不等式（2010 年正式发表）。按本仓库的规则，成书前已有的答案不算成书后的解决，所以这一条仍记未解决。群不紧致时，原文只说缺少有效的工具，这是一个研究方向；成书后有了有限重数判据、离散分解判据和对称破缺算子等成体系的进展，但没有一般的分歧律。",
+  "subproblems": [
+    {
+      "name": "紧群情形：确定决定分歧律的凸多面体的各个面",
+      "statement": "设 H 为连通紧李群 G 的连通闭子群，μ 为 G 的支配权。μ 的余伴随轨道投影到 H 的支配 Weyl 房得到一个凸多面体；对一般的 (G,H)，写出这个多面体的各个面（即给出刻画它的一组不等式）。",
+      "posed": "问题是如何确定这些凸多面体，即确定其各个面。当  $G = U(n) \\times U(n)$ ，H 为对角子群时, 这一问题本质上由 Knutson-Tao $^{[5]}$  在前人的基础上最终完成. 但是他们的想法对其他情形不太适用. 除了上述的经典例子等少数情况外, 目前在此领域的结果还很少.",
+      "status": "unsolved",
+      "progress": "成书前已有答案，所以不算成书后的进展。Berenstein 与 Sjamaar（1998 年预印本，J. Amer. Math. Soc. 2000）对紧李群和任意闭子群给出子群的余伴随轨道落在投影里的充分必要条件，正是原文问的多面体；Belkale 与 Kumar 2006 年对张量积情形删去了多余的不等式；Ressayre 2007 年 4 月的预印本对一般的 (G,H) 给出最小的不等式组，2009 年 3 月的第二篇预印本给出各维数的面的参数化。前一篇 2010 年发表于 Invent. Math.，Kumar 的综述把它作为定理写入。成书后又有推广和算法：Vergne 与 Walter 把描述推广到任意有限维表示的矩锥；Bulois、Denis、Ressayre 2025 年的预印本给出计算最小不等式组的算法。"
+    },
+    {
+      "name": "非紧情形的分歧律",
+      "statement": "设 G 为非紧约化李群，H 为非紧的闭子群。研究 G 的（一般是无穷维的）不可约酉表示限制到 H 上怎样分解，并找到有效的研究工具。",
+      "posed": "当 $H$ 不是紧李群时, 由于 $G$ 的不可约酉表示除了平凡的以外都是无穷维的, 且其在 $H$ 上的限制也并非离散的, 因此缺乏有效的研究工具.",
+      "status": "open_direction",
+      "progress": "成书后形成了成体系的工具。Kobayashi 与 Oshima 2013 年给出重数有限和一致有界的几何判据；Beuzart-Plessis 证明了实数域上酉群的局部 Gan-Gross-Prasad 猜想的弱形式（缓增 L 包中重数为一）；Kobayashi 提出分阶段研究分歧问题的纲领，并在综述里总结了近年进展；Kitagawa 2026 年 9 月的预印本把离散分解的判据从对称对推广到一般约化子群（对 G 有附加假设）。没有适用于一切情形的分歧律。"
+    }
+  ],
+  "frontier": "（1）紧群：多面体的刻画在理论上是完整的，成书后的工作集中在推广（Vergne-Walter 的矩锥不等式）和算得动（Bulois-Denis-Ressayre 2025 年的算法）。多面体回答的是渐近的问题，即某个倍数以后是否出现；单独一个表示是否真的出现，在一般情形是难算的：Ikenmeyer、Mulmuley、Walter 证明判断 Kronecker 系数是否为正是 NP 难的（Kronecker 系数可以看成一种限制的重数，这一联系是核查者补的）。（2）非紧群：有了有限重数的几何判据、离散可分解的判据、若干具体群对的完整结果；一般的分歧律仍是活跃的研究方向。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/math/9810125",
+      "title": "Berenstein, Sjamaar: Coadjoint orbits, moment polytopes, and the Hilbert-Mumford criterion (arXiv:math/9810125; J. Amer. Math. Soc. 13, 2000)",
+      "year": 1998,
+      "quote": "we give a necessary and sufficient criterion for a coadjoint orbit of the subgroup to be contained in the projection of a given coadjoint orbit of the ambient group.",
+      "supports": "成书前的一手基线：对紧李群和闭子群，一般地刻画了原文说的多面体。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0704.2127",
+      "title": "Ressayre: Geometric Invariant Theory and Generalized Eigenvalue Problem（arXiv v3 正文，2009-03-02）",
+      "year": 2009,
+      "quote": "list is redundant, our list is proved to be irredundant.",
+      "supports": "Ressayre 比较自己与 Berenstein-Sjamaar 的不等式组。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.08812",
+      "title": "Bulois, Denis, Ressayre: An Algorithm to compute the Kronecker cone and other moment cones（arXiv v2，2025-12）",
+      "year": 2025,
+      "quote": "obtained the first explicit list of inequalities char- acterizing the cones.",
+      "supports": "主语是 Berenstein-Sjamaar [BS00]；这里的 cones 指表示的矩锥。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0704.2127",
+      "title": "Ressayre: Geometric Invariant Theory and Generalized Eigenvalue Problem (arXiv:0704.2127, 2007-04-17; Invent. Math. 180, 2010)",
+      "year": 2007,
+      "quote": "Our main result gives a minimal set of inequalities describing $LR(G,H)$ as a part of the dominant chamber.",
+      "supports": "成书前的预印本：对一般 (G,H) 给出最小不等式组，即确定余维 1 的面。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.1187",
+      "title": "Ressayre: Geometric Invariant Theory and Generalized Eigenvalue Problem II (arXiv:0903.1187, 2009-03-06)",
+      "year": 2009,
+      "quote": "The main result of this article is a bijective parametrisation of the faces of",
+      "supports": "成书前两个月的预印本：给出各个面的一一参数化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1305.4697",
+      "title": "Kumar: Additive Eigenvalue Problem (a survey)（arXiv，2013）",
+      "year": 2013,
+      "quote": "is an irredundant system of inequalities describing the cone",
+      "supports": "领域综述把 Ressayre 对限制问题 G ⊂ Ĝ 的结果写成定理 7.11。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.8144",
+      "title": "Vergne, Walter: Inequalities for Moment Cones of Finite-Dimensional Representations (arXiv:1410.8144; J. Symplectic Geom. 15, 2017)",
+      "year": 2014,
+      "quote": "We give a general description of the moment cone associated with an arbitrary finite-dimensional unitary representation of a compact, connected Lie group in terms of finitely many linear inequalities.",
+      "supports": "成书后的推广。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.02955",
+      "title": "Ikenmeyer, Mulmuley, Walter: On vanishing of Kronecker coefficients (arXiv:1507.02955)",
+      "year": 2015,
+      "quote": "We show that the problem of deciding positivity of Kronecker coefficients is NP-hard.",
+      "supports": "单个表示是否出现，一般情形计算上困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1108.3477",
+      "title": "Kobayashi, Oshima: Finite multiplicity theorems for induction and restriction (arXiv:1108.3477; Adv. Math. 248, 2013)",
+      "year": 2011,
+      "quote": "we establish geometric criteria for finiteness of the dimension of",
+      "supports": "非紧情形：限制与诱导的有限重数判据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.01452",
+      "title": "Beuzart-Plessis: A local trace formula for the Gan-Gross-Prasad conjecture for unitary groups: the archimedean case (arXiv:1506.01452)",
+      "year": 2015,
+      "quote": "deduce from it a weak form of the local Gan-Gross-Prasad conjecture (multiplicity one in tempered L-packets)",
+      "supports": "非紧情形的一个里程碑。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2112.00642",
+      "title": "Kobayashi: Recent advances in branching problems of representations（arXiv v2，2024-09-03；Sugaku Expositions 37, 2024）",
+      "year": 2024,
+      "quote": "it is generally a difficult problem to determine when sym- metry breaking operators exist",
+      "supports": "综述：非紧情形的一般问题仍困难，新的理论正在出现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.06458",
+      "title": "Kitagawa: Criteria for discrete decomposability and admissibility in the branching problem (arXiv:2609.06458)",
+      "year": 2026,
+      "quote": "In a previous paper, we proved that the condition is also sufficient if $(G, H)$ is a symmetric pair.",
+      "supports": "最新进展：离散分解判据，本文推广到一般约化子群（有附加假设）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Restricted representation；中文 分歧律 李群表示（没有对应条目）",
+    "lit.py arxiv: Berenstein Sjamaar",
+    "tinyfish（中文）: 李群表示的分歧律 紧李群 凸多面体 非紧约化群（没有新的判定依据）",
+    "lit.py arxiv: generalized eigenvalue problem Geometric Invariant Theory Ressayre；inequalities moment cones finite-dimensional representations；additive eigenvalue problem survey Kumar；branching cone faces reductive subgroup（按日期排序）；--id 0704.2127、0903.1187、1305.4697、1410.8144、1507.02955、1108.3477、2112.00642、1506.01452、2609.06458",
+    "tinyfish（research_paper，2010 年起）: branching cone reductive subgroup irredundant inequalities faces eigencone Ressayre Berenstein-Sjamaar moment polytope",
+    "tinyfish（2023-06 之后）: branching problems restriction of representations noncompact reductive Lie groups Kobayashi program symmetry breaking survey 2024 2025 2026",
+    "lit.py fetch: arXiv 1305.4697、2505.08812、2112.00642 的 PDF"
+  ],
+  "notes": "基线：原文说「目前在此领域的结果还很少」，但第一条的答案成书前就有（1998 年预印本、2000 年发表的 Berenstein-Sjamaar；2007 年、2009 年 3 月 Ressayre 的两篇预印本）。若按今天有没有公认答案判，这一条是「已解决」，整篇会变成「部分解决」。Ressayre 的论文 2010 年才正式发表，但充分必要的判据 2000 年已正式发表，所以不能算成书后的事。这一类（成书前已有答案、现行记 unsolved）怎么记，规程写明待用户拍板。\nBerenstein-Sjamaar 的论文只读了摘要。Ressayre 的结果描述的是所有 (μ,ν) 合成的锥，固定 μ 截出来的就是原文说的多面体，这一句是核查者自己的换算。最小不等式组有一个附加条件：只数与支配房内部相交的面。\n原文说「这个多面体可以给出所有在限制中出现的表示」，严格说只在允许取倍数时才对（饱和问题）；所以原文「哪些表示出现、重数非零」这句没有单列，按原文自己的意思并入多面体一条，差别写在 frontier。\n原文关于计算重数的公式（Kostant、Vogan）、经典群的分歧律都是成书前的结果。非紧情形只说「缺乏有效的研究工具」，定不出哪一天算做完，记研究方向。"
+}

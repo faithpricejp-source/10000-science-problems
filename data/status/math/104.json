@@ -1,0 +1,148 @@
+{
+  "id": "math-104",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "high",
+  "summary": "在纽结的图上，把某个交叉处上下两根绳对调，叫一次解结操作；把一个纽结变成没有打结的圆圈最少要做几次，就是它的解结数。原文提了三个问题：怎样算出任意纽结的解结数；两个纽结接起来，解结数是否等于两者之和；n 个纽结接起来，解结数是否至少为 n。第二个问题有了否定答案：Brittenham 与 Hermiller 2025 年发现，七个交叉的环面结 7₁ 与它的镜像各需 3 次，接起来却只要 5 次就能解开，论文 2026 年 9 月发表在《数学年刊》。另外两个问题仍未解决：连有没有算法能算出解结数都不知道；n 个的情形只在 n = 2 时有一般的证明。",
+  "frontier": "（1）可加性已被否定，后续工作把反例推广到无穷多对环面结，差距可以任意大；同两位作者 2026 年的预印本称 4₁ 和 5₁ 也能找到搭档使可加性失效；7₁ 与其镜像之和的准确解结数还不知道，只知在 2 到 5 之间。（2）计算：2026 年的低维拓扑问题集把「解结数是否可计算」列为未解决问题（问题 1.80），连判断解结数是否为 1 的算法都没有；链环的解链数已知是 NP 难的。逐个纽结的计算在推进：Lee 2026 年的预印本称定出 2540 个至多 13 个交叉的素纽结的解结数，机器学习也用来寻找更短的解结过程。（3）n 个非平凡纽结之和的解结数是否至少为 n：同一问题集写明仍未解决，n = 2 是 Scharlemann 1985 年证明的；n 个相同纽结、且 Alexander 多项式不为 1 时，Yang 2008 年（成书前）已证。",
+  "subproblems": [
+    {
+      "name": "解结数在连通和下的可加性",
+      "statement": "对任意两个纽结 k、k′，是否总有 u(k#k′)=u(k)+u(k′)？（≤ 是显然的。）",
+      "posed": "此外, 关于这方面有如下问题:\n\n另一个重要的问题:任给两个纽结 $k, k'$，记 $K$ 为其连通和. $K$ 的解结数是否是 $k, k'$ 的解结数的和？",
+      "status": "solved",
+      "progress": "否定的解决。Brittenham 与 Hermiller（arXiv 2025 年 6 月；Annals of Math. 204 (2026) 795–817）证明 u(7₁#7₁的镜像) ≤ 5 < 6 = 3+3，给出五次交叉变换的显式过程，并推出无穷多对反例。Wang 与 Zhang 另给直接验证，Dai 等人的程序独立重现了同一批作者的若干反例。"
+    },
+    {
+      "name": "计算任意纽结的解结数",
+      "statement": "任给一个纽结，确定它的解结数（所有纽结图上所需解结操作数的最小值）；特别地，是否存在算法。",
+      "posed": "由于一个纽结有无穷个纽结图, 所以确定一个纽结的解结数是十分困难的.",
+      "status": "unsolved",
+      "progress": "没有已知算法，是否可计算仍列为未解决问题，判断解结数是否为 1 也一样。小交叉数纽结的表在扩大，但到 2026 年 10 月，十个交叉以内的 249 个素纽结里仍有 10 个不知道解结数。"
+    },
+    {
+      "name": "n 个纽结连通和的解结数是否至少为 n",
+      "statement": "设 K 是 n 个非平凡纽结的连通和，是否总有 u(K) ≥ n？",
+      "posed": "对于一般情形所知甚少.",
+      "status": "unsolved",
+      "progress": "n = 2 由 Scharlemann 在成书前证明。一般情形在 2026 年的问题集里仍列为未解决（问题 1.3(a)，即 Kirby 旧表 1.69(A)）；可加性的反例没有回答它。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://projecteuclid.org/journals/annals-of-mathematics/volume-204/issue-2/Unknotting-number-is-not-additive-under-connected-sum/10.4007/annals.2026.204.2.7.full",
+      "title": "Brittenham, Hermiller: Unknotting number is not additive under connected sum（Ann. of Math. (2) 204(2), 795–817，2026 年 9 月；摘要页）",
+      "year": 2026,
+      "quote": "This answers question 1.69(B) from Kirby's problem list, in the negative.",
+      "supports": "已在评审刊物正式发表；前一句给出首批反例。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.24088",
+      "title": "Brittenham, Hermiller（同上，arXiv:2506.24088v2 全文）",
+      "year": 2025,
+      "quote": "Theorem 1.2. Unknotting number is not additive under connected sum.",
+      "supports": "一手来源：定理原文，随后给出 7₁ 与其镜像的例子。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.24088",
+      "title": "Brittenham, Hermiller（同上）",
+      "year": 2025,
+      "quote": "By taking connected sums of knots idenified in the above corollaries, we can make the additivity gap arbitrarily large.",
+      "supports": "差距可任意大（原稿 idenified 即如此）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.24088",
+      "title": "Brittenham, Hermiller（同上，第 4 节）",
+      "year": 2025,
+      "quote": "by Scharlemann’s result [38], it is at least 2. Could it actually be lower than 5?",
+      "supports": "反例的准确解结数仍未知。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.24088",
+      "title": "Brittenham, Hermiller（同上，引言）",
+      "year": 2025,
+      "quote": "More recently, Yang [52] has shown that the connected sum of n identical knots K whose Alexander polynomial satisfies",
+      "supports": "n 个相同纽结的情形解结数至少为 n；文献 [52] 是 2008 年的，属成书时的基线。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.06299",
+      "title": "Ghanbarian, Jabuka: Band-unknotting numbers and connected sums of knots (arXiv:2512.06299)",
+      "year": 2025,
+      "quote": "A beautiful and remarkable recent result due to Brittenham and Hermiller [1] proves that inequality (1) can become sharp for the Gordian unknotting number.",
+      "supports": "作者以外的学者当作既成结果引用并推广到另一种解结操作。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2507.14265",
+      "title": "Wang, Zhang: A remark on the counterexample to the unknotting number conjecture (arXiv:2507.14265)",
+      "year": 2025,
+      "quote": "Based on their work, we give a direct verification of this fact.",
+      "supports": "作者以外的人对反例的直接验证。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.10206",
+      "title": "Dai, Hayman, Juhász, Morellato: Computations of the slice genus and the unknotting number of links via machine learning (arXiv:2610.10206)",
+      "year": 2026,
+      "quote": "for several counterexamples due to Brittenham and Hermiller, in some cases finding new unknotting trajectories.",
+      "supports": "独立程序重现若干反例。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.18757",
+      "title": "Brittenham, Hermiller: Unknotting number and connected sums: The knots 4_1 and 5_1 (arXiv:2601.18757)",
+      "year": 2026,
+      "quote": "As a consequence unknotting number fails to be additive for these knots.",
+      "supports": "后续反例：4₁、5₁。"
+    },
+    {
+      "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+      "title": "K3: A New Problem List in Low-Dimensional Topology（Baykur、Kirby、Ruberman 主编，美国数学会，作者预印版），问题 1.3",
+      "year": 2026,
+      "quote": "Question (a) is [Kir97, Problem 1.69 (A)], and is still open.",
+      "supports": "(a) 问的正是 n 个非平凡纽结之和的解结数是否至少为 n。"
+    },
+    {
+      "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+      "title": "K3: A New Problem List in Low-Dimensional Topology（Baykur、Kirby、Ruberman 主编，美国数学会，作者预印版），问题 1.80",
+      "year": 2026,
+      "quote": "Is unknotting number computable? Is there even an algorithm to decide whether a knot has unknotting number one?",
+      "supports": "解结数是否可计算仍是未解决问题。"
+    },
+    {
+      "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+      "title": "K3: A New Problem List in Low-Dimensional Topology（Baykur、Kirby、Ruberman 主编，美国数学会，作者预印版），第 1.11 节",
+      "year": 2026,
+      "quote": "Currently, we do not have an algorithm to compute unknotting number",
+      "supports": "没有算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.03502",
+      "title": "de Mesmay, Rieck, Sedgwick, Tancer: The unbearable hardness of unknotting (arXiv:1810.03502)",
+      "year": 2018,
+      "quote": "computing the unlinking number of a link",
+      "supports": "该摘要列为 NP 难的问题之一（链环情形）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.09861",
+      "title": "Lee: Computation of unknotting numbers (arXiv:2609.09861v2)",
+      "year": 2026,
+      "quote": "There is no known algorithm that computes the unknotting number of every knot",
+      "supports": "2026 年 9 月的现状；该文摘要称定出 2540 个素纽结的解结数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.10206",
+      "title": "Dai, Hayman, Juhász, Morellato（同上，引言）",
+      "year": 2026,
+      "quote": "out of the 249 prime knots with up to ten crossings, we do not know the unknotting number of ten.",
+      "supports": "连十个交叉以内的表至今也没有填满。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（math.GT，按日期）: unknotting number connected sum；unknotting number composite knots；unknotting number additivity；unknotting number algorithm；unknotting number lower bound summands（0 条）；unknotting number NP-hard；unknotting number 10 crossing knots Heegaard Floer",
+    "lit.py fetch: Annals 摘要页、Brittenham–Hermiller 两篇、Applebaum 等、Wang–Zhang、Ghanbarian–Jabuka、Lee、Dai 等、K3 问题集、维基百科 Unknotting number、Epoch 的问题说明",
+    "tinyfish（2024-01-01 之后）: unknotting number of connected sum of n nontrivial knots at least n Scharlemann generalization proved",
+    "tinyfish（research_paper，2025 年起）: Brittenham Hermiller connected sum of three knots unknotting number less than number of summands",
+    "tinyfish（2025-12-01 之后）: unknotting number connected sum of n nontrivial knots at least n Kirby 1.69(A) counterexample OR proof 2026",
+    "tinyfish（2025-06-01 之后）: is the unknotting number algorithmically computable decidability 2026"
+  ],
+  "notes": "整篇的部分解决只靠可加性一条撑着：它是原文明写的「另一个重要的问题」，也在题名里，原文末句说「对于一般情形所知甚少」，所以算原文自己提出的未决问题，不是背景或里程碑。原文没有单独写「尚未证明」的句子：可加性一条的 posed 抄原文提出这个问题的原句，末句「对于一般情形所知甚少」用在 n 个纽结一条，它对两个问题都适用。\n可加性记 solved 的依据：发表在评审刊物（Annals 2026），并有作者以外的后续工作当既成事实使用。K3 问题集（2026 年 4 月的预印版）写反例时还用「a recent preprint claims」，是在正式发表之前的措辞，它同时已不再把可加性列为未解决问题。反例的上界是显式的五次交叉变换，稿件附可运行的代码；我没有运行。\n基线：没有查到 2009 年 5 月以前的反例；原文提到的 Scharlemann 定理是成书前的，n 个相同纽结的结果也在成书前：反例论文的文献 [52] 是 Z. Yang，J. Knot Theory Ram. 17 (2008) 253–255，原文没有提（作者可能就是本文撰稿人杨志青，这是核查者自己的推断）。\n「n 个纽结」照字面若允许平凡结，答案显然是否定的；按文献通行的表述补上「非平凡」来判，这也与原文下一句讲两个非平凡纽结一致。\n计算一条记 unsolved 而不是 open_direction：原文要的是确定任意纽结的解结数，有没有算法是明确的是非问题，而且是文献里有名字的未决问题；math-103 的计算一条是已有算法、只嫌不实用，所以那条记 open_direction。无论怎么记，本篇整篇都是部分解决。\n原文说「数学家们只确定了交叉点数至多为 10 的纽结的解结数」，与文献不符：Owens 2005 年的摘要说当时只补全到九个交叉（arXiv:math/0506485），Dai 等人 2026 年仍说十个交叉以内有 10 个未知。这不影响判定。\nAI 相关：Dai 等人和 Applebaum 等人用机器学习找解结过程，反例本身由 Brittenham 与 Hermiller 用 SnapPy 做大规模计算找到，论文没有说用了 AI。Hom–Lidman–Park 的 AJM 稿件（preprint.press.jhu.edu）抓取返回 403，没有引用。"
+}

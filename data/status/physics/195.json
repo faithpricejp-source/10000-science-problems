@@ -1,0 +1,150 @@
+{
+  "id": "physics-195",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这是一篇方向性的综述，围绕四个总问（尺度、控制极限、信息处理极限、能量与信息的关系）建议了四块研究。里面点了具体对象、明说还不清楚的只有一件：固态量子器件中 1/f 低频噪声的根本机制。这件事至今没有弄清：磁通噪声被公认来自表面自旋，但自旋的身份和相互作用没有定论。其余都是没有完成判据的研究方向，进展很多，例如量子速度极限、低于阈值的量子纠错、信息热机和 Landauer 极限的实验验证。",
+  "subproblems": [
+    {
+      "name": "固态量子器件中 1/f 低频噪声的根本机制",
+      "statement": "1/f 低频噪声支配超导量子比特的退相干；它的微观起源是什么？原文认为机制不清楚，用脉冲和自旋回波压噪声就不算根本解决。",
+      "posed": "如 1/f 的低频噪音起着关键作用，其根本机制现在人们还极不清楚。",
+      "status": "unsolved",
+      "progress": "没有弄清。通行的模型是大量双态涨落子叠加出 1/f 谱；磁通噪声的共识到「来自器件表面的自旋」为止。2016 年有实验把吸附的氧分子认作主要来源，处理表面后噪声功率降到原来的五分之一以下；2026 年的第一性原理模拟与实验趋势一致。但 2023 年的论文仍说这些自旋是什么、怎样相互作用不清楚，2024 年的综述说研究了 50 年仍不清楚，2026 年 9 月的论文说微观理解仍不完整。"
+    },
+    {
+      "name": "人工制备、操控量子态和处理量子信息的尺度、精度与原理极限",
+      "statement": "原文的总问：能在多大的时空和能量尺度上制备、操纵量子态；控制的精度是多少，有没有原理性极限；用具体系统做逻辑门、存储、传输时是否也有原理极限。没有限定对象、尺度和精度，定不出完成的日子。",
+      "status": "open_direction",
+      "progress": "量子速度极限的理论已经系统化，给出任何量子系统演化快慢的原理性界限。规模化方面，2024 年超导量子处理器用 101 个比特做成低于阈值的表面码存储，逻辑比特寿命是最好物理比特的 2.4 倍。"
+    },
+    {
+      "name": "能量与信息的关系，能否靠提取信息改进人工系统的做功能力",
+      "statement": "原文的总问之四，对应第 4 节的 Landauer 原理、麦克斯韦妖和量子热机。范围是「各种人工系统」，没有给出判据。",
+      "status": "open_direction",
+      "progress": "原理上的肯定回答成书前就有（Bennett 对麦克斯韦妖的解释；原文作者小组 2006 年已提出超导电路里麦克斯韦妖辅助的循环，即参考文献 [5]）。成书后主要是实验：2015 年发表的胶体粒子实验测到擦除一比特的平均耗热在慢极限下达到 Landauer 界，2018 年布朗粒子信息热机的输出功达到广义第二定律的上限；2024 年的综述已转而研究这类热机的性能极限。"
+    },
+    {
+      "name": "量子纠缠与量子关联的关系（能隙、有限关联长度与长距离传输的矛盾）",
+      "statement": "数据总线要有能隙才稳定，但能隙使关联长度有限，看来与长距离传输矛盾；原文说纠缠与关联的关系是需要深入探讨的关键问题，没有给出具体命题。",
+      "status": "open_direction",
+      "progress": "有了成书后的定理：2012 年证明一维态的关联若按指数衰减，纠缠熵就服从面积律（有能隙的一维基态是成书前已证的特例）。这说明了关联长度对纠缠的限制，但没有、也谈不上把「两者的关系」整体做完。"
+    },
+    {
+      "name": "超导人工原子的理论问题（平面超导电势分布的量子化及向经典过渡、半经典效应对纠缠的影响）",
+      "statement": "原文说有诸多理论问题有待进一步探讨，以这两项为例，没有给出可判定的命题。",
+      "status": "open_direction",
+      "progress": "这两项没有查到直接对应的综述结论。超导电路与各种玻色子模式的耦合本身已发展成成熟的混合量子系统领域（2020 年综述）。"
+    }
+  ],
+  "frontier": "（1）1/f 噪声：共识到「磁通噪声来自表面自旋」，吸附氧分子是最受支持的候选，处理表面可把噪声功率降到五分之一以下，完整的微观理论还没有。（2）控制与信息处理的极限：量子速度极限已有系统理论；2024 年 101 比特的表面码存储低于纠错阈值，逻辑寿命是最好物理比特的 2.4 倍。（3）能量与信息：Landauer 界和信息热机的上限都在胶体粒子实验中达到。（4）纠缠与关联：一维情形下，关联指数衰减推出纠缠熵面积律。（5）人工原子与机械振子的强耦合：2010 年首次在约 6 GHz 的机械振子上实现，现在是「量子声学」领域。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2401.11989",
+      "title": "Falci, Hakonen, Paladino: 1/f noise in quantum nanoscience（综述）",
+      "year": 2024,
+      "quote": "In spite of 50 years of investigations, the origin of flux noise in SQUIDs is still poorly understood.",
+      "supports": "2024 年综述：研究了 50 年，磁通噪声的起源仍不清楚。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2401.11989",
+      "title": "Falci, Hakonen, Paladino: 1/f noise in quantum nanoscience（综述）",
+      "year": 2024,
+      "quote": "the problem is still unsolved for the majority of physical systems.",
+      "supports": "同一综述：除金属和自旋玻璃有一些理解外，1/f 噪声机制在多数物理系统中仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.07804",
+      "title": "Rower et al.: Evolution of 1/f Flux Noise in Superconducting Qubits with Weak Magnetic Fields (Phys. Rev. Lett. 130, 220602)",
+      "year": 2023,
+      "quote": "Though a consensus has emerged attributing flux noise to surface spins, their identity and interaction mechanisms remain unclear, prompting further study.",
+      "supports": "共识只到「磁通噪声来自表面自旋」，自旋是什么、怎样相互作用仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.00877",
+      "title": "Kumar et al.: Origin and Suppression of 1/f Magnetic Flux Noise (Phys. Rev. Applied 6, 041001)",
+      "year": 2016,
+      "quote": "We observe a suppression of static spin susceptibility by more than an order of magnitude and a suppression of $1/f$ magnetic flux noise power spectral density by more than a factor of 5.",
+      "supports": "把吸附氧分子认作主要来源，处理表面后磁通噪声功率谱降到原来的五分之一以下。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.01175",
+      "title": "Ateshian et al.: Temperature and Magnetic-Field Dependence of Energy Relaxation in a Fluxonium Qubit",
+      "year": 2025,
+      "quote": "our understanding of the defect origins and noise mechanisms remains incomplete",
+      "supports": "2025 年的实验论文仍说缺陷起源和噪声机制没有完全弄清。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.09471",
+      "title": "Ray et al.: Field-Dependent Qubit Flux Noise Simulated from Materials-Specific Disordered Exchange Interactions",
+      "year": 2026,
+      "quote": "Calculated trends agree with experiment, demonstrating that a surface harboring paramagnetic adsorbates arranged with materials-specific disorder and interactions captures the various properties of magnetic flux noise observed in superconducting circuits.",
+      "supports": "2026 年从第一性原理出发的氧分子吸附层模拟，趋势与实验一致，支持吸附自旋的解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.03059",
+      "title": "Kruti, Riwar: Flux noise without flux tunability in superconducting qubits",
+      "year": 2026,
+      "quote": "However, our microscopic understanding remains incomplete, and basic effects like Faraday's law of induction have only very recently come into focus.",
+      "supports": "2026 年 9 月：磁通噪声的微观理解仍不完整。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.08023",
+      "title": "Deffner, Campbell: Quantum speed limits: from Heisenberg's uncertainty principle to optimal quantum control（综述，J. Phys. A 50, 453001）",
+      "year": 2017,
+      "quote": "In its modern formulation, the uncertainty relation is understood as setting a fundamental bound on how fast any quantum system can evolve.",
+      "supports": "量子速度极限给出演化快慢的原理性界限，是「控制有没有原理极限」的一部分答案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.13687",
+      "title": "Google Quantum AI: Quantum error correction below the surface code threshold (Nature 638, 920)",
+      "year": 2024,
+      "quote": "culminating in a 101-qubit distance-7 code with 0.143% $\\pm$ 0.003% error per cycle of error correction. This logical memory is also beyond break-even, exceeding its best physical qubit's lifetime by a factor of 2.4 $\\pm$ 0.3.",
+      "supports": "超导量子比特集成后，纠错使逻辑比特的寿命超过最好的物理比特。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.17860",
+      "title": "du Buisson, Sivak, Bechhoefer: Performance limits of information engines（综述，Adv. Phys. X 9, 2352112）",
+      "year": 2024,
+      "quote": "Much of the previous work on such engines aimed to show that accounting for information-processing costs can reconcile the observed motion with the second law of thermodynamics.",
+      "supports": "信息热机的实验综述：靠测量和反馈提取能量，计入信息处理代价后与第二定律一致。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.01868",
+      "title": "Paneru et al.: Lossless Brownian information engine (Phys. Rev. Lett. 120, 020601)",
+      "year": 2018,
+      "quote": "We show that the work produced by the engine achieves a bound set by a generalized second law of thermodynamics",
+      "supports": "布朗粒子信息热机输出的功达到广义第二定律给的上限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.06537",
+      "title": "Bérut, Petrosyan, Ciliberto: Information and thermodynamics: Experimental verification of Landauer's erasure principle",
+      "year": 2015,
+      "quote": "we establish that in the limit of long erasure cycles the mean dissipated heat saturates at the Landauer bound",
+      "supports": "擦除一比特的平均耗热在慢极限下达到 Landauer 界，实验验证了原文所说的物理极限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.2947",
+      "title": "Brandão, Horodecki: Exponential Decay of Correlations Implies Area Law (Commun. Math. Phys. 333, 761)",
+      "year": 2012,
+      "quote": "We prove that a finite correlation length, i.e. exponential decay of correlations, implies an area law for the entanglement entropy of quantum states defined on a line.",
+      "supports": "一维情形：关联长度有限就推出纠缠熵的面积律，是纠缠与关联关系上的一条定理。"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10231749",
+      "title": "Clerk, Lehnert, Bertet, Petta, Nakamura: Hybrid quantum systems with circuit quantum electrodynamics（综述，Nature Physics 16, 257）",
+      "year": 2020,
+      "quote": "strong, resonant piezoelectric coupling to a tunable superconduct- ing qubit26. This seminal result spawned a new field of quantum",
+      "supports": "别的小组的综述把 6 GHz 振子与超导量子比特的强共振耦合当作既成事实，称它开出了量子声学这一领域（引文跨行处的连字符是 PDF 断行）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: 1/f noise superconducting qubits origin review / flux noise origin superconducting qubit adsorbed / microscopic origin 1/f flux noise（按日期排序，查 2024–2026 年）",
+    "lit.py fetch: 2401.11989（2024 年综述，PDF 与 ar5iv）",
+    "lit.py arxiv: quantum speed limits control review / information engine review thermodynamics feedback / thermodynamics of information experimental Maxwell demon superconducting / Landauer principle experimental verification",
+    "lit.py arxiv: area law from exponential decay of correlations / --id 2408.13687 / circuit quantum acoustodynamics review",
+    "tinyfish（research_paper，2024 年起）: microscopic origin of 1/f flux noise charge noise superconducting qubits remains unknown review"
+  ],
+  "notes": "判法：整篇的「未解决」只靠 1/f 噪声一条撑着。它有限定的对象（固态、超导量子器件里的 1/f 噪声），原文明说根本机制「极不清楚」，所以记 unsolved；若认为「弄清机制」定不出完成的日子而改判 open_direction，则五条全是方向，整篇变成 open_direction、kind 改 direction。证据集中在磁通噪声，原文举的例子是 NEC 的电荷量子比特；电荷噪声只有 2024 年综述里「多数物理系统仍未解决」的概括，没有单独核查。四个总问是题目直接问的，不是单纯引言，所以列成两条方向性子问题；其中「可否通过信息的提取改进做功能力」单看有肯定答案，但原理性答案在成书前，原文第 4 节也没有说它尚未做到，没有记 solved。没有单列的句子：「对噪音源的结构和起源不甚清楚」是 1/f 一条的重复；「一旦能够实现各种玻色子模式与超导人工原子的强耦合」是条件句，后来的结果写进 frontier；「多量子比特集成后相干性更脆弱，对理论和实验提出挑战」是背景；反馈控制的困难原文只讨论了一种可能的办法，没有提出命题；黑洞信息损失、「为什么观察到的宇宙是经典的」「量子力学会不会是更精确理论的极限」是文末引申到量子引力的大问题，与题目的量子态操纵没有直接关系，没有单列，这两问至今也没有公认答案（凭一般了解，未查）。面积律定理里「有能隙的一维基态」的特例是 Hastings 2007 年的结果（年份凭记忆），属基线。参考文献 [5] 的内容（超导电路里麦克斯韦妖辅助的循环）是凭记忆写的，没有重读。本篇与 physics-196 出自同一作者，内容大量重叠。"
+}

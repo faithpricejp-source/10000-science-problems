@@ -1,0 +1,146 @@
+{
+  "id": "physics-227",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "铝-26 是一种半衰期约 72 万年的放射性核素，卫星测到银河系里弥漫着它衰变发出的 1809 keV γ 射线，说明不断有新的铝-26 被造出来。原文问：这么多铝-26 是哪类天体造的？并说当时的恒星、新星、超新星模型几乎都解释不了。今天的通行说法是大质量恒星（星风和超新星爆发）为主，但它的主要观测依据在成书前（1999 年、2006 年）就已发表。成书后，按这个说法算总量仍要求偏高的恒星形成率；2024 年和 2026 年的两项研究反而认为新星可能贡献了大半。来源如何分摊没有定论，所以记未解决。",
+  "frontier": "（1）谁是主要来源：2026 年的核物理论文仍写「大质量恒星是银河系铝-26 的主要来源」。（2）能不能算出总量：2023 年的银河系模型可以解释卫星测到的分布，对应铝-26 总量 1.2–2.4 倍太阳质量，但要求每年形成 4–8 倍太阳质量的恒星；2026 年 10 月的一篇预印本把这称为偏高的恒星形成率，并指出模型给出的铁-60 与铝-26 之比也偏高。（3）新星的份额：较早的研究认为可以忽略或不到 10%；2024 年的化学演化模型却得出约 75% 来自新星；2026 年 10 月的预印本分析 20 年的 INTEGRAL 卫星数据，基准拟合给出 77–84%，但作者自己说下限很依赖假设，在有的假设下几乎不需要新星。（4）核反应数据：中国锦屏地下实验室完整测量了镁-25 俘获质子生成铝-26 的 92、130、189 keV 三个共振，得到的反应率在 0.07–0.09 GK 附近比意大利地下实验室（LUNA）的高 32–39%；2021 年综述说，几个影响大质量恒星产量的关键反应，此前估计的典型误差是两倍。（5）下一代 MeV 望远镜有望直接认出单颗大质量恒星的贡献。",
+  "subproblems": [
+    {
+      "name": "银河系铝-26 的来源",
+      "statement": "银河系星际空间里的大量铝-26 由哪类天体产生，模型能否解释观测到的量？",
+      "posed": "人们迄今所建立的各种天体(包括新星和超新星)物理模型几乎都无法解释星际空间中大量  ${}^{26}Al$  的起源",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：大质量恒星的星风和超新星为主，1999 年 γ 射线分布与大质量恒星的分布对上，2006 年测到来源随银河系一起转动。成书后定量上仍对不拢：只算大质量恒星需要偏高的恒星形成率，2024 年和 2026 年的两项研究主张新星占大半，后者自己说结论依赖假设。"
+    },
+    {
+      "name": "产生和摧毁铝-26 的低能核反应数据",
+      "statement": "在远低于库仑势垒的能区测量产生和摧毁铝-26 基态及同核异能态的反应截面。",
+      "status": "open_direction",
+      "progress": "没有说测到哪些反应、多高精度算完成。主要的产生反应已在地下实验室直接测到 92 keV 共振，但两家的反应率相差三成多；影响大质量恒星产量的几个关键反应（包括破坏铝-26 的中子反应），典型误差曾估为两倍。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/astro-ph/9902281",
+      "title": "Knödlseder: On the Origin of Galactic 26Al（arXiv 摘要）",
+      "year": 1999,
+      "quote": "This strongly suggests that these stars are also the dominant source of galactic 26Al, making Wolf-Rayet stars and/or core collapse supernovae the primary candidates.",
+      "supports": "成书前的基线：1999 年已主张大质量恒星为主要来源。"
+    },
+    {
+      "url": "https://arxiv.org/abs/astro-ph/0601015",
+      "title": "Diehl 等: Radioactive 26Al and massive stars in the Galaxy（Nature 2006，arXiv 摘要）",
+      "year": 2006,
+      "quote": "This led to the conclusion1 that massive stars throughout the Galaxy dominate the production of 26Al.",
+      "supports": "成书前的基线：大质量恒星为主已被当作结论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/astro-ph/0601015",
+      "title": "Diehl 等: Radioactive 26Al and massive stars in the Galaxy（Nature 2006，arXiv 摘要）",
+      "year": 2006,
+      "quote": "which demonstrate that the 26Al source regions corotate with the Galaxy, supporting its Galaxy-wide origin. We determine a present-day equilibrium mass of 2.8 (+/-0.8) M_sol of 26Al.",
+      "supports": "来源随银河系转动，总量约 2.8 倍太阳质量。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/3/70",
+      "title": "Battino 等: The Impact of Recent LUNA Measurements of NeNa Reactions on 26Al Stellar Nucleosynthesis（Universe 2026）",
+      "year": 2026,
+      "quote": "Massive stars are the dominant source of 26Al in the Galaxy",
+      "supports": "通行说法至今仍是大质量恒星为主。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.10192",
+      "title": "Siegert 等: Galactic Population Synthesis of Radioactive Nucleosynthesis Ejecta（A&A 2023，arXiv 摘要）",
+      "year": 2023,
+      "quote": "can be explained by a Galaxy-wide population synthesis model with a star formation rate of $4$-$8\\,\\mathrm{M_{\\odot}\\,yr^{-1}}$",
+      "supports": "模型能解释分布，但要求这样的恒星形成率。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.10192",
+      "title": "Siegert 等: Galactic Population Synthesis of Radioactive Nucleosynthesis Ejecta（A&A 2023，arXiv 摘要）",
+      "year": 2023,
+      "quote": "with quasi-persistent $^{26}$Al and $^{60}$Fe masses of $1.2$-$2.4\\,\\mathrm{M_{\\odot}}$ and $1$-$6\\,\\mathrm{M_{\\odot}}$, respectively",
+      "supports": "铝-26 总量的模型值。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.16765",
+      "title": "Vasini 等: Tracing the Milky Way spiral arms with 26Al（arXiv 摘要）",
+      "year": 2024,
+      "quote": "We conclude that novae cannot be neglected as $^{26}$Al producers since the observations can only be reproduced by including their contribution.",
+      "supports": "2024 年的模型主张新星贡献不可忽略（同一摘要给出约 75%）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.16765",
+      "title": "Vasini 等: Tracing the Milky Way spiral arms with 26Al（arXiv 摘要）",
+      "year": 2024,
+      "quote": "we find that $\\sim$75% of the $^{26}$Al is produced by novae and the $\\sim$25% by massive stars",
+      "supports": "2024 年模型给出的份额。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv 摘要）",
+      "year": 2026,
+      "quote": "only match the observational constraints with an enhanced star formation rate (SFR) of >5 Msun/yr",
+      "supports": "只算大质量恒星时需要偏高的恒星形成率。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv 摘要）",
+      "year": 2026,
+      "quote": "However, previous studies suggest their contribution is negligible or < 10%.",
+      "supports": "较早研究认为新星贡献很小，说法不一。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv 摘要）",
+      "year": 2026,
+      "quote": "all tested source models prefer substantial nova contributions, with best-fit fractions of 77-84%",
+      "supports": "基准拟合给出新星占 77–84%。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv PDF）",
+      "year": 2026,
+      "quote": "Under some tested assumptions, little or no nova contribution is permitted at the 2σ level.",
+      "supports": "作者自己说明结论依赖假设。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv 摘要）",
+      "year": 2026,
+      "quote": "next generation MeV telescopes can potentially identify individual massive stars, such as Gamma-2-Velorum",
+      "supports": "下一代望远镜可能认出单颗恒星的贡献。"
+    },
+    {
+      "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.107.065801",
+      "title": "Zhang 等: Updated reaction rate of 25Mg(p,γ)26Al and its astrophysical implication（PRC 2023，摘要页）",
+      "year": 2023,
+      "quote": "reaction rate is (32–39)% higher than that obtained at the Laboratory for Underground Nuclear Astrophysics around 0.07–0.09 GK, mainly due to the 32% enhancement of the 92-keV resonance strength",
+      "supports": "锦屏实验的反应率与 LUNA 的差别。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2109.08558",
+      "title": "Diehl 等: The Radioactive Nuclei 26Al and 60Fe in the Cosmos and in the Solar System（PASA 2021，综述，全文）",
+      "year": 2021,
+      "quote": "who estimate a typical reaction-rate uncertainty of a factor two",
+      "supports": "影响大质量恒星铝-26 产量的关键反应，典型误差为两倍（Iliadis 等 2011 年的估计）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34259",
+      "title": "Zimmerer 等: Contributions of massive stars and classical novae to Galactic 26Al（arXiv 摘要）",
+      "year": 2026,
+      "quote": "Stellar evolution models in combination with Galactic Chemical Evolution (GCE) models tend to over-predict the 60Fe/26Al ratio.",
+      "supports": "模型给出的铁-60 与铝-26 之比偏高。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Galactic 26Al massive stars INTEGRAL；26Al origin Galaxy（按日期）；26Al novae contribution（按日期）；26Al Wolf-Rayet stellar yields；radioactive nuclei 26Al 60Fe cosmos solar system review；population synthesis radioactive ejecta Galactic Siegert；--id astro-ph/0601015；25Mg 26Al underground cross section（0 条）",
+    "lit.py fetch: arXiv PDF 2610.34259；ar5iv 2109.08558；mdpi 2218-1997/12/3/70；PRC 107.065801 摘要页；aanda.org 与 sciencedirect（S2095927321006745）被拦，没读到",
+    "tinyfish（research_paper，2021 年起）: origin of Galactic 26Al 1.809 MeV sources massive stars winds supernovae novae still uncertain review COSI",
+    "tinyfish（research_paper，2010 年起）: 25Mg(p,gamma)26Al 92 keV resonance direct measurement underground LUNA JUNA",
+    "lit.py wiki: Aluminium-26（未引用）；中文「铝-26」只有铝的同位素条目"
+  ],
+  "notes": "成书前已有通行答案的一类：原文写「至今仍是个未解之谜」，而「大质量恒星为主」的关键工作在 1999 年（COMPTEL 天图与大质量恒星示踪物的对应）和 2006 年 1 月（INTEGRAL，Nature）就已发表，原文参考文献只列到 1995 年。若按今天有没有公认答案判，来源这一条是 solved、整篇会变成 partially_solved；但这样判也不稳：2024 年 Vasini 等和 2026 年 10 月的预印本重新主张新星占大半，规程对「新结果重新打开通行答案」的要求是按说法不一处理。2026 年那篇是两个月前的预印本，Vasini 也在作者之列，两项研究不完全独立，没有查到同行回应。原文的疑难有两层：谁是来源、模型能否算出总量；后一层成书后也没有闭合，这是记 unsolved 的主要理由。核反应数据是解释来源的手段，原文说「需要深入研究」「实验数据十分缺乏」，没有说测到什么程度算完成，记方向，不影响整篇状态。锦屏实验的作者里有本文作者柳卫平（W. P. Liu），是作者一方的结果。没有单列的：早期太阳系的铝-26 是历史背景；对流理论、同核异能态、电子屏蔽是模型误差的来源。"
+}

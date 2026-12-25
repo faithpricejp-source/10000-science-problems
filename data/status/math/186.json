@@ -1,0 +1,47 @@
+{
+  "id": "math-186",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "统计学里，一种估计方法如果「数据越多越接近真值」，就叫相合。直觉上，再补做一批试验，合起来的估计应当仍然相合。原文说这件事对常用的估计方法大多只停留在直觉上，并提出一个具体猜想：在线性回归里，用一大类叫 M 估计的方法，如果原来 n 次试验的估计相合，那么把同样的试验条件重复一遍，用全部 2n 次数据得到的估计也相合。没有查到成书后有人证明或推翻这个猜想，甚至没有查到直接讨论它的论文。成书前已有几篇论文研究 M 估计相合的充分必要条件，这正是原文说的难点，但关键的一篇今天没有读到正文，所以这条判定把握不大。",
+  "subproblems": [
+    {
+      "name": "总猜想：增加样本后保持渐近性质",
+      "statement": "若估计量 θ̂_n(X_1,…,X_n) 具有某种渐近性质（如相合性、渐近正态性），新增 m_n≥1 个样本（m_n 对 n 不减，新样本与原样本独立同分布，也可不同分布）后，θ̂_N（N=n+m_n）也具有相同的渐近性质。",
+      "posed": "这种结论目前绝大部分还是停留在直观上或猜测，除少数几个估计量外",
+      "status": "unsolved",
+      "progress": "没有查到以这个形式讨论它的文献。原文没有写明估计量的范围和不同分布时的条件，表述本身不完整（见 notes）。"
+    },
+    {
+      "name": "M 估计的猜想：重复设计后保持相合性",
+      "statement": "线性模型 Y_i=x_i'β_0+ε_i（误差独立同分布），ρ 为凸函数且 ρ(±∞)=∞。取 x_{n+j}=x_j（1≤j≤n）、N=2n，若 M 估计 β̂_n 相合，则用全部 2n 个数据的 M 估计 β̂_N 也相合。",
+      "posed": "这一结论目前除对最小二乘估计  $(\\rho(x)=x^{2})$  有所证明外, 对其他的 M 估计还未见任何进展.",
+      "status": "unsolved",
+      "progress": "没有查到成书后的证明或反例。原文指出的难点是相合性的充分必要条件，这方面成书前已有工作：陈希孺、赵林城、吴月华 1993 年在一些情形下证明了关于最小一乘估计相合条件的一个猜想；Bai–Wu 1997 年、Liese–Vajda 1995 和 2000 年的论文题名就是相合的必要条件或充分必要条件（只见到题录和检索摘录）。成书后见到的多是充分条件的改进，例如 2015 年王星惠、胡舒合放宽了强相合的条件。"
+    }
+  ],
+  "frontier": "没有查到直接的进展。相关的只有相合条件的研究：（1）成书前，最小一乘估计在一些情形下的相合条件已证（1993 年）。（2）2015 年的预印本把凸 ρ 的 M 估计强相合的一个已知充分条件放宽，去掉了一项矩条件；充分条件的改进不能直接给出原猜想，因为原猜想要从「相合」反推设计点的性质。（3）2024–2026 年检索到的 M 估计论文讨论高维、最优损失函数等问题，没有触及这个猜想。",
+  "evidence": [
+    {
+      "url": "https://www3.stat.sinica.edu.tw/statistica/j3n1/j3n12/j3n12.htm",
+      "title": "Chen, Zhao, Wu: On conditions of consistency of ML1N estimates (Statistica Sinica 3, 1993，摘要页)",
+      "year": 1993,
+      "quote": "Chen and Wu (1992) proposed a conjecture on the consistency of the Minimum L1-Norm (ML1N) estimator in linear regression mode ls. Here we prove two theorems showing that the conjecture is true under some circumstances.",
+      "supports": "成书前的基线：最小一乘估计的相合条件只在一些情形下弄清。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1505.07178",
+      "title": "Wang, Hu: A note on the strong consistency of M-estimates in linear models (arXiv:1505.07178)",
+      "year": 2015,
+      "quote": "In Theorem A, E|ψ(e1 )|q < ∞ for some q > 1 is needed for the case δ = 1. Theorem 1 is obtained without the condition E|ψ(e1 )|q < ∞ for some q > 1 in the case δ = 1.",
+      "supports": "成书后的相关工作：凸 ρ 的 M 估计强相合的充分条件被放宽；没有给出必要条件。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: M-estimator consistency necessary sufficient linear model；consistency M-estimates regression linear model（按日期，查 2026 年）；minimum L1-norm estimates consistency linear",
+    "lit.py search 三次（OpenAlex 限流，退到 Crossref）：M 估计弱相合的充要条件；同题 2009 年起；Bai–Wu 1997 年题名",
+    "tinyfish 6 次：M 估计弱相合充要条件；增加或重复观测后相合性能否保持、反例（2009 年起）；中文「崔恒建 M估计 相合性 充分必要条件」；最小一乘估计的必要条件；2020 年起固定设计 M 估计相合（查 2024–2026 年进展）；Chen–Zhao–Wu 1993 年论文"
+  ],
+  "notes": "没有找到 2019 年以后直接谈这个猜想的来源，所以 confidence 记 low；「没有查到」只限于以上检索。\n阅读接口额度用完，没读到的关键来源：Liese–Vajda「Necessary and sufficient conditions for consistency of M-estimates in regression models with general errors」（sciencedirect S0378375899002189，2000 年）、Liese–Vajda 1995 年 Metrika 论文（BF01894328）、Bai–Wu 1997 年（S0167715296001824）、「A Note on the Consistency of M-Estimates in Linear Models」（978-1-4615-7909-0_41）、Wu 2007 年 Ann. Statist. 论文。\n基线疑点：如果这些论文在某类 ρ 和误差分布下证明了相合等价于 (X_n'X_n)^{-1}→0，那么重复设计只把矩阵乘以 2，该类情形下 M 估计的猜想在成书前就能推出；这是核查者自己的推断，未经人核对，没有据此改档。若补读后确认，这条属于「成书前已有（部分）答案」，按规程仍记 unsolved，整篇不变；若按今天有没有公认答案判，可能是部分解决。\n第二条在 p=1 时似乎很容易：后 n 个数据的估计与 β̂_n 同分布，因而也相合，而两个一元凸函数之和的极小点落在两者的极小点之间；p≥2 时这个论证用不上。这是核查者自己的推断，未经人核对，没有据此改档。\n总猜想单列的理由：原文用「猜想」二字把它单独写成命题，并说大部分估计量没有证明，不只是引言；若把它并入 M 估计那一条，整篇仍是 unsolved。"
+}

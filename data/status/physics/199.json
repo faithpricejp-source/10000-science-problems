@@ -1,0 +1,150 @@
+{
+  "id": "physics-199",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文提出三件事：能不能用量子纠缠建立一套通用的量子相变理论，能不能找到一个纠缠量来给相变分类，以及怎样在实验上测到纠缠、用它来探测拓扑相变。三件都没有说清做到什么程度算完成，所以按研究方向记。成书后进展不小：一维有能隙的物态已有分类办法，其中纠缠谱起了关键作用；冷原子和量子处理器上已经直接测到了纠缠熵，包括拓扑纠缠熵。但也证明了纠缠谱会误判相变，拓扑纠缠熵也不完全通用；在真实材料里，还没有办法测量拓扑纠缠。",
+  "frontier": "（1）分类：Pollmann 等 2009 年 10 月贴出、2010 年发表的论文证明，自旋 1 链的 Haldane 相可以用纠缠谱的二重简并来识别，并提出用它给一维有能隙的物态分类；Chen、Gu、Wen 2010 年贴出、2011 年发表，按短程关联态之间的局域幺正等价关系给一维有能隙的自旋系统做了分类。（2）反面结果：Chandran 等 2014 年证明，纠缠谱在同一个相内部也会出现类似相变的突变，所以它和 Rényi 熵有时会完全误导。Kim 等 2023 年指出拓扑纠缠熵也不是真正通用的，同一个相里的两个态数值可以不同，同时证明理论预言值是它的下限，并据此给出一个更稳的定义。（3）实验测量：Islam 等 2015 年用光晶格里的冷原子直接测到 Rényi 纠缠熵；Satzinger 等 2021 年在超导量子处理器上制备环面码基态，测到的拓扑纠缠熵接近理论值 ln 2。（4）真实材料：现在能用的主要是「纠缠见证」，从磁化率或中子散射数据推断有没有纠缠。2026 年发表的工作在一种重费米子材料的量子临界点附近，测到量子 Fisher 信息随降温增加近 40 倍，显示多体纠缠很强。但 2024 年的综述说，对拓扑有序态（如量子自旋液体），目前还没有已知的办法从实验上测量其拓扑纠缠。（5）多体纠缠的度量：两体以上的可分性和纠缠有多种定义和度量，有的量一超过两个子系统就难以计算；2026 年的工作还在讨论怎样从实验能得到的整数阶 Rényi 熵推出真正想要的 von Neumann 熵。",
+  "subproblems": [
+    {
+      "name": "问题 1：纠缠刻画量子相变的普适性理论",
+      "statement": "建立一套以纠缠为基础、普遍适用的量子相变理论；其障碍之一是高维和多体纠缠没有公认的定义和易算的方法。",
+      "posed": "所以建立一个量子相变与纠缠的普适性理论有很大的挑战性",
+      "status": "open_direction",
+      "progress": "没有形成统一理论，原文也没有说怎样算建成。多体纠缠仍是多种定义并存，Rényi 熵与 von Neumann 熵的换算也有原理上的障碍。"
+    },
+    {
+      "name": "问题 2：用纠缠给相变分类",
+      "statement": "找一个描述纠缠的量，使它的度量（极大值、临界指数等）能对各种相变做出合适的分类。",
+      "posed": "但是还没有找到一个描述纠缠的量，使其度量(如极大值、临界指数等)能够对相变做出合适的分类",
+      "status": "open_direction",
+      "progress": "原文没有限定哪些相变、什么算「合适」。一维有能隙的相已能分类，纠缠谱是其中的工具；但 2014 年已证明纠缠谱和 Rényi 熵在一般情形下会误判，没有找到一个通用的量。"
+    },
+    {
+      "name": "问题 3：测量纠缠并用来探测拓扑相变",
+      "statement": "让凝聚态系统里的纠缠能在实验上测量，并克服它在探测拓扑相变上的局限。",
+      "posed": "纠缠本身仍很难进行实验测量，其在探测拓扑相变上仍有相当的局限性",
+      "status": "open_direction",
+      "progress": "原文说的是「很难」和「局限」，没有给出要做到的程度。人工量子系统里已直接测到纠缠熵（2015 年）和拓扑纠缠熵（2021 年）；真实材料里只能用见证量推断纠缠，拓扑纠缠还测不了。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0910.1811",
+      "title": "Pollmann, Berg, Turner, Oshikawa: Entanglement spectrum of a topological phase in one dimension（Phys. Rev. B 81, 064439；arXiv 摘要 v2）",
+      "year": 2010,
+      "quote": "We show that the Haldane phase of S=1 chains is characterized by a double degeneracy of the entanglement spectrum.",
+      "supports": "用纠缠谱识别一维拓扑相。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0910.1811",
+      "title": "Pollmann, Berg, Turner, Oshikawa: Entanglement spectrum of a topological phase in one dimension（Phys. Rev. B 81, 064439；arXiv 摘要 v2）",
+      "year": 2010,
+      "quote": "More generally, these results offer a scheme to classify gapped phases of one dimensional systems.",
+      "supports": "提出一维有能隙物态的分类方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1008.3745",
+      "title": "Chen, Gu, Wen: Classification of Gapped Symmetric Phases in 1D Spin Systems（Phys. Rev. B 83, 035107, 2011；arXiv 摘要）",
+      "year": 2010,
+      "quote": "Based on the local unitary equivalence relation between short-range correlated states in the same phase, we classify possible quantum phases for 1D matrix product states, which represent well the class of 1D gapped ground states.",
+      "supports": "一维有能隙自旋系统的分类。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1311.2946",
+      "title": "Chandran, Khemani, Sondhi: How universal is the entanglement spectrum?（Phys. Rev. Lett. 113, 060501；arXiv 摘要）",
+      "year": 2014,
+      "quote": "For broken symmetry problems, this implies that the ES and the Renyi entropies can mislead entirely, while for quantum Hall systems the ES has much less universal content than assumed to date.",
+      "supports": "纠缠谱和 Rényi 熵不能普遍地标记相。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.00689",
+      "title": "Kim, Levin, Lin, Ranard, Shi: Universal lower bound on topological entanglement entropy（Phys. Rev. Lett. 131, 166601；arXiv 摘要）",
+      "year": 2023,
+      "quote": "However, the TEE is not truly universal: it can differ even for two states related by constant-depth circuits, which are necessarily in the same phase.",
+      "supports": "拓扑纠缠熵的局限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.00689",
+      "title": "Kim, Levin, Lin, Ranard, Shi: Universal lower bound on topological entanglement entropy（Phys. Rev. Lett. 131, 166601；arXiv 摘要）",
+      "year": 2023,
+      "quote": "thus the value predicted by the anyon theory provides a universal lower bound. This observation also leads to a definition of TEE that is invariant under constant-depth quantum circuits.",
+      "supports": "下限定理和更稳的定义。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1509.01160",
+      "title": "Islam 等: Measuring entanglement entropy through the interference of quantum many-body twins（Nature 528, 77；arXiv 摘要）",
+      "year": 2015,
+      "quote": "This enables us to directly measure quantum purity, Renyi entanglement entropy, and mutual information.",
+      "supports": "冷原子中直接测量纠缠熵。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.01180",
+      "title": "Satzinger 等: Realizing topologically ordered states on a quantum processor（arXiv 摘要）",
+      "year": 2021,
+      "quote": "We measure a topological entanglement entropy near the expected value of $\\ln2$",
+      "supports": "量子处理器上测到拓扑纠缠熵。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.10899",
+      "title": "Laurell, Scheie, Dagotto, Tennant: Witnessing Entanglement and Quantum Correlations in Condensed Matter: A Review",
+      "year": 2024,
+      "quote": "Although there currently is no known way to ex- perimentally measure the topological entanglement in such states, it is a worthy goal to pursue",
+      "supports": "综述：真实材料里的拓扑纠缠还没有测量办法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.10899",
+      "title": "Laurell, Scheie, Dagotto, Tennant: Witnessing Entanglement and Quantum Correlations in Condensed Matter: A Review（arXiv 摘要）",
+      "year": 2024,
+      "quote": "Particular emphasis is placed on quantities accessible to collective measurements, including by susceptibility and spectroscopic techniques.",
+      "supports": "材料里用磁化率和谱学做纠缠见证。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03298-0",
+      "title": "Mazza 等: Quantum Fisher information in a strange metal（Nature Physics）",
+      "year": 2026,
+      "quote": "We find that the associated quantum Fisher information increases strongly and without a characteristic scale as the strange metal forms with decreasing temperature. This provides evidence for a quantum state with high multipartite entanglement",
+      "supports": "真实材料量子临界点附近的多体纠缠证据。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41567-026-03298-0",
+      "title": "Mazza 等: Quantum Fisher information in a strange metal（Nature Physics）",
+      "year": 2026,
+      "quote": "shows a pronounced increase with decreasing temperature, by almost a factor of 40 when cooling from 10 K to 60 mK (Fig. 3), indicating that entanglement is building up as the Kondo destruction QCP is approached.",
+      "supports": "增加近 40 倍。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2409.04566",
+      "title": "Horodecki, Rudnicki, Życzkowski: Multipartite entanglement（综述）",
+      "year": 2024,
+      "quote": "For a larger number of subsystem this calculation becomes NP-hard [73].",
+      "supports": "多体情形下 Schmidt 秩这类量难以计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.04566",
+      "title": "Horodecki, Rudnicki, Życzkowski: Multipartite entanglement（综述，arXiv 摘要）",
+      "year": 2024,
+      "quote": "we review mathematically rigorous definitions of separability and entanglement between several subsystems, as well as their transformations and measures.",
+      "supports": "多体情形下的可分性、纠缠有多种定义和度量，需要专门综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.30386",
+      "title": "Raj, Vijay, Jiang, Nie: Rényi Phase Transitions and Analytic Continuation to the von Neumann Entropy（arXiv 摘要）",
+      "year": 2026,
+      "quote": "yet experiments and numerics often provide direct access only to integer Rényi entropies.",
+      "supports": "2026 年仍在处理的测量与换算问题。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id / fetch（arXiv 摘要页）：1509.01160、2104.01180、2104.04119、0910.1811、1008.3745、2302.00689、0811.3127、1311.2946、2609.30386、2602.16597、2405.10899、2409.04566（后两篇并读 PDF）",
+    "tinyfish（research_paper，2024 年起）: review entanglement in quantum phase transitions classification multipartite entanglement measure universal open questions",
+    "tinyfish（research_paper，2021 年起）: measurement of topological entanglement entropy experiment quantum processor or solid state material entanglement witness neutron scattering 2025 2026",
+    "tinyfish（research_paper，2023 年起）: entanglement entropy detects quantum phase transitions limitations topological entanglement entropy spurious classification of phases entanglement review 2024 2025 2026 many-body",
+    "lit.py fetch: nature.com/articles/s41567-026-03298-0（直连 503，经阅读接口读到全文）",
+    "arXiv API 中途限流（429），部分编号改用摘要页读取",
+    "lit.py wiki: Quantum phase transition；Topological entropy in physics",
+    "lit.py wiki --lang zh: 量子纠缠；量子相变（没有给出现状，未采用）"
+  ],
+  "notes": "三个问题都记 open_direction：问题 1 是「建立普适性理论」；问题 3 说的是「很难」「有相当的局限性」，没有给出要达到的程度；问题 2 最接近具体命题（「还没有找到一个描述纠缠的量……」），但它没有限定哪些相变，也没有说怎样算「合适的分类」，说不出哪个结果发表就算闭合，按从严的分法也记 open_direction。若把问题 2 看成具体命题，它是 unsolved，整篇相应变成 kind=question、unsolved；两种读法都不会变成已解决或部分解决，因为一维有能隙相的分类分的是相、不是相变，用的也不是单个纠缠量。拓扑纠缠熵在量子处理器上测到，是在人工制备的少数比特上演示，原文说的是凝聚态系统，所以写成里程碑。基线：纠缠熵面积律、一维临界点的纠缠熵标度、拓扑纠缠熵（Levin 和 Wen，2006 年）在成书前已有，原文已列为共识；原文作者顾世建自己的保真度方法综述 2008 年 11 月贴出（arXiv 0811.3127，2010 年发表），也属成书时的基线，且用的是保真度不是纠缠。问题 1 中「纠缠在数学上还没有一个被普遍接受的定义和易于计算的方法」是它的障碍，不单列。"
+}

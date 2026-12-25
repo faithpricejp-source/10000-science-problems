@@ -1,0 +1,164 @@
+{
+  "id": "physics-020",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原子核手性是 1997 年提出的：三轴形变核里，价粒子、价空穴和核芯转动三个角动量互相垂直，构成左手或右手体系，实验上表现为一对近简并的转动带（手征双重带）。原文写作时只有二十多条「候选」双重带，¹²⁸Cs 被当作最好的例子。原文自己说还没做到的有三件：¹³⁴Pr 的电磁跃迁与手性图像不符，给能否找到手征双重带蒙上阴影；「同一个核里有多对手征双重带」（MχD）的预言还需要检验；微观的三维推转模型大规模用于实际核还有待发展。三件都没有闭合。原文顺带提到粒子转子模型当时只能处理一个粒子加一个空穴；2018 年有了四个 j 壳的粒子转子模型，这是方法上的进展。到 2018 年已报道 47 个核里的 59 条手征双重带，其中 8 个核有 MχD（2013 年起在 ¹³³Ce、¹⁰³Rh 等核里报道），多数综述把它们当作已观测到的现象；但 2024 年的专题综述仍写明没有能无歧义地认定手征带的确证判据，¹³⁴Pr 的疑难也还待进一步研究，MχD 的认定用的是同一套判据，所以也不算检验完成。三维推转协变密度泛函只在 ¹³⁵Nd 等个别核上算出与实验相符的结果。",
+  "subproblems": [
+    {
+      "name": "手性的实验确证（判据是否可靠）",
+      "statement": "题名之问：原子核是否存在手性。原文的说法是已观测到二十多条候选手征双重带，但 ¹³⁴Pr 的电磁跃迁不符合预期，「给实验上能否找到手征双重带蒙上一层阴影」；判断手性的实验信号建立在很苛刻的理想模型上。原文同时认为 ¹²⁸Cs 的寿命测量「再次肯定原子核手性的存在」。",
+      "posed": "但是，$^{134}\\mathrm{Pr}$ 的电磁跃迁概率的实验观测结果，还是给实验上能否找到手征双重带蒙上一层阴影。",
+      "status": "unsolved",
+      "progress": "证据比成书时多得多：到 2018 年的数据表收了 A≈80、100、130、190 四个质量区 47 个核里的 59 条手征双重带；成书后又对 ¹⁰⁶Ag 等核做了寿命测量，2018 年测了 ¹²⁸Cs 带头态的 g 因子。领域内的综述普遍把手性核当作已经找到的现象。但能否无歧义地认定仍有保留：南非 iThemba LABS 的综述（2024）指出，简并、无能量摆动、B(M1) 摆动这几条「指纹」只在把单粒子角动量固定在长、短轴上的简化模型里出现，现实计算里不出现，至今没有可以无歧义认定手征带的确证判据，已观测的手征带也没有一对真正简并；概念提出者自己的 2024 年综述也说还需要找更多观测量进一步确认，并说 ¹³⁴Pr 的手性需要进一步研究。2026 年一份预印本用微观模型重算 ¹²⁸Cs，结论是静态手性只出现在自旋 17ħ 附近很窄的一段。"
+    },
+    {
+      "name": "多重手征双重带（MχD）预言的检验",
+      "statement": "原文：2006 年用相对论平均场预言同一个核里可能存在多对手征双重带（MχD），「这为未来的实验验证提出了新的挑战」，预言还需要在更多质量区检验，也需要更多模型独立验证。",
+      "posed": "这为未来的实验验证提出了新的挑战。当然，这一预言一方面还需要在更多的质量区进行检验，如最近在 ${}^{102,104,106,108,110}\\mathrm{Rh}$ 等原子核中所作的研究[31]；另一方面，它也需要更多的模型进行独立验证。",
+      "status": "unsolved",
+      "progress": "实验上已有多处报道：2013 年在 ¹³³Ce 中认出两组不同的手征伙伴带，综述称之为 MχD 的第一个实验证据；2014 年在 ¹⁰³Rh 中认出三组手征双重带，与协变密度泛函和粒子转子模型的计算相符；2016 年在 ⁷⁸Br 中认出带八极关联的 MχD；到 2018 年的数据表里有 8 个核被列为有 MχD。独立于预言者的 iThemba LABS 综述也把「多重手征带」列在已观测到的现象里。但这些认定用的就是上一条说的那套手征带判据，而同一篇 2024 年的综述说至今没有能无歧义认定手征带的确证判据；与 ¹³⁴Pr 同样出现伙伴带交叉的 ¹⁰⁶Ag，重测后被解释成两准粒子带和四准粒子带。也就是说，预言有了多处正面报道，但这些报道所依据的判据本身还有争议。"
+    },
+    {
+      "name": "微观三维推转模型用于实际原子核",
+      "statement": "原文：更微观的三维推转相对论平均场和 Skyrme Hartree-Fock 模型因转动方向的处理和计算量等问题，「大规模的用于处理实际原子核的倾斜轴转动还有待发展」。",
+      "posed": "但是，由于更微观的计算涉及转动方向的定义等复杂的技术处理和计算耗时等问题，大规模的用于处理实际原子核的倾斜轴转动还有待发展。",
+      "status": "unsolved",
+      "progress": "三维推转的协变密度泛函理论已用于个别核：2022 年在三维格点上的推转和含时协变密度泛函计算，不加可调参数就重现了 ¹³⁵Nd 两对手征双重带的实验能量。但原文说还没做到的是「大规模」用于实际核，这次没有查到这样的系统应用（没查到，不是来源明说没有）；2024 年的综述说微观自洽的密度泛函计算忽略了对关联（后来有在三维推转框架里严格处理对关联并用于 ¹³⁵Nd 的工作），与集体哈密顿量结合还是「将来」的事。"
+    }
+  ],
+  "frontier": "（1）实验积累：手征双重带从成书时 A≈100、130 两个质量区的二十多条候选，增加到四个质量区 47 个核里的 59 条（2018 年数据表）；原文说有待检验的 MχD 预言，2013 年起在 ¹³³Ce、¹⁰³Rh、⁷⁸Br 等核里有了实验报道，数据表列了 8 个核。（2）成书时的疑难：原文说 ¹³⁴Pr 的电磁跃迁给寻找手征带「蒙上一层阴影」；2024 年的综述写的是 ¹⁰⁶Ag 的寿命测量给这类疑难提供了一个解答（iThemba LABS 重测后把 ¹⁰⁶Ag 的能级纲图解释为两准粒子带和四准粒子带），而 ¹³⁴Pr 仍「需要进一步研究」。（3）判据之争：iThemba LABS 一方的粒子转子模型研究认为教科书式的指纹只在理想化模型里成立，现实情形下会漏判，也没有任何一对已观测的伙伴带真正简并；因此目前认定手征带仍要靠把实测能谱、跃迁概率与模型计算比较、再由模型里的角动量取向来判断。（4）理论：三维推转协变密度泛函（含三维格点上的含时计算）已能不调参数重现个别核的手征双重带；原文说粒子转子模型「目前还仅限于处理单个粒子和单个空穴的情况」，2018 年发表了把四个单 j 壳上的核子与三轴转子耦合的粒子转子模型（重现了 ¹³⁶Nd 中五对近简并双重带），2019 年被用于 ⁶⁰Ni；投影壳模型、集体哈密顿量等也被用上。（5）新变体：2024 年的综述提到 ⁷⁴Br 中的「手征摇摆」等新现象，并把手性与宇称同时破缺的四重带列为待找的目标；2026 年有预印本重新审视 ¹²⁸Cs 这个「最好的例子」，认为静态手性只限于很窄的自旋区间。",
+  "evidence": [
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1340-0",
+      "title": "Bark, Lawrie, Liu, Wang: Investigations of nuclear chirality at iThemba LABS (Frontiers of Physics 19, 24302)",
+      "year": 2024,
+      "quote": "As discussed above despite the numerous studies of chiral systems there are still no confirmed fingerprints that can be used for an unambiguous identification of chiral bands.",
+      "supports": "2024 年专题综述：至今没有可以无歧义认定手征带的确证判据（题名之问未闭合的主要依据）。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1340-0",
+      "title": "Bark, Lawrie, Liu, Wang: Investigations of nuclear chirality at iThemba LABS (Frontiers of Physics 19, 24302)",
+      "year": 2024,
+      "quote": "Among all chiral systems observed to date, [2], there are no chiral partner bands that are truly degenerate in their excitation energies, alignments, energy staggering patterns, and transition probabilities.",
+      "supports": "已观测的手征伙伴带没有一对真正简并。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1340-0",
+      "title": "Bark, Lawrie, Liu, Wang: Investigations of nuclear chirality at iThemba LABS (Frontiers of Physics 19, 24302)",
+      "year": 2024,
+      "quote": "Many phenomena have been observed, such as multiple chiral bands, three and four quasiparticle chiral bands, very close degeneracies, octupole correlations and chiral bands, and pseudo-spin chiral structures.",
+      "supports": "独立于预言者的综述把同一核中的多对手征带列为已观测到的现象。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1340-0",
+      "title": "Bark, Lawrie, Liu, Wang: Investigations of nuclear chirality at iThemba LABS (Frontiers of Physics 19, 24302)",
+      "year": 2024,
+      "quote": "The level scheme of 106Ag has been revisited and interpreted in terms of two- and four-quasiparticle bands.",
+      "supports": "¹⁰⁶Ag（与 ¹³⁴Pr 同样出现伙伴带交叉的另一个例子）重测后被解释为两准粒子带和四准粒子带。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805；收入 Chirality and Wobbling in Atomic Nuclei, CRC Press)",
+      "year": 2024,
+      "quote": "Finding more observables to provide further confirmation for chirality is also important.",
+      "supports": "概念提出者 2024 年的综述：仍需要更多观测量来进一步确认手性（同段提到 2018 年测了 ¹²⁸Cs 带头态的 g 因子）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "Similarly, the chirality in 134Pr needs further investigation.",
+      "supports": "原文着重讲的 ¹³⁴Pr 疑难到 2024 年仍待研究（前一句说 ¹⁰⁶Ag 的寿命测量给手征疑难提供了一个解答）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "In 2013, two distinct sets of chiral partner bands were identified in 133Ce",
+      "supports": "MχD 的第一个实验证据（¹³³Ce，2013 年；原句接着写 which was the first experimental evidence for MχD）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805；收入 Chirality and Wobbling in Atomic Nuclei, CRC Press)",
+      "year": 2024,
+      "quote": "with octupole correlations were first identified in 78Br [51].",
+      "supports": "2016 年在 ⁷⁸Br 中报道带八极关联的 MχD（句首的 MχD 一词在 ar5iv 里被重复渲染，引文从其后开始）。"
+    },
+    {
+      "url": "https://doi.org/10.1103/physrevlett.113.032501",
+      "title": "Kuti, Chen, Timár, Sohler, Zhang 等: Multiple Chiral Doublet Bands of Identical Configuration in ¹⁰³Rh (Phys. Rev. Lett. 113, 032501)",
+      "year": 2014,
+      "quote": "Three sets of chiral doublet band structures have been identified in the ^{103}Rh nucleus. The properties of the observed chiral doublet bands are in good agreement with theoretical results obtained using constrained covariant density functional theory and particle rotor model calculations.",
+      "supports": "一手：¹⁰³Rh 中观测到三组手征双重带（MχD），引自 OpenAlex 收录的摘要。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.04437",
+      "title": "Xiong, Wang: Nuclear chiral doublet bands data tables (Atomic Data and Nuclear Data Tables 125, 193, 2019；arXiv 2018 年版)",
+      "year": 2018,
+      "quote": "Experimentally, 59 chiral doublet bands in 47 chiral nuclei (including 8 nuclei with multiple chiral doublets) have been reported in $A\\sim80,~100,~130$,~and~190 mass regions.",
+      "supports": "数据表：四个质量区 47 个核、59 条手征双重带，其中 8 个核有 MχD。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1303-5",
+      "title": "Wang, Liu, Qi, Xu, Zhang: Experimental studies for nuclear chirality in China (Frontiers of Physics 18, 64601)",
+      "year": 2023,
+      "quote": "Up to now, chiral nuclei have been found in the A ≈ 80, 100, 130 and 190 mass regions, which shows that the chiral symmetry properties are of a general nature and not related only to a specific nuclear mass region.",
+      "supports": "实验方面的综述把手性核当作已在四个质量区找到的现象（与上面「无确证判据」的说法并存）。"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.physletb.2018.06.030",
+      "title": "Chen, Lv, Petrache, Meng: Multiple chiral doublets in four-j shells particle rotor model: Five possible chiral doublets in ¹³⁶Nd (Phys. Lett. B 782, 744)",
+      "year": 2018,
+      "quote": "A particle rotor model, which couples nucleons in four single-j shells to a triaxial rotor core, is developed to investigate the five pairs of nearly degenerate doublet bands recently reported in the even-even nucleus 136Nd.",
+      "supports": "多 j 壳（多粒子多空穴）粒子转子模型做成，并用于偶偶核 ¹³⁶Nd（引自 OpenAlex 收录的摘要）。"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.physletb.2019.04.065",
+      "title": "Peng, Chen: Possible chiral doublets in ⁶⁰Ni (Phys. Lett. B 793, 303)",
+      "year": 2019,
+      "quote": "adopting the recently developed fully quantal four-j shells triaxial particle rotor model",
+      "supports": "四 j 壳粒子转子模型被后续工作沿用（⁶⁰Ni）。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/PDF/10.1007/s11467-023-1340-0",
+      "title": "Bark, Lawrie, Liu, Wang: Investigations of nuclear chirality at iThemba LABS (Frontiers of Physics 19, 24302)",
+      "year": 2024,
+      "quote": "O. Shirinda and E. A. Lawrie, Multiple many-particle chiral systems described within the particle-rotor model, Eur. Phys. J. A 52(11), 344 (2016)",
+      "supports": "综述文献表里的条目：iThemba 一方 2016 年用粒子转子模型描述多粒子手征体系，是四 j 壳模型之外的另一条线（这篇原文没有读，只证明有这项工作）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.03043",
+      "title": "Ren, Zhao, Meng: Dynamics of rotation in chiral nuclei (Phys. Rev. C 105, L011301)",
+      "year": 2022,
+      "quote": "The experimental energies of the two pairs of the chiral doublet bands in $^{135}$Nd are well reproduced without any adjustable parameters beyond the well-defined density functional.",
+      "supports": "三维格点上的推转和含时协变密度泛函理论已用于实际核 ¹³⁵Nd，并重现实验能量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.07805",
+      "title": "Meng, Wang: The 25th anniversary for nuclear chirality (arXiv:2405.07805)",
+      "year": 2024,
+      "quote": "However, in the microscopic and self-consistent density functional calculations, the pairing correlations are neglected.",
+      "supports": "微观自洽的三维推转密度泛函计算的局限：多数忽略对关联。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.16615",
+      "title": "Yakun Wang: Revisiting nuclear chirality in ¹²⁸Cs with relativistic configuration-interaction density functional theory (arXiv:2609.16615)",
+      "year": 2026,
+      "quote": "These results suggest that static chiral geometry in $^{128}$Cs is confined to a narrow spin region around $I = 17\\hbar$ within the present ReCD calculations.",
+      "supports": "2026 年预印本：原文称为「最好例子」的 ¹²⁸Cs，静态手性只限于 17ħ 附近很窄的自旋区间。"
+    }
+  ],
+  "searches": [
+    "lit.py search: nuclear chirality chiral doublet bands review (2016+)",
+    "tinyfish（research_paper, 2022+）: nuclear chirality chiral doublet bands review status \"chiral\" nuclei experimental evidence open questions",
+    "tinyfish（research_paper, 2018+，专找反面）: \"chiral\" doublet bands nuclei interpretation questioned OR \"not chiral\" OR \"alternative interpretation\" lifetime measurements g-factor 128Cs 134Pr 106Ag（只返回 1 条）",
+    "tinyfish（research_paper, 2025+，2024–2026 专项）: nuclear chirality chiral doublet bands lifetime measurement OR g-factor \"static chirality\" nucleus",
+    "lit.py search: Evidence for multiple chiral doublet bands in 133Ce；Multiple chiral doublet bands of identical configuration in 103Rh；Multiple chirality in nuclear rotation: A microscopic view（OpenAlex 多次 429，后两条部分退到 Crossref）",
+    "lit.py search: three-dimensional tilted axis cranking covariant density functional theory chiral (2017+)（退到 Crossref，无可用结果）",
+    "lit.py arxiv: nuclear chiral doublet bands data tables；multiple chiral doublet bands 133Ce（0 条）；multiple chirality nuclear rotation microscopic（429 超时）",
+    "lit.py arxiv --id: 2202.03043、2609.16615；lit.py fetch: ar5iv 2405.07805、两篇 Frontiers of Physics 综述 PDF"
+  ],
+  "notes": "1) 2026-12-25 按新增的子问题判据修订，四条都加了原文的 posed。改档两条。MχD 由 solved 改 unsolved：认定 MχD 用的就是第一条里说有争议的那套手征带判据，两条要自洽；「判据的争议同样落到 MχD 头上」是我的推论，iThemba 综述本身把多重手征带列在已观测的现象里。三维推转模型由 partially_solved 改 unsolved：做成的是个别核，指不出一个闭合的具名命题，原文说的是「大规模……还有待发展」。修订后整篇一度仍是 partially_solved，只靠第四条（多粒子多空穴粒子转子模型，solved）；主会话复核时把第四条撤掉、整篇改记 unsolved，见第 9 点。第一条仍记 unsolved：多数综述（包括独立于提出者的实验综述）把手性核当作已观测到的现象，但 2024 年 iThemba LABS 的综述明说没有无歧义的确证判据，提出者自己的综述也说还要进一步确认、¹³⁴Pr 待研究；按「还在几种解释之间争论的记 unsolved」处理。它的 posed 是 ¹³⁴Pr 那句；原文下一段自己说 ¹²⁸Cs「再次肯定原子核手性的存在」，所以原文的态度是半肯定的。如果复审认为「是否存在」已有公认答案，第一条和 MχD 一条应一起改为 solved。2) 撰稿人孟杰就是手性概念的提出者之一，本记录引他 2024 年的综述时只用于事实陈述（年份、谁观测到什么）和他自己承认的未决之处，「未闭合」的主要依据取自 iThemba LABS 一方。3) MχD 是撰稿人自己 2006 年的理论预言，出现在展望一节的举例里。我把它留作子问题，是因为原文明说「这一预言……还需要……检验……也需要更多的模型进行独立验证」；如果复审按「作者的预言、举例不立子问题」处理，应删掉并入 frontier，整篇状态不变。4) 第四条记 solved 的两条来源是 2018 年的四 j 壳模型论文和 2019 年沿用它的论文，后者的作者之一（Q. B. Chen）就是前者的第一作者，不是完全独立的沿用；独立的一条线是 iThemba 一方 2016 年的多粒子粒子转子模型工作，只见于文献表。要提醒的是：同一份文献表里还有 Carlsson–Ragnarsson 2006 年的「many-particles-plus-rotor」模型（用于磁转动带），早于成书，原文我没有读；所以多粒子加转子的模型在别的组可能成书前就有，原文说的「目前还仅限于单个粒子和单个空穴」也许只指撰稿人一方用于手征带的模型。我按「原文说没做到、成书后做成并用于手征双重带」记 solved；如果复审认为这属于成书前已有的答案，这一条不能算，整篇就没有闭合的子问题，应记 unsolved。三维推转一条里，Zhao 2017（Phys. Lett. B 773, 1，三维倾斜轴推转协变密度泛函首次用于 ¹⁰⁶Rh 的 MχD）的页面和摘要都没取到（ScienceDirect 只返回 331 个字符，arXiv 检索 429），所以没有引用，也没有把它写成事实。Skyrme Hartree-Fock 一支成书后的进展没有查。5) Qi 等 2009 年（Phys. Lett. B 675, 175）的多粒子多空穴粒子转子模型与成书几乎同时，没有取到摘要，未作为依据；第四个子问题的依据是 2018 年的四 j 壳模型。6) Grodner 等 2018 年 ¹²⁸Cs g 因子测量的原文没有读，只经综述转述。7) tinyfish 的检索结果里还有 2025–2026 年的几篇 Phys. Rev. C 论文（赝自旋—手征三重带的首次观测、完全基于闯入轨道的两对手征双重带、沿奇奇同位素链的三轴投影壳模型分析等），只看到标题和摘要片段，没有读原文，未写进 frontier。 9) 2026-12-25 主会话复核：原第四个子问题「多粒子多空穴的粒子转子模型」撤掉，并入 frontier（4）。原文那句话是顺带交代方法的适用范围，紧接着就说可以用调 Fermi 能级的办法模拟，没有把它当作有待解决的问题；记 solved 的依据又只有一个课题组的模型和有共同作者的沿用，且第 4 点已指出别的组成书前可能就有多粒子加转子的模型。整篇因此没有闭合的子问题，记 unsolved。"
+}

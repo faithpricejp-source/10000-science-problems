@@ -1,0 +1,129 @@
+{
+  "id": "physics-077",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文的核心一问是「光量子到底是什么」：是实体粒子，还是只是一份能量，和电磁波是什么关系。到 2026 年没有公认答案，量子场论的底层究竟是场还是粒子，物理哲学和基础物理的论文仍在争论，光子也没有公认的波函数。原文附带的两件难事一件有了答案：介质里光子动量该用闵可夫斯基公式还是亚伯拉罕公式，2010 年的解答是两者都对，一个是正则动量、一个是动理学动量，各类实验各符合其中一个，别的小组已照此沿用；场和物质的动量在一般介质里怎样划分仍有不同意见。另一件没有：量子电动力学至今没有严格的数学表述，自洽性没有得到证明。整篇因此记部分解决。",
+  "subproblems": [
+    {
+      "name": "光量子是什么（粒子、场的激发，还是仅为一份能量；与电磁波是何关系）",
+      "statement": "原文：光量子是物理实体还是仅仅一份能量（动量），它与电磁波有何关系？粒子、光子、波-粒二象性、奇点、波包、量子电动力学六种模型都有困难；光量子的概率波还没有一般的波动方程，量子电动力学与经典电动力学之间的逻辑联系也没有找到。",
+      "posed": "因此,“光量子是什么?”仍是个没有解决的问题,但现在这一问题的物理背景与当初已大不一样了。",
+      "status": "unsolved",
+      "progress": "没有公认答案。2022 年 Sebens 在《Synthese》上的论文开篇就说，量子场论在底层是场的理论还是粒子的理论仍有争论；他主张场，理由之一是光子没有可用的粒子波函数。他 2019 年提出过一种光子波函数的引入办法，但只在电磁场足够弱时可行。另一条路是 2021 年 Hodgson、Beige 等人在位置空间里量子化电磁场，得到「局域光子」的描述。2026 年仍有论文把波粒二象性称为量子理论的核心解释难题，并提出新的图像。这些都是各家方案，没有哪一种成为定论。"
+    },
+    {
+      "name": "介质中光量子的动量：闵可夫斯基公式与亚伯拉罕公式哪个对",
+      "statement": "原文：对线性各向同性电介质，闵可夫斯基动量密度给出光量子动量 nhν/c，亚伯拉罕动量密度给出 hν/(cn)，哪个是对的没有定论。",
+      "posed": "哪个是对的？现无定论，是个难题。",
+      "status": "solved",
+      "progress": "2010 年 Barnett 在《物理评论快报》发表解答：两个公式都对，亚伯拉罕动量是动理学动量（与能量输运、介质的机械运动相联系），闵可夫斯基动量是正则动量（与波矢相联系），因此各类实验各自符合其中一个，原文「哪个是对的」这个二选一的前提不成立。2019 年 Minenna 等人的论文把这个困局称为「最近已解决」并把它推广到等离子体和波导；Brevik 等人 2021 年的论文也照这一区分来表述。范围限制：这是对均匀、各向同性、无损、无色散的理想介质说的；任意介质里场和物质的能量动量怎样划分、局域的力怎样算，仍有不同意见（2026 年 11 月有预印本反对把这种划分当作约定），Cahaya 2025 年的论文仍称它是持续百年、至今受关注的争论。"
+    },
+    {
+      "name": "量子电动力学是否自洽",
+      "statement": "原文：量子电动力学存在发散困难，虽可用重正化绕开，但费恩曼说这个理论至今仍未被证明是自洽的，他猜想重正化在数学上不合法。",
+      "posed": "尽管人们用了各种办法，这个理论至今仍未被证明是自洽的；我猜想，重正化在数学上是不合法的",
+      "status": "unsolved",
+      "progress": "仍未证明。数学物理学家 Baez 的综述（2020 年修订版）写明：没有人找到完全严格的量子电动力学表述，也没有人证明这样的表述找不到；只有不含带电粒子的自由量子电磁场在 1960 年代中期已有严格的数学框架。"
+    }
+  ],
+  "frontier": "（1）光子的本体：场与粒子两派仍在争论；光子波函数只有带条件的方案（2019 年 Sebens 的弱场方案、2021 年起的「局域光子」方案），没有公认的一般波动方程。（2）介质中的光子动量：Barnett 2010 年给出「动理学动量与正则动量之分」的解答，被别的小组沿用，原文的二选一已有答案；仍有争论的是电磁场与物质的动量在一般介质里怎样划分、是否只是约定，以及哪些实验能直接检验。（3）量子电动力学的严格构造仍没有做出来，也没有被证明不可能。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2202.09425",
+      "title": "Sebens: The Fundamentality of Fields (Synthese 200, 380)",
+      "year": 2022,
+      "quote": "There is debate as to whether quantum field theory is, at bottom, a quantum theory of fields or particles.",
+      "supports": "量子场论底层是场还是粒子仍有争论，光量子是什么没有公认答案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.09425",
+      "title": "Sebens: The Fundamentality of Fields (Synthese 200, 380)",
+      "year": 2022,
+      "quote": "(1) particle wave functions are not available for photons",
+      "supports": "作者认为光子没有可用的粒子波函数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.20872",
+      "title": "Han, Yang: An Ontological Interpretation of Photon Wave-Particle Duality via Complex-Space Trajectories (arXiv:2601.20872)",
+      "year": 2026,
+      "quote": "Wave particle duality remains a central interpretational challenge in quantum theory.",
+      "supports": "2026 年仍把波粒二象性当作核心解释难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.01930",
+      "title": "Sebens: Electromagnetism as Quantum Physics (Found. Phys. 49, 365)",
+      "year": 2019,
+      "quote": "I explain why this quantum interpretation would only be viable if the electromagnetic field were sufficiently weak",
+      "supports": "把麦克斯韦方程解释为光子波函数方程，只在弱场时可行。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.04499",
+      "title": "Hodgson, Southall, Purdy, Beige: Local photons (Front. Photon. 3, 978855)",
+      "year": 2022,
+      "quote": "shows that a local description of the quantised electromagnetic field, which supports such solutions and which must overcome several no-go theorems, is indeed possible.",
+      "supports": "「局域光子」方案：一维下可以对量子化电磁场作局域描述。"
+    },
+    {
+      "url": "https://link.aps.org/doi/10.1103/PhysRevLett.104.070401",
+      "title": "Barnett: Resolution of the Abraham-Minkowski Dilemma (Phys. Rev. Lett. 104, 070401)",
+      "year": 2010,
+      "quote": "We show that both the Abraham and Minkowski forms of the momentum density are correct, with the former being the kinetic momentum and the latter the canonical momentum.",
+      "supports": "声称的解答：两种动量都对，分别是动理学动量与正则动量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.06431",
+      "title": "Minenna, Elskens, Doveil, André: Universality of the Abraham-Minkowski dilemma for photon momenta beyond dielectric materials",
+      "year": 2019,
+      "quote": "the coexistence of those momenta was the heart of the century-old Abraham-Minkowski dilemma, recently resolved.",
+      "supports": "其他作者把这个困局当作已解决（该文引用 Barnett 2010）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2011.06831",
+      "title": "Brevik, Chaichian, Cotăescu: Remarks on the Abraham–Minkowski problem, from the formal and from the experimental side (Int. J. Mod. Phys. A 2021)",
+      "year": 2020,
+      "quote": "As formulated by the Barnett [15], the Abraham and Minkowski momenta are respectively the kinetic and canonical optical momenta.",
+      "supports": "别的作者在自己的论文里复述了 Barnett 的同一命题（文献 [15] 就是 2010 年那篇）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2011.06831",
+      "title": "Brevik, Chaichian, Cotăescu: Remarks on the Abraham–Minkowski problem, from the formal and from the experimental side (Int. J. Mod. Phys. A 2021)",
+      "year": 2020,
+      "quote": "these formal developments, although instructive, are not able to solve the physical Abraham-Minkowski problem.",
+      "supports": "Brevik 等 2021 年说形式分析解决不了物理问题、要看实验；上下文里「这些形式上的发展」指的是他们自己的度规分析，不是 Barnett 的区分。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.22270",
+      "title": "Cahaya: Zitterbewegung, momentum and spin dynamics of electromagnetic waves in linear dielectric medium (Phys. Rev. A 112, 033721)",
+      "year": 2025,
+      "quote": "The momentum of light in dielectric media has been a century-long controversy that continues to attract significant interest.",
+      "supports": "2025 年仍称之为持续百年的争议。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.38225",
+      "title": "Schulte Westhoff: The electromagnetic energy-momentum tensor in dielectrics: What force and work decide (arXiv:2611.38225)",
+      "year": 2026,
+      "quote": "we argue that the division is not a convention.",
+      "supports": "2026 年 11 月仍有人反对主流解法（把场与物质的划分当作约定）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1609.01421",
+      "title": "Baez: Struggles with the Continuum (arXiv:1609.01421v4)",
+      "year": 2020,
+      "quote": "Nobody has found a fully rigorous formulation of QED, nor has anyone proved such a thing cannot be found.",
+      "supports": "量子电动力学没有严格表述，自洽性未获证明。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Abraham–Minkowski controversy（条目称理论上已解决）；Photon",
+    "lit.py arxiv --sort date: Abraham Minkowski momentum（得 2024–2026 年各篇）；what is a photon；photon ontology；nature of the photon；photon concept history；photon wave function review；photon localization position operator；local photons position space；quantum electrodynamics triviality",
+    "lit.py search: Resolution of the Abraham-Minkowski dilemma（OpenAlex 限流，退到 Crossref）",
+    "tinyfish（research_paper，2019 年起）: Abraham-Minkowski controversy photon momentum in dielectric review resolved or still debated",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 进展）: what is a photon nature of light still no consensus 2024 2025 2026",
+    "tinyfish（research_paper，2018 年起）: photon concept interpretation ontology particle or field excitation photon wave function review",
+    "tinyfish（research_paper，2019 年起）: quantum electrodynamics mathematical consistency Landau pole triviality rigorous construction",
+    "tinyfish（research_paper）: photon concept debated physicists still disagree（0 条）；what is a photon conceptual foundations review（限定期刊站点）"
+  ],
+  "notes": "二审后改判（2026-12-25）：介质中光量子动量一条由有解决声称改已解决，整篇由未解决改部分解决。Kimi、GPT 两家联网盲审都判这一条已解决（Gemini 与原判相同）。主会话原先维持的理由是「Brevik 等 2021 年说形式上的调和解决不了物理问题」；GPT 指出这句话在原文里指的是 Brevik 等自己的度规分析，回缓存的全文核对，确实如此（结论一节，前一句说的是 Gordon 度规和 Fermat 度规），原先读错了。不过 Brevik 等同一句也表明他们认为「物理上的」问题要靠实验来定，并不把它看作已经了结；此外还有一篇 2026 年的预印本和 Cahaya 的「仍受关注」。这些针对的是更宽的问题（一般介质里的划分和力），所以写成范围限制，不降档；这是本条最容易被反对的地方。依据：Barnett 2010（2010 年 2 月发表，在成书之后）加上别的小组 2019 年明说已解决并沿用。整篇的部分解决只靠这一条；它算原文自己的未决问题，原文写的是「哪个是对的？现无定论，是个难题」。GPT 另外把「光量子概率波的波动方程」（Kiessling 与 Tahvildar-Zadeh 2018）和「量子电动力学与经典电动力学的逻辑联系」各记部分解决，只有它一家，文献没有回一手核，没有采纳。子问题取舍：「光量子的概率波还未见一般的波动方程」「目前也未找到量子电动力学和经典电动力学之间的逻辑联系」「量子电动力学并未清楚地说明，光量子是否是粒子」都是同一问「光量子是什么」没解决的表现，并进第一条，不另立。作者自己的理论（光能量量子化可从经典电磁场加统计导出）「尚待时间检验」是作者举的尝试，没有单列，也没有找到它被同行接受的证据。介质动量一条判 claimed 而不是 solved：维基条目和一些论文说已解决，但 2021–2026 年的专家论文仍称有争议，两边证据都列出；够得上 claimed 的门槛靠的是「作者以外的学者复述同一命题」一条（Brevik 等人的论文），因为 Barnett 的正文没有读到。这是全篇判档的支点，也最可能有分歧：若记 solved，整篇会变成部分解决；记 claimed 或 unsolved，整篇都是 unsolved。没有找到 2020 年以后专门综述「光子是什么」的物理综述，第一条的现状靠基础物理方面的论文撑着，所以把握记 medium。Barnett 的论文正文需订阅，只读到摘要；Baez 综述的那句话按 arXiv 第 4 版（2020 年 2 月）标年份。"
+}

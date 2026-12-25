@@ -1,0 +1,157 @@
+{
+  "id": "physics-238",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "题目问的「登上超重稳定岛」（Z=114 或 120–126、N=184 附近预言寿命较长的核区）到 2026 年底没有做到。已知超重核仍比 N=184 缺好几个中子，最富中子的已确认核只到 N=177；能造出超重核的仍然只有熔合蒸发反应，多核子转移等通往丰中子一侧的新反应还没有造出过超重核。原文说要等验证实验的一件事有了结果，整篇因此记部分解决：当时待确认的 113–116、118 号元素已全部得到国际纯粹与应用化学联合会（IUPAC）承认（114、116 号在 2011 年，113、115、118 号在 2015 年）；质量数 A 的直接测量 2018 年有了首次演示，但只有两个事件，电荷数 Z 的直接鉴别到 2025 年仍是空缺。",
+  "subproblems": [
+    {
+      "name": "113–116、118 号元素的确认",
+      "statement": "成书时这几个元素已有合成报道，但还没有得到正式承认，原文说要等进一步的验证实验。",
+      "posed": "但被确认的结果只到 112 号元素，113\\~116，118 号元素的确认需待进一步的验证实验。",
+      "status": "solved",
+      "progress": "都已确认。国际纯粹与应用化学联合会与国际纯粹与应用物理联合会的联合工作组评审了后来的重复实验：2011 年承认 114、116 号，当时对 113、115、118 号的结论还是「证据不足」；2015 年底承认 113、115、117、118 号（117 号原文说未见报道，2010 年才首次报道）。2016 年这些元素得到正式名称。"
+    },
+    {
+      "name": "登上超重核稳定岛",
+      "statement": "合成并鉴别 Z=114（或 120–126）、N=184 附近、预言寿命较长的稳定岛核素。成书时合成的超重核都集中在相对缺中子一侧。",
+      "posed": "而且，所合成的这些超重核都集中在相对缺中子一侧，还远没有达到能够下结论说人们已经进入了理论预言的“超重核稳定岛”。",
+      "status": "unsolved",
+      "progress": "没有做到。原文说当时只确认到 112 号元素；113–118 号此后已全部获 IUPAC 承认（114、116 号 2011 年，113、115、117、118 号 2015 年），质子数一侧已经够到，但中子数不够：最富中子的已确认核 293Lv 和 294Ts 只到 N=177，离 N=184 还差 7 个中子，岛中心的准确位置也不知道。越靠近 N=184 寿命越长（285Cn 比 277Cn 多 8 个中子，半衰期长近五个数量级）。2026 年伯克利的论文只说「据推测正开始触及稳定岛的岸边」。2026 年 11 月有一篇预印本用微观计算提出 Z=120 与 N=184 的闭壳互相削弱而不是加强，岛可能是「平」的。"
+    },
+    {
+      "name": "通往稳定岛的合成机制（弹靶组合或新反应）",
+      "statement": "现有弹靶组合的蒸发余核质子数够、中子数还缺近 10 个；要找到能把中子数补上去的新反应机制。",
+      "posed": "也就是说，不寻找新的反应机制已经找不到合适的弹靶组合。",
+      "status": "unsolved",
+      "progress": "没有找到经实验证明有效的办法。2026 年综述写明熔合蒸发仍是实验上唯一成功造出超重核的方法；多核子转移（两个锕系核碰撞）是「可能」通向 N=184 附近的另一条路，仍停留在计算阶段。原文说的强流丰中子放射性束，流强至今不够做这种实验。2024 年伯克利用比 48Ca 重的 50Ti 束轰击 244Pu 造出 290Lv，截面 0.44 pb，这是为合成 118 号以上的新元素探路，得到的核并不更富中子。"
+    },
+    {
+      "name": "直接鉴别超重核的 Z 和 A",
+      "statement": "建立切实可行的单原子探测技术，不依赖 α 衰变关联，直接鉴别超重元素的核电荷数 Z 和质量数 A。",
+      "posed": "目前，还没有切实可行的对超重元素进行核电荷数 Z 和质量 A 直接进行鉴别的单原子探测技术路线。",
+      "status": "unsolved",
+      "progress": "A 有了首次演示，Z 仍是空缺，切实可行的路线没有建立。伯克利 2018 年用 BGS+FIONA 装置按质荷比分离，测到 A/q=288 的 288Mc 和 A/q=284 的 284Nh 各一个事件，作者称是超重元素质量数的首次直接测量；RIKEN 2021 年发表用多反射飞行时间质谱仪测得的 257Db（Z=105）原子质量，共 11 个事件。但两者都仍靠 α 衰变来认出要测的原子，而原文要的恰是不依赖 α 放射性的办法。Z 的直接鉴别，2025 年综述写明对只由热熔合产生的 114–118 号元素「仍然缺失」。"
+    }
+  ],
+  "frontier": "（1）元素确认：113–118 号全部获 IUPAC 承认；比 118 号更重的 119、120 号，2026 年 11 月的预印本仍只有理论预测截面和实验给出的上限（德国 GSI 的实验上限为 200 和 65 fb）。（2）中子数：已确认核最多 N=177，距 N=184 差 7 个。（3）反应机制：熔合蒸发仍是唯一实验上成功的方法；50Ti 束已能造 116 号元素（290Lv，0.44 pb，2024 年）；多核子转移通向 N=184 仍停留在设想和计算。（4）鉴别：A 的直接测量有了演示（288Mc、284Nh，2018 年；257Db，2021 年），Z 的直接鉴别仍缺。什么情况下应改判：合成并确认 N=184 附近、寿命明显变长的 Z≈114 核素；或有实验用新反应机制造出超重核；或有不依赖 α 衰变、能常规使用的 Z 和 A 鉴别方法。",
+  "evidence": [
+    {
+      "url": "https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118",
+      "title": "IUPAC: Discovery and Assignment of Elements with Atomic Numbers 113, 115, 117 and 118",
+      "year": 2015,
+      "quote": "has reviewed the relevant literature for elements 113, 115, 117, and 118 and has determined that the claims for discovery of these elements have been fulfilled, in accordance with the criteria for the discovery of elements",
+      "supports": "IUPAC 2015 年正式承认 113、115、117、118 号元素。"
+    },
+    {
+      "url": "https://publications.iupac.org/ci/2011/3304/iw1_discovery.html",
+      "title": "Chemistry International 33(4): Discovery of the Elements with Atomic Numbers 114 and 116",
+      "year": 2011,
+      "quote": "Priority for the discovery of the elements with atomic numbers 114 and 116 has been assigned, in accordance with the agreed criteria, to collaborative work between scientists from the Joint Institute for Nuclear Research in Dubna, Russia, and from Lawrence Livermore, California, USA",
+      "supports": "IUPAC 2011 年正式承认 114、116 号元素。"
+    },
+    {
+      "url": "https://publications.iupac.org/ci/2011/3304/iw1_discovery.html",
+      "title": "Chemistry International 33(4): Discovery of the Elements with Atomic Numbers 114 and 116",
+      "year": 2011,
+      "quote": "Reviews of the claims associated with elements 113, 115, and 118 are at this time not conclusive and evidence has not been met for the discovery criteria.",
+      "supports": "2011 年时 113、115、118 号仍未被确认，说明确认确实是成书后才完成的。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.25621",
+      "title": "Simenel, Guo, Sekizawa: The Quest for Superheavy Nuclei: A Theoretical Perspective (Annu. Rev. Nucl. Part. Sci. 76, 219)",
+      "year": 2026,
+      "quote": "Fusion–evaporation reactions remain the only experimentally successful method to\n     produce superheavy nuclei",
+      "supports": "2026 年综述：还没有别的反应机制在实验上造出超重核。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.25621",
+      "title": "Simenel, Guo, Sekizawa: The Quest for Superheavy Nuclei: A Theoretical Perspective (Annu. Rev. Nucl. Part. Sci. 76, 219)",
+      "year": 2026,
+      "quote": "One could potentially explore\nthe expected neutron shell closure N = 184 with this technique.",
+      "supports": "多核子转移通往 N=184 仍只是可能性。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Island_of_stability",
+      "title": "Wikipedia: Island of stability（无日期，2026-12 读取）",
+      "year": 2026,
+      "quote": "Although known nuclei still fall several neutrons short of N = 184 where maximum stability is expected (the most neutron-rich confirmed nuclei, 293Lv and 294Ts, only reach N = 177), and the exact location of the center of the island remains unknown",
+      "supports": "已知核离 N=184 还差几个中子，岛没有登上。（二手来源，与下一条一手论文的说法一致。）"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Island_of_stability",
+      "title": "Wikipedia: Island of stability（无日期，2026-12 读取）",
+      "year": 2026,
+      "quote": "though such beams are not currently available in the required intensities to conduct such experiments",
+      "supports": "放射性束的流强还不够做这类合成实验。"
+    },
+    {
+      "url": "https://lup.lub.lu.se/search/files/242328069/kjyy-t1nk.pdf",
+      "title": "Gates, Orford, Rudolph et al.: Investigation of the 244Pu(48Ca,xn)292−xFl reaction with the LBNL SHREC detector (Phys. Rev. C 113, 024611)",
+      "year": 2026,
+      "quote": "reach the shores of the “island of stability” [11], a region of",
+      "supports": "2026 年一手论文只说「据推测正开始触及稳定岛的岸边」（原句前半为 it is conjectured that we are beginning to；双栏排版，引文截取其中连续的一行）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.121.222501",
+      "title": "Gates, Pang, Pore, Gregorich et al.: First Direct Measurements of Superheavy-Element Mass Numbers (Phys. Rev. Lett. 121, 222501)",
+      "year": 2018,
+      "quote": "This experiment represents the first direct measurements of the mass numbers of superheavy elements, confirming previous (indirect) mass-number assignments.",
+      "supports": "质量数 A 的直接测量已在 288Mc 和 284Nh 上做到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.02605",
+      "title": "Schury, Niwase, Wada et al.: First high-precision direct determination of the atomic mass of a superheavy nuclide (Phys. Rev. C 104, L021304)",
+      "year": 2021,
+      "quote": "The extreme sensitivity of this technique allowed a precision atomic mass determination from 11 events.",
+      "supports": "另一小组（RIKEN）对 257Db 做了直接原子质量测量。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2501.04053",
+      "title": "Ackermann: Decay spectroscopy of heavy and superheavy nuclei (review, arXiv:2501.04053，ar5iv 收录的较早版本；2025-11 的 v7 有同样的话)",
+      "year": 2025,
+      "quote": "which would yield the still missing direct experimental prove for nuclides of elements exclusively produced in hot fusion",
+      "supports": "2025 年综述：只由热熔合产生的元素（114–118 号），其 Z 的直接实验证据仍缺。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.16079",
+      "title": "Gates, Orford, Rudolph et al.: Towards the Discovery of New Elements: Production of Livermorium (Z=116) with 50Ti",
+      "year": 2024,
+      "quote": "This represents the first published measurement of the production of a superheavy element near the `Island-of-Stability', with a beam of $^{50}$Ti and is an essential precursor in the pursuit of searching for new elements beyond $Z=118$.",
+      "supports": "用比 48Ca 重的束流合成 116 号元素。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.13953",
+      "title": "Kayumov: Formation of superheavy elements 119 and 120 in the 50Ti+249Bk and 50Ti+249Cf reactions (arXiv:2611.13953)",
+      "year": 2026,
+      "quote": "are well below the upper limits of 200 and 65 fb obtained there",
+      "supports": "119、120 号元素：GSI 的实验只得到截面上限，理论预测还低得多。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.02605",
+      "title": "Schury, Niwase, Wada et al.: First high-precision direct determination of the atomic mass of a superheavy nuclide (Phys. Rev. C 104, L021304)",
+      "year": 2021,
+      "quote": "by means of correlation with characteristic $\\alpha$-decays",
+      "supports": "这种质谱方法仍靠 α 衰变关联来认出目标原子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.09099",
+      "title": "Jiang, Lu, Shneidman, Antonenko, Zhou: Flat \"Island of Stability\" of Superheavy Nuclei (arXiv:2611.09099)",
+      "year": 2026,
+      "quote": "indicates that the proton shell closure at $Z=120$ and the neutron shell closure at $N=184$ do not reinforce but suppress each other",
+      "supports": "2026 年 11 月的预印本：稳定岛的形状和强弱在理论上也未定。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv 'superheavy mass number direct measurement'（2015 年以后）；'superheavy elements review synthesis' --sort date（最新到 2026-09）；'multinucleon transfer superheavy neutron-rich' --sort date；'livermorium 50Ti production'",
+    "lit.py wiki 'Island of stability'、'Flerovium'",
+    "tinyfish research_paper: FIONA direct measurement of mass numbers 288Mc 284Nh … Z characteristic X-rays",
+    "tinyfish research_paper: island of stability superheavy nuclei N=184 not yet reached … review 2024 2025 2026",
+    "tinyfish: IUPAC/IUPAP Joint Working Party discovery of elements 113, 115, 117, 118",
+    "tinyfish: Discovery of the elements with atomic numbers greater than or equal to 113 IUPAC Technical Report 2011",
+    "tinyfish: 2026 superheavy element 119 or 120 experiment result new isotopes neutron-rich …（2025-06 以后）",
+    "lit.py wiki '稳定岛' --lang zh（条目写明这些同位素至今未能合成）；lit.py arxiv --id 2611.13953"
+  ],
+  "notes": "主会话回收时的改动（2026-12-25，看二审之前）：把「113–116、118 号元素的确认需待进一步的验证实验」单列为已解决的子问题，整篇由未解决改部分解决。起草的子代理把它当里程碑、没有单列，并写明这是最拿不准的一处。单列的理由：这一句有自己的完成判据（国际机构承认），成书后由 IUPAC/IUPAP 联合工作组 2011、2015 年的正式评审闭合，与 physics-220（靠国际计量大会决议闭合）同一把尺。整篇的部分解决只靠这一条；题目问的「登上稳定岛」没有做到，这一点不变。「2016 年得到正式名称」凭记忆，未核。（1）没有单列的一句：「但被确认的结果只到112号元素，113～116，118号元素的确认需待进一步的验证实验」。原文把它与「都集中在相对缺中子一侧」并列，用来说明还不能说已登岛，是同一问题没解决的表现，后来由 IUPAC/IUPAP 联合工作组在 2011 年和 2015 年的正式评审闭合，作为里程碑写进「登岛」一条和 frontier。这是本篇最拿不准的一处：若认为它是原文自己提出、有自己完成判据的未决问题，它应单列为 solved，整篇会变成 partially_solved（只靠这一条撑着）。（2）直接鉴别一条按「实用的方案」而不是「首次演示」判，依据是原文「还没有切实可行的……技术路线」，以及「未必一定具有α放射性」。成书后只有小规模演示：FIONA 对 113、115 号只有两个事件，且靠 α 衰变链认出；Ackermann 2025 年综述还指出 FIONA 对 244Md 的质量数与另一组的衰变数据矛盾，要更多统计。所以记 unsolved。（3）117 号元素原文说未见报道，不是作为问题提出的；2010 年首次报道（年份凭记忆，未读一手论文），2015 年获承认。（4）题名里的「近期」没有写年限。原文开头列的「有多少种元素、电子如何排列」等是背景大问题，没有单列；第二个困难里「岛上核寿命长、未必有 α 放射性」并入鉴别一条。（5）「放射性束流强不够」和 N=177 两处引自维基百科条目，未逐条回溯。zenodo 上的 IUPAC 2011 技术报告抓不到（403），改用 IUPAC 刊物 Chemistry International 的摘要；伯克利 2026 年论文读的是隆德大学仓库里的正式出版版 PDF，没有去抓期刊页。"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "physics-120",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问高分子链折叠成薄片状晶体时生长快慢由什么决定：生长前沿的位垒是什么性质，薄片厚度怎样选定、又怎样反过来影响速度，长短不一的链一起结晶时总速度怎么算。到 2026 年都没有定论。原文作者胡文兵 2026 年与人合写的展望文章仍把「决定片晶厚度的因素」和早期有序化的分子起源列为开放问题；他 2018 年的综述说速率决定步骤的几种模型仍在争论。成书后的进展主要是模拟和局部实验证据。",
+  "subproblems": [
+    {
+      "name": "片晶生长前沿的位垒是什么性质（微观机制之争）",
+      "statement": "控制片晶线生长速率的位垒，是 Lauritzen-Hoffman 模型的次级成核自由能位垒，是熵位垒，还是链内次级成核位垒。",
+      "posed": "但是该次级成核模型遇到了熵位垒模型(entropic barrier model)的挑战",
+      "status": "unsolved",
+      "progress": "胡文兵 2018 年的综述说，三种模型（Lauritzen-Hoffman、Sadler-Gilmer、链内成核）推出的速率方程形式相近，速率决定步骤的微观机制仍有争议。2022 年有核磁共振实验支持链在结晶之前就已折叠，与 Lauritzen-Hoffman 的图像不同。2026 年的展望文章说，另一条「中间相—颗粒—片晶」多步路径的关键环节也仍有争论，中间相前体和颗粒晶层至今没有直接观测到。"
+    },
+    {
+      "name": "片晶厚度如何由生长过程决定，又如何影响生长速率",
+      "statement": "折叠链片晶的厚度由什么选定，生长前沿的厚度反过来怎样影响线生长速率。",
+      "posed": "目前对折叠链片晶的厚度如何由生长过程所决定，以及反过来生长前沿的片晶厚度对结晶线生长速率的影响也还不是很清楚。",
+      "status": "unsolved",
+      "progress": "2026 年的展望文章仍把决定片晶厚度的因素列为开放问题。较清楚的一点是要区分晶体内链能滑动与不能滑动的两类高分子：前者生长后还会增厚，后者不会，过去拿增厚后的厚度去比理论值，比的不是同一阶段。"
+    },
+    {
+      "name": "分子量与多分散性如何决定表观线生长速率",
+      "statement": "分子量怎样影响结晶速率；不同分子量的链共结晶时，实验测到的总表观生长速率如何由各组分决定。",
+      "posed": "我们还不了解它们发生共结晶时如何决定实验所测到的总的表观线生长速率。",
+      "status": "unsolved",
+      "progress": "有模型体系的结果：原文作者小组 2008 年用蒙特卡罗模拟看到，两种链长混合时生长速率随组成线性变化，2015 年的续作又发现对摩尔分数也呈线性、但分成两段。那是短链（16 与 32 个单元）的模拟。2025 年的综述说，分子量分布影响结晶结构的研究仍面临许多未解决的难题，机制假说多由对比实验或模拟间接得出。"
+    }
+  ],
+  "frontier": "（1）理论：几种位垒模型并存，速率方程形式相近，单靠生长速率数据难以分辨。（2）实验：2022 年用核磁共振追踪局部链轨迹，得出链先折叠、后结晶的结论。（3）模拟：在生长前沿看到中等有序的前体，但与具体的中间相模型对不上。（4）多分散体系：二元混合模拟给出生长速率随组成的线性关系，尚未见推广到真实分子量分布并被公认的规律。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693358/",
+      "title": "Schick, Hu: Perspective: rethinking polymer crystallization pathways—two decades after Strobl's mesomorphic-to-granular-to-lamellar model (Eur. Phys. J. E)，摘要",
+      "year": 2026,
+      "quote": "We identify open questions regarding the molecular origins of early stage ordering, the factors determining lamellar thickness, and the universality of granular crystalline states.",
+      "supports": "原文作者参与的 2026 年展望：片晶厚度由什么决定仍是开放问题。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693358/",
+      "title": "Schick, Hu: Perspective: rethinking polymer crystallization pathways—two decades after Strobl's mesomorphic-to-granular-to-lamellar model (Eur. Phys. J. E)，摘要",
+      "year": 2026,
+      "quote": "key elements remain debated",
+      "supports": "多步生长路径的关键环节仍有争论。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pcr2.10038",
+      "title": "Hu: Growth rate equations of lamellar polymer crystals (Polymer Crystallization)，摘要",
+      "year": 2018,
+      "quote": "Controversial arguments on the microscopic mechanism of the rate-determining step at the lateral growth front of lamellar polymer crystals were proposed. Only the Lauritzen-Hoffman model, the Sadler-Gilmer model and the intramolecular nucleation model have derived the rate equations with however similar formulae.",
+      "supports": "原文作者的综述：速率决定步骤的微观机制有争议，三种模型的方程形式相近。"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10335840",
+      "title": "Jin et al.: Polymer Chains Fold Prior to Crystallization (ACS Macro Letters)",
+      "year": 2022,
+      "quote": "There are long-standing debates in crystallization mechanism of polymer chains at the molecular levels: Which",
+      "supports": "结晶机制在分子层次长期有争论（双栏 PDF，引文截到换行处）。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26134472/",
+      "title": "Jiang, Li, Hu: Understanding the Growth Rates of Polymer Cocrystallization in the Binary Mixtures of Different Chain Lengths: Revisited (J. Phys. Chem. B 119, 9975)",
+      "year": 2015,
+      "quote": "We observed a linear dependence of crystal growth rates on the volume fractions of the long-chain component at low temperatures.",
+      "supports": "原文作者小组对二元链长混合物共结晶生长速率的模拟结果。"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1944/18/17/4196",
+      "title": "Lu, Chen, Li: The Impact of Molecular Weight Distribution on the Crystalline Texture of Polymers (Materials 18, 4196)",
+      "year": 2025,
+      "quote": "Research concerning the influence of MWD on polymer crystalline structure still faces numerous unresolved challenges.",
+      "supports": "分子量分布对结晶的影响仍有许多未解决的难题。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-4360/13/13/2078",
+      "title": "Payal, Sommer: Crystallization of Polymers under the Influence of an External Force Field (Polymers 13, 2078)",
+      "year": 2021,
+      "quote": "Despite its great technological importance, polymer crystallization is still an unresolved issue of polymer science.",
+      "supports": "另一小组的说法：高分子结晶整体仍未解决。"
+    },
+    {
+      "url": "https://web.archive.org/web/2026/https://link.springer.com/article/10.1140/epje/s10189-026-00629-0",
+      "title": "Schick, Hu: Perspective: rethinking polymer crystallization pathways (Eur. Phys. J. E)，全文（网页存档）",
+      "year": 2026,
+      "quote": "these precursor states differ from the specific mesomorphic layer Strobl proposed",
+      "supports": "模拟看到的前体与具体的中间相模型对不上。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42693358/",
+      "title": "Schick, Hu: Perspective: rethinking polymer crystallization pathways—two decades after Strobl's mesomorphic-to-granular-to-lamellar model (Eur. Phys. J. E)，摘要",
+      "year": 2026,
+      "quote": "The distinction between crystal-fixed and crystal-mobile polymers has emerged as a critical factor",
+      "supports": "晶体内链能否滑动的区分是理解厚度数据的关键因素。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: polymer crystallization theory；polymer crystal growth lamellar thickness；semicrystalline polymer crystallization thickness（按日期排）",
+    "tinyfish（research_paper，2018 年起）: polymer crystallization theory review Lauritzen-Hoffman debate unresolved lamellar thickness selection growth kinetics",
+    "tinyfish（research_paper，2015 年起）: molecular weight dependence polymer crystal growth rate polydisperse blends cocrystallization segregation",
+    "tinyfish（research_paper，2024 年起）: polymer crystal growth secondary nucleation barrier mechanism perspective 2024 2025 2026",
+    "tinyfish（research_paper，2021 年起）: Wenbing Hu polymer crystallization review intramolecular nucleation model lamellar crystal growth",
+    "tinyfish: Schick Hu rethinking polymer crystallization pathways",
+    "lit.py fetch: PubMed 42693358、26134472、18507435；web.archive.org 存的 Schick & Hu 2026 全文；Wiley 2018 摘要；NSF PAR 10335840；MDPI 两篇全文"
+  ],
+  "notes": "第一条的 posed 是原文讲两种位垒模型对立的那句，原文没有直接写「尚不清楚」，但它是题目的主线，所以单列。成书时的基线：二元混合物共结晶速率的线性关系，原文作者小组 2008 年 6 月已发表（J. Phys. Chem. B 112, 7370），早于成书，原文仍说「还不了解」；2015 年的续作只是补充。原文说链内成核模型能解释分凝、分区域温度依赖和有限结晶度，那是作者对自己模型的陈述，不立子问题。「超薄膜、纳米棒和纳米微球中的结晶动力学」和「蛋白质 β 折叠的联系」是「值得探索的方向」，未单列，也没有检索。Schick & Hu 2026 的 Springer 页面返回 503，全文从 web.archive.org 的存档读到，证据以 PubMed 摘要页为主，一条引存档全文；其中关于晶体内链能否滑动、厚度比较不在同一阶段、中间相前体未被证实等转述出自全文。ACS 页面（Jiang 2015、Svoboda 2025）拦截自动读取，前者改读 PubMed 摘要，后者没有读到、未采用。综述里两篇（2018、2026）有原文作者胡文兵参与，另有两个小组的说法与之一致。"
+}

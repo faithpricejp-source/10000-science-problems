@@ -1,0 +1,111 @@
+{
+  "id": "physics-095",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文介绍的是一个研究方向：测准岩石的声学参数，建立能说明声波在多孔、含流体、有裂隙的岩石中怎样传播的模型，并用数值方法计算。没有给出做到什么程度算完成。成书后的进展是：把宏观流动、斑块饱和、喷射流几种衰减机制合进一个模型；对砂岩非线性弹性的实验和机理解释明显增多；已能在微米级 CT 图像上直接算孔隙尺度的流固耦合。但 2026 年的综述仍说模型依赖理想化假设、缺少统一理论，大尺度复杂地层的计算效率仍是难题。",
+  "subproblems": [
+    {
+      "name": "说明各种测量结果的声传播理论模型",
+      "statement": "原文：Biot 模型以来的各种模型反映了主要声学性质，但还不能说明所有的测量结果，有些参数离实际很远；建立更理想的模型是长期而艰巨的工作。没有给出完成判据。",
+      "posed": "这些模型虽然反映了岩石的一些主要声学性质，但还不能说明所有的测量结果，有些参数离实际情况还很远。",
+      "status": "open_direction",
+      "progress": "出现了把 Biot 流动、斑块饱和、喷射流三种机制合在一起的双孔隙模型（如 2021 年的论文）。2026 年的综述逐一比较六类代表模型后认为，它们多依赖理想化假设，抓不住非均质、复杂结构和多场耦合，现有理论各管一个尺度，缺少统一描述。"
+    },
+    {
+      "name": "岩石非线性声学的测量和模型",
+      "statement": "原文：非线性系数、高阶弹性系数的测量还很少开展，测量方法不成熟，非线性声学模型因缺少数据而进展缓慢。",
+      "posed": "岩石的非线性声学模型很不成熟，由于缺少实际数据，目前进展缓慢。",
+      "status": "open_direction",
+      "progress": "动态声弹性测试、低频强迫振动测谐波等方法已用于砂岩，测到了随应力、饱和度变化的非线性。2025 年的论文在砂岩上把瞬时的经典非线性与随时间恢复的「慢动力学」分开，提出后者来自颗粒接触的滑动和老化；同一论文也写明，慢动力学的物理来源在几十年研究之后仍是谜。"
+    },
+    {
+      "name": "大尺度三维和孔隙尺度的直接数值计算",
+      "statement": "原文：大尺度三维问题计算仍有困难；把各组分微小区域划分网格直接计算，计算量超出当时计算机的水平。原文没有说算到多大尺寸、多少网格算做到。",
+      "posed": "这种想法比较直接，但是岩石中各种组分的区域往往很小，因此这样划分的网格数非常大，相应的计算量超出了目前计算机的发展水平。",
+      "status": "open_direction",
+      "progress": "小样品已能直接算：2019 年的论文在边长 0.36 毫米的 Berea 砂岩微米 CT 图像上做三维流固耦合有限元计算，频率从 10 Hz 到 100 MHz，约 125 万个自由度。放大到实际地层仍难：2026 年的综述说在有复杂裂隙和孔隙网络的大尺度地层里，计算效率和稳定性仍是重大挑战。"
+    }
+  ],
+  "frontier": "（1）模型：从单一机制走向 Biot、斑块饱和、喷射流多机制耦合的模型，2026 年的综述仍把跨尺度统一理论列为今后的任务。（2）非线性：砂岩的谐波、声弹性和慢动力学有了系统实验，2025 年提出颗粒接触滑动加老化的解释。（3）计算：孔隙尺度的三维流固耦合可在亚毫米数字岩心上直接做，尺度从亚毫米到地层之间仍要靠等效模型衔接。（4）测量：低频段衰减的实验方法仍有局限，原位验证不足。",
+  "evidence": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/dug2.70080",
+      "title": "Shu et al.: Research progress and current status of dynamic wave propagation characteristics in rock mass: A review (Deep Underground Science and Engineering)",
+      "year": 2026,
+      "quote": "these models often fail to capture practical complexities—such as heterogeneity, structural intricacy, and multi-physical field coupling—thereby limiting their applicability in complex subsurface environments",
+      "supports": "2026 年综述：现有模型抓不住实际岩石的复杂性。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/dug2.70080",
+      "title": "Shu et al.: Research progress and current status of dynamic wave propagation characteristics in rock mass: A review (Deep Underground Science and Engineering)",
+      "year": 2026,
+      "quote": "substantial challenges persist regarding computational efficiency and numerical stability. These issues are particularly acute when modeling large-scale geological formations with highly irregular geometries",
+      "supports": "大尺度复杂地层的数值计算仍有重大困难。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/dug2.70080",
+      "title": "Shu et al.: Research progress and current status of dynamic wave propagation characteristics in rock mass: A review (Deep Underground Science and Engineering)",
+      "year": 2026,
+      "quote": "This theoretical fragmentation impedes the development of a unified physical description of the underlying processes.",
+      "supports": "现有理论各管一段，缺少统一描述。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/dug2.70080",
+      "title": "Shu et al.: Research progress and current status of dynamic wave propagation characteristics in rock mass: A review (Deep Underground Science and Engineering)",
+      "year": 2026,
+      "quote": "existing experimental methodologies face distinct limitations in quantifying attenuation, especially in the low-frequency regime",
+      "supports": "低频衰减的测量方法仍有局限。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.07429",
+      "title": "Sun: On the theory of Biot-patchy-squirt mechanism for wave propagation in partially saturated double-porosity medium (Phys. Fluids 33, 076603; arXiv:2105.07429)",
+      "year": 2021,
+      "quote": "Formulating wave propagation in partially saturated and fractured rocks is challenging",
+      "supports": "多机制耦合模型的代表工作，并说明问题仍有挑战。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356918/",
+      "title": "Asnar et al.: Anisotropy reveals contact sliding and aging as a cause of post-seismic velocity changes (Nat. Commun.)",
+      "year": 2025,
+      "quote": "The physical origin of this ubiquitous behavior remains enigmatic despite decades of research",
+      "supports": "慢动力学的物理来源几十年来仍不清楚。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356918/",
+      "title": "Asnar et al.: Anisotropy reveals contact sliding and aging as a cause of post-seismic velocity changes (Nat. Commun.)",
+      "year": 2025,
+      "quote": "we propose that SD originates from the combination of a loss in frictional strength due to the sliding of tilted contacts between grains, followed by a healing phase",
+      "supports": "2025 年提出的解释：颗粒接触滑动后再愈合。"
+    },
+    {
+      "url": "https://essopenarchive.org/doi/abs/10.22541/essoar.172202076.67896131",
+      "title": "Mews et al.: Nonlinear elasticity in rocks: impact of saturation, stress, and wave-amplitude on harmonics in sedimentary rocks（预印本）",
+      "year": 2024,
+      "quote": "we conducted low-frequency forced oscillation measurements on Bentheimer and Berea sandstone samples under varying saturation levels",
+      "supports": "岩石非线性的谐波测量已在不同饱和度的砂岩上开展。"
+    },
+    {
+      "url": "https://ngi.stanford.edu/sites/ngi/files/media/file/_numerical_simulation_of_coupled_fluid-solid_interaction_at_the_pore__0.pdf",
+      "title": "Das, Mukerji, Mavko: Numerical simulation of coupled fluid-solid interaction at the pore scale (Geophysics 84, WA71)",
+      "year": 2019,
+      "quote": "stone of dimensions 0.36 × 0.36 × 0.36 mm",
+      "supports": "计算所用 Berea 砂岩数字岩心的尺寸（原文行末断词，引文从后半词起）。"
+    },
+    {
+      "url": "https://pubs.geoscienceworld.org/seg/geophysics/article-abstract/84/4/WA71/570715",
+      "title": "Das, Mukerji, Mavko: Numerical simulation of coupled fluid-solid interaction at the pore scale (Geophysics 84, WA71)",
+      "year": 2019,
+      "quote": "We then applied the numerical method on a 3D digital rock sample of Berea sandstone for a sweep of frequencies ranging from 10 Hz to 100 MHz.",
+      "supports": "在三维数字岩心上直接计算流固耦合，扫频 10 Hz 到 100 MHz。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: rock physics squirt flow（1 条）；nonlinear elasticity rocks、digital rock wave propagation、poroelastic Biot review（都是 0 条）",
+    "tinyfish（research_paper）4 次: 多孔岩石衰减频散模型综述 2020 年起；岩石非线性声学与三阶弹性常数 2020 年起；数字岩心孔隙尺度波动模拟 2018 年起；岩石声学进展与未决问题 2024 年起（专查 2024–2026 年，主要又得到同一篇 2026 年综述）",
+    "lit.py fetch: 2026 年综述（Wiley 直连被拦，阅读接口读到全文）；Nature Communications 原站 503，改读 PMC 版",
+    "被拦没读到: Geophys. J. Int. 2026 年的两篇（Biot-patchy-spherical-squirt 模型；深部碳酸盐岩数字岩心）、J. Geophys. Res. 2022JB024850"
+  ],
+  "notes": "判为方向：原文说「还不能说明所有的测量结果」「进展缓慢」「计算还有困难」，都是现状描述，没有给出做到什么算完成，作者自己也称是「一项长期而艰巨的工作」。最接近有判据的一句是「计算量超出了目前计算机的发展水平」：亚毫米样品今天已能直接算，但原文没有指定样品多大，2026 年的综述说大尺度仍难，所以没有拿它记 solved。高温高压下参数与常温常压不同、多体散射十分复杂，这两句分别并入测量和模型，没有单列。Asnar 等的论文年份、Mews 等预印本的年份取自检索结果。2025 年「接触滑动加老化」的解释目前只见一家提出，我没有当成定论，这是我的判断。Das 等 2019 年论文的样品尺寸和自由度取自斯坦福大学托管的 PDF，期刊页只有摘要。"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "physics-082",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问：全光缓存器能不能不只是把光信号延迟一段时间，而是像电存储器那样按地址读写，在数据流里挑出某一帧存起来、调换先后次序。成书后两件事都有了小规模的实验演示：原文作者所在的北京交通大学团队 2012 年和 2014 年让 10 Gb/s 的三四个光数据包交换了时序；希腊的研究组 2022 年做出 16 比特、带行列地址译码的全光随机存取存储器组。但离能用还很远：容量停在十几比特到几个数据包，近年的数据中心光网络综述仍说没有可用的光随机存取缓存。",
+  "subproblems": [
+    {
+      "name": "在数据流中缓存指定的帧并交换时序",
+      "statement": "原文：已有的光纤型和慢光型缓存器都不能在整个数据流中按要求把某一特定帧缓存，无法进行时序的交换。",
+      "posed": "无论是光纤型还是慢光型，共性的问题是我们不能够做到在整个数据流中按照人们的要求把某一特定帧缓存，无法进行时序的交换。",
+      "status": "partially_solved",
+      "progress": "在少数几个数据包上做成了。原文作者吴重庆所在团队 2012 年在《中国物理快报》报道，用两个级联的循环光缓存器，对 10 Gb/s 下三个 512 比特的数据包实现完全的时序互换；2014 年在《物理学报》报道，只用一个光缓存环就完成三个和四个数据包的全光时隙交换。没有查到推广到大量数据包、任意长度数据流的演示，也没有查到别的小组沿用。2026 年的一篇博士论文仍说，因为缺少稳健的光缓存等原因，光分组交换还停在实验阶段。"
+    },
+    {
+      "name": "像电存储器那样按地址读写的全光存储",
+      "statement": "原文：现有全光缓存器只能延迟光脉冲，不能像电存储器那样按照地址进行读写；包含地址信息的全光缓存器是新的难题。",
+      "posed": "目前关于全光缓存器的研究，无论是光纤型还是慢光型，只能延迟光脉冲的传输时间，不能够像电存储器那样按照地址进行读写，包含地址信息的全光缓存器将成为一个新的难题。",
+      "status": "partially_solved",
+      "progress": "原理上做成了很小的样机。希腊研究组 2021 年演示了 4 比特的全光存储行，2022 年演示了完整的 16 比特（4×4）全光随机存取存储器组：16 个磷化铟单片触发器存数据，全无源的行、列译码电路选地址，总吞吐量 20 Gb/s。它存的是比特和 4 比特的字，不是整帧数据。2020 年的综述说，容量还要从几个字节提高到千字节乃至兆比特，才谈得上实际应用；2024 年和 2026 年的数据中心网络综述仍说没有可用的（或稳定的）光随机存取缓存。"
+    }
+  ],
+  "frontier": "（1）时序交换：2012 年三个 512 比特数据包、10 Gb/s、两个级联的循环光缓存器；2014 年单个光缓存环完成三个和四个数据包的交换。（2）按地址读写：2021 年 4 比特的全光存储行，2022 年 16 比特（4×4）带行列译码的全光存储器组，吞吐量 20 Gb/s。（3）没有做到的：容量。2020 年的综述把下一步写成从几个字节提高到千字节甚至兆比特；原文的最终目标是「存储容量非常大、地址空间非常大、读写速度非常快」，差距仍有好几个数量级。（4）应用侧：2024 年和 2026 年的综述都把「没有可随机存取的光缓存」列为光分组交换不能实用的主要原因。",
+  "evidence": [
+    {
+      "url": "https://inis.iaea.org/records/gfs0a-1rm21",
+      "title": "Feng, Sheng, Wu, Li, Mao: All-Optical Time Slot Interchange Using a Cascaded Optical Buffer (Chin. Phys. Lett. 29, 084203；INIS 记录的摘要)",
+      "year": 2012,
+      "quote": "A novel scheme of all-optical time slot interchanger employing two cascaded re-circulating optical buffers based on nonlinear polarization rotation in semiconductor optical amplifiers is proposed. The experimental system exhibits full interchangeable capability on three 512-bit packets at 10 Gbits/s.",
+      "supports": "2012 年：三个 512 比特数据包的全光时序互换实验。"
+    },
+    {
+      "url": "https://doi.org/10.7498/aps.63.084205",
+      "title": "Gao, Sheng, Feng, Wu, Dong: Capability of single optical buffer loop implementing all-optical time slot interchange (Acta Phys. Sin. 63, 084205)",
+      "year": 2014,
+      "quote": "a single optical buffer loop based on NPR in SOA experimentally realizes all-optical TSI on three packets and four packets at data rate of 10 Gb/s.",
+      "supports": "2014 年：单个光缓存环完成三个和四个数据包的时隙交换。"
+    },
+    {
+      "url": "https://doi.org/10.1364/ofc.2022.m1i.1",
+      "title": "Pappas, Moschos, Alexoudi, Vagionas, Pleros: 16-bit (4×4) Optical Random Access Memory (RAM) Bank (OFC 2022；期刊版见 J. Lightwave Technol. 41, 949)",
+      "year": 2022,
+      "quote": "A complete 16-bit all-optical RAM bank capable of storing 4×4-bit WDM-formatted optical data words at a 20Gb/s memory-throughput is experimentally presented for the first time, using sixteen 5Gb/s monolithic InP Flip-Flops and all-passive Row/Column Decoding circuits.",
+      "supports": "按行列地址读写的 16 比特全光存储器组首次实验演示。"
+    },
+    {
+      "url": "https://doi.org/10.1364/ofc.2021.tu1k.3",
+      "title": "Alexoudi et al.: 20 Gb/s WDM Optical RAM Row Architecture based on four Monolithic Integrated InP Memory Cells (OFC 2021)",
+      "year": 2021,
+      "quote": "A complete 4-bit WDM-enabled all-optical RAM Row architecture with 20 Gb/s memory-bus throughput is experimentally presented for the first time",
+      "supports": "2021 年的 4 比特全光存储行。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248061",
+      "title": "Alexoudi, Kanellos, Pleros: Optical RAM and integrated optical memories: a survey (Light: Sci. Appl. 9, 91)",
+      "year": 2020,
+      "quote": "elevating current optical memory capacity metrics from just a few bytes to kB or even Mb implementations.",
+      "supports": "综述：光存储容量还只有几个字节，要提高到千字节乃至兆比特。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248061",
+      "title": "Alexoudi, Kanellos, Pleros: Optical RAM and integrated optical memories: a survey (Light: Sci. Appl. 9, 91)",
+      "year": 2020,
+      "quote": "However, these setups can offer only a limited buffering time; hence, the quest toward real optical RAM buffers soon became a necessity",
+      "supports": "光纤环、延迟线一类的缓存只能提供有限的缓存时间，需要真正的光随机存取缓存。"
+    },
+    {
+      "url": "https://journal.mtu.edu.iq/index.php/MTU/article/download/1875/391",
+      "title": "Mahdi, Al-Askery, Ali et al.: A survey of datacenter and optical data center networks",
+      "year": 2024,
+      "quote": "The most significant of these problems is that there is no optical buffer memory with random access available",
+      "supports": "2024 年综述：没有可用的随机存取光缓存。"
+    },
+    {
+      "url": "https://ojs.uomosul.edu.iq/index.php/edusj/article/download/62043/59636",
+      "title": "Ahmed, Essa: A Flat Long-Reach of WDM-PON and Optical Switching for Future National Data Center Interconnects: A Review",
+      "year": 2026,
+      "quote": "is physically unrealizable due to the lack of stable optical Random Access Memory (RAM) for packet buffering",
+      "supports": "2026 年综述：光分组交换因缺少稳定的光随机存取缓存而无法实现。"
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10227519/2/PhD_thesis_final.pdf",
+      "title": "Liu: Design of free space optical switching and networking for data centres (UCL 博士论文)",
+      "year": 2026,
+      "quote": "the lack of fast optical bit-level processor, robust optical buffer, the internal blocking and induced high packet loss makes OPS solutions still limited in experimental phase",
+      "supports": "缺少稳健的光缓存等原因使光分组交换仍停在实验阶段。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2012 年起）: optical random access memory addressable all-optical RAM read write address decoder optical packets review",
+    "tinyfish（research_paper，2024 年起，查近年进展）: all-optical buffer random access packet time-slot interchange optical memory challenge practical optical RAM 2024 2025 2026",
+    "tinyfish（research_paper，2008 年起）: optical time-slot interchange demonstration optical packets fiber loop buffer dual loop optical buffer DLOB Wu Chongqing",
+    "tinyfish: Optical RAM and integrated optical memories: a survey PMC full text; 16-bit optical RAM bank Pappas",
+    "tinyfish（research_paper，2022 年起，查近年综述）: optical packet switching data center review lack of practical optical buffer random access memory fiber delay lines limitation",
+    "tinyfish: All-Optical Time Slot Interchange Using a Cascaded Optical Buffer（找摘要页）",
+    "lit.py arxiv（按日期）: optical random access memory；all-optical buffer packet；optical RAM row address；time slot interchange optical",
+    "lit.py wiki: Optical buffer",
+    "lit.py search（OpenAlex 限流退到 Crossref）: all-optical packet buffer random access；全光缓存器 吴重庆（中文结果不相关）；16-bit (4x4) optical RAM bank；Optical RAM row；Optical time slot interchange all-optical buffer；all-optical time-slot interchange tunable delay"
+  ],
+  "notes": "为什么记部分解决：原文开头和第四段把「不能按地址读写」和「不能缓存某一特定帧、无法交换时序」直接说成没有做到的事，还说这方面研究「属于空白」，两句都是题目本身，不是背景，所以各立一条；两条成书后都有经评审的实验，但只在很小的规模上，所以各记 partially_solved，而不是 solved。这两条也可以看成同一个目标（带地址的帧缓存器）的两面，而把两者合起来、按地址读写整帧数据的器件没有查到；若二审认为只能按整件器件判，结论会是 unsolved，所以 confidence 记 medium。末段「存储容量非常大、地址空间非常大、读写速度非常快」是没有数值的最终目标，写进 frontier，没有单列；「没有光存储技术」「光计算机没有如期出现」是背景。1991 年和 1993 年的文献题名里已有「random access fibre loop optical memory」「Addressable fiber-loop memory」（见 2020 年综述的文献表），早于成书，没有读到原文，说明原文「空白」一说可能偏强。没读到的来源：16 比特存储器组的期刊版（IEEE Xplore 与 Optica 都被拦），引的是会议版在 Crossref 的摘要；2012 年论文的摘要取自 INIS 记录页；2013 年 Applied Optics 52, 2917 的续作只看到检索摘录（PubMed 页被拦）；IEEE Access 2024 年 Baziana 的综述被拦。Ahmed 与 Essa 的综述和 Mahdi 等人的综述都不是光存储领域的专门综述。"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "physics-140",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文讲二维电子系统受微波照射时，磁阻随磁场振荡，振荡谷处电阻可降到零，并提出两个问题：振荡从何而来，零电阻又从何而来。主流看法是微波使电阻变负，均匀状态不稳，系统分裂成电流畴，测得的电阻就成了零；成书时电流畴还没有被实验证实。此后德国马普固体所等的实验看到了畴的自发翻转（2015 年），并用声表面波在样品内部探到畴的取向（2020 年），别的小组也把畴当作已观察到的事实引用，「畴存在」这一半算做成了；零电阻是不是源于负电阻状态，还没有查到专家综述宣布已定。整篇因此记部分解决。振荡本身的起因，专家综述仍说有争论。",
+  "subproblems": [
+    {
+      "name": "微波磁阻振荡的起因",
+      "statement": "原文提出的第一个问题：怎样解释微波引起的、以微波频率与回旋频率之比为周期的磁阻振荡。原文说当时已有多种理论，多数同意朗道能级造成的态密度周期性振荡和对微波的非共振吸收起重要作用。",
+      "posed": "那么应该怎样理解或解释观察到的这一现象呢？这实际上包含两个问题。一是怎样解释微波引起的上述磁阻振荡，二是解释在振荡谷处的零电阻行为。",
+      "status": "unsolved",
+      "progress": "2012 年《现代物理评论》的综述用量子动理学给出了统一的理论框架，主要机制是杂质散射时吸收光子造成的位移，以及微波改变电子的能量分布。但一个长期的疑难是：理论预言振荡应强烈依赖圆偏振的方向，早期实验却几乎看不出差别。2022 年的实验在大面积样品上看到两种偏振相差可达 30 倍，与理论相符，同时指出这个疑难在另一些样品里仍在。2019–2020 年的另一篇综述说半导体里振荡的起因仍有争论，但也认为液氦表面电子的偏振实验明确支持「电子吸收光子并被杂质散射」这类机制；2026 年仍有人提出不同的理论。"
+    },
+    {
+      "name": "零电阻是否源于负电阻状态分裂成电流畴",
+      "statement": "原文提出的第二个问题：主流看法认为零电阻是负电阻状态不稳定、分裂成电流畴的结果。原文说畴带来的稳恒环流和动态噪声都还没有被实验证实，因此不能过早下结论。",
+      "posed": "因此，尽管目前主流的看法认为微波激励下的零电阻起源于二维电子系统的负电阻状态，并且这一看法也得到初步的实验支持[15]，但实际上还不能过早下结论，还需要对二维电子系统在微波激励下的量子输运行为作进一步的实验和理论研究。",
+      "status": "partially_solved",
+      "progress": "做成的一半：原文说「还未被实验证实」的电流畴，已被实验看到，并被别的小组当既成事实引用。没闭合的一半：这些畴是不是由负电阻状态失稳而来，稳恒直流环流的空间分布也没有人直接测到。俄罗斯固体物理研究所的 Dorozhkin 与马普固体所 von Klitzing、Smet 等 2011 年起在零电阻区看到随机跳变的电压信号，2015 年报告它只出现在零电阻区、整个样品同步、会反号，解释为自发形成的电场畴在两种等价构型间翻转；马普固体所的 Friess 等 2020 年用声表面波直接探测样品内部，称响应依赖于声波与畴取向的夹角，并排除接触点和样品边缘是根源。已有的确认：Gusev 等另一小组 2015 年用声子拖曳电压得到「提示」电流畴存在的迹象；北京大学等单位 2020 年的论文引用上述 2011、2015 年两篇，直接写「电流畴已在实验中观察到」。还缺：综述级的认定（2012 年综述说直接确认「有限」，2019–2020 年综述只说与负电导的联系「看来合理」），以及这批合作者之外的独立重复；不经过畴的替代理论也仍在发表。若有独立小组重复出畴的直接信号，或新综述写明机制已确立，应改为已解决。"
+    }
+  ],
+  "frontier": "（1）振荡：量子动理学框架（2012 年综述）能解释大部分现象；圆偏振疑难在 2022 年得到部分澄清（合适的样品里偏振依赖符合理论，差别可达 30 倍），但并未完全解决。（2）零电阻：2011–2020 年的一系列实验给出电场畴自发翻转和畴取向的证据，作者称已证实；2012 年综述列出的未决问题还包括进入零电阻态的转变是否连续及其临界行为、有限样品的残余电阻等。（3）同类现象推广到新体系：液氦表面的二维电子也有微波引起的电导振荡和零电阻态。（4）2026 年报道了射频波引起的一类新电阻振荡，作者用位移机制的模型来描述它。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2003.10049",
+      "title": "Monarkha, Konstantinov: Magneto-oscillations and anomalous current states in a photo-excited electron gas on liquid helium (J. Low Temp. Phys. 197, 208, 2019；引自 arXiv 版)",
+      "year": 2020,
+      "quote": "there is a great body of different theoretical mechanisms explaining MIRO in semiconductor devices which use quantum and classical effects (see the review [24]), but the origin of these oscillations is still under debate.",
+      "supports": "另一方向专家的综述：微波磁阻振荡的起因仍有争论。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2206.07600",
+      "title": "Savchenko, Shuvaev, Dmitriev, Ganichev, Kvon, Pimenov: Demonstration of high sensitivity of MIRO to circular polarization (Phys. Rev. B 106, L161408；引自 arXiv 版)",
+      "year": 2022,
+      "quote": "the developed theory of MIRO is considered inadequate in view of reported puzzling insensitivity of MIRO to helicity of the incoming radiation",
+      "supports": "现有振荡理论曾因圆偏振疑难被认为不够。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2206.07600",
+      "title": "Savchenko et al. (Phys. Rev. B 106, L161408；引自 arXiv 版)",
+      "year": 2022,
+      "quote": "This clearly indicates that the helicity immunity problem remains and, moreover, has a more fundamental character, i.e. is not limited to MIRO.",
+      "supports": "偏振疑难没有完全解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.28977",
+      "title": "Iñarrea: Synchronic scattering and geometric dephasing in microwave-induced resistance oscillations (arXiv:2606.28977)",
+      "year": 2026,
+      "quote": "We present a novel quantum transport model for microwave-induced resistance oscillations (MIRO)",
+      "supports": "2026 年仍有与主流框架不同的新理论提出。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1111.2176",
+      "title": "Dmitriev, Mirlin, Polyakov, Zudov: Nonequilibrium phenomena in high Landau levels (Rev. Mod. Phys. 84, 1709, 2012；引自 arXiv 版)",
+      "year": 2011,
+      "quote": "To date direct confirmation of absolute negative resistivity and the domain model has been limited.",
+      "supports": "2012 年的权威综述：负电阻和畴模型的直接确认仍有限。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.176808",
+      "title": "Dorozhkin, Umansky, Pfeiffer, West, Baldwin, von Klitzing, Smet: Random Flips of Electric Field in Microwave-Induced States with Spontaneously Broken Symmetry (Phys. Rev. Lett. 114, 176808)",
+      "year": 2015,
+      "quote": "The latter occurs in the zero resistance regime only and manifests itself in pulsed behavior, synchronous across the sample.",
+      "supports": "自发电场畴的信号只在零电阻区出现，整个样品同步跳变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.01068",
+      "title": "Friess, Dmitriev, Umansky, Pfeiffer, West, von Klitzing, Smet: Acoustoelectric study of microwave-induced current domains (Phys. Rev. Lett. 124, 117601, 2020；引自 arXiv 版)",
+      "year": 2019,
+      "quote": "the SAW response depends on the angle between its propagation vector and the orientation of domains which spontaneously form when zero-resistance is observed in transport. This confirms in unprecedented manner the formation of an inhomogeneous phase under these non-equilibrium conditions.",
+      "supports": "声表面波实验的作者声称证实了零电阻态是分裂成畴的不均匀态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.07836",
+      "title": "Levin, Momtaz, Gusev, Raichev, Bakarov: Microwave-induced magnetooscillations and signatures of zero-resistance states in phonon-drag voltage (Phys. Rev. Lett. 115, 206801)",
+      "year": 2015,
+      "quote": "the phonon-drag voltage demonstrates sharp features suggesting that current domains associated with these states can exist in the absence of external dc driving.",
+      "supports": "另一小组的迹象，作者只说「提示」。"
+    },
+    {
+      "url": "https://manfragroup.org/wp-content/uploads/2025/11/Anticorrelation-of-compressibility-and-resistivity-in-a-microwave-irradiatedtwo-dimensional-electron-system.pdf",
+      "title": "Mi et al.: Anticorrelation of compressibility and resistivity in a microwave-irradiated two-dimensional electron system (Phys. Rev. B 101, 195306)",
+      "year": 2020,
+      "quote": "The current domains are observed in experiments [17,18].",
+      "supports": "马普所以外的作者把电流畴当作已观察到的事实引用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2003.10049",
+      "title": "Monarkha, Konstantinov (J. Low Temp. Phys. 197, 208, 2019；引自 arXiv 版)",
+      "year": 2020,
+      "quote": "ZRS observed is provoked by their plausible relationship with the concept of absolute negative conductivity",
+      "supports": "该综述对零电阻与负电导的关系只说「看来合理」。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.09755",
+      "title": "Bell et al.: Radiowave-induced Resistance Oscillations (Phys. Rev. Lett. 137, 146303)",
+      "year": 2026,
+      "quote": "we report on another class of magneto resistance oscillations, which are induced by high-intensity radiation in the radio frequency range",
+      "supports": "2026 年报道射频波引起的新一类电阻振荡。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.09755",
+      "title": "Bell et al. (Phys. Rev. Lett. 137, 146303)",
+      "year": 2026,
+      "quote": "using a displacement model in the limit of short-range (``sharp'') disorder we can extract the radiation field and the width of the cyclotron resonance.",
+      "supports": "用位移机制的模型可以描述这类振荡并提取参数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2003.10049",
+      "title": "Monarkha, Konstantinov (J. Low Temp. Phys. 197, 208, 2019；引自 arXiv 版)",
+      "year": 2020,
+      "quote": "these experiments unambiguously support theoretical mechanisms of MICO based on photon-assisted scattering off disorder.",
+      "supports": "同一综述：液氦表面电子的同类振荡明确支持光子辅助的杂质散射机制。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: microwave-induced zero-resistance states spontaneous domains negative resistivity experimental evidence random telegraph photosignals Dorozhkin von Klitzing Smet",
+    "tinyfish（research_paper，2021 年起，查 2024–2026 年进展）: microwave-induced resistance oscillations zero-resistance states two-dimensional electron gas origin still debated bulk or contacts 2024 2025 2026",
+    "tinyfish（research_paper，2017 年起）: zero-resistance states irradiated two-dimensional electron system current domains absolute negative conductivity confirmed versus alternative theories",
+    "lit.py arxiv: Nonequilibrium phenomena in high Landau levels；microwave-induced zero-resistance states domains；zero-resistance state two-dimensional electron microwave；microwave-induced resistance oscillations（后三条按日期排，看到 2026 年）",
+    "lit.py fetch: arXiv 1111.2176（PDF 与 ar5iv）、1910.01068、2003.10049、2206.07600（PDF 与 ar5iv）、2606.28977、2606.09755；APS PhysRevLett.114.176808、PhysRevB.101.195306；manfragroup.org 论文 PDF；nature.com nphys1895（503，没读到）"
+  ],
+  "notes": "二审后改判（2026-12-25）：第二条由有解决声称改部分解决，整篇由未解决改部分解决。Gemini 与 GPT 两家盲审都这样判，理由相同：原文明说电流畴及其噪声「目前这些都还未被实验证实」，而成书后马普固体所一方用两种互不相同的手段（零电阻区的自发电压跳变，2011、2015；声表面波，2020）看到了畴，Gusev 等另一小组 2015 年用声子拖曳电压得到相容的迹象，Mi 等 2020 年的论文把它当已观察到的事实引用（引文都已在本记录里）。「畴存在」是原文点名、有独立实验判据的对象，算做成一半；原文真正问的「零电阻是否起源于负电阻状态」仍没有定论，所以不记已解决。整篇的部分解决只靠这一条。弱点照旧：最直接的两项实验出自同一批合作者，别的小组只有「提示」。（1）两条子问题照原文「这实际上包含两个问题」分列；若不列第一条，整篇会变成 claimed。原文说的「稳恒环流」和「噪声」是用来检验畴图像的证据，并进第二条，没有拆成单独的子问题。（2）第二条记 claimed 而不是 solved：几项最直接的实验都有马普固体所 von Klitzing、Smet 参与，别的小组只有「提示」；沿用它的 Mi 等论文是普通研究论文，不是综述，文中 [17,18] 已核对，就是 Dorozhkin 等 2011 年和 2015 年两篇，所以这是沿用而不是独立重复。Savchenko 等 2022 年的论文也把零电阻态称为电场畴不稳定性，但作者 Dmitriev 同时是 2020 年声表面波论文的作者，不算独立。若把 Mi 等的引用看作已足够，这一条可升为已解决，整篇会变成部分解决，所以置信度记 medium。（3）第一条是解释性问题：量子动理学框架的作者和不少实验论文把它当作通行理论，另一篇综述说仍有争论，按「说法不一」记 unsolved。（4）成书前基线：Willett 等 2004 年已测到零电阻区内外接触点间的大电压，2006 年双频实验（原文文献 [15]）给出负电阻的间接支持，都早于成书，不算进展。（5）2011 年 Nature Physics 的随机跳变论文页面打不开，只经 2012 年综述的转述写入，没有单列为证据。Mi 等论文的期刊页只有摘要，引文取自合作者课题组网站上的全文 PDF。"
+}

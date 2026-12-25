@@ -1,0 +1,103 @@
+{
+  "id": "math-096",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "solved",
+  "confidence": "high",
+  "posed": "每一个闭的双曲 3 流形有一个有限覆盖, 并且这个覆盖是 $S^1$ 上的曲面丛.",
+  "summary": "原文问：每个带负曲率几何（双曲几何）的封闭三维空间，是不是都能“展开”有限多层，变成由一张曲面沿圆周转一圈粘成的空间。这是 Thurston 1982 年提出的问题，成书时没有解决。2012 年 Agol 在 Wise 等人工作的基础上证明答案是肯定的，论文 2013 年正式发表，此后被三维拓扑和几何群论当作定理使用。",
+  "solution": {
+    "result": "肯定解决：每个闭双曲三维流形都有有限层覆盖是圆周上的曲面丛；同时证明每个闭的非球面三维流形都有有限层 Haken 覆盖（虚 Haken 猜想）。",
+    "authors": "Ian Agol（附录与 Daniel Groves、Jason Manning 合作），依赖 Daniel Wise、Frédéric Haglund、Jeremy Kahn、Vladimir Markovic、Nicolas Bergeron 等人的结果",
+    "year": 2013,
+    "method": "Kahn 与 Markovic 证明闭双曲三维流形里有大量浸入的曲面；Bergeron 与 Wise 据此让基本群自由、余紧地作用在一个非正曲率的立方复形上；Agol 证明这样的双曲群有有限指数子群是“特殊”的（能放进直角 Artin 群）；这种群满足 Agol 2007 年给出的判据，于是流形有有限覆盖纤维化到圆周上。"
+  },
+  "frontier": "原问题已闭合。范围更广的结果：有限体积而非紧的双曲三维流形由 Wise 证明，Groves 与 Manning 后来又给出新证明；不是图流形的不可约三维流形（边界为空或环面）也都虚纤维化（Agol、Przytycki–Wise、Wise）。接下来的自然问题在高维：奇数维的有限体积双曲流形是不是也都虚纤维化。",
+  "evidence": [
+    {
+      "url": "https://ems.press/content/serial-article-files/26202",
+      "title": "Agol: The virtual Haken conjecture（附录 Agol, Groves, Manning），Documenta Math. 18 (2013), 1045–1087",
+      "year": 2013,
+      "quote": "(Virtual fibering conjecture, Question 18 [48]). Let M be a closed hyperbolic 3-manifold. Then there is a finite-sheeted cover",
+      "supports": "一手来源，正式发表：定理 9.2 就是原文的猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1204.2810",
+      "title": "Agol, Groves, Manning: The virtual Haken conjecture (arXiv:1204.2810)",
+      "year": 2012,
+      "quote": "which resolves the virtual Haken question of Waldhausen and Thurston's virtual fibering question.",
+      "supports": "摘要写明解决了 Thurston 的问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1210.4799",
+      "title": "Friedl, Kitayama: The virtual fibering theorem for 3-manifolds (arXiv:1210.4799v3，2013-11-25)",
+      "year": 2013,
+      "quote": "resolves not only Thurston’s Virtual Fibering Conjecture but also has a long list of other consequences.",
+      "supports": "作者以外的学者把它当作定理。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.12284",
+      "title": "Einstein: Hierarchies for Relatively Hyperbolic Virtually Special Groups（Algebr. Geom. Topol. 25 (2025), 4437–4497）",
+      "year": 2019,
+      "quote": "played an essential role in Agol's proof of the Virtual Haken Conjecture.",
+      "supports": "经评审的后续论文把 Agol 对虚 Haken 猜想的证明当作既成结果引用（说的是同一篇论文的另一条定理，不是直接说纤维化）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2008.13677",
+      "title": "Groves, Manning: Specializing cubulated relatively hyperbolic groups (arXiv:2008.13677)",
+      "year": 2020,
+      "quote": "Agol proved the Virtual Haken and Virtual Fibering Conjectures by confirming a conjecture of Wise: Every cubulated hyperbolic group is virtually special.",
+      "supports": "说明证明的关键一步。两位作者写过原论文的附录，不算完全独立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.01652",
+      "title": "Koberda: Right-angled Artin groups of large girth and finite volume hyperbolic 3-manifold groups (arXiv:2607.01652)",
+      "year": 2026,
+      "quote": "modulo the resolution of the Virtual Fibering Conjecture and a splitting theorem due to Belegradek.",
+      "supports": "2026 年的论文仍把它当作已解决并直接使用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.07968",
+      "title": "Groves, Manning: Quasiconvexity and Dehn filling (arXiv:1708.07968)",
+      "year": 2017,
+      "quote": "we provide a new proof of the virtual fibering of non-compact finite-volume hyperbolic 3-manifolds, a result first proved by Wise.",
+      "supports": "非紧情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0707.4522",
+      "title": "Agol: Criteria for virtual fibering (arXiv:0707.4522；J. Topology 1 (2008))",
+      "year": 2007,
+      "quote": "We prove that an irreducible 3-manifold whose fundamental group satisfies a certain group-theoretic property called RFRS is virtually fibered.",
+      "supports": "成书前的基线：只有条件性的判据和特殊类。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0910.5501",
+      "title": "Kahn, Markovic: Immersing almost geodesic surfaces in a closed hyperbolic three manifold (arXiv:0910.5501；Ann. of Math. 175 (2012))",
+      "year": 2009,
+      "quote": "Let M be a closed hyperbolic three manifold. We construct closed surfaces which map by immersions into M",
+      "supports": "成书后（2009 年 10 月）的关键一步。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1210.4799",
+      "title": "Friedl, Kitayama（同上）",
+      "year": 2013,
+      "quote": "which is not a graph manifold,\nthen N is virtually fibered.",
+      "supports": "推广到不是图流形的不可约三维流形。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.05091",
+      "title": "Improved algebraic fibrations of high-dimensional hyperbolic groups (arXiv:2606.05091)",
+      "year": 2026,
+      "quote": "the next natural question is whether all odd dimensional, finite volume hyperbolic manifolds virtually fibre.",
+      "supports": "现在的问题转向高维；同一段把 Agol 的三维结果当作已证明。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Virtually fibered conjecture（写明 2009–2012 年间的一系列论文肯定地解决）",
+    "lit.py arxiv: virtual Haken conjecture；virtually fibered hyperbolic 3-manifolds（按日期）；virtual fibering（2024 年起）；按编号取 1204.2810、0707.4522、0910.5501、1210.4799、1205.0202",
+    "tinyfish: Agol virtual Haken conjecture virtual fibering conjecture proved, Documenta Math 2013",
+    "tinyfish（2024-06 之后）: virtual fibering theorem gap OR error OR new proof OR formalization 2025 2026（没有查到质疑；几篇 2026 年论文照常引用）",
+    "lit.py fetch: Documenta Math. 刊出版、1210.4799、2607.01652、2606.05091"
+  ],
+  "notes": "原文只有一个命题，没有逐字写“尚未证明”；posed 抄的是猜想本身，题名和正文都称它为猜想，正文只给出计算机实验的证据。原文另一处提到的虚 Haken 猜想是引出证据用的，没有单列；它也由同一篇论文解决，因为圆周上的曲面丛（纤维不是球面）本身就是 Haken 流形，纤维化更强。译名“有效”对应英文 virtual（“虚”，指取有限覆盖之后）。\n成书时的基线：Agol 2007 年的判据和一些特殊类（算术型、反射轨形等）在成书前；Wise 关于 Haken 情形的公告是 2009 年 8 月 25 日（据维基百科），Kahn–Markovic 是 2009 年 10 月，Agol 的证明 2012 年 4 月贴出，都在成书之后。\n最容易被反对的一点：证明依赖 Wise 的长篇手稿（拟凸层级定理），那份手稿当时没有期刊评审；Agol 的论文本身经期刊评审发表，领域内一直当作定理使用，所以不降档。另有 Charitos 2025 年的预印本（arXiv:2510.00617）声称给出虚 Haken 猜想的新证明，没有核对，不影响判定。\nDocumenta 刊文从 ems.press 的文件地址读取。"
+}

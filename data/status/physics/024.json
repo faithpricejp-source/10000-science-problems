@@ -1,0 +1,143 @@
+{
+  "id": "physics-024",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "螺旋波是可激发介质（某些化学反应、心肌）里绕着一个中心旋转的波，它失稳碎裂成混沌的过程与心颤有关。原文把多普勒失稳当作一类失稳的最好解释，明说没解决的是更底层的一件事：波的中心是个奇点，附近反应扩散方程不再适用，怎样研究这种缺陷的运动还没有有效办法；此外说三维情形还在探索。成书后，对绕小圆旋转的稳定螺旋波，已能用「响应函数」预测它在微扰下怎样漂移；但 2021 年以后的研究认为，心肌里螺旋波的中心往往不是一个点，而是一条相位缺陷线（三维里是一张面），新框架目前只讲清了拓扑分类，这些结构怎样随时间演化还留待以后。",
+  "subproblems": [
+    {
+      "name": "螺旋波中心的时空缺陷（奇点）的动力学怎样研究",
+      "statement": "原文：螺旋波的动力学中心是一个时空拓扑缺陷，数学上是奇点，在它附近足够小的区域里反应扩散方程不再适用；怎样研究这类缺陷的动力学，还没有找到有效办法。",
+      "posed": "怎样研究此类时空缺陷的动力学问题，一直是非线性科学以至于材料科学的重要课题，但迄今为止还没有找到解决此类问题的有效办法。",
+      "status": "unsolved",
+      "progress": "部分情形有了能用的工具，一般问题没有闭合。能用的部分：把螺旋波对微扰的敏感度算成「响应函数」，就能算出它漂移的速度；2008–2009 年有了可靠的数值算法，2019 年推广到端点漫游的和核心较大的螺旋波。这些方法仍在反应扩散方程之内，前提是螺旋波长期稳定存在、扰动很小。没闭合的部分是缺陷本身：2021 年的兔心实验发现，用传统算法找到的「奇点」几乎都落在相位缺陷线上，而缺陷线的寿命长得多，说明点状奇点不是合适的基本对象；2024 年的后续工作写明，对心颤里常见的短命转动中心此前缺少合适的描述，新框架只处理了图案的拓扑，各种结构怎样随时间演化留给后续工作。"
+    },
+    {
+      "name": "三维系统中的螺旋波（卷波）结构与动力学",
+      "statement": "原文：三维里螺旋波的组织中心变成一条线，可能有复杂的拓扑结构和运动形式；心肌是三维的，必须弄清三维行为才能给心脏病学家切合实际的图像。原文只说研究「还正在探索中」，没有给出做到什么程度算完成。",
+      "posed": "但更更深入的基础研究还正在探索中。例如:三维系统中的螺旋波结构及动力学。",
+      "status": "open_direction",
+      "progress": "实验上，2018 年用高分辨率四维超声在颤动的心壁深处直接看到了三维的机械卷波和丝状的相位奇点，此前做不到。理论上，2017 年证明端点漫游的卷波平均下来也有丝线张力，但丝线弯得厉害或介质厚度变化陡时张力图像失效；2024 年的框架用相位缺陷面和三种曲线来分类三维激发图案；2026 年 11 月还有模拟发现椭圆形卷波环会来回变形，周期比线性理论预测的慢约 1.45 倍。"
+    }
+  ],
+  "frontier": "（1）二维缺陷动力学：响应函数方法能算小扰动下的漂移，2019 年扩展到漫游和大核心的螺旋波；丝线张力理论对圆形核心已经成熟，对线状核心正在重做。（2）缺陷的本体：2021 年起，相位缺陷线（三维为缺陷面）的说法与传统的相位奇点并立，2024 年推广到三维，并据此提出心颤等复杂图案产生和维持的一种新机制，但处理的只是拓扑，怎样随时间演化留给后续。（3）三维：2018 年首次在颤动的心壁内部看到三维卷波；卷波丝线的运动规律仍在发现新现象。（4）心颤：2024 年的论文说心房颤动、心室颤动的基本机制仍没有完全弄懂；2025 年底的一篇论文说，能稳住卷波失稳的实用办法仍然有限；同年另一篇说低能量起搏对心室颤动往往无效，反馈控制的共振起搏能终止一对反向旋转的螺旋波，目前是数值模拟。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0909.5372",
+      "title": "Biktasheva, Foulkes, Barkley, Biktashev: Computation of the Drift Velocity of Spiral Waves using Response Functions (arXiv:0909.5372)",
+      "year": 2009,
+      "quote": "In linear approximation, the velocity of the drift is proportional to the convolution of the perturbation with the spiral's Response Functions (RFs)",
+      "supports": "响应函数方法：小扰动下螺旋波的漂移速度可以算出来。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.05530",
+      "title": "Dierckx, Panfilov, Verschelde, Biktashev, Biktasheva: A response function framework for the dynamics of meandering or large-core spiral waves and modulated traveling waves (Phys. Rev. E 99, 022217)",
+      "year": 2019,
+      "quote": "We present a unified theoretical framework for the drift of such patterns under small external perturbations",
+      "supports": "2019 年推广到漫游和大核心的螺旋波，前提是小扰动。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.00315",
+      "title": "Arno, Quan, Nguyen, Vanmarcke, Tolkacheva 等: A phase defect framework for the analysis of cardiac arrhythmia patterns (arXiv:2101.00315)",
+      "year": 2021,
+      "quote": "nearly all detected PSs were found on PDLs, but the PDLs had a significantly longer lifespan than the detected PSs.",
+      "supports": "兔心室性心动过速的光学标测：测到的相位奇点几乎都在相位缺陷线上，缺陷线寿命长得多。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "self-organize into complex spatio-temporal patterns that involve wave collisions, wave breaks, and rotating vortices, of which the dynamics are incompletely understood.",
+      "supports": "可激发系统里波的碰撞、断裂和旋涡的动力学仍没有完全弄懂。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "This theory is well-established for circular cores, and its extension to linear cores led to our investigation of phase defects",
+      "supports": "曲率与丝线张力理论对圆形核心已成熟，线状核心的推广引出了相位缺陷的研究。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "Subsequent work will be devoted to seeing how the different structures of heads, tails, pivots, phase defects evolve in time.",
+      "supports": "新框架只处理拓扑，这些结构怎样随时间演化留给后续工作，即缺陷的动力学没有闭合。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "short-lived pivots that are typically observed during fibrillation, an adequate description was missing.",
+      "supports": "对卷波起始和心颤里常见的短命转动中心，此前缺少合适的描述。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "Our framework predicts splitting and branching phase defect surfaces that can connect multiple classical filaments, thereby proposing a new mechanism for the origin, perpetuation, and control of complex excitation patterns, including cardiac fibrillation.",
+      "supports": "推广到三维后，用会分裂、分叉的相位缺陷面提出复杂图案（含心颤）产生和维持的新机制。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.02571",
+      "title": "Arno, Kabus, Dierckx: Strings, branes and twistons: topological analysis of phase defects in excitable media such as the heart (arXiv:2401.02571)",
+      "year": 2024,
+      "quote": "partly since the basic mechanisms that underlie arrhythmias such as atrial or ventricular fibrillation are incompletely understood",
+      "supports": "心房、心室颤动的基本机制仍没有完全弄懂。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29466325/",
+      "title": "Christoph, Chebbok, Richter 等: Electromechanical vortex filaments during cardiac fibrillation (Nature 2018，PubMed 摘要)",
+      "year": 2018,
+      "quote": "Here we show that three-dimensional mechanical scroll waves and filament-like phase singularities can be observed deep inside the contracting heart wall using high-resolution four-dimensional ultrasound-based strain imaging.",
+      "supports": "首次在心壁深处观测到三维卷波和丝状相位奇点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.03031",
+      "title": "Dierckx, Biktasheva, Verschelde, Panfilov, Biktashev: Filament tension and phase-locked drift of meandering scroll waves (Phys. Rev. Lett. 119, 258101, 2017；arXiv 2016 年版)",
+      "year": 2016,
+      "quote": "With strong filament curvature or medium thickness gradients, however, scroll wave dynamics are governed by phase-locked drift instead of filament tension.",
+      "supports": "漫游卷波平均后有丝线张力，但强弯曲或厚度梯度大时张力图像不再主导。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.11538",
+      "title": "Steinbock: Axis-switching oscillations of elliptic scroll rings in excitable media (arXiv:2611.11538)",
+      "year": 2026,
+      "quote": "For our main model parameters, however, the oscillation is about 1.45 times slower than the linear prediction based on the drift of circular rings of the same size.",
+      "supports": "2026 年仍在发现三维卷波丝线的新运动形式，线性理论不能完全定量说明。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/vlnh-3xzf",
+      "title": "Echeverría-Alar, Rappel: Boundary-Driven Delayed-Feedback Control of Spatiotemporal Dynamics in Excitable Media (Phys. Rev. Lett. 135, 267201，摘要)",
+      "year": 2025,
+      "quote": "Scroll-wave instabilities in excitable domains are central to life-threatening arrhythmias, yet practical methods to stabilize these dynamics remain limited.",
+      "supports": "2025 年底：卷波失稳是致命心律失常的核心环节，能把它稳住的实用办法仍然有限。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2025.1692372/full",
+      "title": "Roshan, Majumder: Termination of figure-of-eight reentry via resonant feedback pacing (Frontiers in Network Physiology 2025)",
+      "year": 2025,
+      "quote": "energy pacing strategies are often ineffective in VF, where high-frequency, multi-wave interactions dominate.",
+      "supports": "低能量起搏对心室颤动往往无效（原句以 conventional low- 开头）。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/network-physiology/articles/10.3389/fnetp.2025.1692372/full",
+      "title": "Roshan, Majumder: Termination of figure-of-eight reentry via resonant feedback pacing (Frontiers in Network Physiology 2025)",
+      "year": 2025,
+      "quote": "Here, we use numerical simulations to investigate the effect of rF-ATP on figure-of-eight reentry, a clinically relevant configuration consisting of two counter-rotating spirals.",
+      "supports": "反馈控制的共振起搏终止一对反向螺旋波，目前是数值模拟。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起）: spiral wave breakup mechanisms cardiac excitable media review phase singularity versus phase defect line conduction block 2024 2025",
+    "tinyfish（research_paper，2019 年起）: three-dimensional scroll wave dynamics filament topology heart tissue open problems review scroll wave instability fibrillation 2024 2025 2026",
+    "tinyfish（research_paper，2020 年起）: Rappel \"The physics of heart rhythm disorders\" review spiral wave breakup mechanisms fibrillation unresolved low-energy defibrillation（0 条）",
+    "tinyfish（research_paper，2022 年起）: ventricular fibrillation mechanism still not understood scroll waves filaments three-dimensional review 2023 2024 2025 low-energy termination spiral wave chaos adaptive pacing",
+    "tinyfish（research_paper，2024 年起，2024–2026 专项）: spiral wave core dynamics phase defect excitable media theory scroll wave filament instability breakup",
+    "lit.py arxiv: phase defect cardiac arrhythmia；spiral wave response functions drift；scroll wave filament；Strings branes twistons excitable media；spiral wave Doppler instability（没有相关的新文献）",
+    "lit.py search: Electromechanical vortex filaments during cardiac fibrillation；mechanisms of ventricular fibrillation maintenance rotors review（都退到 Crossref，无摘要）",
+    "lit.py fetch: Frontiers in Network Physiology 2025 年三篇、arXiv 2401.02571 HTML；pubs.aip.org 与 sciencedirect.com 被拦，没有读到"
+  ],
+  "notes": "1) 判法有疑：题名问的是失稳机制，但原文对机制本身没有说「不清楚」，反而说多普勒失稳是「最好理论」、二维螺旋波「有了大致的掌握」。全文唯一明说「还没有找到」的是奇点（时空缺陷）动力学的有效办法，所以整篇按这一条记 question / unsolved；三维那句只说「正在探索」，记方向。如果复审认为「没有找到有效办法」没有可判定的完成判据，整篇应改为 direction / open_direction，内容不变。2) 响应函数方法的概念早于成书，成书前后有了可靠算法，2019 年扩展。它解决的是「给定稳定螺旋波，小扰动下怎样漂移」，不涉及原文说的「奇点附近方程不再适用」，所以没有记 partially_solved；「仍在反应扩散方程之内」是我对方法的归纳。3) 相位缺陷框架主要来自鲁汶大学 Dierckx 一组，论文里说 Tomii 等独立发现了同一现象；反对意见没有专门查到。「说明点状奇点不是合适的基本对象」是我对 2021 年结果的转述，原文措辞是缺陷线是更一般的机制、奇点是其特例。4) 没有单列的几句：「怎样把心脏中的螺旋波肌电信号消除，是当前心脏病学研究的热点之一」「开发新的治疗心颤的方法有待于非线性科学家对螺旋波规律的彻底了解」是应用背景，进展写在 frontier（4），同卷 physics-295 专讲螺旋波动力学与心颤控制；「了解螺旋波的失稳机制以后，人们就能设计一些方案」是展望。5)「首次在心壁深处观测到」依据摘要里「此前不可能」一句。6) 原文所说的多普勒失稳，成书后的专门进展没有写进 frontier：检索只看到两篇数值研究（Sabbagh 2024；Xu, Wu, Pan 2025，都在 Chaos, Solitons & Fractals）的题名和摘要片段，前者没有去读，后者被拦，没读到。"
+}

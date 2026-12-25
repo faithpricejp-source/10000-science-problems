@@ -1,0 +1,85 @@
+{
+  "id": "math-134",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "posed": "猜想 设 $f$ 是几何有限的有理函数且 $J(f)$ 连通, 如果 $f$ 不是 flexible Lattès 映射, 则 $J(f)$ 上没有充满的游荡连续统.",
+  "summary": "反复作用同一个有理函数，平面上行为混乱的那部分点组成 Julia 集。问的是：Julia 集里能不能有一整块连着的东西（不只是一个点），一路被函数搬来搬去，却永远不和自己走过的位置重叠？这叫游荡连续统。原文猜测：Julia 集连通、临界点行为比较简单（几何有限）时，除了一族特殊的「柔性 Lattès 映射」，不存在没有洞的（充满的）游荡连续统。到 2026 年底没有查到这条猜想的证明或反例。成书后弄清了相邻的两件事：临界点轨道有限时，有洞的游荡连续统最终必是一条简单闭曲线；Lattès 映射里只有柔性的那一族才有充满的游荡连续统。",
+  "frontier": "（1）有洞的情形已弄清：崔贵珍、彭文娟、谭蕾（Comm. Math. Phys. 344 (2016)）证明，后临界有限的有理函数若有非单连通的游荡连续统，它和它的各次像都是 Jordan 曲线，并给出等价的组合条件（Cantor 多重曲线）。这不是原猜想，原猜想只问没有洞的。（2）Lattès 映射这一类：崔贵珍、高延（DCDS 36 (2016)）证明，Lattès 映射有始终充满的游荡连续统当且仅当它是柔性的，那时游荡连续统是平坦度量下测地线上的一段。这只验证了猜想对一个特殊函数类成立。（3）一般情形：2014–2016 年的论文说单连通游荡连续统的存在性「remains largely open」，并把猜想（对后临界有限的映射）重新提了一遍，建议先研究两个多项式的 mating。（4）2024–2026 年查到的都是旁支：Julia 集不连通时游荡分支的形状（Cui、Peng、Yang 2024；Zeng 2026 预印本）；游荡连续统的面积为零（Lim 2026 预印本，对有限型整函数）；折叠映射的特征曲线不唯一（Yang、Zeng 2026 预印本）。没有一篇处理原猜想。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1403.5024",
+      "title": "Cui, Peng, Tan: Renormalizations and wandering Jordan curves of rational maps（arXiv:1403.5024；Comm. Math. Phys. 344 (2016) 67–115），引言末",
+      "year": 2014,
+      "quote": "The existence of simply connected wandering continua is a very interesting problem and remains largely open.",
+      "supports": "原文作者本人在成书后仍称问题基本未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1403.5024",
+      "title": "同上",
+      "year": 2014,
+      "quote": "We conjecture that every post-critically finite rational maps have no simply connected wandering continuum except for flexible Lattès maps.",
+      "supports": "同一猜想的重述（限后临界有限的情形，是原文「几何有限」的一部分）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1403.5024",
+      "title": "同上，定理 1.2",
+      "year": 2014,
+      "quote": "Suppose that K ⊂ Jf is a non-simply connected wandering continuum. Then K and all its forward iterates are Jordan curves.",
+      "supports": "有洞的游荡连续统的分类。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1404.7606",
+      "title": "Cui, Gao: Wandering continua for rational maps（arXiv:1404.7606v2；Discrete Contin. Dyn. Syst. 36 (2016) 1321）",
+      "year": 2015,
+      "quote": "We prove that a Lattès map admits an always full wandering continuum if and only if it is flexible.",
+      "supports": "Lattès 映射一类的结论。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1404.7606",
+      "title": "同上，引言",
+      "year": 2015,
+      "quote": "Under what condition does a post-critically finite rational map f admit an always full wandering continuum? In this paper, we solve this problem for Lattès maps",
+      "supports": "一般情形仍作为问题提出，只解决了 Lattès 映射。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.05949",
+      "title": "Lim: Wandering continua, renormalization, and Lebesgue measure on Julia sets（arXiv:2611.05949v2，预印本）",
+      "year": 2026,
+      "quote": "Non-degenerate wandering continua can exist for rational maps even when the Julia set is locally connected [Roe08].",
+      "supports": "游荡连续统本身的存在性是已知的（所引为 2008 年的文献）；难处在猜想限定的那类映射。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.05949",
+      "title": "同上，定理 E",
+      "year": 2026,
+      "quote": "Every finite-type entire function admits no positive-area wandering continuum in its Julia set.",
+      "supports": "2026 年的旁支进展：面积为零，不是不存在。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.16576",
+      "title": "Yang, Zeng: Non-uniqueness of characteristic curves of folding rational maps（arXiv:2609.16576，预印本）",
+      "year": 2026,
+      "quote": "They proved that a non-simply-connected wandering continuum in the Julia set of a postcritically finite rational map is necessarily a Jordan curve",
+      "supports": "2026 年同一研究组回顾已知结果时仍只提有洞的情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.31055",
+      "title": "Zeng: Wandering exposed Julia components of rational maps（arXiv:2610.31055，预印本）",
+      "year": 2026,
+      "quote": "We prove that every wandering exposed Julia component of a rational map is a point.",
+      "supports": "Julia 集不连通时的旁支进展。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（math.DS，按日期）: wandering continua rational maps；wandering continuum Julia set；wandering continua geometrically finite；wandering Jordan curves rational；full wandering continuum（0 条）；Cui Guizhen rational maps decomposition Julia；不限学科: wandering continua；wandering continuum；Roesch Newton local connectivity（0 条）；flexible Lattès",
+    "lit.py search（2014 年起，退到 Crossref）: Wandering continua for rational maps Cui Gao",
+    "lit.py fetch: arXiv 1403.5024、1404.7606、2408.12371、2609.16576、2610.31055、2611.05949",
+    "tinyfish（research_paper）: conjecture full wandering continuum geometrically finite rational map connected Julia set flexible Lattès …",
+    "tinyfish（2023-01-01 之后）: \"wandering continua\" rational maps conjecture flexible Lattès postcritically finite 2025 2026",
+    "tinyfish（research_paper，2017 年起）: \"simply connected wandering\" continuum postcritically finite rational map conjecture …（0 条）",
+    "tinyfish（2024-01-01 之后）: no wandering continua expanding Thurston map OR rational map with Julia set whole sphere …"
+  ],
+  "notes": "原文先写了一个总问（是否存在游荡连续统），再写猜想。总问不单列：照字面答案成书前就是「存在」，原文自己末句就说柔性 Lattès 映射上能找到，Julia 集不连通时也早有 McMullen 的例子（游荡的 Jordan 曲线分支），它只是引出猜想的引言。若把它单列并按今天有没有答案判，它是「成书前已有答案」，按现行规则也记 unsolved，整篇不变。\nLattès 映射一类没有立子问题：原文只点了「柔性 Lattès 映射」作为例外，没有把「非柔性 Lattès 映射」当作一个情形提出来；它是「猜想对某一类对象成立」，按规程写进 frontier。另一种读法是把它当有名字的特殊情形记 partially_solved，我取严的一档。\n「没有查到证明或反例」是检索结论；直接说猜想仍开放的原话最晚是 2014 年版（2016 年发表）的论文，2026 年的几篇只是没有提到解决，所以 confidence 记 medium。\n原文「这是目前知道的唯一反例」应理解为限于猜想的条件（几何有限、Julia 集连通、充满）：不要求几何有限时，不局部连通的多项式 Julia 集和文献 [Roe08] 都给出别的例子。"
+}

@@ -1,0 +1,234 @@
+{
+  "id": "physics-204",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文列了连续变量量子信息的六件待办：高纠缠光源、纠缠纯化、量子存储、对多组分纠缠的认识、通用量子计算的实验方案、通信波段和原子波长的光源。其中五件是没有明确终点的研究方向，成书后都有实质进展。唯一具体的一件是「通用连续变量量子计算尚无具体实验方案」：这样的方案其实在成书前（2006 年、2009 年 3 月）已经有人提出，不算成书后的解决，所以按现行做法记未解决。成书后方案细化成多套完整架构；真正做成还差一步，光学平台上关键的非高斯门（立方相位门）到 2026 年仍没有以高保真度确定性地做出来。",
+  "subproblems": [
+    {
+      "name": "高纠缠度光源与材料器件",
+      "statement": "研制高效率、低损耗的非线性材料与器件，制备高纠缠度的连续变量纠缠态，并把光源小型化。",
+      "posed": "提高材料性能，设计与新材料相应的纠缠源并将之小型化是当前应解决的关键问题之一。",
+      "status": "open_direction",
+      "progress": "压缩光的噪声降低创下 15 dB 的纪录，用的是周期极化晶体的单片腔；2017 年山西大学小组用单个参量放大器在 1550 nm 得到 8.3 dB 的纠缠；连续变量簇态已能确定性地生成到百万个模式的规模。"
+    },
+    {
+      "name": "纠缠纯化走向实用",
+      "statement": "在损耗通道的终端恢复纠缠度，并达到实用要求。",
+      "posed": "也有一两个实验初步显示了连续变量纠缠纯化的可行性，但离实用化要求还有相当的距离，还有许多物理问题有待研究。",
+      "status": "open_direction",
+      "progress": "2009 年 7 月贴出的实验用减光子的办法从高斯态中提取出更强的纠缠，2015 年的实验用无噪声放大，在一路经过 20 倍损耗后恢复了原来的纠缠水平。这些都是概率性的。没有查到专门评价连续变量纠缠纯化离实用还差多少的近年综述。"
+    },
+    {
+      "name": "量子信息的高保真度存储",
+      "statement": "用原子系统存储连续变量量子态，解决退相干，延长存储时间。",
+      "posed": "原子系统是比较理想的信息“存储器”，解决退相关问题，增长存储时间，涉及光与物质相互作用的基本物理过程，有待深入探索。",
+      "status": "open_direction",
+      "progress": "2017 年山西大学小组把三组分纠缠存入三个分开的原子系综再放出来；2022 年同校小组用腔增强把热原子存储的效率做到 67%，噪声接近量子极限；2025 年的实验存储带宽达 24 MHz 的压缩光，效率 80%，保真度高于 92%，但输出压缩只有 1.0 dB。"
+    },
+    {
+      "name": "对多粒子、多组分纠缠的认识",
+      "statement": "弄清多组分纠缠及其在量子信息系统中的作用。",
+      "posed": "目前科学界对纠缠及其在量子信息系统中的物理作用的认识还不完全清楚，许多物理问题尚在探索阶段",
+      "status": "open_direction",
+      "progress": "实验制备能力提高很多：光学簇态到百万模式，2026 年在微波波段的 191 个频率模之间做出二维簇态。原文要的是认识的深化，没有判据。"
+    },
+    {
+      "name": "通用连续变量量子计算的具体实验方案",
+      "statement": "把高斯操作与非高斯操作结合起来实现通用连续变量量子计算，要有具体可做的实验方案。",
+      "posed": "虽然已经从理论上证明将量子态的非高斯操作与高斯操作相结合可以实现通用连续变量量子计算,但尚无具体实验方案,还有一些基础物理问题有待探索。",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：2006 年已有用压缩光、线性光学和零拍探测的簇态方案，2009 年 3 月又给出用光子探测实现立方相位门的做法。成书后方案细化成完整架构（如 2020 年提出的光子容错计算机蓝图、2023 年的二维簇态架构），器件也逐个做出：2022 年演示非线性前馈，2026 年 12 月在光学平台上接通了立方相位门线路，但作者说明因为缺少非高斯辅助态，运算仍限于经典的非高斯范围。光学以外走得更远：2024 年离子阱的振动模上演示了 GKP 编码的通用门组，两比特门保真度 0.68；2026 年又近似实现了立方相位门。2026 年的综述认为，确定性、高保真的非高斯门仍是重大实验难题。"
+    },
+    {
+      "name": "通信波段与原子波长的纠缠光源",
+      "statement": "研制与光纤通信波段和原子跃迁波长匹配的新型纠缠光源。",
+      "posed": "研制通讯波段及与原子波长相匹配的新型纠缠光源是实现量子信息实用化的重要的第一步。",
+      "status": "open_direction",
+      "progress": "两类光源在成书后都有进展（不一定是首次，见备注）：2011 年在 1550 nm 得到 9.9 dB 压缩并观察到 EPR 纠缠，2017 年 1550 nm 纠缠达 8.3 dB；2017 年把调到铷原子 795 nm 跃迁的三组分纠缠光存入原子系综，输入光的关联约 3 dB。原文没有给出指标，所以只当里程碑。"
+    }
+  ],
+  "frontier": "（1）资源：压缩 15 dB，1550 nm 纠缠 8.3 dB，簇态到百万模式。（2）纯化：从初步演示到能补回 20 倍损耗，仍是概率性的。（3）存储：效率 67% 到 80%，但存储后剩下的压缩或纠缠还很弱。（4）通用计算：方案早已有，多套完整架构已发表；离子阱振动模上已演示通用门组；光学平台上还缺高保真、确定性的非高斯门和高质量的非高斯辅助态。（5）2026 年的综述估计，有用的容错机器要百万量级的物理量子比特，走连续变量、离散变量还是混合路线仍是未定的问题。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2609.18347",
+      "title": "Hasnaoui et al.: Optical quantum computing (Applied Physics Reviews 13, 031306，综述，arXiv:2609.18347)",
+      "year": 2026,
+      "quote": "realizing the required non-Gaussian gate deterministically and with high fidelity remains a significant experimental challenge.",
+      "supports": "2026 年综述：确定性、高保真的非高斯门仍是重大实验难题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2609.18347",
+      "title": "Hasnaoui et al.: Optical quantum computing (Applied Physics Reviews 13, 031306，综述，arXiv:2609.18347)",
+      "year": 2026,
+      "quote": "Realizing a useful, fault-tolerant quantum computer will ultimately require on the order of one million physical qubits",
+      "supports": "有用的光学容错计算机所需规模；同段说哪条路线先到仍是未定的问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2609.18347",
+      "title": "Hasnaoui et al.: Optical quantum computing (Applied Physics Reviews 13, 031306，综述，arXiv:2609.18347)",
+      "year": 2026,
+      "quote": "use continuous-variable cluster states[117], which have been generated deterministically over millions of modes[118]",
+      "supports": "连续变量簇态已达百万模式。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2609.18347",
+      "title": "Hasnaoui et al.: Optical quantum computing (Applied Physics Reviews 13, 031306，综述，arXiv:2609.18347)",
+      "year": 2026,
+      "quote": "Vahlbruch et al. demonstrated the generation of single-mode squeezed light with a record noise reduction of 15 dB",
+      "supports": "压缩光纪录 15 dB。"
+    },
+    {
+      "url": "https://arxiv.org/abs/quant-ph/0605198",
+      "title": "Menicucci et al.: Universal Quantum Computation with Continuous-Variable Cluster States",
+      "year": 2006,
+      "quote": "along with a proposal for an optical implementation using squeezed-light sources, linear optics, and homodyne detection.",
+      "supports": "成书前的基线：2006 年已有光学实现方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.3233",
+      "title": "Gu, Weedbrook, Menicucci, Ralph, van Loock: Quantum Computing with Continuous-Variable Clusters",
+      "year": 2009,
+      "quote": "We give a cluster-state implementation of the cubic phase gate through photon detection, which, together with homodyne detection, facilitates universal quantum computation.",
+      "supports": "成书前的基线：2009 年 3 月给出立方相位门的做法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.02905",
+      "title": "Bourassa et al.: Blueprint for a Scalable Photonic Fault-Tolerant Quantum Computer",
+      "year": 2021,
+      "quote": "Here we propose such a design for a scalable and fault-tolerant photonic quantum computer informed by the latest developments in theory and technology.",
+      "supports": "成书后的完整架构。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.13877",
+      "title": "Du, Zhang, Zhang, Yang, Gao: A complete continuous-variable quantum computation architecture based on the 2D spatiotemporal cluster state",
+      "year": 2023,
+      "quote": "a complete architecture including cluster state preparation, gate implementations, and error correction, is proposed.",
+      "supports": "成书后的另一套完整架构。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2110.03247",
+      "title": "Fukui, Takeda: Building a large-scale quantum computer with continuous-variable optical technologies (J. Phys. B，综述)",
+      "year": 2022,
+      "quote": "Thus far, all demonstrated CV gates were limited to Gaussian gates. Non-Gaussian gates have yet to be achieved, and they have been one of the most challenging building blocks in optical CVQC.",
+      "supports": "2022 年综述：光学平台上非高斯门还没有做出来。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.17120",
+      "title": "Sakaguchi et al.: Nonlinear feedforward enabling quantum computation",
+      "year": 2022,
+      "quote": "we demonstrate that a fast and flexible nonlinear feedforward realizes the essential measurement required for fault-tolerant and universal quantum computation.",
+      "supports": "2022 年演示非线性前馈。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36463",
+      "title": "Sakaguchi et al.: Real-time adaptive nonlinear feedforward in a measurement-based optical quantum computing platform",
+      "year": 2026,
+      "quote": "Although the absence of non-Gaussian ancillae confines the operations to the classical non-Gaussian regime, this integration significantly expands the functional versatility of our optical quantum computing architecture.",
+      "supports": "2026 年 12 月：光学平台上的立方相位门线路仍缺非高斯辅助态。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.05455",
+      "title": "Matsos et al.: Universal Quantum Gate Set for Gottesman-Kitaev-Preskill Logical Qubits",
+      "year": 2024,
+      "quote": "Here, we report on the experimental demonstration of a universal gate set for the GKP code, which includes single-qubit gates and -- for the first time -- a two-qubit entangling gate between logical code words.",
+      "supports": "离子阱振动模上的 GKP 通用门组。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.05455",
+      "title": "Matsos et al.: Universal Quantum Gate Set for Gottesman-Kitaev-Preskill Logical Qubits",
+      "year": 2024,
+      "quote": "a two-qubit entangling gate with a logical process fidelity of 0.680",
+      "supports": "两比特门的保真度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.34774",
+      "title": "Junsheng et al.: Cubic Phase Gate with a Trapped Ion Oscillator",
+      "year": 2026,
+      "quote": "Here, we experimentally demonstrate a protocol that allows us to approximate the cubic phase gate.",
+      "supports": "离子阱上近似实现立方相位门。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0812.0709",
+      "title": "Dong et al.: Experimental entanglement distillation of mesoscopic quantum states",
+      "year": 2008,
+      "quote": "By employing linear optical components and global classical communication, the entanglement is probabilistically increased.",
+      "supports": "成书前的基线：原文所说「一两个实验」一类的工作。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0907.2159",
+      "title": "Takahashi et al.: Non-Gaussian entanglement distillation for continuous variables",
+      "year": 2009,
+      "quote": "Here we demonstrate the entanglement distillation from Gaussian states by using measurement-induced non-Gaussian operations, circumventing the fundamental restriction of the no-go theorem.",
+      "supports": "2009 年 7 月：从高斯态中纯化纠缠。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1504.00886",
+      "title": "Ulanov et al.: Undoing the effect of loss on quantum entanglement",
+      "year": 2015,
+      "quote": "In particular, we recover the original level of entanglement after one of the EPR modes has passed through a channel with a loss factor of 20.",
+      "supports": "2015 年：20 倍损耗后恢复纠缠。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.01470",
+      "title": "Yan et al.: Establishing and storing of deterministic quantum entanglement among three distant atomic ensembles (Nature Communications 8, 718)",
+      "year": 2017,
+      "quote": "Here we present an experimental demonstration on generation, storage and transfer of deterministic quantum entanglement among three spatially separated atomic ensembles.",
+      "supports": "三个原子系综间存储和释放纠缠。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1712.01470",
+      "title": "Yan et al.: Establishing and storing of deterministic quantum entanglement among three distant atomic ensembles (Nature Communications 8, 718)",
+      "year": 2017,
+      "quote": "transition of Rubidium around 795 nm are obtained via linearly optical transformation of three squeezed states of light",
+      "supports": "与铷原子跃迁匹配的 795 nm 纠缠光。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.08508",
+      "title": "Ma et al.: High-performance cavity-enhanced quantum memory with warm atomic cell (Nature Communications 13, 2368)",
+      "year": 2022,
+      "quote": "The memory efficiency up to 67% is directly measured and a noise level close to quantum noise limit is simultaneously reached.",
+      "supports": "热原子存储的效率与噪声。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.15399",
+      "title": "Guo et al.: High-Efficiency Quantum Memory of Full-Bandwidth Squeezed Light",
+      "year": 2025,
+      "quote": "We achieve output squeezing of as high as 1.0 dB with fidelity above 92% and a memory efficiency of 80%, corresponding to an end-to-end efficiency of 64.2%, when input squeezing is 1.6 dB.",
+      "supports": "2025 年压缩光存储的指标。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1103.1817",
+      "title": "Eberle et al.: Strong Einstein-Podolsky-Rosen entanglement from a single squeezed light source (Phys. Rev. A 83, 052329)",
+      "year": 2011,
+      "quote": "We realize continuous wave squeezed light at 1550 nm with up to 9.9 dB of non-classical noise reduction, which is the highest value at a telecom wavelength so far.",
+      "supports": "1550 nm 压缩光与 EPR 纠缠。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1612-202X/aa9825",
+      "title": "Feng et al.: Generation of 8.3 dB continuous variable quantum entanglement at a telecommunication wavelength of 1550 nm (Laser Phys. Lett. 15, 015209)",
+      "year": 2017,
+      "quote": "Einstein–Podolsky–Rosen-entangled beams with quantum correlations of 8.3 dB for both the amplitude and phase quadratures are experimentally generated.",
+      "supports": "1550 nm 纠缠达 8.3 dB。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.07107",
+      "title": "Lingua et al.: Continuous-variable two-dimensional cluster states in the microwave domain",
+      "year": 2026,
+      "quote": "We demonstrate the experimental realization of two-dimensional, continuous-variable (CV) cluster states between 191 microwave frequency modes.",
+      "supports": "微波波段的二维簇态。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2020 年起）: continuous-variable quantum computing review universal gate set cubic phase gate experimental proposal architecture GKP cluster state",
+    "tinyfish（research_paper，2020 年起）: continuous-variable entanglement distillation purification experiment lossy channel recent practical review",
+    "tinyfish（research_paper，2017 年起）: quantum memory squeezed light entangled continuous variable storage atomic ensemble",
+    "tinyfish（research_paper，2010 年起）: continuous-variable entangled light source 1550 nm atomic transition 795 nm squeezing",
+    "tinyfish（research_paper，2024 年起，查 2024–2026 进展）: optical continuous-variable quantum computer non-Gaussian gate cubic phase gate demonstrated",
+    "lit.py arxiv: non-Gaussian gate optical experiment；cubic phase gate（按日期排序）；two-dimensional continuous-variable cluster state；15 dB squeezed vacuum；entanglement 795 nm 等",
+    "lit.py wiki: Continuous-variable quantum information；lit.py search: continuous variable entanglement telecommunication（OpenAlex 限流，退到 Crossref）",
+    "lit.py fetch: 2609.18347、2110.03247（综述）、quant-ph/0605198、0903.3233、quant-ph/0008040（基线）等"
+  ],
+  "notes": "第（5）条属于「答案其实成书前就已提出」的一类：原文说「尚无具体实验方案」，而 Menicucci 等 2006 年、Gu 等 2009 年 3 月（同一条路线）已经给出光学实现方案，2000–2001 年 Gottesman、Kitaev、Preskill 也已写明可用线性光学、压缩、零拍探测和光子计数做容错通用计算（见 arXiv:quant-ph/0008040 摘要）。按现行做法记 unsolved。若按「今天有没有公认答案（即有没有具体方案）」判，这一条是 solved，整篇会变成 partially_solved。若把原文读成「在实验上做成通用连续变量量子计算」，则光学平台上仍未做成，也是 unsolved；离子阱振动模上的通用门组是单个小规模演示，原文全篇讲的是光场，按规程只算进展。这里两种读法都写明，方便以后批量改。其余五条原文的说法是「有待进一步完善」「离实用化要求还有相当的距离」「有待深入探索」「认识还不完全清楚」「重要的第一步」，没有限定指标，记 open_direction；第（6）条的两类光源都已有实验，但原文没有说到什么程度算完成，且原文的总领句「尚有一些物理问题有待解决」是笼统的，所以不立成 solved。基线：连续变量纠缠蒸馏 2008 年已有实验（原文说的「一两个实验」）；压缩真空的原子存储 2007–2008 年已有演示（arXiv:0709.1785，用铷原子），说明与原子波长匹配的压缩光成书前就有；1550 nm 纠缠光源在成书前做到什么程度没有查；Takahashi 等 2009 年 7 月贴出，略晚于成书（2009 年 5 月），按成书后算，差别很小。原文作者就是山西大学小组，2017 年的存储实验、2022 年的存储实验和 1550 nm 光源都出自该校，是他们自己路线的后续。证据的局限：2022 年的一篇方案比较（arXiv:2207.13284）讲的是单光子纠缠分发，不是连续变量纯化，没有用；多数实验只读到 arXiv 摘要；「输入光的关联约 3 dB」取自 2017 年论文正文的表格；百万模式和 15 dB 转引自 2026 年的综述，没有读原论文；2609.34774 和 2612.36463 是近几个月的预印本，没有查到同行回应。"
+}

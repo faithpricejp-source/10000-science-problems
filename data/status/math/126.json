@@ -1,0 +1,89 @@
+{
+  "id": "math-126",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "solved",
+  "confidence": "high",
+  "summary": "给定圆周到自身的一个不太剧烈的变形（拟对称同胚），能不能把它延伸到整个圆盘内部，使延伸出来的映射在双曲几何下能量最均衡（调和），同时形状畸变有界（拟共形），而且只有一种延伸办法？Schoen 猜想答案是肯定的；用原文的话说，就是映射 ψ 是双射。唯一性在 1990 年代初已由 Li 与 Tam 证明，难点是存在性（ψ 是满射）。Marković 证明了存在性，论文 2017 年发表在《美国数学会杂志》，猜想由此成立，并被后来的文献当作定理使用。",
+  "posed": "一个基本的问题是  $\\psi$  是否是双射？Schoen 猜想",
+  "solution": {
+    "result": "肯定的解决：单位圆周的每个拟对称同胚都有唯一的拟共形调和扩张到双曲平面，即 ψ: B(Δ)→T(Δ) 是双射。",
+    "authors": "Vladimir Marković（存在性）；唯一性由 Peter Li 与 Luen-Fai Tam 在成书前证明",
+    "year": 2017,
+    "method": "关键是一个只依赖于畸变常数 K 的估计：同一边界值的调和拟共形映射与任一 K-拟共形映射之间的双曲距离有一致上界。做法是分析映射到原点的双曲距离函数，用格林公式和调和映射方程推出矛盾；再用光滑边界值的已知结果逼近一般边界值。"
+  },
+  "frontier": "（1）推广：Marković 2015 年先证明了三维双曲空间的对应命题；Lemm 与 Marković 证明了三维以上的实双曲空间；Benoist 与 Hulin 2017 年在《数学年刊》证明了所有秩一对称空间之间的拟等距映射都与唯一的调和映射相距有界。（2）另外的证明：Riestenberg 与 Smillie 2025 年的预印本给出一个更一般的判据，推广到目标为高秩对称空间的情形；Martin 与 Yao 2026 年 10 月的预印本用变分方法重新证明了 Schoen 猜想，并给出显式常数。（3）拟共形条件去掉之后唯一性不再成立：Kalaj 与 Zhong 2026 年 12 月的预印本称，圆周的每个同胚都有连续统多个调和微分同胚扩张；这与本猜想不矛盾，因为本猜想的唯一性限于拟共形的扩张。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.1090/jams/881",
+      "title": "Marković: Harmonic maps and the Schoen conjecture（J. Amer. Math. Soc. 30 (2017) 799–817；摘要）",
+      "year": 2017,
+      "quote": "This proves the Schoen conjecture.",
+      "supports": "一手来源：评审刊物上的证明。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:330dbef7-4011-4b7f-a921-cb025d00a01b/files/s3n203z49h",
+      "title": "Marković（同上，牛津大学机构库稿件，2017-02-11）",
+      "year": 2017,
+      "quote": "The uniqueness part of this conjecture was established in",
+      "supports": "前面是 Schoen 猜想的完整陈述（存在且唯一）；唯一性是成书前 Li–Tam 的结果。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:330dbef7-4011-4b7f-a921-cb025d00a01b/files/s3n203z49h",
+      "title": "Marković（同上，引言，定理 1.2 之后）",
+      "year": 2017,
+      "quote": "can be parametrized by the space of bounded holomorphic quadratic differentials by taking the Hopf differential of the harmonic",
+      "supports": "万有 Teichmüller 空间由有界全纯二次微分空间参数化，即原文的 ψ 是双射。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1508.06425",
+      "title": "Benoist, Hulin: Harmonic quasi-isometric maps between rank one symmetric spaces（Ann. of Math. 185 (2017)；读到的是 arXiv:1508.06425v1）",
+      "year": 2015,
+      "quote": "thus solving the initial Schoen conjecture",
+      "supports": "作者以外的学者在评审刊物的论文里把它当作已解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.11469",
+      "title": "Riestenberg, Smillie: Harmonic maps to Hadamard spaces and a universal higher Teichmüller space (arXiv:2511.11469)",
+      "year": 2025,
+      "quote": "until it was finally resolved in the affirmative by Markovic in 2015",
+      "supports": "近年文献当作既成事实。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.25580",
+      "title": "Martin, Yao: Integrable distortion I (arXiv:2610.25580)",
+      "year": 2026,
+      "quote": "resolved the general existence problem",
+      "supports": "2026 年的文献仍认可，并给出另一个证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1308.1710",
+      "title": "Marković: Harmonic maps between 3-dimensional hyperbolic spaces（Invent. Math. 199 (2015)）",
+      "year": 2013,
+      "quote": "thus confirming the well known Schoen Conjecture in dimension 3",
+      "supports": "三维的对应命题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.04345",
+      "title": "Lemm, Marković: Heat flows on hyperbolic spaces（J. Differential Geom. 108 (2018)）",
+      "year": 2015,
+      "quote": "This implies the Schoen-Li-Wang conjecture",
+      "supports": "三维以上的实双曲空间。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25698",
+      "title": "Kalaj, Zhong: Hyperbolic harmonic extensions of circle homeomorphisms (arXiv:2612.25698)",
+      "year": 2026,
+      "quote": "Even with these data fixed, there are continuum many extensions.",
+      "supports": "不要求拟共形时唯一性不成立。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Schoen conjecture harmonic maps quasisymmetric；Schoen conjecture quasiconformal harmonic；Markovic Schoen conjecture；universal Teichmuller harmonic Hopf differential（0 条）",
+    "lit.py search（退到 Crossref）: Markovic Harmonic maps and the Schoen conjecture",
+    "lit.py fetch: Marković 的机构库稿件；arXiv 1508.06425、2511.11469、2610.25580、2310.00778",
+    "tinyfish（research_paper，2017 年起）: Schoen conjecture quasisymmetric homeomorphism unique quasiconformal harmonic extension hyperbolic disc Markovic proved survey",
+    "tinyfish（2024-01-01 之后）: Schoen conjecture harmonic quasiconformal extension hyperbolic plane new proof OR generalization universal Teichmüller space Hopf differential 2025 2026"
+  ],
+  "notes": "原文的未决句子有两处：“ψ 是否是双射”和“ψ 是否为满射，即是否每个拟对称同胚都能拟共形调和扩张”。后一句是前一句里未解决的一半，并进同一个命题判，没有另列。没有别的未决句子被并掉。\n基线：单射（唯一性）成书前已由 Li–Tam 证明，原文引了这两篇但没有说明；满射（存在性）成书后才由 Marković 证明。Marković 自己 2002 年的论文（原文文献 [9]）只是部分结果。没有查到 2009 年 5 月以前的完整证明或反例。\n最容易被反对的一点：有没有人独立验证。发表在评审刊物，Benoist–Hulin 在《数学年刊》的论文里引为已解决，并在更一般的情形另给证明，所以不成问题。\nposed 里的问句没有“尚未证明”字样，但原文称它为猜想，并说“许多人对此进行了研究”。\nBenoist–Hulin 的 arXiv 稿把 Marković 的论文标为 2015 年预印本；没有在 arXiv 上找到它的预印本，全文读的是牛津大学机构库稿件。美国数学会的文章页经阅读接口只抓到期刊首页，没有引用。Benoist–Hulin 读到的是 2015 年 8 月的 arXiv 第 1 版，年份按它写。\nMartin 与 Yao 的稿件写明用 Claude 和 GPT 校对，并由它们提示补上了论证中的缺口；核查者也是 Claude，特此说明，判定不依赖这份稿件。"
+}

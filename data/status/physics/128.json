@@ -1,0 +1,131 @@
+{
+  "id": "physics-128",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "posed": "虽然对于近场热辐射的理解已经取得了很大的进展,但在纳米量级的距离上定量测量热辐射还是一个挑战。",
+  "summary": "原文问的是：两个物体靠近到纳米距离时，辐射换热比黑体极限高出几个量级，这个理论预言能不能用实验定量证实。成书时多数实验测到的增强比理论小几个量级。现在已经证实：几个互相独立的小组在几十纳米间距上测到比黑体极限高几百倍到上千倍的换热，2015 年的实验把间距推到 2 纳米，结果与理论计算吻合。小于 10 纳米时仍有个别实验测得远大于理论的热流，原因还在争论，但那是另一个新问题。",
+  "solution": {
+    "result": "纳米间距下辐射换热比黑体极限增强几个量级，已被定量实验证实，并与涨落电动力学理论相符：小球与平板间 30 nm 处传热系数比黑体极限大三个量级（2009）；二氧化硅、氮化硅、金表面间距小到 2 nm 的测量与计算吻合（2015）；两块平面二氧化硅相距约 25 nm 时热流比黑体极限高 700 倍；金属平面间距约 25 nm 时超过远场上千倍（2022）。",
+    "authors": "Sheng Shen、Arvind Narayanaswamy、Gang Chen（2009）；Emmanuel Rousseau 等（2009）；Kyeongtae Kim、Bai Song、Edgar Meyhofer、Pramod Reddy 等（2015 及以后）；Rincón-García、Thompson 等（2022）",
+    "year": 2015,
+    "method": "先把小球粘在双材料悬臂梁上，由梁的弯曲读出热流，逐渐缩小它与平板的距离；后来改用自制的带热电偶扫描探针和可周期调制温度的微型加热器或量热器，在真空中用纳米定位台控制间距，直接测热流随间距的变化，再与按真实形状做的涨落电动力学计算逐点比较。"
+  },
+  "frontier": "（1）平板对平板这种最难对准的构型也已做到约 25 nm，但只限几十微米见方的小面积；大面积样品的间距通常更大。（2）间距小于约 10 nm 的「极近场」仍有争议：有的实验与理论吻合，有的报告热流比理论大几个量级；2025 年和 2026 年还有实验和理论文章讨论涨落电动力学在这里是否失效。（3）原文末段说超材料可能有利于增强近场传热：2026 年发表的实验用金开口谐振环阵列（做在氮化硅薄膜上）测到比无结构样品高数倍的近场换热，论文称此前这一点一直缺实验验证。（4）应用上，近场热光伏器件已有演示。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26641312/",
+      "title": "Kim, Song, Fernández-Hurtado, Lee, Jeong et al.: Radiative heat transfer in the extreme near field (Nature 528, 387)",
+      "year": 2015,
+      "quote": "our state-of-the-art calculations of radiative heat transfer, performed within the theoretical framework of fluctuational electrodynamics, are in excellent agreement with our experimental results, providing unambiguous evidence that confirms the validity of this theory for modelling radiative heat transfer in gaps as small as a few nanometres.",
+      "supports": "2015 年：小到几纳米的间距上，定量测量与理论吻合。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26641312/",
+      "title": "Kim, Song, Fernández-Hurtado, Lee, Jeong et al.: Radiative heat transfer in the extreme near field (Nature 528, 387)",
+      "year": 2015,
+      "quote": "to measure radiative heat transfer down to gaps as small as two nanometres.",
+      "supports": "测量的最小间距是 2 nm，达到原文所说的纳米量级。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/nl901208v",
+      "title": "Shen, Narayanaswamy, Chen: Surface Phonon Polaritons Mediated Energy Transfer between Nanoscale Gaps (Nano Lett. 9, 2909)",
+      "year": 2009,
+      "quote": "The corresponding heat transfer coefficients at nanoscale gaps are 3 orders of magnitude larger than that of the blackbody radiation limit.",
+      "supports": "2009 年：小球与平板间距 30 nm，传热系数比黑体极限大三个量级，靠表面声子极化激元。"
+    },
+    {
+      "url": "https://www.osti.gov/pages/servlets/purl/1639047",
+      "title": "Ghashami, Jarzembski, Lim, Lee, Park: Experimental Exploration of Near-Field Radiative Heat Transfer (Annual Review of Heat Transfer，作者接受稿)",
+      "year": 2020,
+      "quote": "They observed 700-fold enhancement in radiative heat flux compared to the\nblackbody limit to reach over 60 kW/m2 at the smallest gap distance",
+      "supports": "别的小组写的综述：两块平面二氧化硅在约 25 nm 间距上测到 700 倍增强。"
+    },
+    {
+      "url": "https://www.osti.gov/pages/servlets/purl/1639047",
+      "title": "Ghashami, Jarzembski, Lim, Lee, Park: Experimental Exploration of Near-Field Radiative Heat Transfer (Annual Review of Heat Transfer，作者接受稿)",
+      "year": 2020,
+      "quote": "Although they have observed the near-field\nenhancement to some extent, the obtained results were not in good agreement with the\ntheoretical prediction",
+      "supports": "同一综述讲早期实验的情形，与原文所说「比理论预测小几个量级」的困境相符。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2210.00929",
+      "title": "Pascale, Giteau, Papadakis: Perspective on Near-Field Radiative Heat Transfer (Appl. Phys. Lett. 122, 100501; arXiv:2210.00929)",
+      "year": 2023,
+      "quote": "We start by emphasizing that various research groups have recently achieved impressively small (down to few tens of nanometers) vacuum gaps, and have carried out highly precise calorimetric measurements",
+      "supports": "作者以外的综述把几十纳米间距上的精确热流测量当作既成事实。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.34355",
+      "title": "Araki, Won, Wang: Observing Colossal and Tunable Near-field Thermal Radiation with a Highly Sensitive Annular Micro-thermocouple Junction (arXiv:2609.34355)",
+      "year": 2026,
+      "quote": "Near-field radiative heat transfer between two objects has been theoretically predicted and experimentally demonstrated to exceed far-field blackbody limit across nanoscale vacuum gap distance enabled by evanescent surface waves coupling",
+      "supports": "2026 年另一小组的论文把「纳米间距上超过黑体极限已被实验证实」当作背景事实。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.145901",
+      "title": "Rincón-García, Thompson, Mittapally et al.: Enhancement and Saturation of Near-Field Radiative Heat Transfer in Nanogaps between Metallic Surfaces (Phys. Rev. Lett. 129, 145901)",
+      "year": 2022,
+      "quote": "Here, we probe NFRHT between planar metallic (Pt, Au) surfaces and show that RHT rates can exceed the far-field rate by over a thousand times when d is reduced to ∼25 nm.",
+      "supports": "2022 年：金属平面间约 25 nm 处增强上千倍，并与理论吻合（同一摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.01723",
+      "title": "Geesmann, Thurau, Rodehutskors et al.: Transition from near-field to extreme near-field radiative heat transfer (arXiv:2505.01723; Phys. Rev. Lett. 135)",
+      "year": 2025,
+      "quote": "There are competing experimental results in this regime, with some in good agreement with theoretical predictions, while others report drastically elevated heat fluxes, orders of magnitude larger than what theory suggests.",
+      "supports": "范围限制：10 nm 以下各家实验结果互相矛盾，仍在争论。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2210.00929",
+      "title": "Pascale, Giteau, Papadakis: Perspective on Near-Field Radiative Heat Transfer (Appl. Phys. Lett. 122, 100501; arXiv:2210.00929)",
+      "year": 2023,
+      "quote": "where experimental measurements differ from the predictions of fluctuational electrodynamics",
+      "supports": "2023 年综述也说，在 1—10 nm 的极近场，实验与理论有出入。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.05845",
+      "title": "Ben-Abdallah: Breakdown of Fluctuational Electrodynamics in the Extreme Near Field (Phys. Rev. Lett. 137, 196301)",
+      "year": 2026,
+      "quote": "It is shown that this approximation breaks down in the extreme near-field regime, where hybridization of surface phonon-polaritons across nanometric vacuum gaps generates finite fluctuating-current cross correlations between opposite interfaces.",
+      "supports": "2026 年理论文章：通行理论在极近场会失效，属于后续的新问题。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42203867/",
+      "title": "Metamaterial-enhanced near-field radiative heat transfer（2026，PubMed 摘要）",
+      "year": 2026,
+      "quote": "Here we experimentally demonstrate metamaterial-mediated enhancement on near-field radiative heat transfer between gold split-ring resonators patterned on silicon nitride (SiN) membranes.",
+      "supports": "原文末段关于超材料的展望，2026 年有了实验结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0909.0784",
+      "title": "Narayanaswamy, Shen, Chen: Near-field radiative heat transfer between a sphere and a substrate (Phys. Rev. B 78, 115303, 2008; arXiv 2009)",
+      "year": 2009,
+      "quote": "experimental demonstration of near-field enhancement of radiative heat transfer is difficult. In this work, we present a sensitive technique of measuring near-field radiative transfer between a microsphere and a substrate using a bi-material atomic force microscope (AFM) cantilever",
+      "supports": "基线：小球-平板测量技术 2008 年已发表。"
+    },
+    {
+      "url": "https://www.osti.gov/pages/servlets/purl/1639047",
+      "title": "Ghashami, Jarzembski, Lim, Lee, Park: Experimental Exploration of Near-Field Radiative Heat Transfer (Annual Review of Heat Transfer，作者接受稿)",
+      "year": 2020,
+      "quote": "vacuum gap spacing\nsmaller than 100 nm has only been plausible with the limited area.",
+      "supports": "平板对平板时，小于 100 nm 的间距只在小面积样品上做到。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2210.00929",
+      "title": "Pascale, Giteau, Papadakis: Perspective on Near-Field Radiative Heat Transfer (Appl. Phys. Lett. 122, 100501; arXiv:2210.00929)",
+      "year": 2023,
+      "quote": "only a handful of studies have reported TPV devices so far",
+      "supports": "近场热光伏器件已有少数演示。"
+    }
+  ],
+  "searches": [
+    "tinyfish（2015 年起）: near-field radiative heat transfer nanometre gap measurement review experiments agreement with fluctuational electrodynamics",
+    "tinyfish（限 PubMed、PMC、OSTI）: Radiative heat transfer in the extreme near field; Song parallel plates nanoscale gaps",
+    "tinyfish（2024—2026 专门查）: near-field radiative heat transfer nanoscale gap experiment review blackbody limit measured agreement theory",
+    "lit.py arxiv: extreme near-field radiative heat transfer（按日期排序）；near-field radiative parallel plates measurement；near-field radiative Narayanaswamy Shen Chen",
+    "lit.py fetch: Kim 2015、Shen 2009、Ghashami 2020、Pascale 2023、Rincón-García 2022、Geesmann 2025"
+  ],
+  "notes": "判的是原文说还没做到的那件事：在纳米间距上定量测量，并证实增强几个量级。基线：本卷 2009 年 5 月出版。麻省理工学院小组的小球-平板技术 2008 年已发表，同组 30 nm、三个量级的结果在 2009 年 8 月的 Nano Letters 上发表，Rousseau 等小球-平板测到 30 nm 的论文也在 2009 年，都与成书同时或稍后，原文没有引用；所以解决的年份取 2015 年，即间距推进到几纳米并与理论定量吻合的那篇，而不是首次看到增强的年份。10 nm 以下的争议不改变判定：原文担心的是测得的增强比理论小几个量级，现在争的是个别实验比理论大几个量级、以及别的传热途径是否混入；几十纳米间距上没有看到类似争议。但 Pascale 等的综述对 1—10 nm 整体说实验与理论有出入，与 Kim 等「小到几纳米仍吻合」的说法不完全一致，若把「纳米量级」严格理解成 10 nm 以内，就只能算有争议，这是信心记中的原因。确认来源（Ghashami 等的综述、Pascale 等、Araki 等）的作者名单里没有上述实验的作者。Song 等 2016 年的平行板论文 PubMed 页面被拦，只见到检索摘录，没有引用。Kim 等的作者名单按检索条目写，PubMed 页面的缓存里主要是摘要。"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "math-180",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "大质量恒星塌缩时，广义相对论预言会产生“奇点”，在那里方程失效。彭罗斯 1969 年猜想：自然形成的奇点总是藏在黑洞里，外面的世界看不到，也不受影响，这叫宇宙监督假设；后来又有一个更强的版本，说一般情况下时空的未来完全由初始状态决定。原文说这个猜想很难写成严格的数学命题，更没有证明。成书后，强版本里要求最高的一种表述（时空连“连续地”延伸过去都不可能）被否定：Dafermos 与 Luk 证明旋转黑洞内部的一段边界可以连续地穿过。要求低一些的表述仍开放，OpenAI 2026 年声称在旋转黑洞附近证明了其中一种，未经评审。弱版本在一般情形下也没有证明。",
+  "subproblems": [
+    {
+      "name": "弱宇宙监督假设：一般的引力塌缩不产生外部可见的裸奇点",
+      "statement": "对一般（generic）的、渐近平直的物理合理初值，爱因斯坦方程的解所产生的奇点都被事件视界遮住，远处的观测者看不到（即最大柯西发展有完备的未来零无穷远）。",
+      "posed": "但却很难用数学语言来严格化, 更不用提一个优美的数学证明了.",
+      "status": "unsolved",
+      "progress": "没有一般证明。成书前 Christodoulou 1999 年已对球对称标量场模型证明裸奇点不稳定。成书后：Rodnianski 与 Shlapentokh-Rothman 2019、2022 年的预印本造出三维空间真空方程的裸奇点解；An 与 Tan 2024 年的预印本把球对称结果推广到带电标量场；Zheng 2026 年 5 月的预印本证明，某些裸奇点解在与背景同等光滑度的球对称扰动下反而稳定，说明猜想成不成立取决于允许哪类初值。"
+    },
+    {
+      "name": "强宇宙监督假设：一般初值的时空不能延伸到柯西发展之外",
+      "statement": "对一般的渐近平直或紧致初值，爱因斯坦方程的最大整体双曲发展不能再作为解延伸。依延伸的光滑度分三种表述：连续度量（C⁰，最强）、连续度量且联络平方可积（H¹）、二次可微（C²）。",
+      "posed": "但是这距离我们完全理解宇宙监督假说的物理和数学内容的目标还很遥远",
+      "status": "partially_solved",
+      "progress": "C⁰ 表述已被否定（否定解决）：Dafermos 与 Luk 证明旋转（克尔）黑洞内部的柯西视界在扰动下仍存在，度量可以连续地延伸过去，2017 年贴出，2025 年发表于《数学年刊》；结合慢转克尔黑洞外部稳定性的证明，2025 年的评审综述写明这一表述不成立。C² 表述只在加对称性的模型里证明：球对称的爱因斯坦-麦克斯韦-标量场（Luk 与 Oh，2017 年贴出）。没有对称性的 H¹、C² 表述没有公认的证明；OpenAI 2026 年 9 至 10 月的稿件声称在每个次极端克尔时空附近的双端真空初值上证明了，未经评审，也没有形式化。"
+    },
+    {
+      "name": "未来奇点的本质结构",
+      "statement": "引力塌缩产生的未来奇点具有怎样的数学结构。",
+      "posed": "未来奇点的本质结构是一个长期被国际同行所关注的问题. 在 20 世纪 70 年代, 大量的有关这个领域的研究工作被发表, 但时至今日, 答案仍然不甚明了.",
+      "status": "open_direction",
+      "progress": "没有完成判据。Dafermos 与 Luk 的证明提示，旋转黑洞内部的柯西视界一般是“弱零奇点”：度量仍连续，但在更高的光滑度下发散；真空情形还没有证明一般如此。"
+    }
+  ],
+  "frontier": "（1）强监督：最强的 C⁰ 表述不成立（Dafermos–Luk，《数学年刊》2025 年 9 月）。球对称带电标量场模型里 C² 表述成立（Luk–Oh）。紧柯西面情形，成书时已有 T³ Gowdy 时空的证明（Ringström，2009 年发表）；2026 年 12 月有预印本声称证明了 S³ Gowdy 时空的 C² 表述。（2）OpenAI 2026 年 10 月公布的三份稿件（日期 9 月 23 日，目录第 264 项）声称：在每个次极端旋转克尔时空附近，除去一个“瘦”集合的双端真空初值，时空都不能以连续度量加平方可积联络的方式延伸。还缺：具名的人为全文负责、评审发表、形式化（目录该条没有 Lean 链接）；没有查到专家核对的结论。即使成立，也只覆盖克尔附近的双端初值，不是全部一般初值；综述说完整解决还需先解决“终态猜想”。（3）弱监督：真空中的裸奇点已被造出（预印本），猜想问的是一般初值会不会产生；球对称带电模型有证明的预印本；2026 年又有预印本表明答案与初值的光滑度有关。（4）高维：见 math-178，六维、七维的黑洞碰撞模拟出现裸奇点的数值证据。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1710.01722",
+      "title": "Dafermos, Luk: The interior of dynamical vacuum black holes I: The C⁰-stability of the Kerr Cauchy horizon (arXiv:1710.01722；Ann. of Math. 202 (2025) 309–630)",
+      "year": 2017,
+      "quote": "We prove that for all such data, the maximal Cauchy evolution can be extended across a non-trivial piece of Cauchy horizon as a Lorentzian manifold with continuous metric.",
+      "supports": "一手来源：C⁰ 延伸定理；摘要说只要克尔外部稳定，C⁰ 表述就不成立。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.271.pdf",
+      "title": "Van de Moortel: The Strong Cosmic Censorship conjecture（Comptes Rendus. Mécanique 353 (2025)，综述，定理 4.6 之后）",
+      "year": 2025,
+      "quote": "also falsifies the C 0 -version of Strong Cosmic Censorship (statement (I) in Section 2.3).",
+      "supports": "作者以外的评审综述写明：连同克尔外部稳定性的证明，C⁰ 表述被否定。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.271.pdf",
+      "title": "Van de Moortel（同上，2.3 节）",
+      "year": 2025,
+      "quote": "(C 0 Strong Cosmic Censorship) The MGHD is inextendible as a C 0 Lorentzian manifold.",
+      "supports": "C⁰ 表述在文献里有自己的名字，是强监督三种表述中最强的一种。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.271.pdf",
+      "title": "Van de Moortel（同上，结论）",
+      "year": 2025,
+      "quote": "it is tied to the comprehen-\nsion of every generic endstate of gravitational collapse, and therefore the final state conjecture\nneeds to be resolved first.",
+      "supports": "强监督的一般情形仍开放。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.271.pdf",
+      "title": "Van de Moortel（同上，4.4 节）",
+      "year": 2025,
+      "quote": "Dafermos–Luk [22] proving that vacuum black holes converging to Kerr (3.5) also admit a C 0 -\nextendible Cauchy horizon",
+      "supports": "综述把 Dafermos–Luk 从事件视界出发的版本列为定理 4.6，没有标注待证。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.271.pdf",
+      "title": "Van de Moortel（同上，第 6 节）",
+      "year": 2025,
+      "quote": "the proof of stability of the\nKerr black hole exterior (3.5) was obtained in the case |a| ≪ M in the work of Giorgi, Klainerman,\nShen and Szeftel",
+      "supports": "第三方把慢转克尔外部稳定性当既成定理；下文说由此小扰动都有可连续延伸的柯西视界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.05715",
+      "title": "Luk, Oh（arXiv:1702.05715v2，摘要）",
+      "year": 2019,
+      "quote": "For this model, it is known through the works of Dafermos and Dafermos-Rodnianski",
+      "supports": "基线：球对称模型里 C⁰ 表述不成立此前已知（整句见摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.03049",
+      "title": "Andrade, Figueras, Sperhake: Evidence for violations of Weak Cosmic Censorship in black hole collisions in higher dimensions (arXiv:2011.03049v2)",
+      "year": 2021,
+      "quote": "thus forming a naked singularity, as in similar unstable black holes.",
+      "supports": "高维碰撞的数值证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.14808",
+      "title": "Giorgi, Klainerman, Szeftel: Wave equations estimates and the nonlinear stability of slowly rotating Kerr black holes (arXiv:2205.14808)",
+      "year": 2022,
+      "quote": "This is the last part of our proof of the nonlinear stability of the Kerr family for small angular momentum",
+      "supports": "否定 C⁰ 表述所需的另一半：慢转克尔外部稳定性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.05715",
+      "title": "Luk, Oh: Strong cosmic censorship in spherical symmetry for two-ended asymptotically flat initial data I (arXiv:1702.05715v2)",
+      "year": 2019,
+      "quote": "-formulation of the strong cosmic censorship conjecture for the Einstein-Maxwell-(real)-scalar-field system in spherical symmetry for two-ended asymptotically flat data.",
+      "supports": "加对称性模型里 C² 表述成立。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "openai/math: CONTENTS.md 第 264 项（公司仓库目录）",
+      "year": 2026,
+      "quote": "Proves local strong cosmic censorship near each fixed rotating subextremal Kerr bridge.",
+      "supports": "OpenAI 的声称；条目没有 Lean 链接。来源是公司仓库，不是评审论文。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.31023",
+      "title": "Cacciatori, Ursino: Strong Cosmic Censorship in S³-Gowdy Spacetimes (arXiv:2612.31023)",
+      "year": 2026,
+      "quote": "strong cosmic censorship for smooth vacuum Gowdy spacetimes with $S^3$ Cauchy hypersurfaces, allowing both polarizations.",
+      "supports": "紧柯西面情形的最新声称（一周前的预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.08478",
+      "title": "Rodnianski, Shlapentokh-Rothman: Naked Singularities for the Einstein Vacuum Equations: The Exterior Solution (arXiv:1912.08478v2)",
+      "year": 2022,
+      "quote": "by constructing solutions which correspond to the exterior region of a naked singularity.",
+      "supports": "真空裸奇点的外部解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.09891",
+      "title": "Shlapentokh-Rothman: Naked Singularities for the Einstein Vacuum Equations: The Interior Solution (arXiv:2204.09891)",
+      "year": 2022,
+      "quote": "show that the two solutions may be glued together to produce a naked singularity.",
+      "supports": "内部解与外部解粘合成裸奇点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.16250",
+      "title": "An, Tan: A Proof of Weak Cosmic Censorship Conjecture for the Spherically Symmetric Einstein-Maxwell-Charged Scalar Field System (arXiv:2402.16250v2)",
+      "year": 2026,
+      "quote": "Under spherical symmetry, we show that weak cosmic censorship holds for the gravitational collapse of the Einstein-Maxwell-charged scalar field system.",
+      "supports": "弱监督只在加对称性的模型里证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.16235",
+      "title": "Zheng: Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I (arXiv:2605.16235)",
+      "year": 2026,
+      "quote": "Our result underscores the decisive role of the functional framework in formulating the Weak Cosmic Censorship conjecture.",
+      "supports": "弱监督的表述依赖允许的初值类；同一摘要讲 Christodoulou 1999 年的不稳定性定理（基线）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: strong cosmic censorship（按日期）；weak cosmic censorship naked singularities vacuum（按日期）；interior of dynamical vacuum black holes；Kerr stability slowly rotating；naked singularities Einstein vacuum equations；strong cosmic censorship spherical symmetry two-ended；Einstein vacuum strong cosmic censorship T2 polarized",
+    "lit.py wiki: Cosmic censorship hypothesis",
+    "lit.py show/fetch: Van de Moortel 2025 综述；openai/math CONTENTS.md（已有缓存）；上述各预印本摘要页；postcutoff.com 报道",
+    "tinyfish（research_paper，2023 年起）: strong cosmic censorship review C^0 formulation false Kerr stability 2025 2026",
+    "tinyfish（research_paper，2022 年起）: weak cosmic censorship naked singularity vacuum Rodnianski Shlapentokh-Rothman 2025 2026",
+    "tinyfish（2026 年 9 月 20 日以后）: OpenAI strong cosmic censorship near Kerr reaction experts",
+    "tinyfish（2025 年 6 月以后）: proof of weak cosmic censorship vacuum naked singularities unstable generic"
+  ],
+  "notes": "整篇的 partially_solved 只靠强监督一条。它算原文自己提出的未决问题：原文说统一版本难以提出，“可以根据不同的应用前景来给出相应的表述形式”，并说强版本只在 Gowdy 时空证实，距离完全理解还很遥远。原文未点名 C⁰ 表述；记部分解决的依据是它在文献里有自己的名字（C⁰ Strong Cosmic Censorship，维基百科称 very strong cosmic censorship），被明确当作强监督的一种表述，成书后被否定。\n另一种读法：被否定的是最强的一种表述，通行的看法是随即改用较弱的表述，原猜想的精神仍开放；若认为这只算把问题说得更准，强监督一条应记 unsolved，整篇随之变成 unsolved。这是最容易被反对的一点，所以 confidence 记 medium。\n基线：成书前 Dafermos 等人已在球对称带电标量场模型里证明 C⁰ 表述不成立（见 Luk–Oh 摘要）。这里用的是规程“成书前只在特例上有迹象”的例外：没有对称性的真空情形，Dafermos–Luk 2017 年的摘要还写着要等克尔外部稳定性证出才成立，两个环节都在成书后完成，所以算成书后的进展。Christodoulou 1994、1999 年的裸奇点及其不稳定性也是基线。Ringström 的 T³ Gowdy 定理就是原文文献 [5]，2009 年发表于 Ann. Math. 170。\n否定 C⁰ 表述的两个环节：Dafermos–Luk 的正式论文从黑洞内部的初值出发，从事件视界出发的一步摘要说留待后续工作，2025 年的综述把它写成定理 4.6 并归于同一篇论文，没有标注待证；克尔外部稳定性只证了慢转情形，那一组论文只读了摘要，综述把它当既成定理使用。否定一个“对一般初值都成立”的命题，只需慢转克尔附近的一个开集。\n强监督的 OpenAI 稿件不记 claimed：只署机构名、没有形式化、没有评审（数学 093 的先例），而且只覆盖克尔附近的双端初值，不是整个猜想。报道说伯克利的 Sung-Jin Oh 组织了读书会来核对，没有读到他的原文，不当作确认。稿件只读了目录里的摘要，没有核对证明。\n不单列：“我们并不知道由时空奇点生成的额外信息是否会干扰……经典演化过程”与强监督是同一问题，已并入；霍金-彭罗斯奇点定理是背景。\n很多论文讨论带正宇宙常数的黑洞是否违反强监督，原文没有提宇宙常数，没有展开。\n上面这条报道来自 postcutoff.com，由 AI（Claude）撰写，只当线索，没有列进证据。OpenAI 的结果来源是公司仓库目录。"
+}

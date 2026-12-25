@@ -1,0 +1,114 @@
+{
+  "id": "math-171",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "Gromov-Witten 不变量粗略地说是在一个几何空间里数满足条件的曲线有多少条。Virasoro 猜想说：把所有这些数装进一个大的生成函数，它必定满足一串固定的方程，不论空间是什么样的光滑射影代数流形。成书时 Teleman 刚宣布证明了其中一大类（量子上同调「半单」的流形），原文说还有待验证；这份工作 2012 年已正式发表，被后来的论文当作定理使用，这一部分记「已解决」。一般流形的情形仍未解决：2026 年 12 月 14 日本文撰稿人刘小博与 Chongyu Wang贴出一份由 ChatGPT 生成的完整证明，但作者写明自己还没有独立核对过论证，所以不算「声称已解决」。整篇记「部分解决」。",
+  "frontier": "（1）半单情形：Teleman 的分类定理（2007 年 12 月预印，Invent. Math. 188 (2012)）给出各亏格的 Virasoro 约束，已是公认定理。（2）一般（非半单）情形的已知结果：零亏格对所有流形成立、光滑射影曲线各亏格成立，都在成书前；Coates–Givental–Tseng（Forum Math. Pi 2024）证明环面丛的约束可由底空间推出；Guo–Zhang–Zhou（2026 年 8 月预印本）证明射影空间中光滑 Fano 完全交在环绕上同调类上的亏格一情形，并说非半单情形「大体上仍开放」。（3）最近的声称：OpenAI 2026 年 9 月 24 日的稿件（只署公司名）声称对射影空间中的一切光滑完全交、各亏格成立，10 月 5 日的另一篇声称约束可从底空间传到射影丛；刘小博、Chongyu Wang 2026 年 12 月 14 日的预印本（arXiv:2612.22837）声称对一切光滑射影簇、各亏格成立，全文由 ChatGPT 生成，作者写明尚未独立验证；Tseng 12 月 15 日的预印本同样由 AI 生成，提出轨形情形的证明（若成立也包含一般射影簇），审读也由 AI 完成。都没有查到形式化验证、期刊评审或他人核对完成的报告。作者（或别的专家）声明核对过全文，或有完整的形式化证明，一般情形即可改记 claimed；经评审发表或被评审论文当定理引用后可改 solved。",
+  "subproblems": [
+    {
+      "name": "半单量子上同调情形的 Virasoro 猜想（Teleman 的证明是否成立）",
+      "statement": "设 X 是量子上同调（一般点处）半单的光滑射影簇，Z_X 是它所有亏格的后代 Gromov-Witten 不变量的生成函数，则对一切 m≥−1 有 L_m Z_X=0，其中 L_m 是 Eguchi–Hori–Xiong（经 Katz 修改）的 Virasoro 算子。",
+      "posed": "最近 Teleman 声称他关于 2D 半单上同调场论的分类工作可以推出具有半单量子上同调流形的 Virasoro 猜想 [6]. 这一工作还有待于进一步验证.",
+      "status": "solved",
+      "progress": "肯定的解决。Teleman 用 Madsen–Weiss 证明的 Mumford 猜想给半单上同调场论分类，证实 Givental 的高亏格重构公式；2007 年 12 月预印，2012 年发表于 Invent. Math.，此后的评审论文（Lin 2019、Coates–Givental–Tseng 2024）当作定理使用。"
+    },
+    {
+      "name": "一般光滑射影簇的 Virasoro 猜想",
+      "statement": "对任意光滑复射影簇 X，不假设量子上同调半单，各亏格后代 Gromov-Witten 不变量的生成函数 Z_X 满足 L_m Z_X=0（m≥−1）。",
+      "posed": "关于非半单情形下的 Virasoro 猜想的结果还非常少.",
+      "status": "unsolved",
+      "progress": "仍未有确认的证明。零亏格（Liu–Tian）和目标为曲线的情形（Okounkov–Pandharipande）成书前已知；成书后有环面丛、Fano 完全交亏格一等结果。2026 年 12 月 14 日刘小博等人的预印本给出一般情形的 AI 生成证明，作者声明尚未独立验证。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0712.0160",
+      "title": "Teleman: The structure of 2D semi-simple field theories（arXiv:0712.0160v3；Invent. Math. 188 (2012) 525–588）",
+      "year": 2012,
+      "quote": "This leads to the reconstruction of Gromov-Witten invariants from the quantum cup-product at a single semi-simple point and from the first Chern class, confirming Givental's higher-genus reconstruction conjecture.",
+      "supports": "一手来源：半单情形所依据的分类与重构定理，正式发表版。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0712.0160",
+      "title": "同上，论文全文",
+      "year": 2012,
+      "quote": "This in turn implies the Virasoro conjecture for manifolds with semi-simple quantum cohomology.",
+      "supports": "一手来源：作者写明由此推出半单情形的 Virasoro 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1805.10952",
+      "title": "Lin: Getzler relation and Virasoro conjecture for genus one（arXiv:1805.10952；Lett. Math. Phys. 2019）",
+      "year": 2018,
+      "quote": "with semisimple quantum product, this conjecture was proved in lower genera [3, 4, 6, 12, 13, 16, 17], and completely solved by Teleman [18].",
+      "supports": "作者以外的评审论文写明半单情形已完全解决。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8BE7221F9F98EBE37DEDAFB62F4ACBC5/S2050508624000027a.pdf/virasoro_constraints_for_toric_bundles.pdf",
+      "title": "Coates, Givental, Tseng: Virasoro constraints for toric bundles（Forum of Mathematics, Pi 12 (2024)）",
+      "year": 2024,
+      "quote": "was the basis for the proof of the Virasoro Conjecture for target spaces with generically semisimple quantum cohomology algebras. Namely, Teleman has proven that the twisted loop group acts transitively on abstract semisimple theories",
+      "supports": "评审论文把 Teleman 的定理当既成结果使用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.29870",
+      "title": "Guo, Zhang, Zhou: Wall-crossing formula and genus-one Virasoro conjecture for Fano complete intersections（arXiv:2608.29870v1，2026 年 8 月，预印本）",
+      "year": 2026,
+      "quote": "The higher-genus part of the conjecture remains largely open in the general non-semisimple case.",
+      "supports": "2026 年 8 月时一般情形仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22837",
+      "title": "Xiaobo Liu, Chongyu Wang: An AI-generated proof of Virasoro conjecture for Gromov–Witten invariants（arXiv:2612.22837v1，2026 年 12 月 14 日，预印本）",
+      "year": 2026,
+      "quote": "We present a proof of the Virasoro conjecture for Gromov–Witten invariants of smooth projective varieties in all genera. This proof was suggested by ChatGPT.",
+      "supports": "一般情形的完整证明稿（第一作者即本文撰稿人）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22837",
+      "title": "同上，AI 使用声明",
+      "year": 2026,
+      "quote": "The authors have not yet independently verified the mathematical arguments.",
+      "supports": "作者自己声明尚未核对，所以不满足 claimed 的门槛。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.22837",
+      "title": "同上，引言",
+      "year": 2026,
+      "quote": "The result in all genera for varieties with generically semisimple quantum cohomology was proved by Teleman [33] using Givental’s quantization formalism [16].",
+      "supports": "原文撰稿人本人现在也把 Teleman 的结果写作已证明。"
+    },
+    {
+      "url": "https://alphaxiv.org/abs/2612.openai-virasoro-constraints-for-projective-complete-intersections.md",
+      "title": "OpenAI: Virasoro Constraints for Projective Complete Intersections（2026 年 9 月 24 日，机构署名稿件）",
+      "year": 2026,
+      "quote": "We prove the Virasoro conjecture for the ordinary descendant Gromov–Witten theory of smooth complete intersections in projective space, in every genus and curve class and with arbitrary cohomology insertions.",
+      "supports": "对完全交这一类的声称。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.24910",
+      "title": "Tseng: Virasoro constraints in orbifold Gromov–Witten theory（arXiv:2612.24910v1，2026 年 12 月 15 日，预印本）",
+      "year": 2026,
+      "quote": "This text is generated by GPT-6.3 Astra and went through rounds of reviews by a separate GPT-6.3 Astra conversation.",
+      "supports": "轨形情形的 AI 生成证明稿，审读也由 AI 完成。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "OpenAI math 仓库目录，第 065 项（无日期，条目内稿件日期为 2026 年 9–10 月）",
+      "year": 2026,
+      "quote": "The constraints also pass from any smooth projective complex base satisfying them to the projectivization of every algebraic vector bundle of rank at least two, and hence to projective-bundle towers.",
+      "supports": "OpenAI 的两篇相关稿件；该项没有附形式化链接。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: Virasoro conjecture Gromov-Witten；Virasoro constraints Gromov-Witten（连接超时）；Virasoro conjecture（429 限流，没有结果）",
+    "lit.py wiki: Virasoro conjecture（条目只写到零亏格，没有写现状）",
+    "lit.py fetch: arXiv 0712.0160、2612.22837、2612.24910、2608.29870、1805.10952；Forum Math. Pi 论文 PDF；alphaxiv 上的 OpenAI 稿件；mathfell.com、mathematics.distributed.systems（线索）",
+    "tinyfish（2024-06 之后）: Virasoro conjecture Gromov-Witten invariants non-semisimple proof general projective varieties 2025 2026",
+    "tinyfish（research_paper，2019 年起）: Virasoro conjecture Gromov-Witten theory semisimple proved by Teleman remains open in general survey",
+    "tinyfish（2026-09-20 之后）: Virasoro conjecture Gromov-Witten all genera proof ChatGPT Liu Wang verification Lean formalization OR checked OR error complete intersections OpenAI",
+    "tinyfish: Virasoro 猜想 Gromov-Witten 不变量 刘小博 证明 非半单（中文检索，没有新的结果）"
+  ],
+  "notes": "整篇的部分解决只靠半单情形一条撑着：原文点名 Teleman 的工作并写明「还有待于进一步验证」，是原文自己列出的未决事项，后来经评审发表并被公认。Teleman 的预印本 2007 年 12 月就贴出，早于成书；第二版贴于 2009 年 10 月，第三版（与发表版一致）贴于 2012 年 2 月，发表于 2012 年。规程写「出版当月或之前贴出的算基线」，没有专门写「原文自己点名该预印本并说待验证」的情形；这里类推「成书前已有答案」的例外（理论答案在成书前、原文要的验证在成书后才做到，物理 144、176），把成书后做到的「验证」算作进展。数学 136 把「成书前预印、成书后发表」的结果按基线处理，不同之处是那篇原文没有提到该预印本，这篇原文点了名并把未决之处说成有待验证。这条规程没有写明，拿不准；若严格按贴出日期算基线，这一条就不算成书后的进展，整篇会变成 unsolved，所以 confidence 记 medium。\n一般情形不记 claimed 的理由：Liu–Wang 的作者声明尚未独立验证论证，门槛 (a) 不满足；没有形式化，(b) 不满足；没有别人复述或沿用，(c) 不满足；而且只贴出 11 天。Tseng 的轨形稿（范围包含一般射影簇）只贴出 10 天，写明正文由 GPT-6.3 Astra 生成并由另一个 AI 会话审读，作者自称「提出一个证明」（We propose a proof），没有看到人工核对全文的声明，同样不够 claimed。OpenAI 的稿件只管完全交，只署公司名，来源是论文形式的稿件，经 alphaxiv 的镜像页读到，不是新闻公告；OpenAI 自己仓库的目录（读的是共用缓存，没有重抓）第 065 项列有同一篇，没有给出 Lean 链接，而目录里有形式化的条目会附上 Lean 链接。追踪站 mathfell.com 把 Liu–Wang 稿标为「Claimed」；mathematics.distributed.systems 只把它列在论文清单里，没有看到形式化记录。\nLiu–Wang 预印本的第一作者 Xiaobo Liu 与本文撰稿人刘小博是同一人，是核查者按研究方向和文中自引的早期论文（Liu–Tian 1998、genus-two 的结果）判断的。\n原文「只有亏格一和亏格二情形下的一些部分结果」并入一般情形，说的是同一问题的已知范围；「Virasoro 猜想的完全解决似乎仍然遥遥无期」同样并入。点的情形（Witten 猜想）、零亏格情形原文已说明证明过，不单列。环面丛、完全交等只对某一类对象成立的结果写进 frontier，不单列。\n环面丛一条的结论取自 Liu–Wang 引言的转述和该论文；Okounkov–Pandharipande 的曲线情形发表于 2006 年。\n利益关系：核查者是 Claude（Anthropic）；几份 AI 生成的证明稿出自 OpenAI 或用它的模型，判定只依据作者自己的声明和规程门槛。"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "physics-033",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文介绍用微加工芯片囚禁和操控超冷原子的研究方向，并说芯片的加工精度和复杂度还远不足以支撑广泛应用，没有给出可判定的完成判据。成书后原子芯片走出了实验室：探空火箭和国际空间站上都用它做出了玻色-爱因斯坦凝聚和原子干涉，芯片上的原子钟也做成了；但导线缺陷造成的势场不平整到 2024 年仍在研究对策，芯片上的导引式原子干涉陀螺在 2021 年的文献里还没有实现。",
+  "subproblems": [
+    {
+      "name": "把芯片的加工精度和复杂度提高到足以支撑原子芯片广泛应用",
+      "statement": "原文：电子束刻蚀已把芯片边沿不确定性和金属颗粒做到 80 nm 左右，但精度和复杂度仍远不足以实现广泛应用，例如导线不均匀会使准一维凝聚体断裂。原文没有说精度要到多少、应用到什么程度才算达到。",
+      "posed": "其精度和复杂度还远不足以实现原子芯片的广泛应用",
+      "status": "open_direction",
+      "progress": "有实质进展，没有终点可判。2016 年的综述说，断裂现象可以靠更精细的加工部分克服，也有人提出用随时间变化的势场来抑制，但「仍需要进一步的进展」；2024 年一份会议论文报告，用交流塞曼势阱抑制势场粗糙度只得到初步的定性证据。应用方面，原子芯片已用于探空火箭和国际空间站上的超冷原子实验，2024 年的预印本又把激光冷却用的光栅和磁阱集成到同一块芯片上。"
+    }
+  ],
+  "frontier": "（1）空间应用：2017 年 1 月 23 日 MAIUS-1 探空火箭用原子芯片在太空做出玻色-爱因斯坦凝聚，并做了 110 项与物质波干涉有关的实验；国际空间站上的冷原子实验室（CAL）用原子芯片势阱实现了铷-87 与钾-41 双组分凝聚和太空中首次双组分同时原子干涉（2023 年）。（2）原子钟：芯片上的囚禁原子钟做到 1 秒 5.8×10⁻¹³ 的频率稳定度、5 秒拉姆齐时间下 85% 的对比度（2015 年）。（3）集成度：图卢兹的小组把光栅磁光阱和磁阱做在同一块芯片上，只用一束冷却光就得到约 6×10⁴ 个原子的凝聚体（2024 年预印本）。（4）没做到的：2016 年的综述称芯片上利用相干分束的导引式干涉仍未实现，2021 年的论文称环形导引的萨尼亚克转动传感器二十年努力后仍未做成；导线缺陷造成的势场粗糙度仍在研究抑制办法。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1605.04939",
+      "title": "Keil et al.: Fifteen Years of Cold Matter on the Atom Chip: Promise, Realizations, and Prospects (arXiv:1605.04939)",
+      "year": 2016,
+      "quote": "Fragmentation effects may be somewhat overcome by using more advanced and careful fabrication techniques, such as those reviewed in [199]. Further progress is still required.",
+      "supports": "原文举的凝聚体断裂问题：精细加工可部分克服，仍需进展。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1605.04939",
+      "title": "Keil et al.: Fifteen Years of Cold Matter on the Atom Chip: Promise, Realizations, and Prospects (arXiv:1605.04939)",
+      "year": 2016,
+      "quote": "Although guided interferometry on the atom chip using coherent splitting into a magnetic or an optical waveguide remains unrealized",
+      "supports": "2016 年时芯片上的导引式相干分束干涉尚未实现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03446",
+      "title": "Moukouri et al.: Multi-pass guided atomic Sagnac interferometer for high-performance rotation sensing (arXiv:2107.03446)",
+      "year": 2021,
+      "quote": "a rotation sensing device based on the Sagnac effect with atoms guided in a ring has not yet been implemented despite continuous efforts during the last two decades",
+      "supports": "2021 年时环形导引的原子萨尼亚克转动传感器仍未做成。"
+    },
+    {
+      "url": "https://vsgc.odu.edu/wp-content/uploads/2024/04/Miyahira_W_VSGC_2024_Conference_Paper.pdf",
+      "title": "Miyahira, Aubin: Microwave Atom Chip for Spin-Specific Atom Interferometry (VSGC 2024 会议论文)",
+      "year": 2024,
+      "quote": "Preliminary experimental results showing qualitative evidence of potential roughness suppression in the ACZ trap is also shown.",
+      "supports": "2024 年仍在研究如何抑制势场粗糙度，只有初步的定性证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.06679",
+      "title": "Becker et al.: Space-borne Bose-Einstein condensation for precision interferometry (Nature 562, 391)",
+      "year": 2018,
+      "quote": "On January 23, 2017, we created Bose-Einstein condensates in space on the sounding rocket mission MAIUS-1 and conducted 110 experiments central to matter-wave interferometry.",
+      "supports": "MAIUS-1 在太空中做出凝聚体并开展干涉实验；同一摘要说明凝聚体由原子芯片操控。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.06679",
+      "title": "Becker et al.: Space-borne Bose-Einstein condensation for precision interferometry (Nature 562, 391)",
+      "year": 2018,
+      "quote": "Our experiments demonstrate a high reproducibility of the manipulation of BECs on the atom chip reflecting the exquisite control features and the robustness of our experiment.",
+      "supports": "MAIUS-1 使用的是原子芯片。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.15223",
+      "title": "Elliott et al.: Quantum Gas Mixtures and Dual-Species Atom Interferometry in Space (Nature 623, 502)",
+      "year": 2023,
+      "quote": "We have further achieved the first space-borne demonstration of simultaneous atom interferometry with two atomic species",
+      "supports": "国际空间站冷原子实验室的双组分原子干涉。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.15223",
+      "title": "Elliott et al.: Quantum Gas Mixtures and Dual-Species Atom Interferometry in Space（全文）",
+      "year": 2023,
+      "quote": "Our system mitigates this problem by employing an atom chip trap that is capable of generating strong confinement, and thus a high collision rate.",
+      "supports": "冷原子实验室用的是原子芯片势阱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.03864",
+      "title": "Szmuk et al.: Stability of a trapped atom clock on a chip (Phys. Rev. A 92, 012106)",
+      "year": 2015,
+      "quote": "Very long coherence times sustained by spin self-rephasing allow us to interrogate the atomic transition with 85% contrast at 5 s Ramsey time. The clock exhibits a fractional frequency stability of $5.8\\times 10^{-13}$ at 1 s",
+      "supports": "芯片上的囚禁原子钟的指标。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.04996",
+      "title": "Calviac et al.: Bose-Einstein-condensate source on an optical-grating-based atom chip for quantum sensor applications (arXiv:2406.04996)",
+      "year": 2024,
+      "quote": "This new approach allowed us to produce a $6 \\times 10^4$ atom Bose-Einstein condensate of rubidium-87 atoms with a single laser cooling beam.",
+      "supports": "单束冷却光得到约 6×10⁴ 个原子的凝聚体。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2406.04996",
+      "title": "Calviac et al.: Bose-Einstein-condensate source on an optical-grating-based atom chip（全文）",
+      "year": 2024,
+      "quote": "we have successfully demonstrated the first BEC source combining optical gratings and a magnetic trap on a single chip",
+      "supports": "光栅与磁阱集成在单块芯片上。"
+    }
+  ],
+  "searches": [
+    "lit.py search: atom chips review ultracold atoms（2016 年起；OpenAlex 限流退到 Crossref，无用）",
+    "tinyfish（research_paper，2020 年起）: atom chip review fabrication wire roughness fragmentation ultracold atoms applications quantum sensors 2024 2025",
+    "tinyfish（research_paper，2024 年起，专查近年进展）: atom chip Bose-Einstein condensate compact quantum sensor clock interferometer on a chip demonstration remaining challenges",
+    "lit.py arxiv: Space-borne Bose-Einstein condensation；Cold Atom Laboratory；microwave atom chip；atom chip interferometer Bose；trapped atom clock on a chip",
+    "lit.py fetch: 1605.04939（2016 年综述）、2306.15223、2406.04996、Miyahira 2024"
+  ],
+  "notes": "原文只有「精度和复杂度还远不足以实现广泛应用」一句说还没做到，但没给判据（广泛到什么程度、精度到多少），所以立为方向性子问题。「集成在芯片上的 CQED 可能会……使实现量子计算成为可能」「将有助于实现稳定的相干原子波导」是展望，没有立子问题。「这些应用通常要求很长的量子相干时间，还要求对少数，甚至单个原子的特定量子态进行高效操作」是对应用要求的一般说明，也没有单列。导引式干涉「未实现」的说法只查到 2016、2021 年的来源，没有查到此后是否已做成，不能当作 2026 年的现状。2026 年的综述 Advances in chip-scale cold atom photonic technologies（Advanced Photonics Nexus）只抓到验证码页，没读到。"
+}

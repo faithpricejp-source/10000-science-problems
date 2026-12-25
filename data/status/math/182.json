@@ -1,0 +1,88 @@
+{
+  "id": "math-182",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "原文大部分在介绍已知的微分方程解法，真正提出的问题有两个。第一个：带随机噪声的微分方程，系数不光滑、只在平均意义下可求导（Sobolev 条件）时，要满足什么条件才有好的解？这没有一个可以宣布做完的终点，成书后已有一大批定理，条件越放越宽。第二个：由“圈”（取值在紧李群里的闭曲线）组成的无穷维群上没有天然的均匀测度，那么描述热扩散的一族概率测度，能不能看成某个“凸泛函”沿最陡方向下降的轨迹？能的话就等于有了均匀测度的替代品。原文作者 2011 年与合作者用相近的方法解出了一个相关方程，那篇论文只读到评论，没有读到正文；没有查到有人给出回答。",
+  "subproblems": [
+    {
+      "name": "Sobolev 系数的 Itô 随机微分方程何时有适当的强解",
+      "statement": "设 Itô 随机微分方程的漂移和扩散系数只有 Sobolev 正则性（不是 Lipschitz，也不满足 Osgood 条件），给出保证适当意义下强解存在唯一的 Sobolev 条件。",
+      "posed": "那么在什么样的 Sobolev 条件下, Itô 随机微分方程具有适当的强解呢?",
+      "status": "open_direction",
+      "progress": "没有给出要求到哪一步算完，按方向记。成书后的主要结果：张希承 2009 年 7 月贴出的论文对可退化的方程给出几乎处处意义下的随机流；Fang、Luo、Thalmaier 2010 年在扩散系数属 W^{1,p}（p>d）、梯度满足指数可积条件时构造随机流；Champagnat 与 Jabin 2013 年不要求一致椭圆，用 Sobolev 界加福克–普朗克方程解的可积性得到强解；Grube 2024 年推广到只有局部 Sobolev 正则性的无界系数。"
+    },
+    {
+      "name": "loop 群上的热测度是否为某个凸泛函的梯度流",
+      "statement": "设 G 为连通紧李群，L(G)=C(S^1,G)，(ν_t)_{t>0} 为 Malliavin 引进的热测度。是否存在 L(G) 上全体概率测度的空间上的一个“凸泛函” Φ，使 (ν_t) 是 Φ 的“梯度流”？",
+      "posed": "那么是否存在一个“凸泛函” $\\Phi: \\mathbb{P}(L(G)) \\to \\mathbb{R}$，使得 $(\\nu_t)_{t>0}$ 是 $\\Phi$ 的“梯度流”？",
+      "status": "unsolved",
+      "progress": "没有查到肯定或否定的回答。相关进展：据 zbMATH 评论，Fang 与 Shao 2011 年在 loop 群上用 Wasserstein 距离的变分方法，解出了由热测度的狄氏型定出的热方程（初值熵有限），它与原文问题的关系没有读到；Shao 2018 年的预印本证明 loop 群上满足适当条件的概率测度之间有测地线，它没有讨论热测度族的梯度流。"
+    }
+  ],
+  "frontier": "（1）Sobolev 系数的随机微分方程：从 2009 年 7 月张希承的论文到 2024 年 Grube 的论文，条件逐步放宽，扩散可以退化、不连续、无界。边界也在探明：Luo 与 Zhao 2026 年 10 月的预印本声称，加性噪声下，散度为零的漂移落在端点临界空间 L^∞_t L^d_x 时，可以没有强解。（2）loop 群上的热测度：据评论，2011 年已能用 Wasserstein 变分方法解出与热测度相联系的热方程，2018 年有测地线的存在性；但把热测度族本身写成某个泛函的梯度流，没有查到结果。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1001.3007",
+      "title": "Fang, Luo, Thalmaier: Stochastic differential equations with coefficients in Sobolev spaces (arXiv:1001.3007)",
+      "year": 2010,
+      "quote": "we develop a method used by G. Crippa and C. De Lellis for ODE and implemented by X. Zhang for SDE, to establish the existence and uniqueness of stochastic flow of maps.",
+      "supports": "原文作者本人与合作者在成书后对第一问的结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0907.4866",
+      "title": "Zhang: Stochastic Flows of SDEs with Irregular Coefficients and Stochastic Transport Equations (arXiv:0907.4866)",
+      "year": 2009,
+      "quote": "there exists a unique almost everywhere stochastic (invertible) flow associated with the SDE in the sense of Lebesgue measure.",
+      "supports": "2009 年 7 月贴出，晚于成书两个月。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1303.2611",
+      "title": "Champagnat, Jabin: Strong solutions to stochastic differential equations with rough coefficients (arXiv:1303.2611)",
+      "year": 2013,
+      "quote": "assuming Sobolev bounds on the drift and diffusion coefficients",
+      "supports": "不要求一致椭圆的强解存在性和轨道唯一性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2409.17135",
+      "title": "Grube: Strong solutions to degenerate SDEs and uniqueness for degenerate Fokker–Planck equations (arXiv:2409.17135v2)",
+      "year": 2024,
+      "quote": "stochastic differential equations with unbounded and locally Sobolev-regular coefficients",
+      "supports": "2024 年的推广；引言把 Champagnat–Jabin 的定理当作出发点。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.41128",
+      "title": "Luo, Zhao: Strong solvability and its failure for critical SDEs (arXiv:2610.41128)",
+      "year": 2026,
+      "quote": "has a weak solution unique in law, but no strong solution.",
+      "supports": "端点临界情形的反例（预印本）。"
+    },
+    {
+      "url": "https://portal.mardi4nfdi.de/wiki/Fokker-Planck_equation_with_respect_to_heat_measures_on_loop_groups",
+      "title": "MaRDI/zbMATH 评论：Fang, Shao, Fokker-Planck equation with respect to heat measures on loop groups (Bull. Sci. Math. 135, 2011)",
+      "year": 2011,
+      "quote": "The associated heat equation for data of finite entropy is solved using the Wasserstein distance variational method.",
+      "supports": "原文作者的后续工作：解出由热测度的狄氏型定出的热方程。只读到评论，没读到论文正文。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.10226",
+      "title": "Shao: The existence of geodesics in Wasserstein spaces over path groups and loop groups (arXiv:1802.10226)",
+      "year": 2018,
+      "quote": "we show the existence of geodesics connecting probability measures satisfying suitable condition on path groups and loop groups.",
+      "supports": "loop 群上 Wasserstein 空间的几何进展。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（math.PR）: stochastic differential equations Sobolev coefficients strong solutions；SDEs Sobolev coefficients pathwise uniqueness；strong solutions SDEs rough coefficients Sobolev diffusion；stochastic flows irregular coefficients；singular SDEs critical strong solutions divergence-free（按日期）",
+    "lit.py arxiv: heat measure loop group；loop groups Wasserstein；loop group Ricci curvature log-Sobolev；loop space optimal transport heat（按日期）",
+    "lit.py arxiv: Fokker-Planck loop groups（没有 Fang–Shao 的预印本）；lit.py fetch: Shao 2018 全文，查 gradient flow、Fokker、Haar",
+    "lit.py search: loop group heat measure Wasserstein gradient flow Fokker-Planck Fang Shao（OpenAlex 限流，退到 Crossref）",
+    "tinyfish（research_paper，2009 年起）: heat kernel measure on loop group as gradient flow of entropy functional",
+    "tinyfish: Fang Shao Fokker-Planck equation with respect to heat measures on loop groups",
+    "tinyfish（research_paper，2019 年起，查近年进展）: loop group heat kernel measure optimal transport gradient flow Ricci curvature",
+    "tinyfish（research_paper，2010 年以前，查第一问的基线）: strong solutions SDE Sobolev diffusion coefficients",
+    "tinyfish（research_paper，2009 年起）: loop groups no Haar measure heat measures gradient flow of convex functional（0 条）"
+  ],
+  "notes": "confidence 记 low 的原因：整篇由第二问定档，而第二问没有查到 2019 年以后直接谈它的文献，“未解决”依据的是没有查到回答，不是有人写明仍然开放。\nFang 与 Shao 2011 年的论文（https://www.sciencedirect.com/science/article/pii/S000744971100073X ）是最相关的来源，出版商页面 403，阅读接口额度用完，没读到，只读了 zbMATH 评论；检索摘录里它提到“a weaker version of gradient flows”。从评论看，它解的是以固定的热测度为参照的方程，不是热测度族 (ν_t) 本身的梯度流（核查者自己的推断，未经人核对）。补读时要看它的引言有没有提到把热测度族本身写成梯度流；若有结论，第二问要重判。\n第一问的另一种读法：若把它当“能不能有强解”的是非问，答案是能（附条件），可记 solved，整篇就成了部分解决。没有这样记，因为原文问的是“什么样的条件”，没有完成判据，后来的论文仍在不断放宽条件。基线：Fang 等人 2010 年的引言说，张希承更早的论文已对系数连续且一致非退化、扩散属 W^{1,2(d+1)}_loc 的情形证明强解唯一存在；所以第一问在成书前已有部分答案。\n原文第一至第四节介绍 Lipschitz、Osgood、Sobolev、λ 凸四种情形的已知结果，不是未决问题。文末“如果这样，则在 L(G) 上存在一个 Haar 测度的弱版本”是第二问的推论，不单列。"
+}

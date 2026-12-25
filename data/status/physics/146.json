@@ -1,0 +1,192 @@
+{
+  "id": "physics-146",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问太阳能能不能替代煤、石油、天然气，认为卡在成本：2007 年光伏每度电 20–30 美分，传统电厂 5 美分，没法竞争；出路是找便宜又高效的材料。成书后发电成本这一关已经过了：国际可再生能源署统计，2025 年全球大型光伏电站平均每度电 4.4 美分，低于原文的 5 美分，2024 年比最便宜的新建化石电源平均低 41%。但「替代」本身还没有做到：2025 年全球电力仍有 57.4% 来自化石燃料，电网稳定、储能、融资仍是障碍。原文寄希望的量子点中间能带电池仍停在原理验证。",
+  "subproblems": [
+    {
+      "name": "光伏发电成本能否与传统电厂竞争",
+      "statement": "原文：2007 年商业化电池效率 10%，安装成本每瓦 4 美元，每度电 20–30 美分，而传统发电厂每度电 5 美分，所以光伏没法竞争。光伏的发电成本能不能降到可以竞争的水平？",
+      "posed": "相对于传统发电厂5美分每度电的价格，太阳能电池还没法与它竞争",
+      "status": "solved",
+      "progress": "已经做到。国际可再生能源署的统计：2024 年新建大型光伏的全球加权平均度电成本 0.043 美元，平均比最便宜的化石燃料方案低 41%；2025 年为每兆瓦时 44 美元（每度 4.4 美分），低于原文的 5 美分，光伏成本自 2010 年以来下降 89%。2023 年《自然·通讯》的同行评审论文把储能成本也算进去后，所列主要国家中只有日本的光伏起初比煤电贵。范围限制：这是新建大型电站的平准化发电成本，不含电网接入、储能和调峰等系统成本，各地融资条件也不同。"
+    },
+    {
+      "name": "太阳能在规模上替代传统能源",
+      "statement": "题目问的事本身：太阳能能不能替代有污染的传统能源。原文认为安装和发电成本限制了太阳能电池的推广，降低成本是替代传统能源的唯一途径，并预言不远的将来能完全替代。",
+      "posed": "当前太阳能电池的安装和发电成本限制了它的推广使用。",
+      "status": "unsolved",
+      "progress": "在快速推进，但还没有替代。2025 年全球光伏发电 2778 太瓦时，比上年增长 30%，满足了当年电力需求增量的 75%，化石燃料发电略降 0.2%；但化石燃料仍占全球发电量的 57.4%（2015 年为 66.5%）。成本降下来以后，障碍转到了电网稳定、储能、融资、供应链等方面，原文说的「降成本是唯一途径」并不完整。2023 年的一项模型研究认为太阳能主导全球电力的拐点可能已过，同时列出这些障碍可能拖慢它。"
+    },
+    {
+      "name": "量子点中间能带电池做到接近理想的高效率",
+      "statement": "原文：在带隙中间插入一条能带，理想效率可达 63%，但实际的垂直堆垛量子点系统因电子快速弛豫、空穴损失和可用材料太少，达不到这么高。能不能做出真正高效的中间能带电池？",
+      "posed": "但是实际半导体垂直堆垛量子点层系统不可能达到如此高的转化效率。",
+      "status": "unsolved",
+      "progress": "工作原理（两步吸收低能光子产生电流、同时保持电压）已在外延量子点器件上演示，包括室温演示，但没有变成高效率电池。2020 年该方向创始团队的综述说，研究仍面临怎样从原理验证走到高效率的问题；2026 年的论文仍列出热逃逸、子带吸收弱、量子点密度低等限制。"
+    }
+  ],
+  "frontier": "（1）成本：度电成本从原文的 20–30 美分降到 2025 年全球平均 4.4 美分；2025 年光伏成本已不再下降，与 2024 年持平。（2）效率：商业单晶硅组件从十年前的约 17% 升到接近 25%（原文 2007 年的数字是 10%）；实验室里钙钛矿/硅叠层电池达到 35.2%，高倍聚光多结电池达到 47.6%。这两种都属于原文列的「级联多个 pn 结」路线。（3）量子点中的载流子繁殖：早期许多实验因光致带电而高估了效应，后来得到纠正；2020 年的综述认为耦合 PbSe 量子点网络、锡铅卤化物钙钛矿和 MoTe2 等材料大体满足要求，前景仍是「有希望」。（4）替代的规模：光伏 2015 年发电 256 太瓦时，2025 年 2778 太瓦时；储能电池开始大规模配套，2025 年新增的储能可把当年新增光伏电量的 14% 挪到其他时段。",
+  "evidence": [
+    {
+      "url": "https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+      "title": "IRENA 新闻稿：Renewable Power Generation Costs in 2024",
+      "year": 2025,
+      "quote": "In 2024, solar photovoltaics (PV) were, on average, 41% cheaper than the lowest-cost fossil fuel alternatives, while onshore wind projects were 53% cheaper. Onshore wind remained the most affordable source of new renewable electricity at USD 0.034/kWh, followed by solar PV at USD 0.043/kWh.",
+      "supports": "2024 年光伏平均比最便宜的化石方案低 41%，度电成本 0.043 美元。"
+    },
+    {
+      "url": "https://www.irena.org/Publications/2026/Jul/Renewable-Power-Generation-Costs-in-2025",
+      "title": "IRENA: Renewable power generation costs in 2025",
+      "year": 2026,
+      "quote": "In 2025, Solar PV remained at its 2024 level of USD 44/MWh",
+      "supports": "2025 年光伏全球平均度电成本 4.4 美分。"
+    },
+    {
+      "url": "https://www.irena.org/News/pressreleases/2026/Jul/USD-480-Billion-Fossil-Fuel-Costs-Avoided-by-Renewable-Energy-Boom-in-2025",
+      "title": "IRENA 新闻稿：Renewable Power Generation Costs in 2025",
+      "year": 2026,
+      "quote": "Since 2010, the cost of solar PV has fallen by 89%",
+      "supports": "2010 年以来光伏成本下降 89%。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582067/",
+      "title": "Nijsse et al.（同上）",
+      "year": 2023,
+      "quote": "Of the major countries shown, solar PV is initially more expensive than coal only in Japan",
+      "supports": "同行评审论文：连同储能成本计算，主要国家中只有日本的光伏起初比煤电贵。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582067/",
+      "title": "Nijsse et al.（同上）",
+      "year": 2023,
+      "quote": "solar PV and wind power appear ready to irreversibly become the dominant electricity technologies within 1-2 decades, as their costs and rate of growth far undercut all alternatives.",
+      "supports": "同行评审论文把光伏和风电成本远低于其他选项当作既成事实使用。"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+      "title": "Ember: Global Electricity Review 2026（网页版）",
+      "year": 2026,
+      "quote": "With solar, wind and battery storage now cost-competitive, multiple technological developments have converged at scale",
+      "supports": "国际可再生能源署以外的机构同样认为已有成本竞争力。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.13974",
+      "title": "Bansal, Bansal, Irwin: A Moment in the Sun: Solar Nowcasting from Multispectral Satellite Data using Self-Supervised Learning",
+      "year": 2021,
+      "quote": "Solar energy is now the cheapest form of electricity in history. Unfortunately, significantly increasing the grid's fraction of solar energy remains challenging due to its variability, which makes balancing electricity's supply and demand more difficult.",
+      "supports": "别的作者把成本优势当既成事实使用，同时指出波动性是进一步替代的障碍。"
+    },
+    {
+      "url": "https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+      "title": "IRENA 新闻稿：Renewable Power Generation Costs in 2024",
+      "year": 2025,
+      "quote": "integration costs are emerging as a new constraint on deployment of renewables.",
+      "supports": "并网等系统成本是新的约束，不在度电成本里。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10582067/",
+      "title": "Nijsse et al.: The momentum of the solar energy transition (Nature Communications 14, 6542)",
+      "year": 2023,
+      "quote": "where solar energy gradually comes to dominate global electricity markets, without any further climate policies. Uncertainties arise, however, over grid stability in a renewables-dominated power system, the availability of sufficient finance in underdeveloped economies, the capacity of supply chains and political resistance from regions that lose employment.",
+      "supports": "模型研究：太阳能主导电力的拐点可能已过，但有电网、融资、供应链和政治阻力四类障碍。"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf",
+      "title": "Ember: Global Electricity Review 2026",
+      "year": 2026,
+      "quote": "the share of fossil generation fell to 57.4%, down from 66.5% in 2015.",
+      "supports": "2025 年化石燃料仍占全球发电量的 57.4%。"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf",
+      "title": "Ember: Global Electricity Review 2026",
+      "year": 2026,
+      "quote": "Solar power increased by a record 636 TWh to reach 2,778 TWh in 2025, a 30% increase from 2024.",
+      "supports": "2025 年全球光伏发电量及增速。"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf",
+      "title": "Ember: Global Electricity Review 2026",
+      "year": 2026,
+      "quote": "Solar power alone met 75% of the net increase in electricity demand.",
+      "supports": "光伏满足了 2025 年电力需求增量的 75%。"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf",
+      "title": "Ember: Global Electricity Review 2026",
+      "year": 2026,
+      "quote": "It has grown more than tenfold in the decade since 2015, when global solar generation was just 256 TWh.",
+      "supports": "2015 年光伏发电量。"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+      "title": "Ember: Global Electricity Review 2026（网页版）",
+      "year": 2026,
+      "quote": "the world installed enough battery capacity to shift 14% of the new solar generation in 2025 from midday to other hours of the day.",
+      "supports": "储能配套的规模。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pip.3351",
+      "title": "Ramiro, Martí: Intermediate band solar cells: Present and future (Progress in Photovoltaics 29, 705)",
+      "year": 2020,
+      "quote": "there is some confusion about what route the IBSC research should take to transition from the proof of concept to high efficiency.",
+      "supports": "中间能带电池仍在原理验证阶段，还没到高效率。"
+    },
+    {
+      "url": "https://www.mdpi.com/2072-666x/17/9/1005",
+      "title": "Cuadra, Pérez-Aracil, Salcedo-Sanz: Degradation of the Intermediate Band Caused by Disorder in Quantum-Dot Intermediate-Band Solar Cells (Micromachines 17, 1005)",
+      "year": 2026,
+      "quote": "Epitaxially grown QD-IBSCs have provided important experimental evidence for the operating principles of the IBSC. Nevertheless, they face several limitations. The energy separation between confined QD states and the conduction band may be insufficient to suppress thermal escape at room temperature, which can compromise voltage preservation",
+      "supports": "外延量子点中间能带电池的现状与限制。"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "title": "Fraunhofer ISE: Photovoltaics Report",
+      "year": 2026,
+      "quote": "Over the past decade, the efficiency of commercial silicon modules based on monocrystalline wafers has risen from about 17% to just under 25%.",
+      "supports": "商业组件效率。"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "title": "Fraunhofer ISE: Photovoltaics Report",
+      "year": 2026,
+      "quote": "In the laboratory, high concentration multi-junction solar cells achieve an efficiency of up to 47.6% today.",
+      "supports": "级联多结电池的实验室纪录。"
+    },
+    {
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "title": "Fraunhofer ISE: Photovoltaics Report",
+      "year": 2026,
+      "quote": "Record lab cell efficiency for perovskite solar cells is 26.9% and for Pero-Si 35.2%.",
+      "supports": "钙钛矿/硅叠层电池纪录。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Multiple_exciton_generation",
+      "title": "Wikipedia: Multiple exciton generation",
+      "year": 2026,
+      "quote": "many early studies in colloidal quantum dots significantly overestimated the MEG effect due to undetected photocharging",
+      "supports": "早期载流子繁殖实验有高估。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2008.07827",
+      "title": "Maiti et al.: Emergence of New Materials for Exploiting Highly Efficient Carrier Multiplication in Photovoltaics",
+      "year": 2020,
+      "quote": "These findings point towards promising prospects for further development of new materials for highly efficient photovoltaics.",
+      "supports": "载流子繁殖用于光伏仍是前景。"
+    }
+  ],
+  "searches": [
+    "tinyfish（2025 年 6 月以后）: IRENA renewable power generation costs in 2025 utility-scale solar PV LCOE cheaper than fossil fuel new projects",
+    "tinyfish（2026 年）: solar share of global electricity 2025 2026 Ember Global Electricity Review",
+    "tinyfish（research_paper，2021 年起）: intermediate band solar cells quantum dot review current status",
+    "tinyfish（research_paper，2022 年起）: solar photovoltaics cheapest source of electricity ... remaining challenges storage integration",
+    "tinyfish（research_paper，2022 年起）: multiple exciton generation carrier multiplication quantum dot solar cell review practical efficiency gain",
+    "lit.py wiki: Growth of photovoltaics；Intermediate band photovoltaics；Multiple exciton generation",
+    "lit.py arxiv（按日期）: intermediate band solar cell review；carrier multiplication quantum dots solar cells；solar photovoltaics cheapest",
+    "lit.py fetch: Fraunhofer ISE Photovoltaics Report；NREL 效率表（域名解析失败，没读到）；Nature Photonics 2022 年钙钛矿多激子论文（503，没读到）"
+  ],
+  "notes": "整篇的「部分解决」只靠成本一条撑着。它算原文自己提出的未决问题：原文给出具体对照数字（光伏 20–30 美分对传统电厂 5 美分），说「还没法与它竞争」，并把降成本称为推广和替代的「唯一途径」。这里按「通用、实用」判而不是按首次演示判：用的是全球新建大型电站的加权平均成本。4.4 美分是当年美元名义值，原文的 5 美分是 2007 年前后的数字，没有做通胀换算；换算只会让光伏更占优（推断）。国际可再生能源署是推广可再生能源的机构，数据来自它自己的项目库；作者以外当既成事实使用的原话取自 2023 年《自然·通讯》的同行评审论文，它有自己的成本模型；另一篇讲光伏临近预报的 arXiv 论文只作旁证。另一种读法是：成本只是「替代」这一个问题的一步，不该单列，那样整篇应记未解决；这里单列，是因为原文给了它自己的完成判据（5 美分）。因为有这种读法，可信度记中。中间能带一条的 posed 原文说的是「不可能达到」理想效率，不是「还没做到」，这里理解为原文指出的未克服的困难。基线：国际可再生能源署给出 2010 年以来下降 89%，倒推成书时成本仍远高于 5 美分（推断），成本过关是成书后的事。规模替代一条的 posed 取「成本限制了它的推广使用」，因为原文没有另一句直说「还没有替代」，这是题目本身问的事。原文「太阳能电池在不远的将来能够完全替代传统有污染的能源」是作者的预言，不立子问题。载流子繁殖原文只说「非常有可能」「当前研究的一个热点」，没有说成未做到的具体事，写进进展，不单列。石油、天然气可开采年限等是背景。级联多结电池成书前已有超过单结极限的器件（推断，依据通行知识，没有查来源），所以不算成书后才解决的事。"
+}

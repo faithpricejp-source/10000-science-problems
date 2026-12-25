@@ -1,0 +1,142 @@
+{
+  "id": "physics-025",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "medium",
+  "summary": "原文说有两件事「还没有看到解决的希望」：把连续分子束有效减速，以及把分子冷却到 3 mK 至 3 μK 的温区（题名叫「亚 mK 冷却」）；还说中性分子的激光冷却没有任何实验进展。成书后三件都做成了：连续分子束减速（2014 年的离心减速器，对 CH₃F 等稳定分子有效）；中性分子的激光冷却（2010 年 SrF 首例，之后做到磁光阱和微开量级）；化学稳定分子的亚毫开冷却（甲醛 2016 年降到约 420 μK）。没有做到的是更强的目标：还没有哪种化学稳定分子靠直接冷却到达温区下端的 3 μK，降到几微开的 CaF 属于化学上活泼的一类。",
+  "subproblems": [
+    {
+      "name": "连续分子束的有效减速",
+      "statement": "1999 年的 Stark 减速只对脉冲超声分子束有效。能不能把连续的分子束有效地减到接近零速度？",
+      "posed": "许多科学家试图从理论与实验上解决连续分子束的有效减速和分子温度为  $3mK \\sim 3\\mu K$  的进一步冷却问题。非常遗憾，迄今为止，人们还没有看到解决此问题的希望。",
+      "status": "solved",
+      "progress": "马普量子光学所 Rempe 组 2014 年发表离心减速器（Phys. Rev. Lett. 112, 013001）：把 CH₃F、CF₃H、CF₃CCH 的连续束从最高 200 m/s 减到 15 m/s 以下，强度达每平方毫米每秒几个 10⁹。2017 年同组把它与低温缓冲气体源结合成「cryofuge」（Science 358, 645），20 m/s 以下的通量超过 10¹⁰ 每秒，并用来测量了冷偶极碰撞截面。适用范围是能被电场导引的极性分子；对顺磁分子另有哈佛组 2021 年的连续 Zeeman-Sisyphus 减速器。"
+    },
+    {
+      "name": "化学稳定分子从 3 mK 到 3 μK 的进一步冷却",
+      "statement": "成书时冷分子的典型温度是 mK 量级，数目只有 10⁴–10⁵。能不能把化学稳定分子继续冷却到亚 mK，直至约 3 μK？",
+      "posed": "许多科学家试图从理论与实验上解决连续分子束的有效减速和分子温度为  $3mK \\sim 3\\mu K$  的进一步冷却问题。非常遗憾，迄今为止，人们还没有看到解决此问题的希望。",
+      "status": "solved",
+      "progress": "按题名的「亚 mK」判，已做到：Rempe 组用光电 Sisyphus 冷却把 3×10⁵ 个甲醛分子降到约 420 μK（Phys. Rev. Lett. 116, 063005，2016），落在原文给的 3 mK 到 3 μK 温区内；另一小组的综述（Fitch、Tarbutt，2021）把这种方法列为制备超冷分子的成功办法之一。原文温区的下端没有到：在甲醛上没有查到更低的温度；2025 年首次装进磁光阱的化学稳定双原子分子 AlF 只有约 40 mK，作者说还需要再冷到 1 mK 以下。CaF 的激光冷却已到 5.4 μK，但它属于有不成对电子、化学上活泼的一类，不算原文说的化学稳定分子。"
+    },
+    {
+      "name": "中性分子的激光冷却",
+      "statement": "原文认为分子能级复杂、自发辐射通道多、容易光解，中性分子的激光冷却还没有任何实验进展。能不能实现？",
+      "posed": "因此，有关“中性分子的激光冷却”至今尚未取得任何实验进展",
+      "status": "solved",
+      "progress": "DeMille 组 2010 年首次用三束激光冷却了 SrF 分子束（Nature 467, 820），2014 年做成三维磁光阱，温度约 2.5 mK（Nature 512, 286）。此后 CaF 冷到 5.4 μK，2025 年推广到化学稳定的 AlF。适用范围：只对振动支化比集中、跃迁接近封闭的一部分分子有效，不是对任意分子都行。"
+    }
+  ],
+  "frontier": "（1）减速：连续束离心减速器（2014）和 cryofuge（2017）能给出 20 m/s 以下、每秒超过 10¹⁰ 个的稳定极性分子。（2）稳定分子的温度：甲醛 420 μK、3×10⁵ 个（2016），相空间密度提高约 10⁴ 倍；AlF 磁光阱约 6×10⁴ 个、温度估计约 40 mK（2025），下一步是用自旋禁戒的窄线跃迁再冷，前提是先降到 1 mK 或以下。（3）激光冷却：SrF（2010）→ SrF 磁光阱 2.5 mK（2014）→ CaF 5.4 μK（2018 年预印本）。（4）另一条路是把超冷碱金属原子结合成分子，NaCs 分子 2024 年实现玻色-爱因斯坦凝聚，温度 6 nK；它绕开了「减速再冷却」，不回答本篇的问题。还缺的是：把天然存在的、化学稳定的分子用直接冷却降到几微开。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1311.7119",
+      "title": "Chervenkov et al.: Continuous Centrifuge Decelerator for Polar Molecules (Phys. Rev. Lett. 112, 013001)",
+      "year": 2013,
+      "quote": "We demonstrate deceleration of three electrically guided molecular species, CH$_3$F, CF$_3$H, and CF$_3$CCH, with input velocities of up to $200\\,\\rm{m\\,s^{-1}}$ to obtain beams with velocities below $15\\,\\rm{m\\,s^{-1}}$ and intensities of several $10^9\\,\\rm{mm^{-2}\\,s^{-1}}$.",
+      "supports": "连续分子束的有效减速已经做成，对象是化学稳定的分子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.05988",
+      "title": "Wu et al.: A cryofuge for cold-collision experiments with slow polar molecules (Science 358, 645)",
+      "year": 2017,
+      "quote": "with corresponding fluxes exceeding $10^{10}$/s at velocities below $20\\,$m/s. By attaining densities higher than $10^9$/cm$^3$ and interaction times longer than $25\\,$ms in samples of fluoromethane as well as deuterated ammonia, we observe cold dipolar collisions between molecules",
+      "supports": "离心减速被继续使用，给出高通量的慢分子并用于碰撞实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.03067",
+      "title": "Augenbraun et al.: Zeeman-Sisyphus Deceleration of Molecular Beams (Phys. Rev. Lett. 127, 263002)",
+      "year": 2021,
+      "quote": "We present a robust, continuous molecular decelerator that employs high magnetic fields and few optical pumping steps.",
+      "supports": "顺磁分子的连续减速器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.09427",
+      "title": "Prehn et al.: Optoelectrical cooling of polar molecules to sub-millikelvin temperatures (Phys. Rev. Lett. 116, 063005)",
+      "year": 2015,
+      "quote": "By reducing the temperature by three orders of magnitude and increasing the phase-space density by a factor of ~$10^4$ we generate an ensemble of $3\\cdot10^5$ molecules with a temperature of about 420μK",
+      "supports": "稳定分子甲醛被直接冷却到亚 mK（420 μK），但离 3 μK 还差两个量级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1103.6004",
+      "title": "Shuman, Barry, DeMille: Laser cooling of a diatomic molecule (Nature 467, 820)",
+      "year": 2011,
+      "quote": "Here we experimentally demonstrate laser cooling of the molecule strontium monofluoride (SrF). Using an optical cycling scheme requiring only three lasers, we have observed both Sisyphus and Doppler cooling forces which have substantially reduced the transverse temperature of a SrF molecular beam.",
+      "supports": "中性分子激光冷却的首次实现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.5680",
+      "title": "Barry et al.: Magneto-optical trapping of a diatomic molecule (Nature 512, 286)",
+      "year": 2014,
+      "quote": "Here, we demonstrate three-dimensional magneto-optical trapping of a diatomic molecule, strontium monofluoride (SrF), at a temperature of approximately 2.5 mK.",
+      "supports": "分子的三维磁光阱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.07926",
+      "title": "Caldwell et al.: Deep laser cooling and efficient magnetic compression of molecules",
+      "year": 2018,
+      "quote": "We demonstrate and characterise the method experimentally, reaching a temperature of 5.4(7) $μ$K.",
+      "supports": "激光冷却的分子到达几微开（帝国理工组，CaF）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.02266",
+      "title": "Padilla-Castillo et al.: Magneto-optical trapping of aluminum monofluoride (arXiv:2506.02266)",
+      "year": 2025,
+      "quote": "Many of these are both deeply bound and chemically stable, favoring efficient production in molecular sources.",
+      "supports": "AlF 所属的闭壳层分子是化学稳定的；同文说此前进磁光阱的都是化学上活泼的分子。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.02266",
+      "title": "Padilla-Castillo et al.: Magneto-optical trapping of aluminum monofluoride (arXiv:2506.02266)",
+      "year": 2025,
+      "quote": "This electronic structure results in molecules that are chemically reactive, difficult to produce efficiently [33], and are often unstable in bimolecular collisions [34, 35].",
+      "supports": "SrF、CaF 这一类已被激光冷却到低温的分子化学上活泼，不算化学稳定分子。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.02266",
+      "title": "Padilla-Castillo et al.: Magneto-optical trapping of aluminum monofluoride (arXiv:2506.02266)",
+      "year": 2025,
+      "quote": "from this we estimate the temperature to be around 40 mK.",
+      "supports": "首个化学稳定分子磁光阱的温度，离亚 mK 还远。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2506.02266",
+      "title": "Padilla-Castillo et al.: Magneto-optical trapping of aluminum monofluoride (arXiv:2506.02266)",
+      "year": 2025,
+      "quote": "further cooling to 1 mK or below will be needed.",
+      "supports": "稳定双原子分子的亚 mK 激光冷却到 2025 年仍待实现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.10965",
+      "title": "Bigagli et al.: Observation of Bose-Einstein Condensation of Dipolar Molecules (Nature 631, 289)",
+      "year": 2023,
+      "quote": "BECs with a condensate fraction of 60(10) % and a temperature of 6(2) nK are created and found to be stable with a lifetime close to 2 seconds.",
+      "supports": "由超冷原子合成分子的另一条路已到分子凝聚体。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2103.00968",
+      "title": "Fitch, Tarbutt. Laser cooled molecules. Adv. At. Mol. Opt. Phys. 70, 157–262 (2021)（ar5iv 版）",
+      "year": 2021,
+      "quote": "other methods to produce ultracold molecules which have also been tremendously successful and productive, notably atom association (Ni et al., 2008), optoelectric Sisyphus cooling (Prehn et al., 2016)",
+      "supports": "别的小组的综述把甲醛所用的光电 Sisyphus 冷却（Prehn 等 2016）列为制备超冷分子的成功办法。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Laser cooling",
+    "lit.py arxiv: laser cooling polyatomic molecules / review cold molecules laser cooling（按日期，看 2024–2026）",
+    "lit.py arxiv: optoelectrical Sisyphus cooling formaldehyde；Sisyphus cooling electrically trapped molecules（按日期）；centrifuge decelerator molecules；Zeeman-Sisyphus deceleration；cryofuge cold collisions dipolar",
+    "lit.py arxiv: Bose-Einstein condensate dipolar molecules；laser cooling diatomic molecule strontium monofluoride；aluminum monofluoride laser cooling trap temperature；yttrium monoxide cooling microkelvin",
+    "lit.py fetch: ar5iv 2506.02266（AlF 磁光阱）、ar5iv 1511.09427（甲醛）、arXiv 2305.13445（2023 年综述）",
+    "tinyfish（research_paper，2022 年起）: review: laser cooling and trapping of molecules, sub-millikelvin, decelerator",
+    "tinyfish（research_paper，2016 年起）: sub-millikelvin cooling of stable molecules H2CO CH3F optoelectrical Sisyphus cooling 2024 2025（0 条）",
+    "tinyfish: aluminum monofluoride AlF narrow-line laser cooling microkelvin intercombination MOT 2026"
+  ],
+  "notes": "二审后改判（2026-12-25）：第二条由部分解决改已解决，整篇由部分解决改已解决。Kimi、GPT 各自盲审都按题名的「亚 mK」判这一条已做到（甲醛 420 μK 落在原文的 3 mK 到 3 μK 温区内，原文没有写「降到 3 μK 以下」）；Gemini 与原判相同（部分解决）。改判后补了一条别的小组的综述（Fitch、Tarbutt 2021）作为旁证。最容易被反对的一点：若把温区下端 3 μK 读成必须到达的指标，这一条仍只是部分解决；甲醛的结果只来自一个小组，没有查到别的小组重复同一实验。以下是改判前的说明。判法：原文把「连续束减速」和「3 mK 到 3 μK 的冷却」写在一句话里，这里拆成两条，posed 抄同一句。第二条记 partially_solved 是因为题名点名的「亚 mK」在甲醛上做成并正式发表，而原文给的下端 3 μK 在化学稳定分子上没有查到；如果把「到达亚 mK」就当作全部要求，这一条应记 solved，拿不准，所以整篇置信度记 medium。「化学稳定分子」原文没有下定义，这里按闭壳层、天然稳定的分子理解，这是推断。「没有查到更低的温度」只是检索结果，不等于没人做到。原文「冷分子数目仅为 10⁴–10⁵ 量级」是对现状的描述，没有单列；文末「激光冷却用于分子后将会产生什么」是设问，没有完成判据，也没有单列。CaF 5.4 μK 那篇的摘要没有写分子名，已在正文（ar5iv 1812.07926）核实是 CaF。",
+  "solution": {
+    "result": "原文说没做到的三件事都已由实验做成：化学稳定分子的连续分子束被有效减速（CH₃F、CF₃H、CF₃CCH 从最高 200 m/s 减到 15 m/s 以下，后来通量超过每秒 10¹⁰ 个）；化学稳定分子甲醛被直接冷却到约 420 μK，进入亚毫开；中性分子的激光冷却在 SrF 上首次实现，之后做成三维磁光阱，CaF 冷到 5.4 μK。",
+    "authors": "Chervenkov、Wu、Zeppenfeld、Rempe 等（离心减速，2014、2017）；Prehn、Ibrügger、Glöckner、Rempe、Zeppenfeld（甲醛冷却，2016）；Shuman、Barry、DeMille（SrF 激光冷却，2010）；Barry 等（磁光阱，2014）",
+    "year": 2016,
+    "method": "连续减速用离心减速器：让电场引导的分子沿旋转的导轨由外向内运动，在转动参考系里爬离心势垒而损失动能，束流始终连续。亚毫开冷却用光电 Sisyphus 冷却：把极性分子关在电势阱里，分子爬到强电场处时用射频把它转到受电场作用较弱的态，从而拿走势能，再靠振动跃迁的自发辐射把分子泵回原来的态，循环多次（机制的细节凭核查者对该小组工作的了解写出，本记录引的摘要只给了温度、分子数和相空间密度）。激光冷却选振动分支比接近对角的分子（SrF、CaF），用少数几束再泵浦激光堵住振动和转动能级的泄漏，使分子能连续散射上万个光子。"
+  }
+}

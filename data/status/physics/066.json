@@ -1,0 +1,154 @@
+{
+  "id": "physics-066",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "high",
+  "summary": "超新星遗迹是超新星爆发留下的膨胀气壳，长期被认为是银河系宇宙线（主要是高能质子）的主要来源。原文说最缺的是「遗迹确实加速了质子」的直接证据，这一条已经补上：2013 年费米卫星在 IC 443 和 W44 两个遗迹的伽马射线谱里看到了质子碰撞特有的中性 π 介子衰变特征，后来的综述当作既成事实使用。但整个问题没有闭合：遗迹能不能把质子加速到 10¹⁵ 电子伏（宇宙线能谱「膝」的能量）仍不确定，年轻遗迹里没有看到应有的超高能伽马射线；加速效率、TeV 伽马射线的来源、以及遗迹是不是主要来源，也都还有争论。",
+  "subproblems": [
+    {
+      "name": "超新星遗迹加速质子有没有直接的观测证据",
+      "statement": "原文：激波加速电子已被普遍接受，但宇宙线的主要成分质子是否在遗迹里被加速，还缺直接证据；主要途径是找质子碰撞产生的 π⁰ 介子衰变伽马射线。",
+      "posed": "然而对于宇宙线的主要成分质子的加速却还缺乏直接的观测证据",
+      "status": "solved",
+      "progress": "费米卫星合作组 2013 年在《科学》发表：在 IC 443 和 W44 的伽马射线谱里测到 π⁰ 衰变的特征谱形，直接证明质子在超新星遗迹里被加速。2024 年的综述说遗迹加速电子和强子的能力「已被证明」，AGILE 卫星在 W44 也测到同样的特征；2026 年的综述称强子加速的证据「已确立」。这里证明的是质子被加速，不是加速到 10¹⁵ 电子伏。"
+    },
+    {
+      "name": "激波能把粒子加速到多高能量（能不能到「膝」）",
+      "statement": "原文列为理论的第一个基本问题：经典模型只到约 10¹⁴ 电子伏，加入磁场放大等非线性修正后模拟可到 3×10¹⁵ 电子伏，但仍在争论。",
+      "posed": "不过目前的模型都还有一些共同的问题没有完全解决，其中最基本的有两个。其一是激波加速粒子的最高能量问题。",
+      "status": "unsolved",
+      "progress": "仍未解决。2026 年的综述说，达到 10¹⁵ 电子伏在理论上依然困难，遗迹能否把相当数量的宇宙线加速到这一能量仍不确定；对仙后座 A 等年轻遗迹的观测没有看到 100 TeV 以上的伽马射线。一种可能是只有特殊的超新星在爆发后很短时间内能做到。"
+    },
+    {
+      "name": "激波的加速效率（多少爆发动能变成宇宙线、多少粒子被注入加速）",
+      "statement": "原文列为第二个基本问题：有多少超新星动能转化为宇宙线，与被激波扫过的粒子有多少能被加速（注入率）密切相关。",
+      "posed": "这个问题和粒子注入率密切相关，即被激波扫过的粒子有多少能被加速。这个问题现在还很不清楚",
+      "status": "unsolved",
+      "progress": "动力论模拟有了定量结果：2013 年的模拟给出，磁场方向与激波法向接近平行的强激波可把 10%–20% 的动能交给高能粒子。磁场斜交或垂直时怎样，结论仍在变：二维模拟几乎不加速，2025 年的三维模拟显示能有效加速。能否一直维持到高能，综述列为最大的未决问题之一。"
+    },
+    {
+      "name": "遗迹里的 TeV 伽马射线是不是 π⁰ 介子衰变产生的",
+      "statement": "原文：已在数个遗迹（以 G347.3-0.5 为代表）测到 TeV 伽马射线，但也可能是电子把低能光子打成高能光子（逆康普顿散射），不能断定来自质子。",
+      "posed": "这些超新星遗迹中的 TeV 伽马射线的确是  $\\Pi^{0}$  介子衰变产生的吗？这还不能肯定。",
+      "status": "unsolved",
+      "progress": "代表性的 G347.3-0.5（又名 RX J1713.7-3946）仍有争议：2024 年的综述说两类模型都能重现它的谱。2021 年的一项分析把伽马射线图像与星际气体、X 射线比对，估出质子来源占 67%±8%、电子来源占 33%±8%，前提是假设伽马射线可拆成这两项。"
+    },
+    {
+      "name": "超新星遗迹是不是银河系宇宙线的主要来源",
+      "statement": "题目本身：能量低于约 10¹⁵ 电子伏的宇宙线，主要是不是来自银河系内的超新星遗迹。",
+      "posed": "要确定超新星遗迹是否真的是宇宙线的重要发源地，除了理论模型的建立，同时需要直接的天体物理观测证据。长时间以来这样的证据比较缺乏",
+      "status": "unsolved",
+      "progress": "仍未定论。2024 年的综述说，研究了近半个世纪，遗迹的贡献是否占主导仍不清楚。高海拔宇宙线观测站 LHAASO 又找到了别的候选：微类星体（黑洞吸积喷流）、年轻大质量星团等；「膝」的来源仍未解决，一种看法是不同能段由不同天体负责。"
+    }
+  ],
+  "frontier": "（1）2013 年费米卫星测到 π⁰ 衰变特征，质子在遗迹里被加速已成定论。（2）最高能量：LHAASO 等对仙后座 A 等年轻遗迹没有看到超高能伽马射线，遗迹能否到 10¹⁵ 电子伏仍不确定。（3）效率：模拟给出接近平行的强激波约 10%–20%，斜交激波未定。（4）来源之争扩大到微类星体和大质量星团，2026 年 11 月的综述仍说「膝」的来源没有解决。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1302.3307",
+      "title": "Fermi-LAT 合作组: Detection of the Characteristic Pion-Decay Signature in Supernova Remnants（Science 339, 807）",
+      "year": 2013,
+      "quote": "We detected the characteristic pion-decay feature in the gamma-ray spectra of two SNRs, IC 443 and W44, with the Fermi Large Area Telescope. This detection provides direct evidence that cosmic-ray protons are accelerated in SNRs.",
+      "supports": "质子在超新星遗迹里被加速的直接证据。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/10/5/203",
+      "title": "Giuliani, Cardillo: Supernova Remnants in Gamma Rays（Universe 10, 203，综述）",
+      "year": 2024,
+      "quote": "For instance, their ability to accelerate CRs (electrons and hadrons) has been demonstrated.",
+      "supports": "作者以外的综述把强子加速当作已证明的事实。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/10/5/203",
+      "title": "Giuliani, Cardillo: Supernova Remnants in Gamma Rays（Universe 10, 203，综述）",
+      "year": 2024,
+      "quote": "It was the first SNR in whose spectrum AGILE [33,138] and Fermi [129] detected a pion bump",
+      "supports": "另一颗卫星 AGILE 也在 W44 测到 π⁰ 特征。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/10/5/203",
+      "title": "Giuliani, Cardillo: Supernova Remnants in Gamma Rays（Universe 10, 203，综述）",
+      "year": 2024,
+      "quote": "Overall, after almost half a century of study, it is still unclear whether or not their contribution to galactic CR acceleration is dominant compared to other sources.",
+      "supports": "遗迹是否为主要来源仍不清楚。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/10/5/203",
+      "title": "Giuliani, Cardillo: Supernova Remnants in Gamma Rays（Universe 10, 203，综述）",
+      "year": 2024,
+      "quote": "because its GeV-TeV emission [14,69] can be reproduced with both types of models.",
+      "supports": "RX J1713.7-3946（G347.3-0.5）的伽马射线，质子和电子两类模型都能解释。"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.41198",
+      "title": "Zhang, Cao: The Galactic Cosmic-Ray Knee in the LHAASO Era（arXiv:2611.41198，综述）",
+      "year": 2026,
+      "quote": "SNRs have favorable energetics and well-established evidence for hadronic acceleration, but their ability to accelerate a substantial CR population to PeV energies remains uncertain. Recent gamma-ray observations of young SNRs, such as Cas A, have not revealed UHE gamma-ray emission",
+      "supports": "强子加速已确立；能否到 10¹⁵ 电子伏不确定；仙后座 A 没有超高能伽马射线。"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.41198",
+      "title": "Zhang, Cao: The Galactic Cosmic-Ray Knee in the LHAASO Era（arXiv:2611.41198，综述）",
+      "year": 2026,
+      "quote": "Reaching PeV energies, however, remains theoretically challenging.",
+      "supports": "最高能量问题在理论上仍困难。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2110.07956",
+      "title": "Cristofari: The Hunt for Pevatrons: The Case of Supernova Remnants（arXiv:2110.07956，综述）",
+      "year": 2021,
+      "quote": "It therefore seems that only SNRs from peculiar SNe, sufficiently energetic and/or exploding in dense winds are capable of efficiently producing PeV particles",
+      "supports": "可能只有特殊超新星的遗迹能把粒子加速到 10¹⁵ 电子伏。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41198",
+      "title": "Zhang, Cao: The Galactic Cosmic-Ray Knee in the LHAASO Era（arXiv:2611.41198，综述）",
+      "year": 2026,
+      "quote": "The origin of the Galactic cosmic-ray (CR) knee remains unresolved",
+      "supports": "「膝」的来源仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.17082",
+      "title": "LHAASO 合作组: Does or did the supernova remnant Cassiopeia A operate as a PeVatron?（arXiv:2310.17082）",
+      "year": 2023,
+      "quote": "But whether SNRs can accelerate CR protons to PeV energies and thus dominate CR flux up to the knee is currently under intensive theoretical and phenomenological debate.",
+      "supports": "能否加速到 10¹⁵ 电子伏并主导「膝」以下的宇宙线，仍在争论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.02734",
+      "title": "Fukui 等: Pursuing the origin of the gamma rays in RX J1713.7-3946 quantifying the hadronic and leptonic components（arXiv:2105.02734）",
+      "year": 2021,
+      "quote": "show that the hadronic and leptonic components occupy $(67\\pm8)$% and $(33\\pm8)$% of the total gamma rays, respectively",
+      "supports": "RX J1713.7-3946 中质子和电子来源的比例估计。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.2943",
+      "title": "Caprioli, Spitkovsky: Simulations of Ion Acceleration at Non-relativistic Shocks. I（arXiv:1310.2943）",
+      "year": 2013,
+      "quote": "Acceleration is mainly efficient for parallel and quasi-parallel strong shocks, where 10-20% of the bulk kinetic energy can be converted to energetic particles, and becomes ineffective for quasi-perpendicular shocks.",
+      "supports": "接近平行的强激波效率 10%–20%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.13436",
+      "title": "Orusa, Caprioli, Sironi, Spitkovsky: The role of three-dimensional effects on ion injection and acceleration in perpendicular shocks（arXiv:2507.13436）",
+      "year": 2025,
+      "quote": "We perform an analysis of the ion injection process and demonstrate why efficient acceleration is only observed in 3D.",
+      "supports": "垂直激波的有效加速只在三维模拟里出现。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2307.00284",
+      "title": "Caprioli: Particle Acceleration at Shocks: An Introduction（arXiv:2307.00284）",
+      "year": 2023,
+      "quote": "The biggest questions that remain open are whether oblique/quasi-perpendicular shocks can efficiently drive plasma instabilities strong enough to self-sustain DSA up to energies significantly larger than",
+      "supports": "斜交激波能否把加速维持到高能，仍是最大的未决问题之一（引文截在公式之前）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，查近年进展）: review origin of Galactic cosmic rays supernova remnant paradigm status PeV maximum energy knee LHAASO open problem",
+    "tinyfish（research_paper，2018 年起）: RX J1713.7-3946 gamma-ray emission hadronic leptonic origin quantified proton contribution",
+    "tinyfish（research_paper，2023 年起）: cosmic-ray acceleration efficiency supernova remnant shocks injection problem open question review kinetic simulations 10% efficiency dependence obliquity",
+    "lit.py arxiv: supernova remnants origin of cosmic rays review（按日期）；detection characteristic pion-decay signature supernova remnants；supernova remnant PeVatron LHAASO（按日期，看到 2026 年 11 月）；Caprioli Spitkovsky ion acceleration；Fukui RX J1713.7；Cassiopeia A LHAASO",
+    "lit.py fetch: 2611.41198、2412.13062、2110.07956、2307.00284 全文，mdpi.com/2218-1997/10/5/203"
+  ],
+  "notes": "整篇的「部分解决」只靠「质子加速的直接证据」这一条撑着。它算原文自己提出的未决问题：原文单列一小节「宇宙线高能质子的争议」，明说质子的加速「还缺乏直接的观测证据」，并指明要靠 π⁰ 衰变伽马射线来取证，后来正是这样测到的；它有自己的完成判据，不是题目的一步或背景。这一条证明的是质子被加速，不等于加速到 10¹⁵ 电子伏，后者另立一条，记 unsolved。没有单列的：G347.3-0.5 里磁场强弱之争，是引出 TeV 伽马射线来源问题的实例，并进那一条；「10¹⁸ 电子伏以上来自银河系外」是背景；「Glast 上天后很可能确定机制」和「不久画上完美的句号」是作者的预言，前半句应验了，写作里程碑，不立子问题。「一种可能是只有特殊的超新星在很短时间内能做到」来自 2021 年 Cristofari 的综述。「质子加速的直接证据」与「TeV 伽马射线是否来自 π⁰」分成两条，是因为前者的证据来自另外两个遗迹的 GeV 波段（原文末段也指了这条路），答案不依赖 G347.3-0.5 等遗迹的 TeV 辐射怎么解释；后者原文另有一句「这还不能肯定」，至今未定。这一分法拿不准：若合并成一条，会是部分解决，整篇状态不变。没有查到 LHAASO 之外对加速效率的直接观测新结论，效率一条只据模拟和综述。"
+}

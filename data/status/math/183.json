@@ -1,0 +1,97 @@
+{
+  "id": "math-183",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "医学、经济等研究里常有成百上千个可能的影响因素，变量选择就是从中挑出真正起作用的几个。原文说，数据一旦复杂（病情反复发作、只知道发病在两次检查之间、数据缺失、测量有误差等），就需要为每一类数据各自找到合适的估计方法和惩罚函数，既算得快，又有好的统计性质。这是一个研究方向，没有可以宣布完成的终点。成书后，原文点名的多种数据类型都有了带理论保证的方法，变量个数远多于样本数的情形也能处理；但 2021 年的综述仍列出分组变量、交互作用、随时间变化的变量等没有做好的情形，新方法到 2026 年仍不断出现。",
+  "frontier": "（1）惩罚函数：Zhang 2010 年提出 MCP 惩罚，连续、几乎无偏，在变量数远大于样本数时仍能选对变量，是 LASSO、SCAD 之后的又一种常用选择。（2）区间删失数据：Zhao 等人的 BAR 方法有 oracle 性质；据 2021 年综述，后来推广到线性变换模型、病例队列设计、高维和超高维；Pak 等人 2024 年的预印本在变量数随样本量指数增长时证明折叠凹惩罚仍有 oracle 性质；2025 年又推广到有竞争风险的情形。（3）测量误差和缺失数据：Datta 与 Zou 的 CoCoLasso（2015 年贴出）把两者放进同一个凸优化问题，并证明能渐近选对变量；2025 年有处理非随机缺失的统一框架，用于聚类。（4）纵向数据：2025 年的方法能处理个体观测次数本身带信息的情形。（5）复发事件：2025 年有同时考虑个体内相关和治愈人群的方法，作者说这类方法仍很少。（6）计算：原文说最优子集法计算量太大，Bertsimas 等人 2015 年用整数优化使中等规模的问题可以求解。（7）还缺：2021 年综述指出，区间删失数据下的分组选择、带交互项的模型、随时间变化的变量和系数、多元和成组数据都需要继续研究。",
+  "evidence": [
+    {
+      "url": "https://aps.ecnu.edu.cn/en/article/pdf/preview/10.3969/j.issn.1001-4268.2021.06.006.pdf",
+      "title": "Du, Sun: Statistical Analysis of Interval-Censored Failure Time Data (Chinese J. Appl. Probab. Statist. 37(6), 2021, 627–，综述)",
+      "year": 2021,
+      "quote": "More research is needed for variable selection under the context of interval-censored\nfailure time data.",
+      "supports": "综述：方向仍在发展，其后逐条列出没有做的情形。"
+    },
+    {
+      "url": "https://aps.ecnu.edu.cn/en/article/pdf/preview/10.3969/j.issn.1001-4268.2021.06.006.pdf",
+      "title": "Du, Sun（同上，第 7 节）",
+      "year": 2021,
+      "quote": "proved that the resulting variable selection and estimation procedure has both the\noracle property and the grouping property.",
+      "supports": "区间删失数据的 BAR 方法有 oracle 性质；同节介绍各种推广。"
+    },
+    {
+      "url": "https://aps.ecnu.edu.cn/en/article/pdf/preview/10.3969/j.issn.1001-4268.2021.06.006.pdf",
+      "title": "Du, Sun（同上，第 7 节末）",
+      "year": 2021,
+      "quote": "A third direction for future research is to generalize some of the methods above",
+      "supports": "未完成的情形：随时间变化的变量和系数、多元和成组区间删失数据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.01275",
+      "title": "Pak, Zhang, Wu, Weng, Li: Variable Selection in Ultra-high Dimensional Feature Space for the Cox Model with Interval-Censored Data (arXiv:2405.01275)",
+      "year": 2024,
+      "quote": "We prove that our penalized variable selection methods with folded concave penalties or adaptive lasso penalty enjoy the oracle property.",
+      "supports": "超高维区间删失数据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17084",
+      "title": "Mahmoudi, Li, Cai, Lu: Variable Selection with Broken Adaptive Ridge Regression for Interval-Censored Competing Risks Data (arXiv:2510.17084)",
+      "year": 2025,
+      "quote": "We establish the oracle property of the BAR procedure and evaluate its performance through simulation studies.",
+      "supports": "推广到竞争风险。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1510.07123",
+      "title": "Datta, Zou: CoCoLasso for High-dimensional Error-in-variables Regression (arXiv:1510.07123)",
+      "year": 2015,
+      "quote": "we propose a new method named CoCoLasso that is convex and can handle a general class of corrupted datasets including the cases of additive measurement error and random missing data.",
+      "supports": "测量误差和缺失数据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.19093",
+      "title": "Ho 等: A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random (NeurIPS 2025；arXiv:2505.19093)",
+      "year": 2025,
+      "quote": "the proposed framework achieves both asymptotic consistency and selection consistency, even in the presence of missing data.",
+      "supports": "非随机缺失数据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.01021",
+      "title": "Ma, Wang, Jiang: Penalized Quasi-likelihood for High-dimensional Longitudinal Data via Within-cluster Resampling (arXiv:2501.01021)",
+      "year": 2025,
+      "quote": "ensuring consistency in model selection and estimation",
+      "supports": "高维纵向数据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.19944",
+      "title": "Tawiah, Ng, McLachlan: Variable selection in frailty mixture cure models via penalized likelihood estimation (arXiv:2512.19944)",
+      "year": 2025,
+      "quote": "variable selection methods simultaneously adjusting for intra-subject correlation, and cure fraction are rare.",
+      "supports": "复发事件数据：仍有欠缺，并给出新方法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1002.4734",
+      "title": "Zhang: Nearly unbiased variable selection under minimax concave penalty (Ann. Statist. 38, 2010；arXiv:1002.4734)",
+      "year": 2010,
+      "quote": "We propose MC+, a fast, continuous, nearly unbiased and accurate method of penalized variable selection in high-dimensional linear regression.",
+      "supports": "新的惩罚函数，兼顾连续、近似无偏和稀疏。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1507.03133",
+      "title": "Bertsimas, King, Mazumder: Best Subset Selection via a Modern Optimization Lens (arXiv:1507.03133)",
+      "year": 2015,
+      "quote": "We present a MIO approach for solving the classical best subset selection problem of choosing $k$ out of $p$ features in linear regression given $n$ observations.",
+      "supports": "最优子集法的计算进展。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: variable selection interval-censored data；variable selection recurrent event data；variable selection measurement error high-dimensional；variable selection missing data penalized；penalized generalized estimating equations longitudinal；variable selection panel count data（0 条）；variable selection review survival data",
+    "lit.py arxiv: nearly unbiased variable selection minimax concave penalty；CoCoLasso；best subset selection modern optimization lens",
+    "tinyfish（research_paper，2019 年起）: review of variable selection methods for interval-censored, recurrent event, longitudinal, missing data and measurement error",
+    "tinyfish（research_paper，2024 年起，查近年进展）: variable selection complex survival data challenges remain future research",
+    "tinyfish（限 PubMed、PMC）: variable selection recurrent event data；penalized GEE high-dimensional longitudinal",
+    "tinyfish（限 PubMed、PMC、arXiv、RePEc）: Du Sun variable selection for interval-censored failure time data review"
+  ],
+  "notes": "记 direction 的理由：原文只说“需要解决的难题是怎样根据数据结构的特点，寻找合理的似然函数或者估计方程函数以及合适的惩罚函数，给出各种理论模型中的变量选择方法”，对象是“各种理论模型”，没有限定数据类型、模型或指标，定不出哪一天算做完，所以不拆子问题。原文点名的六七类数据是举例，各类做成的方法写成里程碑。\n基线：原文列出的纵向、成组、多元生存数据的方法都是成书前的；检索摘录显示 Tong、Zhu、Sun 关于复发事件数据惩罚估计函数的论文 2008 年 11 月已上线（PubMed 19034646），也属成书前，没有读到原文，没有当证据。\n没读到的来源（直连只返回一百多字，阅读接口额度用完）：https://pubmed.ncbi.nlm.nih.gov/21955051 （高维纵向数据的惩罚估计方程）、https://pmc.ncbi.nlm.nih.gov/articles/PMC7523880 （复发事件数据的 BAR）、https://pmc.ncbi.nlm.nih.gov/articles/PMC13186121 （Pak 等人的刊出版）、https://pubmed.ncbi.nlm.nih.gov/19034646 。它们不影响判档。\nfrontier 里“常用选择”是核查者对 MCP 地位的概括，依据是 Pak 等人把它与 lasso、SCAD 并列为常用惩罚函数。区间删失 BAR 的推广情况据 2021 年综述，没有逐篇读原文。"
+}

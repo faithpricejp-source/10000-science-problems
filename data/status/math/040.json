@@ -1,0 +1,63 @@
+{
+  "id": "math-040",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "稳定等价猜想（Auslander–Reiten 关于稳定等价的猜想，也叫 Alperin–Auslander 猜想）说：两个稳定等价的阿廷代数，非投射单模的同构类个数相同。到 2026 年它仍未解决：Li–Xi 2026 年 3 月的预印本称它为「not yet solved」，并说几十年来所知不多。原文指出的剩余情形（表示无限型的自入射代数）没有被攻下，成书之后只是又多了几类代数被验证。",
+  "frontier": "猜想早已归结到自入射代数（Martínez-Villa 1990，原文已提到），难点仍是表示无限型的自入射代数。成书后新验证的几类：(1) 代数闭域上的 Frobenius-有限代数，先在 Morita 型稳定等价下做成（Hu–Xi 2018），Xi–Zhang 的摘要则称对这类代数验证了猜想，没有带「Morita 型」的限定；(2) 任意域上的主中心化子矩阵代数（Xi–Zhang），Li–Xi 进一步证明中心化子矩阵代数与任何同它稳定等价的代数都满足猜想的结论；(3) 稳定等价于特殊双列（special biserial）代数的代数：Pogorzały 1994 年已有结果，Antipov–Zvonareva 2019 年给出完整证明。这些都是特定代数类上的验证，没有覆盖一般的表示无限型自入射代数；没有检索到证明或反例的声称。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2511.19051",
+      "title": "Li, Xi: Stable equivalences and homological dimensions (arXiv:2511.19051v2，2026-03-04)",
+      "year": 2026,
+      "quote": "Another important question on stable equivalences is the not yet solved Auslander–Reiten conjecture [4, Conjecture (5), p.409] or Alperin–Auslander conjecture ([32, Conjecture 2.5]): (ARC) Stably equivalent algebras over fields have the same number of non-isomorphic, non-projective simple modules. Despite a lot of efforts made in the last decades, not much is known about this conjecture.",
+      "supports": "2026 年：猜想仍未解决，几十年来所知不多。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.19051",
+      "title": "Li, Xi: Stable equivalences and homological dimensions (arXiv:2511.19051v2，2026-03-04)",
+      "year": 2026,
+      "quote": "For representation-finite algebras over algebraically closed fields, it was verified in [25]. This result was extended to Frobenius-finite algebras over algebraically closed fields under stable equivalences of Morita type in [19]. Notably, the conjecture was reduced to self-injective algebras (see [26]).",
+      "supports": "已知情形：有限表示型（[25] 是 Martínez-Villa 1985）；Morita 型稳定等价下的 Frobenius-有限代数（[19] 是 Hu–Xi 2018）；猜想已归结到自入射代数（[26] 是 Martínez-Villa 1990）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.19051",
+      "title": "Li, Xi: Stable equivalences and homological dimensions (arXiv:2511.19051v2，2026-03-04)",
+      "year": 2026,
+      "quote": "Proposition 4.8. Any centralizer matrix algebra over a field R and its stably equivalent algebras have the same number of non-projective simple modules.",
+      "supports": "Li–Xi 的新情形：中心化子矩阵代数与同它稳定等价的代数有相同个数的非投射单模。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.10848",
+      "title": "Xi, Zhang: New invariants of stable equivalences of algebras (arXiv:2207.10848v5，2025-10-12；Li–Xi 的文献 [39] 标注它将在 Math. Ann. 发表，题名改为 New invariants of stable equivalences and Auslander–Reiten conjecture)",
+      "year": 2025,
+      "quote": "As an application of our new methods developed, we verify the Auslander--Reiten conjecture on stable equivalences for two rather different classes of algebras: principal centralizer matrix algebras over arbitrary fields and Frobenius-finite algebras over algebraically closed fields.",
+      "supports": "Xi–Zhang：对任意域上的主中心化子矩阵代数、代数闭域上的 Frobenius-有限代数验证了猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.14253",
+      "title": "Chen, Li, Liu, Xing: Brauer graph algebras are closed under stable equivalence of Morita type (arXiv:2608.14253v2，2026-10-30)",
+      "year": 2026,
+      "quote": "The Auslander-Reiten conjecture for stable equivalences states that if two algebras are stably equivalent, then they have the same number of non-projective simple modules up to isomorphism. In particular, [27, Theorem 0.1] and [3, Theorem 2] establish its validity for algebras stably equivalent to special biserial algebras.",
+      "supports": "2026 年 10 月的预印本仍把它作为猜想陈述；对稳定等价于特殊双列代数的代数成立（[27] 是 Pogorzały 1994，[3] 是 Antipov–Zvonareva 2019）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.14253",
+      "title": "Chen, Li, Liu, Xing: Brauer graph algebras are closed under stable equivalence of Morita type (arXiv:2608.14253v2，2026-10-30)",
+      "year": 2026,
+      "quote": "By modifying some ideas from [27], Antipov and Zvonareva [3] gave a complete proof for the facts that a self-injective special biserial algebra can be stably equivalent to a stably biserial algebra only (here we assume that the self-injective algebras have no summand isomorphic to a Nakayama algebra of radical square zero) and that the Auslander-Reiten conjecture is true for algebras stably equivalent to special biserial algebras.",
+      "supports": "Antipov–Zvonareva（J. Math. Sci. 2019）对特殊双列情形给出完整证明。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: stable equivalence number of non-projective simple modules Auslander-Reiten conjecture（0 条，检索式太长）",
+    "lit.py arxiv --sort date: Auslander-Reiten conjecture stable equivalences non-projective simple modules（0 条）",
+    "lit.py arxiv --id 2207.10848（Xi–Zhang）",
+    "lit.py wiki: Auslander–Reiten conjecture stable equivalence（没有条目）",
+    "tinyfish（论文，2019+）: \"Auslander-Reiten conjecture\" \"stable equivalences\" \"number of non-projective simple modules\" OR \"same number of non-projective simple\" open OR proved",
+    "tinyfish（论文，2024+）: \"Auslander-Reiten conjecture\" stable equivalence \"non-projective simple modules\" self-injective algebras proof OR counterexample（9 条，都把它当作未解决的猜想引用）",
+    "lit.py fetch: arXiv:2511.19051v2、arXiv:2608.14253v2 的 PDF；arXiv:2207.10848 摘要页"
+  ],
+  "notes": "1) 同名陷阱：文献里更常见的「Auslander–Reiten 猜想」是另一个（关于 Ext 群消失的），本篇是关于稳定等价保持非投射单模个数的那个，检索时都带了 stable equivalence 和 non-projective simple modules。2) 2024–2026 年专门搜了一次（tinyfish 论文库 2024+），命中的 2025–2026 年论文（Xi–Zhang、Li–Xi、Chen–Li–Liu–Xing、Hu–Xi、Zvonareva、Zhang 等）都把它当作未解决的猜想，没有证明或反例的声称；其中只读了 Li–Xi 和 Chen 等两篇的原文，其余只看了检索摘要。3) 没有记成 partially_solved：成书后新增的都是特定代数类上的验证，2026 年的来源自己的评价是「not much is known」，没有来源把它们称为部分解决。4) frontier 里 Hu–Xi 2018、Martínez-Villa 1985/1990、Pogorzały 1994、Antipov–Zvonareva 2019 的出处都是从上述两篇预印本的参考文献表对出来的，没有另读这些论文本身。"
+}

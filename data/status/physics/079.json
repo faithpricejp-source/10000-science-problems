@@ -1,0 +1,115 @@
+{
+  "id": "physics-079",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "原文问光穿过金属界面时到底怎么走：折射角是多少、为什么会出现负折射、光在固体里真实的速度是多少、自然界有没有负折射率材料。成书后，作者所在的复旦大学团队用楔形金属膜实测到铜/空气界面在可见光区从负折射变到正折射；日本学者推导出吸收介质中只含实数量的折射角公式，并推广到金属。但负折射的成因仍有多种说法，公式也没有查到与金属折射角的实测直接对照；近年综述仍把负折射率当作自然材料没有、只能靠人工超材料得到的性质。",
+  "subproblems": [
+    {
+      "name": "金属基人工微结构异常折射（负折射）的圆满解释",
+      "statement": "原文：至今没有一种原理和模型能圆满解释金属基人工微结构的异常光折射现象，因为结构里混有微观折射、反射、透射、绕射、衍射、干涉、吸收等次级效应。",
+      "posed": "至今仍无任何一种原理和模型能够圆满解释金属基人工微结构的异常光折射现象，如负折射率现象",
+      "status": "unsolved",
+      "progress": "2015 年 Zang 等人的论文说，负折射的成因被分别归于磁共振、表面等离激元、古斯-汉欣位移、能量损耗等，部分由于所用超材料结构复杂，至今没有完全弄清。2019 年原文作者团队的论文仍说，光路经过含金属结构界面时的反常现象正吸引人们探索其内在机制。没有查到宣布已有公认解释的综述。"
+    },
+    {
+      "name": "金属/介质边界的真实折射角",
+      "statement": "原文：即使已知金属在某波长的复折射率，仍没有任何理论和实验数据能给出金属/介质边界的真实折射角；光必须沿实路径而不是复数路径传播。",
+      "posed": "如已知金属在某波长的复折射率值，仍无任何理论和实验数据可给出金属/介质边界真实折射角的答案，而光在自然界中必须沿实路径而非复数路径传播。",
+      "status": "unsolved",
+      "progress": "理论：Katsumata 与 Sasaki 2017 年在《日本物理学会志》给出吸收介质中只含实数量的折射角表达式；Katsumata 2022 年从麦克斯韦方程出发严格计算了金属界面的反射和折射，并称与铝的已发表光学测量符合得好。实验：复旦大学团队 2011 年用楔形铜膜测了可见光区铜/空气界面的折射，折射随光子能量由负变正，与群折射率的色散定性一致。两头都有进展，但没有闭合：没有查到把折射角公式与楔形膜实测的折射角直接对照的工作，也没有查到别的作者沿用这个公式；2015 年的理论论文指出，入射光束的宽度、发散和损耗都会影响测到的能流方向，不同方法的结果之间还要建立合理联系。"
+    },
+    {
+      "name": "光频区是否存在天然负折射率材料",
+      "statement": "原文引 2008 年前后的综述：至今尚未在光频区发现天然负折射率材料存在；同时列举了间接测量和数值模拟的报道，称这是一场赛跑。",
+      "posed": "至今尚未在光频区发现天然负折射率材料存在",
+      "status": "unsolved",
+      "progress": "没有查到公认的发现。2011 年铜/空气界面的负折射实验说的是折射方向和群折射率，作者没有称铜是负折射率材料。天然的双轴范德瓦耳斯晶体可以让极化激元发生负折射，2022 年的理论论文讨论了怎样调控，但那是表面或薄层激元的负折射，不等于体材料有负折射率。近年关于超材料的综述仍把负折射率列为自然材料中找不到的性质。"
+    },
+    {
+      "name": "光在天然材料中的真实传播速度及减速、加速机制",
+      "statement": "原文：光在物质中的真实传播速度究竟等于 c、小于 c、大于 c，还是可以为负？若有减速和加速因子，微观带电粒子使光减速或加速的机制是什么？",
+      "posed": "这些都无现成的理论和明确的答案，也是真正的挑战",
+      "status": "undetermined",
+      "progress": "没有查到专门针对天然金属给出答案的来源。能查到的是关于群速度的一般讨论：2021 年 Tasgin 的论文区分了大于 c 和小于零两种「超光速」，认为负速度伴随着 Kramers–Kronig 关系被违反。原文把这几问说成没有现成理论，而通行的光学教科书已区分相速度、群速度和能量速度，所以这一条究竟算不算仍开放，凭现有证据判不了。"
+    }
+  ],
+  "frontier": "（1）实测：继 2008 年的金膜之后，2011 年复旦团队在铜/空气界面看到折射由负变正，与群折射率的色散定性一致。（2）理论：2017 年给出吸收介质中全用实数量表示的折射角公式，2022 年推广到金属并与铝的光学数据比较。（3）解释：负折射的成因仍有磁共振、表面等离激元、能量损耗等多种说法，2015 年有人提出「电参数和磁参数变化不同步」的新看法。（4）天然材料：天然双轴范德瓦耳斯晶体中的极化激元可以负折射，天然负折射率体材料仍没有公认的发现。还缺：金属折射角公式与楔形膜实测的直接对照，以及别的小组独立重复楔形膜实验。",
+  "evidence": [
+    {
+      "url": "https://journals.jps.jp/doi/abs/10.1143/JPSJ.80.084715",
+      "title": "Zhou 等: Study of Positive and Negative Refraction of Visible Light at the Cu/Air Interface (J. Phys. Soc. Jpn. 80, 084715)",
+      "year": 2011,
+      "quote": "It is found that light refraction at the Cu/air interface changes from negative in the Drude region, passing through zero at about",
+      "supports": "实测铜/空气界面可见光折射由负变正。"
+    },
+    {
+      "url": "https://journals.jps.jp/doi/abs/10.7566/JPSJ.86.065002",
+      "title": "Katsumata, Sasaki: Refraction of Light in an Absorbing Medium (J. Phys. Soc. Jpn. 86, 065002)",
+      "year": 2017,
+      "quote": "We find an expression for the angle of refraction, in which all the variables are real.",
+      "supports": "给出吸收介质中只含实数量的折射角表达式。"
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://link.springer.com/article/10.1007/s10043-022-00732-5",
+      "title": "Katsumata: A theory of reflection and refraction of light by a metal (Optical Review 29, 159–171)",
+      "year": 2022,
+      "quote": "The present theory provides a good account of published optical measurements on elemental aluminium.",
+      "supports": "金属反射与折射的理论，与铝的光学测量比较。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925346715002608",
+      "title": "Zang, Chen, He: Theoretical study of visible light refraction phenomena occurring at noble metal–air interfaces (Optical Materials 46, 276–281)",
+      "year": 2015,
+      "quote": "Partly due to the configuration complexity of the metamaterials adopted, origins of the negative refraction phenomena have not been fully understood yet.",
+      "supports": "负折射现象的成因仍未完全弄清。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0925346715002608",
+      "title": "Zang, Chen, He: Theoretical study of visible light refraction phenomena occurring at noble metal–air interfaces (Optical Materials 46, 276–281)",
+      "year": 2015,
+      "quote": "Careful consideration of effects of multi-factors on the refraction phenomena are necessary to establish reasonable relationship among measured results by using different experimental methods.",
+      "supports": "不同实验方法测到的折射结果之间还需要建立合理联系。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6712021/",
+      "title": "Jiang 等（含陈良尧）: Strong optical absorption of a metallic film to induce a lensing effect in the visible region (Sci. Rep. 9, 12434)",
+      "year": 2019,
+      "quote": "resulting in great attention paid to exploring the intrinsic mechanism driving these phenomena",
+      "supports": "2019 年原文作者团队：含金属结构界面处反常光路的内在机制仍在探索。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.11085",
+      "title": "Zhang, Zheng, Chen, Qiu: Negative reflection and negative refraction in biaxial van der Waals materials (arXiv:2204.11085)",
+      "year": 2022,
+      "quote": "natural biaxial van der Waals (vdW) materials, which support extremely anisotropic, low-loss, and highly confined polaritons from infrared to visible regime, are emerging as promising candidates for planar reflective and refractive optics.",
+      "supports": "天然双轴范德瓦耳斯晶体中的极化激元可用于负折射，但不是负折射率体材料。"
+    },
+    {
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202513726",
+      "title": "Orasugh 等: Design and applications of multi-frequency programmable metamaterials for adaptive stealth (Adv. Funct. Mater.)",
+      "year": 2025,
+      "quote": "Metamaterials (MMs) are precisely designed composites with electromagnetic properties not found in natural materials",
+      "supports": "近年综述仍把负折射率等性质归于人工超材料，自然材料没有。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.13625",
+      "title": "Tasgin: Negative superluminal velocity and violation of Kramers-Kronig relations in causal optical systems (Phys. Rev. A 103, 013504)",
+      "year": 2020,
+      "quote": "We also distinguish between two kinds of superluminosity, $v>c$ and $v<0$",
+      "supports": "关于光速大于 c 和为负的一般讨论，不是针对天然金属。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2009 年起）: refraction angle metal dielectric interface complex refractive index Snell's law Liang-Yao Chen Fudan",
+    "tinyfish（research_paper，2015 年起）: Snell's law absorbing media complex refractive index real angle of refraction",
+    "tinyfish（research_paper，2020 年起，专查 2023–2026 进展）: natural material negative refractive index optical visible frequencies 2023 2024 2025 2026（没有直接相关的）",
+    "tinyfish（research_paper，2008 年起）: negative refraction visible light noble metal film wedge Ag Au group refractive index",
+    "tinyfish（research_paper，2022 年起）: no natural materials negative refractive index optical frequencies review hyperbolic",
+    "tinyfish（research_paper，2015 年起）: speed of light in medium microscopic origin refractive index group velocity metal negative superluminal",
+    "lit.py wiki: Negative-index metamaterial；Snell's law；Negative refraction",
+    "lit.py arxiv: refraction metal complex refractive index Snell；negative refraction natural material visible；Snell law absorbing medium；negative refraction metal prism；natural negative index material optical；refraction absorbing medium real angle 等"
+  ],
+  "notes": "把握记 low 的原因：四条里有三条的判定靠的是少数几篇论文，没有查到专门综述金属界面折射的近年文献。第二条没有记 claimed：2017、2022 两篇都只读到摘要，没有核对推导；没有查到别的作者沿用；从 2022 年那篇的文献表看，吸收介质的广义折射定律在成书前（1969、1994、2005 年）已有论文，原文作者仍说没有答案，所以不能认定 2017 年的公式就是原文要的解答；原文要的是理论和实测两头，公式与金属折射角的实测还没有对照。第一条最直接的「尚未弄清」来自 2015 年的论文，2019 年的来源只说机制正在探索。第三条：Orasugh 等的综述没有逐字说「2025 年仍未发现天然负折射率材料」，这里是从它对超材料的定义推出的；中红外天然晶体中激元的负相速度（2015 年有报道）没有读原文，未写进判定。复旦团队的负折射实验始于成书前（Phys. Rev. B 77, 035134，2008 年，金），2011 年铜的结果是成书后的延续，没有查到别的小组独立重复。2017、2022 年的理论作者没有出现在复旦团队的论文里。不单列的句子：「为了获得折射角随入射角的变化规律，必须输入微观界面处真实的折射角等参数，这是仍在黑暗中摸索的难题」「金属基/介质边界的光的传播行为……至今未被解决的世界难题」与第二条是同一件事；Snell 定律的历史是背景。读不到的来源：Springer 和 Nature 站点返回 503，Optical Review 一文的固定网址抓不到，证据用的是网页存档网址；Sci. Rep. 一文改从 PMC 读。"
+}

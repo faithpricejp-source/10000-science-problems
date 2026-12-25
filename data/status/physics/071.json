@@ -1,0 +1,149 @@
+{
+  "id": "physics-071",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文讲怎样从天上找暗物质粒子相互湮没时放出的中微子、伽马射线、X 射线和射电信号。到 2026 年底，仍没有一个信号被公认来自暗物质湮没。中微子望远镜没有看到超出；伽马射线里出现过几处反常（银河系中心的 GeV 超出、2025 年报告的 20 GeV 晕状超出等），但来源都有争议。原文特别看好的射电观测，已经从起步阶段走到用新一代望远镜观测矮星系、给出比以往更强的限制，仍没有测到湮没信号。",
+  "subproblems": [
+    {
+      "name": "有没有测到暗物质湮没产物的明确信号",
+      "statement": "原文：探测湮没产生的高能中微子的 AMAND、IceCube 等实验，到成书时都没有测到明确信号；伽马射线、X 射线、射电是互补的途径，需要综合起来才可能进一步限制暗物质。",
+      "posed": "探测湮没产生的高能中微子的实验主要包括 AMAND 和正在建设中的 IceCube，目前为止都还没有明确的信号被探测到。",
+      "status": "unsolved",
+      "progress": "中微子仍是零结果：IceCube-DeepCore 用约 9 年数据搜寻银河系中心，没有看到显著偏离本底，最显著的一处只有 1.08σ。伽马射线方面，Totani 2025 年报告银河系晕里有一个 20 GeV 附近的超出，说暗物质解释「仍然可行」；2026 年几组独立分析都看到了这个超出，但认为它更像来自费米气泡，或形状不符合湮没的预期，只有个别组不排除其中含有暗物质成分。另有星系团方向约 43 GeV 谱线的报告，独立复核认为更可能是统计涨落。2026 年的综述把这些广受讨论的信号一概列为没有定论。"
+    },
+    {
+      "name": "银河系中心的观测数据应当怎样解释",
+      "statement": "原文：银心暗物质密度高、信号应较强，但大质量黑洞和超新星遗迹使湮没信号与其他天体辐射很难区分，对银心观测数据的解释不能唯一确定。",
+      "posed": "对于银心的观测数据的解释也并不能唯一的确定。",
+      "status": "unsolved",
+      "progress": "成书后争论集中到费米卫星看到的银心 GeV 伽马射线超出。超出本身很稳固：2026 年一项分析换了 25 种星际辐射模型，每一种都能看到；但它的空间形状随本底模型而变，不足以判定来自暗物质，还是来自大量未分辨的毫秒脉冲星。粒子数据组 2026 年版综述称其性质「相当有争议」；同年还有人提出它可能只是弥散辐射的一次短暂涨落。"
+    },
+    {
+      "name": "用射电和多波段观测探测湮没产物",
+      "statement": "原文：射电波段的这类研究在国内外都处于探索起步阶段，但分辨率高，低频观测邻近矮椭球星系有望探测到暗物质，或给出更强的限制。这是研究方向，没有完成判据。",
+      "posed": "这类研究在国内外都还处于探索起步阶段。",
+      "status": "open_direction",
+      "progress": "方向已经成形。南非 MeerKAT 望远镜对矮星系 Reticulum II 的观测 2026 年发表，限制比以往的射电研究更强；另一组用同一星系的 L 波段数据，在 10–200 GeV 的质量范围给出约 10⁻²⁶ cm³/s 的湮没截面上限。结果很依赖对磁场的假设，这正是原文列出的不确定因素之一。"
+    }
+  ],
+  "frontier": "（1）中微子：IceCube-DeepCore 2025 年给出湮没截面约 10⁻²⁴ cm³/s 量级的上限，是中微子望远镜对 GeV 级暗物质最强的限制。（2）伽马射线：矮椭球星系给出了最严格的一批湮没限制；银心 GeV 超出确实存在，来源未定；20 GeV 晕状超出被几组重复看到，但多数分析不支持暗物质解释。（3）正电子：高能正电子超出已由多个实验确立，但缺少反质子、伽马射线的对应信号，也可用邻近脉冲星解释。（4）射电：从探索阶段走到给出比以往更强的上限，主要瓶颈是矮星系磁场不清楚。（5）综述认为，要宣布发现，需要不同目标、不同仪器或不同信使给出彼此一致的证据，目前没有。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2610.17013",
+      "title": "Ghaith, Obaideen: Indirect Dark Matter Detection in the Multi-Messenger Era: Experiments, Systematics, Anomalies, and Prospects for Discovery",
+      "year": 2026,
+      "quote": "remain inconclusive because of limited independent confirmation, uncertain target scaling, spectral degeneracies, or background-modeling limitations",
+      "supports": "2026 年综述：3.5 keV 谱线、511 keV 辐射、银心 GeV 超出、带电粒子特征、星系团射电超出、候选伽马谱线等都没有定论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.17013",
+      "title": "Ghaith, Obaideen: Indirect Dark Matter Detection in the Multi-Messenger Era: Experiments, Systematics, Anomalies, and Prospects for Discovery",
+      "year": 2026,
+      "quote": "The strongest case for DM discovery would require statistically consistent evidence across independent targets, instruments, or messengers",
+      "supports": "宣布发现需要多目标、多仪器、多信使的一致证据。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The LAT has provided some of the most stringent constraints to-date on DM pair-annihilation for a variety of annihilation final states, chiefly from stacked observations of nearby satellite dwarf spheroidal galaxies",
+      "supports": "原文看好的矮椭球星系，给出了伽马射线方面最严格的一批湮没限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.00918",
+      "title": "IceCube Collaboration: Search for GeV-scale Dark Matter from the Galactic Center with IceCube-DeepCore (Phys. Rev. D 113, 122004)",
+      "year": 2025,
+      "quote": "No significant deviation from the background expectation from atmospheric neutrinos and muons was found.",
+      "supports": "IceCube 约 9 年数据搜寻银心方向的湮没中微子，零结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.07209",
+      "title": "Totani: 20 GeV halo-like excess of the Galactic diffuse emission and implications for dark matter annihilation",
+      "year": 2025,
+      "quote": "the dark matter interpretation of the 20 GeV ``Fermi halo'' remains feasible",
+      "supports": "20 GeV 晕状超出的报告者只说暗物质解释「仍然可行」。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15648",
+      "title": "Foster, Raman, Rodd, Safdi, Schoen: The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation",
+      "year": 2026,
+      "quote": "it does not have a spatial morphology consistent with that expected from DM annihilation",
+      "supports": "独立分析确认超出存在，但形状不符合暗物质湮没的预期。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.10695",
+      "title": "Cholis, Hu, Zhong: The Origin of the Fermi Halo-like Emission: A New Model of the Fermi Bubbles",
+      "year": 2026,
+      "quote": "it is likely due to emission from the Fermi Bubbles rather than dark matter annihilation in the Galactic halo",
+      "supports": "另一组认为 20 GeV 晕状辐射多半来自费米气泡。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.23713",
+      "title": "Abazajian, Li, Macias: Foreground dependence of the 20 GeV Galactic halo gamma-ray excess and its proposed connection to the LUX-ZEPLIN event",
+      "year": 2026,
+      "quote": "they do not exclude a dark matter contribution to the persistent halo-like residual",
+      "supports": "第三组不支持把整个超出解释为湮没，但不排除其中有暗物质成分。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.16425",
+      "title": "Profumo: Right Energy, Wrong Profile: Why the 43 GeV Cluster Line Is Unlikely to Be Dark Matter",
+      "year": 2026,
+      "quote": "The most likely explanation is a chance fluctuation amplified by analysis and target-selection effects",
+      "supports": "星系团 43 GeV 谱线更可能是统计涨落。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "The nature of this excess is quite controversial",
+      "supports": "粒子数据组综述：银心方向伽马射线超出的性质相当有争议。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-dark-matter.pdf",
+      "title": "Baudis, Profumo: Dark Matter (Review of Particle Physics 2026)",
+      "year": 2026,
+      "quote": "An excess of high-energy positrons over the standard secondary production from inelastic cosmic-ray interactions has been firmly established by several experiments",
+      "supports": "高能正电子超出已确立，但来源（暗物质或脉冲星）未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.36862",
+      "title": "Anwar et al.: A Quantitative Reconciliation of Conflicting Galactic Center Excess Inferences",
+      "year": 2026,
+      "quote": "Morphological evidence for either hypothesis is not currently decisive.",
+      "supports": "银心超出在 25 种本底模型下都存在，但形状证据不能判定是暗物质还是恒星来源。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.32845",
+      "title": "Sands, Hopkins: The Galactic Center Gamma-Ray Excess and the Look-Elsewhere Effect",
+      "year": 2026,
+      "quote": "has been an open question for nearly two decades",
+      "supports": "银心 GeV 超出的来源近二十年来一直是未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.06385",
+      "title": "Semane, Beck, Makhathini, Regis, Bernardi: WIMP Dark Matter Searches in Reticulum II Using MeerKAT (JCAP 09 (2026) 034)",
+      "year": 2026,
+      "quote": "we establish constraints on WIMP properties that improve upon previous radio studies",
+      "supports": "MeerKAT 对矮星系的射电搜寻给出比以往射电研究更强的限制。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.39752",
+      "title": "Badenhorst, Sarkis, Ma, Guo, Beck: Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation: Constraining WIMP Dark Matter",
+      "year": 2026,
+      "quote": "the resulting limits remain highly sensitive to poorly constrained magnetic field assumptions",
+      "supports": "射电限制很依赖对磁场的假设。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: 20 GeV halo gamma-ray excess dark matter annihilation；Galactic center GeV excess；radio dark matter annihilation dwarf spheroidal；IceCube dark matter annihilation search；Fermi-LAT dwarf spheroidal dark matter annihilation；dark matter annihilation line galaxy clusters；IceCube Galactic Center neutrinos dark matter",
+    "tinyfish（research_paper，2025 年起，专查近两年）: Totani 20 GeV halo-like gamma-ray excess dark matter annihilation follow-up independent analysis Fermi-LAT confirm or refute",
+    "tinyfish（research_paper，2020 年起）: radio search dark matter annihilation synchrotron dwarf spheroidal galaxies upper limits ASKAP MeerKAT LOFAR no signal detected",
+    "tinyfish（中文，2024 年起）: 暗物质 湮没 间接探测 射电 矮椭球星系 FAST 悟空号 最新结果 2025 2026",
+    "lit.py wiki: Indirect detection of dark matter（只看了开头，没有引用）",
+    "lit.py fetch: 粒子数据组 2026 年版 Dark Matter 综述",
+    "lit.py arxiv --id: 2507.07209"
+  ],
+  "notes": "「有没有测到信号」一条的 posed 用的是原文说中微子的那句；原文对伽马射线、射电没有另写「还没测到」，但全文讲的是同一件事，所以按各种湮没产物合起来判。20 GeV 晕状超出不记 claimed：报告者自己只说暗物质解释「仍然可行」，后续几组重复看到了超出本身，但解释上多半反对。约 70 GeV 谱线（Keshet，2606.17044、2612.34694）是单一作者的预印本，标题用词是「suggest」，自称合并显著性超过 5σ，用到的 43 GeV 谱线又被 Profumo 判为多半是涨落，未见别组重复，按未决处理；这一条没有写成 evidence。不单列的句子：暗物质的微观性质和晕的密度轮廓「仍然存在极大的不确定性」是全文的研究背景（粒子性质见 physics-072）；「仍然没有确切的暗物质信号被探测到」说的是直接探测，原文用它引出间接探测，也是背景——其最新情况是 LZ 2026 年报告一个 248 keV 的反冲事件，整体显著性 2.6σ，合作组没有声称发现，见 physics-070、072。「我国现有的暗物质探测实验还都处于探索起步阶段」讲的是国内实验条件，不是科学问题。arXiv 论文除粒子数据组综述外只读了摘要。"
+}

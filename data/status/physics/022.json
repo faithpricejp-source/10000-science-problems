@@ -1,0 +1,232 @@
+{
+  "id": "physics-022",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "晕是极端丰中子（或丰质子）的弱束缚核里，一两个价核子铺得很远、形成稀薄外层的现象。原文大部分是介绍，明说还没弄清的有三处。形变核里有没有晕，当时有很多争议：2014 年日本理化学研究所的两个实验认定 ³¹Ne 和 ³⁷Mg 是形变的 p 波中子晕核，2025 年一篇不是撰稿人写的实验综述把它们列为实验确定的形变晕核，这一处已有答案。晕核里有没有「软模偶极共振」（晕与核芯的低频相对振动），原文说还没有确定的实验结果：2015、2017 年两个 ¹¹Li 实验都报告看到了共振，但峰位不一致，2025 年的综述说仍有争议。⁸He 究竟是怎样的结构，2025 年的综述仍说它也可能不是晕核而是四中子皮。",
+  "subproblems": [
+    {
+      "name": "形变核中是否存在晕",
+      "statement": "原文称之为形变核研究中的「关键问题」：多数原子核是变形的，形变核里能不能有晕，理论上有很多争议。",
+      "posed": "对于其中的关键问题——形变核中是否存在晕——也出现了很多争议",
+      "status": "solved",
+      "progress": "存在。2014 年 Nakamura 等用 ³¹Ne 在碳靶和铅靶上敲掉一个中子的反应，定出它的中子分离能只有约 0.15 MeV、自旋宇称 3/2⁻，认定它是形变核并带有显著的 p 波晕成分；同年 Kobayashi 等用同样的办法认定 ³⁷Mg 有可观的 p 波中子晕，它也是当时最重的一例。2025 年一篇不是撰稿人写的实验综述写明 ³¹Ne 是实验上确定的第一个形变晕核，³⁷Mg 也是形变晕核；2026 年的综述称这是「两个扎实的实验证据」。没有答完的是范围和细节：³¹Ne 实验论文的第一作者 2026 年也说它的结构还应靠更高统计量的测量弄清，新实验刚在理化学研究所做完；更重的核（质量数 40 以上）里有没有，晕的形状与核芯不一致的「形状退耦」还没有实验证据。"
+    },
+    {
+      "name": "晕核中的软模偶极共振能否确定地观测到",
+      "statement": "原文：晕核里核芯与晕核子的相对运动可能对应一种新的集体运动模式——软模偶极共振；理论预言在巨偶极共振的低能侧能看到，但晕核的巨共振实验很难做，还没有确定的实验结果（只在有中子皮的弱束缚核里看到过）。",
+      "posed": "由于晕核的巨共振实验非常困难，目前还没有确定的实验结果。",
+      "status": "claimed",
+      "progress": "有正式发表的观测声称，同行没有接受为定论，按规程对观测发现的判法记有解决声称。2015 年加拿大 TRIUMF 的氘核非弹性散射实验称在 ¹¹Li 里得到同位旋标量偶极共振的「第一个确证」，峰位 1.03 MeV、宽 0.51 MeV；2017 年同一装置的质子非弹性散射给出 0.80 MeV、宽 1.15 MeV。2025 年的综述指出两次的峰位不一致，¹¹Li 是否存在软偶极共振还有争议；它还说晕核的低能电偶极响应表现出非共振的特性，所谓软偶极共振只在极个别晕核里报道过。2026 年的另一篇综述对单中子晕核说得更肯定：低能电偶极激发主要来自直接破裂，不形成共振；双中子晕核则要用更复杂的三体模型来描述。"
+    },
+    {
+      "name": "⁸He 的结构：⁴He 核芯加四个价中子，还是 ⁶He 核芯加两个晕中子",
+      "statement": "原文讲氦同位素电荷半径时说，⁸He 既可以看成 ⁴He 核芯加 4 个价中子，又可以看成 ⁶He 核芯加两个晕中子，具体情况还需要进一步的实验和理论研究来确定。",
+      "posed": "具体情况需要进一步的实验和理论研究确定",
+      "status": "unsolved",
+      "progress": "仍没有定论。2025 年的综述把 ⁸He 列在 13 个实验上基本确认的丰中子晕核里（三个实验特征都有），同时注明它的双中子分离能大于 2 MeV，也可能不是晕核，而是有四中子皮的结构。"
+    },
+    {
+      "name": "在核结构和核反应理论里计入连续态",
+      "statement": "原文：弱束缚核的费米能级贴近零势能面，连续态的贡献不能忽略；无论核结构还是核反应，把它算进去都是有挑战性的理论问题。原文没有给出做到什么程度算完成。",
+      "posed": "不论是在核结构还是在核反应的研究中，考虑连续态的贡献都是一个具有挑战性的理论问题。",
+      "status": "open_direction",
+      "progress": "原文最后一条参考文献里的形变相对论 Hartree-Bogoliubov 模型 2010 年正式发表，自洽地同时处理形变、对关联和连续态，算出 ⁴⁴Mg 的核芯是长椭球而晕略呈扁椭球；到 2026 年仍在用它往质量数 40–90 的区域找形变晕核候选（⁴³Si、⁶⁹Ti、⁷⁵Cr）。"
+    }
+  ],
+  "frontier": "（1）实验确认的丰中子晕核到 2025 年有 13 个，从 ⁶He 到 ³⁷Mg；其中 ³⁷Mg 最重，²⁹F 是最重的双中子晕核。³¹Ne、³⁷Mg 是形变晕核，³⁹Na、⁴⁰Mg 等是下一批候选，瓶颈是加速器产额。（2）形变晕：存在已由实验认定；晕与核芯形状不一致（形状退耦）只有理论预言，质量数 40 以上有没有晕核仍是问题。（3）软模偶极共振：¹¹Li 的两次非弹性散射都报告了共振，峰位分别是 1.03 和 0.80 MeV，互不一致，仍有争议。（4）原文说核物理学家很感兴趣的双中子关联：2020 年用 ¹¹Li 的质子敲出中子反应测出双中子集团集中在核表面（离核芯约 3.6 fm），2025 年的综述仍把它列为前沿问题。（5）撰稿人一方预言的巨晕（钙、锆同位素里多达六个晕核子）：同一课题组 2026 年的论文说仍缺实验确认。（6）质子晕：2025 年的综述说实验上对质子晕的认定仍有不同看法。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.142501",
+      "title": "Nakamura et al.: Deformation-Driven p-Wave Halos at the Drip Line: ³¹Ne (Phys. Rev. Lett. 112, 142501)",
+      "year": 2014,
+      "quote": "Consistency of the data with reaction and large-scale shell-model calculations identifies Ne31 as deformed and having a significant p-wave halo component, suggesting that halos are more frequent occurrences at the neutron drip line.",
+      "supports": "一手：³¹Ne 被认定为形变核并带显著的 p 波晕成分。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.242501",
+      "title": "Kobayashi et al.: Observation of a p-Wave One-Neutron Halo Configuration in ³⁷Mg (Phys. Rev. Lett. 112, 242501)",
+      "year": 2014,
+      "quote": "These results confirm that Mg37 lies near the edge of the “island of inversion” and has a sizable p-wave neutron halo component, the heaviest such system identified to date.",
+      "supports": "一手：³⁷Mg 有可观的 p 波中子晕成分，当时最重的一例。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "31 Ne是实验上确定的第一个形变晕",
+      "supports": "作者不是本文撰稿人的实验综述：³¹Ne 是实验上确定的第一个形变晕核（PDF 双栏交错，句末的「核」字落在下一行）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "37 Mg也被发现是一个形变晕核[30, 54]",
+      "supports": "同一综述：³⁷Mg 也是形变晕核。"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.12118",
+      "title": "Nakamura, Bertulani: Quasi-real photons as a probe of exotic nuclei (arXiv:2608.12118，综述)",
+      "year": 2026,
+      "quote": "have been identified as one-neutron halo nuclei.",
+      "supports": "2026 年综述（作者之一是 ³¹Ne 实验论文的第一作者）：¹¹Be、¹⁵,¹⁹C、²⁹,³¹Ne 和 ³⁷Mg 已被认定为单中子晕核（引文从公式之后开始）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.12118",
+      "title": "Nakamura, Bertulani: Quasi-real photons as a probe of exotic nuclei (arXiv:2608.12118，综述)",
+      "year": 2026,
+      "quote": "should be further clarified by exclusive Coulomb-dissociation measurements with higher statistics.",
+      "supports": "同一综述：³¹Ne 的结构还应靠更高统计量的实验弄清（引文从公式之后开始；下一句说这样的测量刚在理化学研究所做过，可望说明形变与晕的形成有什么关系）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.12118",
+      "title": "Nakamura, Bertulani: Quasi-real photons as a probe of exotic nuclei (arXiv:2608.12118，综述)",
+      "year": 2026,
+      "quote": "excitation arises predominantly through the direct-breakup mechanism without forming a resonance.",
+      "supports": "单中子晕核的低能电偶极（soft E1）激发主要来自直接破裂，不形成共振（引文从公式之后开始）。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/50",
+      "title": "Sagawa, Lu, Zhou: A Halo: Triggering a New Era of Nuclear Correlations (Particles 9, 50，综述)",
+      "year": 2026,
+      "quote": "So far, two solid pieces of experimental evidence were found in 31Ne and 37Mg via the observation of soft dipole excitations in RIKEN RIBF experiments.",
+      "supports": "2026 年综述（作者之一周善贵是本文撰稿人）：形变晕有两个扎实的实验证据。"
+    },
+    {
+      "url": "https://arxiv.org/html/2605.20056",
+      "title": "Lu, Pan, Sagawa, Sun, Zhou: Deformed neutron halo nuclei and soft dipole excitations in the 40<A<90 mass region (arXiv:2605.20056)",
+      "year": 2026,
+      "quote": "A challenging question for both theory and experiment is whether halo structures can also emerge in heavier nuclei with",
+      "supports": "更重的核（质量数 A>40）里能不能有晕、在哪些区域有，理论和实验上仍是问题（引文截在公式之前，HTML 把「A>40」重复渲染）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2605.20056",
+      "title": "Lu, Pan, Sagawa, Sun, Zhou: Deformed neutron halo nuclei and soft dipole excitations in the 40<A<90 mass region (arXiv:2605.20056)",
+      "year": 2026,
+      "quote": "giant halos have been predicted in extremely neutron-rich Ca and Zr isotopes [24, 25, 26, 59], but experimental confirmation of these exotic structure is still lacking.",
+      "supports": "原文预言的巨晕（钙、锆同位素）到 2026 年仍缺实验确认。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "很有意思的问题, 期望能够在将来的实验上发现形状",
+      "supports": "综述：晕与核芯的「形状退耦」还指望将来的实验去发现证据（双栏交错，后半句「退偶相关的证据」在下一行）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.192502",
+      "title": "Kanungo et al.: Evidence of Soft Dipole Resonance in ¹¹Li with Isoscalar Character (Phys. Rev. Lett. 114, 192502)",
+      "year": 2015,
+      "quote": "The results show a resonance peak at an excitation energy of 1.03±0.03 MeV with a width of 0.51±0.11 MeV (FWHM).",
+      "supports": "氘核非弹性散射：¹¹Li 的偶极共振，峰位 1.03 MeV（作者称为第一个确证）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.07719",
+      "title": "Tanaka et al.: Halo-induced large enhancement of soft dipole excitation of ¹¹Li observed via proton inelastic scattering (arXiv:1708.07719)",
+      "year": 2017,
+      "quote": "Using a high quality 66 MeV 11Li beam, a strongly populated excited state in 11Li was observed at Ex=0.80 +/- 0.02 MeV with a width of 1.15 +/- 0.06 MeV.",
+      "supports": "质子非弹性散射：峰位 0.80 MeV，与 2015 年的 1.03 MeV 不一致。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "于两个实验观察到的峰位不一致, 对11 Li是否存在软偶",
+      "supports": "综述：两次实验峰位不一致，¹¹Li 是否存在软偶极共振还有争议（双栏交错，下半句见下一条）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "尽管6 He和11 Li总的积分电偶极强度 极共振还存在争议.",
+      "supports": "上一条的后半句「极共振还存在争议」（前面是另一栏的文字，双栏交错）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "核子的连续态, 晕核的软电偶极响应因此表现出非共",
+      "supports": "综述：晕核的软电偶极响应表现出非共振的特性（「振的特性」在下一页）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "He的双中子分离能较 8 大, 也有可能不是晕核, 而是具有四中子皮的结构",
+      "supports": "⁸He 可能不是晕核，而是四中子皮结构（表 1 脚注；上标 8 被抽到了行中间）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "此外, 本文还介绍了晕核结构研究的前沿问题: 双中子晕核的中子-中子关联.",
+      "supports": "双中子关联到 2025 年仍被列为前沿问题。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "验上对质子晕的确定仍有不同看法.",
+      "supports": "质子晕的实验认定仍有不同看法。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "最轻的 He(Z = 2)到最重的 Mg(Z = 12), 总共13个",
+      "supports": "到 2025 年实验上基本确认的丰中子晕核共 13 个，从 ⁶He 到 ³⁷Mg。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "红色标记的31 F、 39 Na、 40 Mg、 40 Al和41 Si等是理论预言的中质量区的新晕",
+      "supports": "³⁹Na、⁴⁰Mg 等是理论预言的下一批候选。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "仑破碎截面寻找晕核的瓶颈在于, 目前世界范围内",
+      "supports": "在中质量区找晕核的瓶颈是现有加速器装置的产额（双栏交错，后半句在下一行）。"
+    },
+    {
+      "url": "https://www.sciengine.com/doi/pdf/431E61490E9947BCA6BE413166DA90C9",
+      "title": "孙叶磊：丰中子晕核结构的实验研究进展与展望（科学通报 70 卷 20 期，3298–3307，综述）",
+      "year": 2025,
+      "quote": "目前发现的最重的晕核, 29 F则是目前观察到的最重的",
+      "supports": "³⁷Mg 是目前发现的最重的晕核，²⁹F 是最重的双中子晕核；同页写明实验上基本确认的丰中子晕核共 13 个（双栏交错，逐句对应见原文第 3299 页）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.252501",
+      "title": "Kubota et al.: Surface Localization of the Dineutron in ¹¹Li (Phys. Rev. Lett. 125, 252501)",
+      "year": 2020,
+      "quote": "A comparison with reaction calculations reveals the localization of the dineutron at r∼3.6 fm.",
+      "supports": "¹¹Li 里的双中子集团集中在核表面附近。"
+    },
+    {
+      "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.82.011301",
+      "title": "Zhou, Meng, Ring, Zhao: Neutron halo in deformed nuclei (Phys. Rev. C 82, 011301(R))",
+      "year": 2010,
+      "quote": "The core of this nucleus is prolate, but the halo has a slightly oblate shape. This indicates a decoupling of the halo orbitals from the deformation of the core.",
+      "supports": "撰稿人一方的形变连续谱模型正式发表，预言 ⁴⁴Mg 的晕与核芯形状不一致。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.20056",
+      "title": "Lu, Pan, Sagawa, Sun, Zhou: Deformed neutron halo nuclei and soft dipole excitations in the 40<A<90 mass region (arXiv:2605.20056)",
+      "year": 2026,
+      "quote": "Three candidates, $^{43}$Si, $^{69}$Ti, and $^{75}$Cr, are selected for detailed analysis.",
+      "supports": "2026 年仍在用这一理论往更重的区域找形变晕核候选。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: deformed halo nuclei experimental evidence 31Ne 37Mg p-wave halo review \"deformed halo\" status",
+    "tinyfish（research_paper，2015 年起）: soft dipole resonance halo nucleus 11Li 6He resonance versus non-resonant threshold direct breakup debate review",
+    "tinyfish（research_paper，2024 年起，2024–2026 专项）: halo nuclei 2025 2026 experiment new halo nucleus soft dipole resonance 11Li confirmed OR controversy giant halo zirconium calcium（只返回 1 条）",
+    "tinyfish（research_paper，2015 年起，专搜反面意见）: deformed halo controversy 31Ne 37Mg not a halo OR questioned OR \"no halo\" deformation spherical alternative interpretation neutron halo deformed nuclei debate（只返回 2 条，都不是反面意见）",
+    "lit.py arxiv: soft dipole resonance 11Li；giant halo Ca Zr drip line；Neutron halo in deformed nuclei（429，改读 APS 摘要页）",
+    "lit.py fetch: 科学通报 2025 年综述 PDF、Particles 2026 年综述、arXiv 2605.20056 HTML、APS 摘要页五篇；Aumann 2019 年的偶极响应综述（link.springer.com，503，没读到）"
+  ],
+  "notes": "1) 整篇是介绍性文章，明说还没弄清的有三句，各立一条；「考虑连续态的贡献……具有挑战性」没有完成判据，记方向。2) 「形变核中是否存在晕」记 solved 的理由：原文把它写成是非题，成书后有两篇同行评审的实验认定，又有 2025 年的实验综述（作者不是本文撰稿人；与撰稿人有没有合作没有核）明说是「实验上确定的」形变晕核。专门搜过一次反面意见（见 searches 第 4 条），没有查到近年综述仍说有争议；只看到 2026 年 Nakamura 与 Bertulani 的综述说 ³¹Ne 的结构还应靠更高统计量的实验进一步弄清，那是细节，不是说晕不存在。它的「形成机制」原文是用「将有可能……进而研究」的展望句提的，没有另立子问题；同卷 physics-228 专讲形变晕核，两篇应对照。3) ⁸He 那句在原文里是括号里的旁白，因为它明写「需要进一步……确定」，又直接关系到它是不是晕核，所以列了；撤掉它不影响整篇状态。4) 没有单列的几处：「目前观测到的晕核，只有一个或两个晕核子」和多达六个晕核子的巨晕，是撰稿人自己的理论预言，按规程不立子问题，现状写在 frontier（5）；与 Rydberg 原子类似的晕核、超子晕、磷硫同位素的质子晕也是预言或介绍；两个价中子「处于何种组态，它们的关联如何，也是核物理学家非常感兴趣的问题」没有说还不知道，进展写在 frontier（4）；「晕核中的价核子与核芯之间并非完全退耦合的，它们之间的关联很复杂」是背景；「关于晕核的研究还有许多工作等待解决」是总括句。5) ¹¹Li 的 2015 年论文自称「第一个确证」，若复审只看一手论文可能会判已解决；我按 2025 年综述的「还存在争议」记 unsolved。6) 科学通报那篇是双栏 PDF，抽出的文字两栏交错，几条引文只能截到半句，完整意思写在 supports 里，已对照上下文读过。 二审（2026-12-25）：Kimi 盲审整篇同判部分解决；软模偶极共振一条它判 claimed，采纳：2015 年的论文在评审刊物上明说测到共振峰并称第一个确证，2017 年另一种探针给出的峰位与之不一致，2025 年综述称仍有争议，正合规程「作者明说已测到、同行仍称有待确认」一款（这一款是 022 写完之后才加进规程的）。整篇状态不变。它另列的「Borromean 核价中子组态」「形变晕的形成机制」两条，原文没有说成未决，不立。"
+}

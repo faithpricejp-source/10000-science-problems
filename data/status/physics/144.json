@@ -1,0 +1,182 @@
+{
+  "id": "physics-144",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文就 2008 年刚发现的铁基高温超导体提出几个问题：哪些能带主要负责配对；配对靠电声子作用还是磁涨落；配对对称性是什么、能隙有没有节点；铁基和镍基磷砷化物的超导起源是否相同。十几年后大方向清楚了许多：大量证据表明配对主要不是靠晶格振动，多数人相信是「s±」态，即不同能带上的能隙符号相反，能隙有没有节点则随材料而变。但 2022 年的权威综述仍列出若干未解的重要问题，尤其是只有空穴型或只有电子型费米口袋的材料不合这个标准图像；2026 年单层铁硒碲薄膜的实验又得出无节点 d 波的结论。镍基一侧，主流看法是常规电声子超导，但近年对其增强机制仍有争论。四个问题里只有「能隙有无节点」有了答案（因材料而异），整篇因此记部分解决。",
+  "subproblems": [
+    {
+      "name": "哪些能带主要负责配对",
+      "statement": "铁的 5 个 3d 轨道形成多条能带，哪些能带对超导配对起主要作用。",
+      "posed": "首先，哪些能带对超导配对主要负责？",
+      "status": "unsolved",
+      "progress": "标准图像是中心的空穴型口袋与角上的电子型口袋之间的散射促成配对，但它不能覆盖全部材料：KFe₂As₂ 只有空穴口袋、单层 FeSe 只有电子口袋，照样超导，后者还是转变温度最高的一类。没有查到对所有材料都成立的答案。"
+    },
+    {
+      "name": "配对机制：电声子作用还是磁涨落，铁磁还是反铁磁",
+      "statement": "引起铁基超导配对的相互作用是什么。",
+      "posed": "第二，引起超导配对的机制是什么样的，是电声子相互作用还是磁涨落所导致？",
+      "status": "unsolved",
+      "progress": "单靠计算出的电声子耦合解释不了转变温度（这一结论成书前的 2008 年已有），主流看法是与条纹型反铁磁相关的自旋涨落，综述摘要也说各种能隙结构有同一个主导配对机制。但同一篇综述的正文仍把「是否真有共同的主导机制」当作问题提出，说电声子作用可能参与，另有轨道涨落的方案；只有一种口袋的材料里磁涨落是否起作用也没有确定。2026 年的理论又提出单层 FeSe 靠电荷转移涨落配对。"
+    },
+    {
+      "name": "配对对称性，能隙有无节点",
+      "statement": "超导态中电子配对的对称性是什么，超导能隙是否有节点。",
+      "posed": "第三，超导状态下电子配对对称性是什么样的，超导能隙有无节点？",
+      "status": "partially_solved",
+      "progress": "做成的一半：「能隙有无节点」有了答案，因材料而异，两种都被多种实验直接看到。没闭合的一半：配对对称性。多数材料被广泛认为是 s± 态，综述称证据「很强但是间接的」。有无节点没有统一答案：Ba₁₋ₓKₓFe₂As₂ 等没有节点（原文末段已经写到「122」体系无节点、具有 s 波特征，不是成书后的进展），磷掺杂的 BaFe₂(As,P)₂ 等有节点（2012 年的光电子能谱把两者统一在 s± 之下）。例外仍在争论：KFe₂As₂ 有人主张是 d 波；2026 年 Science 上的扫描约瑟夫森隧道实验认为单层 Fe(Te,Se) 薄膜是无节点的 d 波。"
+    },
+    {
+      "name": "铁基与镍基体系超导的起源是否相同",
+      "statement": "FeAs(P) 与 NiAs(P) 体系超导的物理起源是否相同。",
+      "posed": "此外还应揭示 FeAs(P) 与 NiAs(P) 体系超导的物理起源是否相同。",
+      "status": "unsolved",
+      "progress": "主流看法是不同：镍基材料没有磁性、能隙完整，多数证据指向常规的电声子配对（成书前 2009 年的综述已这样说，但同一综述也指出两类体系有许多相似，值得深究）。成书后的分歧在转变温度为何能提高：2020 年发表的实验发现 Ba₁₋ₓSrₓNi₂As₂ 的转变温度提高到约六倍，归因于电子向列涨落对（大概是）常规超导的增强；2024 年的实验和计算则说只用电声子作用就能定量重现，不需要任何量子涨落。没有查到成书后把「两者起源不同」当作既成事实的综述。"
+    }
+  ],
+  "frontier": "（1）机制：大量证据说明配对不是由声子驱动，自旋涨落促成的 s± 态成为主流图像；2022 年综述同时列出能隙与转变温度如何取决于材料参数、单一类型口袋的材料如何配对等未解问题。（2）对称性：节点的有无随材料变化；2026 年 12 月发表的扫描约瑟夫森隧道实验给出单层 Fe(Te,Se) 的符号反转无节点 d 波证据，随后有理论用铁硒之间的电荷转移涨落来解释，还没有查到别的小组独立重复。（3）材料：原文期待的「新结构类型或更高转变温度」已有实例——单层 FeSe/SrTiO₃ 的转变温度约 65 K（相干超导的确切温度仍有争议），高于原文所记的 55 K；新结构有 CaKFe₄As₄、Ca₁₋ₓLaₓFeAs₂ 等。（4）镍基：Ba₁₋ₓSrₓNi₂As₂ 中向列序被压制时转变温度提高到约六倍，机制有向列涨落和电声子两种说法。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes, Coldea, Ding, Fisher, Hirschfeld et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "several important questions about the superconductivity of FeSC remain open.",
+      "supports": "2022 年权威综述：铁基超导的若干重要问题仍未解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "are unconventional, i.e. that pairing is not driven by lattice vibrations (phonons)",
+      "supports": "大量证据表明配对不是由声子驱动。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes, Coldea, Ding, Fisher, Hirschfeld et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "an electronic mechanism has been proposed",
+      "supports": "前半句说计算出的电声子耦合解释不了转变温度（含公式，未截入），所以提出了电子机制。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes, Coldea, Ding, Fisher, Hirschfeld et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "However, this does not preclude electron-phonon interaction, which can be enhanced by correlations [131], from playing a role in superconductivity, as it has been proposed in monolayer FeSe [132].",
+      "supports": "电声子作用仍可能起部分作用，没有完全排除。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes, Coldea, Ding, Fisher, Hirschfeld et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "raise the question of whether there is really a common, dominant pairing mechanism in the FeSC.",
+      "supports": "是否真有一个共同的主导配对机制，综述仍当作问题提出（随后举出支持的证据）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "the Cooper pairs are widely believed to have zero angular momentum, their unconventional nature arising from the different phases they take on different bands",
+      "supports": "主流看法：s 波类配对，不同能带上相位不同。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "Another issue is the case of compounds with only hole pockets (such as KFe2As2) or only electron pockets (such as monolayer FeSe), which do not fall within the standard weak-coupling",
+      "supports": "只有一种口袋的材料不合标准的 s± 图像。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "This begs for new approaches that can elucidate the pairing mechanism in these compounds",
+      "supports": "这些材料的配对机制尚未弄清。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "is observed in monolayer FeSe grown on SrTiO3, but the precise temperature where phase-coherent superconductivity sets in is still under dispute",
+      "supports": "单层 FeSe/SrTiO₃ 的转变温度为已知最高，引文截在数字之后；原句开头写最大 Tc ≈ 65 K。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2201.02095",
+      "title": "Fernandes et al.: Ironing out the details of unconventional superconductivity（arXiv 版题名；Nature 601, 35–44）",
+      "year": 2022,
+      "quote": "New iron-based compounds continue to be regularly discovered, some with unusual structural properties promoted by the spacing layers, such as CaKFe4As4",
+      "supports": "新结构类型的铁基超导体不断被发现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.38421",
+      "title": "Wei et al.: Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling (Science, 17 December 2026)",
+      "year": 2026,
+      "quote": "Combined with single-particle tunneling spectra showing the full superconducting gap, our experimental results are consistent with the sign-reversal nodeless d-wave pairing symmetry.",
+      "supports": "2026 年实验：单层 Fe(Te,Se) 与无节点 d 波相符，不同于 s±。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.00534",
+      "title": "Dong et al.: Nodeless d-wave superconductivity driven by charge fluctuations in monolayer FeSe on SrTiO3（预印本）",
+      "year": 2026,
+      "quote": "yet their pairing mechanism and symmetry remain elusive",
+      "supports": "2026 年仍称单层 FeSe、Fe(Te,Se) 的配对机制和对称性不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1109.0229",
+      "title": "Zhang et al.: Nodal superconducting gap structure in ferropnictide superconductor BaFe2(As0.7P0.3)2 (Nature Physics 8, 371, 2012)",
+      "year": 2011,
+      "quote": "the superconducting gap distributions in iron-based superconductors are rather diversified.",
+      "supports": "能隙有无节点随材料而变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.5719",
+      "title": "Reid et al.: From d-wave to s-wave pairing in the iron-pnictide superconductor (Ba,K)Fe2As2 (Supercond. Sci. Technol. 25, 084013)",
+      "year": 2012,
+      "quote": "there is overwhelming evidence for a d-wave pairing state, characterized by symmetry-imposed vertical line nodes in the superconducting gap.",
+      "supports": "一派主张 KFe₂As₂ 是 d 波。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0902.4423",
+      "title": "Ronning et al.: Ni2X2 (X=pnictide, chalcogenide, or B) Based Superconductors（综述）",
+      "year": 2009,
+      "quote": "Coupled with the lack of magnetism, the majority of evidence suggests that the Ni-based compounds are conventional electron-phonon mediated superconductors.",
+      "supports": "成书前的基线：镍基多半是常规电声子超导体。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7836097/",
+      "title": "Eckberg et al.: Sixfold enhancement of superconductivity in a tunable electronic nematic system (Nature Physics, 2020)",
+      "year": 2020,
+      "quote": "establishes nematic fluctuations as a promising mechanism for enhancing Cooper pairing, even in a conventional superconductor such as, presumably, the one studied here.",
+      "supports": "镍基材料中的六倍增强被归因于向列涨落。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.03649",
+      "title": "Song et al.: Strong electron-phonon coupling in Ba1-xSrxNi2As2 (Phys. Rev. B 109, 104518, 2024)",
+      "year": 2023,
+      "quote": "which suggests that no quantum fluctuations of any order is needed to promote the superconductivity.",
+      "supports": "相反的说法：镍基的转变温度变化只需电声子作用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1109.0229",
+      "title": "Zhang et al.: Nodal superconducting gap structure in ferropnictide superconductor BaFe2(As0.7P0.3)2 (Nature Physics 8, 371, arXiv 摘要)",
+      "year": 2012,
+      "quote": "While nodeless gap distributions have been directly observed in Ba1-xKxFe2As2, BaFe2-xCoxAs2, KxFe2-ySe2, and FeTe1-xSex, the signatures of nodal superconducting gap have been reported in LaOFeP, LiFeP, KFe2As2, BaFe2(As1-xPx)2, BaFe2-xRuxAs2 and FeSe.",
+      "supports": "无节点和有节点的能隙各在一批材料里被看到：有无节点因材料而异。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0812.3858",
+      "title": "Fletcher et al.: Evidence for nodal superconductivity in LaFePO (Phys. Rev. Lett. 102, 147001, arXiv 摘要)",
+      "year": 2009,
+      "quote": "strongly suggesting the presence of gap nodes in this compound",
+      "supports": "成书时的基线：2008 年 12 月贴出、2009 年 4 月发表的穿透深度测量已提示低转变温度的磷化物 LaFePO 有节点。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序，看到 2025–2026 年）: iron pnictides chalcogenides new paradigm superconductivity；iron-based superconductors review pairing symmetry；iron-based superconductors pairing mechanism；KFe2As2 pairing symmetry nodal；lit.py wiki: Iron-based superconductor",
+    "lit.py arxiv: BaNi2As2 superconductivity phonon；BaNi2As2 thermal conductivity gap；BaNi2As2 charge order nematic superconductivity；CaKFe4As4 superconductor new structure type；FeSe SrTiO3 65 K",
+    "tinyfish（research_paper，2021 年起）: iron-based superconductors review pairing symmetry s+- consensus, pairing mechanism spin fluctuations vs orbital, open questions 2024 2025",
+    "tinyfish（research_paper，2019 年起）: BaNi2As2 nickel pnictide superconductivity mechanism conventional electron-phonon versus nematic fluctuations comparison with iron pnictides",
+    "tinyfish（research_paper，2023 年起）: iron-based superconductors pairing symmetry review s± spin fluctuation orbital fluctuation s++ unresolved"
+  ],
+  "notes": "二审后改判（2026-12-25）：第三条由未解决改部分解决，整篇由未解决改部分解决。Gemini 与 GPT 两家盲审都这样判，都落在「能隙有无节点」上：原文成书时只知道「122」体系无节点，成书后磁穿透深度、热导、光电子能谱等不同小组的实验在 BaFe₂(As,P)₂、KFe₂As₂ 等材料里看到节点（Hashimoto 等 2010，Zhang 等 2012，Okazaki 等 2012；后两篇之外的没有回一手核），答案是因材料而异。成书时的基线：LaFePO（转变温度约 6 K 的磷化物）有节点的迹象 2008 年 12 月已贴出（Fletcher 等，摘要已核），作者当时只说能隙函数「可能」不是各材料通用的；砷化物一侧当时的证据都是无节点，原文也这样写。这里靠的是「成书前只在特例上有迹象、成书后才在 122 等主要体系里由多种实验定下来」的例外；若不认这个例外，这条回到未解决、整篇回到未解决。原文这一问是「对称性是什么、有无节点」两样，后一样已有答案，前一样（s± 只是广泛相信、证据间接，例外仍在争论）没有，所以记部分解决而不是已解决。整篇的部分解决只靠这一条。两家不一致的地方不动：GPT 把「哪些能带负责」也记部分解决（靠 FeSe 一个材料），Gemini 把镍基一条记已解决，各只有一家。判法：原文用「首先、第二、第三、此外」列了四个问题，各立一条；「是铁磁关联还是反铁磁关联诱导配对」是第二问的追问，并在机制一条里。机制一条的取舍：原文问「电声子还是磁涨落」，前一半（不是电声子）已接近共识，但基线计算在成书前就有，后一半只是主流看法，综述仍说机制待阐明，所以不记部分解决；若把综述摘要的「同一个主导配对机制」当作定论，可以改判，缺的是第二篇明说机制已定的综述。对称性一条：只读了一篇近年综述，它说 s± 是 widely believed、证据很强但是间接的，列出的能隙结构只是 leading current candidates；加上 KFe₂As₂ 和单层薄膜的例外仍在争论，所以记 unsolved。镍基一条最难定：近年两篇有分歧的论文其实都把镍基当常规超导，分歧只在转变温度增强的原因，所以「起源不同」很可能成立（这是我的推断），也可能有人判为已解决；但这一看法成书前就有，我又没有找到成书后把它当作既成事实的综述，所以记 unsolved。材料方面的「新结构、更高转变温度」原文说是「近期的重要目标」，属于计划，按规程不立子问题，写进 frontier；开头「高温超导的物理机制依然没有取得共识」说的是铜氧化物，是背景，不单列。2026 年 12 月的 Science 论文只读了 arXiv 摘要。"
+}

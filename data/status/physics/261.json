@@ -1,0 +1,148 @@
+{
+  "id": "physics-261",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问两件事。一是能不能建立一套完善的理论，把平均场近似里自发破缺的对称性（平移、转动、粒子数、宇称）全部恢复：仍然没有。角动量和粒子数同时投影、加生成坐标方法的计算在成书前后几年里已由几个小组做到三轴形变核，但 2021 年的专题综述说，能量密度泛函的对称性恢复没有唯一的定义，满意的解法仍不可得；对角动量做「先投影后变分」，2018 年的综述说在 Gogny 这类泛函上还远未达到。二是恢复对称性能不能改善对奇特核的描述：成书前的镁同位素计算已经给出肯定的例子，此后例子更多，但综述提醒现有结果可能掺有伪效应。",
+  "subproblems": [
+    {
+      "name": "恢复平均场理论中所有自发破缺对称性的完善理论",
+      "statement": "原文：平均场波函数没有确定的动量、角动量、粒子数、宇称，要有一个完善的理论模型把这些对称性全部恢复；成书时形变核的转动对称性只能先变分再投影（破坏变分原理），平移不变性普遍只用变分后投影的一阶近似。",
+      "posed": "然而,到目前为止,还没有建立起一种完善的理论模型来恢复平均场理论中所有自发破缺的对称性。",
+      "status": "unsolved",
+      "progress": "没有闭合。做到的：三维角动量投影加粒子数投影再加生成坐标混合，2010 年在 Gogny 力下首次用于三轴形变面；粒子数的先投影后变分已有公开程序（TAURUS，2020 年），也已用于奇核。没做到的：一是原理上，常用的能量密度泛函含唯象的密度依赖项，对称性恢复没有唯一定义，2021 年的综述说兼顾两类困难来源的满意解法仍不可得；二是计算上，对角动量严格先投影后变分在 Gogny 这类泛函上「远未达到」（2018 年综述），2026 年的白皮书仍说先投影后变分难实现得多，大范围的三轴计算近期内多半做不了。"
+    },
+    {
+      "name": "恢复对称性能否改善对奇特原子核性质的描述",
+      "statement": "原文两次提出：平均场近似中自发破缺对称性恢复带来的效应，能否改善平均场理论对（远离稳定线的）奇特原子核性质的描述？",
+      "posed": "同时,平均场近似中自发破缺对称性恢复带来的效应能否改善对奇特原子核性质的描述也成为亟待回答的焦点问题。",
+      "status": "unsolved",
+      "progress": "今天已有大体肯定的答案，但主要工作在成书前。2000 年和 2002 年 Gogny 力的角动量投影计算已经表明，丰中子镁同位素在 N=20、28 处的基态变成长椭球形变，双中子分离能与实验的符合比平均场好得多。2018 年的综述把 ³²Mg 当作典型例子：平均场给出球形基态，投影之后变成与实验推断一致的形变基态。成书后的计算推广到三轴形变、奇核和更多核素（如 2024 年的 ⁸⁴Mo）。保留意见：2021 年的综述说这些计算看来给出合理而一致的图像，但结果可能受伪效应污染，要打折扣看。"
+    }
+  ],
+  "frontier": "（1）三轴形变：Rodríguez 与 Egido 2010 年给出 Gogny 力下粒子数和三轴角动量同时投影的生成坐标计算，首个对象是 ²⁴Mg；原文作者的小组在同一时期用相对论泛函做了同类计算，并在 2010 年系统算了 ²⁰⁻⁴⁰Mg。（2）粒子数的先投影后变分：2020 年有公开程序 TAURUS；2018 年的工作把它和严格的粒子数、角动量投影一起用于奇核。（3）奇特核的例子：2024 年用投影生成坐标方法算 ⁸⁴Mo，作者称与稀少的实验数据符合极好。（4）仍缺的：对密度依赖泛函没有唯一的恢复对称性的做法，2021 年综述提到的出路是改用含三体项的哈密顿量，但当时还不够成熟；角动量的先投影后变分在 Gogny 泛函上远未达到；2026 年的白皮书说，覆盖大片核素图的三轴计算近期内多半做不到。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1901.06992",
+      "title": "Sheikh, Dobaczewski, Ring, Robledo, Yannouleas: Symmetry restoration in mean-field approaches (J. Phys. G 48, 123001)",
+      "year": 2021,
+      "quote": "Recently, there were several attempts to overcome these difficulties, but a satisfactory solution, covering both sources of problems, is still not available.",
+      "supports": "能量密度泛函的对称性恢复仍没有满意的解法（两类困难来源：密度依赖项、粒子-粒子与粒子-空穴道用不同相互作用）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1901.06992",
+      "title": "Sheikh, Dobaczewski, Ring, Robledo, Yannouleas: Symmetry restoration in mean-field approaches (J. Phys. G 48, 123001)",
+      "year": 2021,
+      "quote": "In general, implementation of the symmetry restoration is numerically quite challenging, especially in realistic applications where several quantum numbers need to be restored simultaneously, and calculations need to be performed in the spirit of variation-after-projection method.",
+      "supports": "同时恢复几种量子数、且先投影后变分，在数值上仍很困难。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1901.06992",
+      "title": "Sheikh, Dobaczewski, Ring, Robledo, Yannouleas: Symmetry restoration in mean-field approaches (J. Phys. G 48, 123001)",
+      "year": 2021,
+      "quote": "The results, however, should be taken with a pinch of salt as they might be contaminated with spurious effects.",
+      "supports": "综述对现有投影计算结果的保留意见：可能受伪效应污染。前一句说这些计算看来给出合理而一致的低能核现象图像。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1807.02518",
+      "title": "Robledo, Rodríguez, Rodríguez-Guzmán: Mean field and beyond description of nuclear structure with the Gogny force: A review (J. Phys. G 46, 013001)",
+      "year": 2018,
+      "quote": "variation after angular momentum projection (AM-VAP) is far from being reached with sophisticated EDFs as Gogny.",
+      "supports": "原文说受计算机限制做不到的「先投影后变分」恢复转动对称性，到 2018 年在 Gogny 泛函上仍远未达到。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1807.02518",
+      "title": "Robledo, Rodríguez, Rodríguez-Guzmán: Mean field and beyond description of nuclear structure with the Gogny force: A review (J. Phys. G 46, 013001)",
+      "year": 2018,
+      "quote": "However, once the angular momentum projection is performed, the absolute minimum corresponds now to a prolate deformed state, in agreement with the structure inferred from experiments.",
+      "supports": "³²Mg：平均场给出球形极小，角动量投影后变成与实验推断一致的长椭球形变态。综述引用的是 2002 年的工作。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0204074",
+      "title": "Rodríguez-Guzmán, Egido, Robledo: Correlations beyond the mean field in Magnesium isotopes (Nucl. Phys. A 709, 201)",
+      "year": 2002,
+      "quote": "The method yields values of the two neutron separation energies which are in much better agreement with experiment than those obtained at the mean field level.",
+      "supports": "成书前的基线：2002 年已经算出投影加组态混合比平均场更符合实验（镁同位素，N 从 8 到 28）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0001003",
+      "title": "Rodríguez-Guzmán, Egido, Robledo: Angular momentum projected analysis of Quadrupole Collectivity in 30,32,34Mg and 32,34,36,38Si (Phys. Lett. B 474, 15)",
+      "year": 2000,
+      "quote": "It is also shown that the mean field picture of those nuclei is strongly modified by the projection.",
+      "supports": "成书前的基线：2000 年已表明投影会大幅改变丰中子镁、硅同位素的平均场图像，且与实验符合尚可。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0508052",
+      "title": "Bender, Bertsch, Heenen: Global study of quadrupole correlation effects (Phys. Rev. C 73, 034322)",
+      "year": 2005,
+      "quote": "we calculate their correlated J=0 ground state by means of the angular-momentum and particle-number projected generator coordinate method",
+      "supports": "成书前的基线：对全部有数据的偶偶核做投影生成坐标计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1004.2877",
+      "title": "Rodríguez, Egido: Triaxial Angular Momentum Projection and Configuration Mixing calculations with the Gogny force (Phys. Rev. C 81, 064323)",
+      "year": 2010,
+      "quote": "generator coordinate method with full triaxial angular momentum and particle number projected wave functions using the Gogny force.",
+      "supports": "2010 年首次在三轴形变面上做角动量和粒子数同时投影的 Gogny 生成坐标计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1006.1400",
+      "title": "Yao, Mei, Chen, Meng, Ring: Configuration mixing of angular-momentum projected triaxial relativistic mean-field wave functions. II (Phys. Rev. C 83, 014308)",
+      "year": 2010,
+      "quote": "is applied in a systematic study of ground states and low-energy collective states in the even-even magnesium isotopes",
+      "supports": "原文作者小组 2010 年把三维角动量投影加生成坐标方法系统用于 ²⁰⁻⁴⁰Mg。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.5027",
+      "title": "Yao, Meng, Ring, Pena Arteaga: Three-dimensional angular momentum projection in relativistic mean-field theory (Phys. Rev. C 79, 044312)",
+      "year": 2009,
+      "quote": "three-dimensional angular momentum projection is implemented for the first time to project out states with designed angular momentum from deformed intrinsic states generated by triaxial quadrupole constraints.",
+      "supports": "成书时的基线：原文作者小组 2009 年 3 月贴出、与成书差不多同时发表的三维角动量投影。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.04287",
+      "title": "Borrajo, Egido: Symmetry Conserving Configuration Mixing description of odd mass nuclei",
+      "year": 2018,
+      "quote": "In our theory the pairing correlations are treated in a variation-after-projection approach and the triaxial deformation parameters are explicitly considered as generator coordinates.",
+      "supports": "奇核：粒子数先投影后变分，加严格的角动量、粒子数投影和三轴组态混合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.14169",
+      "title": "Bally, Sánchez-Fernández, Rodríguez: Symmetry-projected variational calculations with the numerical suite TAURUS I",
+      "year": 2020,
+      "quote": "We present the numerical code TAURUS_vap that solves the variation after particle-number projection equations for symmetry-unrestricted real Bogoliubov quasiparticle states",
+      "supports": "粒子数先投影后变分的公开程序。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.08682",
+      "title": "Rodríguez: Multiple shape coexistence in the N=Z 84Mo nucleus",
+      "year": 2024,
+      "quote": "This approach yields an excellent agreement with the scarce experimental data for this nucleus and several bands based on different shapes are predicted.",
+      "supports": "成书后用于奇特核（N=Z 的 ⁸⁴Mo）的例子，作者称与稀少的实验数据符合极好。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.20550",
+      "title": "Afanasjev, Bally, Bender 等: Prospects for modelling odd and odd-odd nuclei using energy density functionals（白皮书，预印本）",
+      "year": 2026,
+      "quote": "The VAP is far more advanced than the PAV in capturing correlations beyond the mean field, but is much more difficult to implement.",
+      "supports": "2026 年仍说先投影后变分难实现得多。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.20550",
+      "title": "Afanasjev, Bally, Bender 等: Prospects for modelling odd and odd-odd nuclei using energy density functionals（白皮书，预印本）",
+      "year": 2026,
+      "quote": "Moving to large-scale triaxial calculations that cover a large area of the nuclear chart will be quite involved and probably not possible in the near future.",
+      "supports": "大范围的三轴投影计算近期内多半做不到（语境是奇核）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: variation after projection angular momentum particle number triaxial energy density functional nuclei symmetry restoration review remaining challenges",
+    "tinyfish（research_paper，2024 年起，专搜 2024–2026）: symmetry-restored generator coordinate method nuclear structure 2025 multi-reference density functional ab initio projected GCM deformed nuclei status（0 条）",
+    "tinyfish（research_paper，2010 年起）: beyond mean-field symmetry restored GCM calculations exotic nuclei island of inversion improved agreement with experiment（2 条，都是从头算）",
+    "tinyfish（research_paper，2022 年起，专搜 2022–2026）: variation after angular momentum projection density functional Hartree-Fock-Bogoliubov nuclei first full calculation（得到 2026 年白皮书 2610.20550）",
+    "lit.py arxiv: symmetry restoration in mean-field approaches；variation after angular momentum projection；configuration mixing angular-momentum-projected triaxial relativistic mean-field；Gogny triaxial angular momentum projection generator coordinate；three-dimensional angular momentum projection relativistic；global study quadrupole correlation effects",
+    "lit.py wiki: Generator coordinate method（没有对应条目，返回无关页面）"
+  ],
+  "notes": "两条子问题都没有闭合，整篇记 unsolved。【答案成书前已有】第二条「能否改善对奇特核的描述」，关键工作在 2000 年（Phys. Lett. B 474, 15，镁和硅同位素）和 2002 年（Nucl. Phys. A 709, 201，镁同位素），Bender 等 2006 年还用粒子数和角动量投影的生成坐标方法算了全部有数据的偶偶核的基态关联能；原文都没提。若按今天有没有公认答案判，这一条是 solved，整篇会变成 partially_solved。没有记 solved 还有一个理由：2021 年综述对现有结果明说要打折扣（可能掺有伪效应），够不上「综述一致接受」。【基线】原文作者自己的小组（尧江明、孟杰、Ring 等）2008 年（Chin. Phys. Lett. 25, 3609，2008 年 11 月贴 arXiv）和 2009 年（Phys. Rev. C 79, 044312，2009 年 3 月贴 arXiv）已发表三维角动量投影，与成书差不多同时，按基线处理；加上生成坐标混合是 2009 年 12 月贴出、2010 年发表。【没有单列的句子】「目前只能采用先变分再投影的方法恢复形变原子核的转动对称性」「平移不变性普遍采用一阶近似」「自洽的平均场理论中自发破缺的对称性只能部分或者近似地恢复」都是第一条没做到的表现，并进第一条；单列也都是 unsolved，不影响整篇。第一条记 unsolved 而不是 open_direction，是因为原文点了具体对象：动量、角动量、粒子数、宇称全部恢复；原文也把它称作「努力的方向」，若改记 open_direction，整篇仍是 unsolved。【没有核到的】近两年有没有人对 Gogny 或 Skyrme 泛函做成严格的角动量先投影后变分，专搜没有搜到，不等于没有；壳模型价空间里的同类计算（例如 arXiv 2021 年 2 月一篇讲高自旋态先投影后变分的）早已能做，它用的是价空间哈密顿量，不是原文说的自洽平均场泛函。平移对称性的严格投影在成书后有没有新进展，没有专门查。「两类困难来源」指什么，是我按综述上文概括的。"
+}

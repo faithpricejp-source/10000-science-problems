@@ -1,0 +1,55 @@
+{
+  "id": "physics-181",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：磁性隧道结的隧穿磁电阻为什么在零偏压处最大、稍加电压就迅速下降（有的结是尖峰，有的是圆滑的峰），有没有一个理论能解释全部实验特征。到 2026 年仍没有统一答案。综述认为电极界面的磁子发射和势垒里磁性杂质的自旋翻转散射都起作用，哪一个主导随样品质量而变，还缺第一性原理的定量计算；另有实验把零偏压附近的电阻尖峰归因于电子之间的相互作用，与综述的说法不同。",
+  "posed": "目前还没有一个理论能够非常合理的解释有关零点异常的所有试验特征，因此学术界对其物理起因尚未达成共识。",
+  "frontier": "（1）2026 年 J. Phys. D 综述：非弹性过程（磁子、磁性杂质）给出零点异常的微观解释；最低偏压处的磁电阻下降可以由界面磁子发射主导，也可以由杂质共振的自旋翻转通道主导，取决于样品质量，要靠偏压、温度、非弹性隧穿谱和界面表征合起来才分得开；电子–磁子矩阵元在真实 MgO/铁磁界面上的第一性原理计算仍然缺。（2）同一综述引用的理论与实验合作研究认为，单靠界面磁子不产生非弹性隧穿谱里的尖峰，小偏压尖峰来自磁性杂质散射。（3）2014 年北京大学、中科院物理所的实验在低到 0.2 K 的温度下测量，断言零偏压附近的电阻异常来自电子–电子相互作用，排除磁子，也与磁性杂质散射不符。（4）2010 年原文作者小组提出有效电路模型：电子经杂质隧穿时向环境集体模式耗散能量，能复现尖峰形的零点异常。（5）2024 年预印、2025 年发表的动力学平均场计算显示，计入电子关联后，磁电阻随偏压下降的阈值更低，与实验更接近。几条路线各自解释一部分特征，没有合成一个公认的理论。",
+  "evidence": [
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae4526/pdf",
+      "title": "X-G Zhang, M Chshiev: Theory of tunneling magnetoresistance (J. Phys. D: Appl. Phys. 59, 143002)",
+      "year": 2026,
+      "quote": "Important open and practical questions remain. For MgO-based devices the dominant (lowest-bias) TMR suppression can be either surface/interfacial magnon emission or impurity-resonance mediated spin–flip channels depending on sample quality",
+      "supports": "2026 年综述：最低偏压处磁电阻下降的主导机制仍是未决问题，随样品质量在两种机制之间变化。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae4526/pdf",
+      "title": "X-G Zhang, M Chshiev: Theory of tunneling magnetoresistance (J. Phys. D: Appl. Phys. 59, 143002)",
+      "year": 2026,
+      "quote": "surface magnon scattering alone does not produce sharp peaks in IETS while the small-bias peaks often observed in MTJ IETS are produced by magnetic-impurity (spin–flip) scattering",
+      "supports": "综述转述的理论与实验合作研究：小偏压尖峰来自磁性杂质散射，不是界面磁子单独造成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.3636",
+      "title": "Liu, Niu, Xiang, Wei, Li et al.: Symmetry-dependent electron-electron interaction in coherent tunnel junctions resolved by zero bias anomaly measurements (Phys. Rev. B 90, 195132)",
+      "year": 2014,
+      "quote": "We provide conclusive experimental evidence that zero bias anomaly in the differential resistance of magnetic tunnel junctions (MTJs) is due to electron-electron interaction (EEI), clarifying a long standing issue.",
+      "supports": "另一家的说法：零偏压附近微分电阻的异常来自电子–电子相互作用。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.81.052402",
+      "title": "You, Sheng, Xing: Effective circuit theory for the cusplike zero-bias anomaly in tunneling magnetoresistance (Phys. Rev. B 81, 052402)",
+      "year": 2010,
+      "quote": "The present theory can well reproduce the cusplike zero-bias anomaly of the tunneling magnetoresistance observed in magnetic tunnel junctions, the energy dissipation and spin-flip scattering playing a critical role.",
+      "supports": "原文作者小组 2010 年 2 月发表的模型，只针对尖峰形的零点异常。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.06679",
+      "title": "Nell, Sanvito, Rungger, Droghetti: Effect of dynamical electron correlations on the tunnelling magnetoresistance of Fe/MgO/Fe (001) junctions (Phys. Rev. B 111, 035133)",
+      "year": 2024,
+      "quote": "DMFT gives a lower bias threshold for the suppression of the tunneling magnetoresistance ratio compared to DFT, matching experimental data more closely.",
+      "supports": "计入动力学电子关联后，偏压压低磁电阻的阈值更接近实验。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: zero-bias anomaly magnetic tunnel junction magnon；bias dependence tunnel magnetoresistance magnon MgO（2018 年起，按日期）；zero bias anomaly tunneling magnetoresistance（按日期；返回的最新相关条目是 2019 年的，没有 2023 年以后的）",
+    "lit.py search: zero bias anomaly tunnel magnetoresistance origin magnon electron-electron interaction（OpenAlex 限流，退到 Crossref）",
+    "tinyfish（research_paper，2019 年起）: origin of zero-bias anomaly and bias voltage dependence of tunnel magnetoresistance MgO … not fully understood（得到 2024–2026 年的综述和论文）",
+    "lit.py wiki: Tunnel magnetoresistance；中文「隧道磁阻效应」（只返回磁阻存储器条目，无可用内容）",
+    "lit.py fetch: Nature Reviews Methods Primers 2026 年 Magnetic tunnel junctions（返回 503，没读到）"
+  ],
+  "notes": "判法：解释性问题，综述写明还有未决问题，且各家说法不一，记 unsolved。两个「零点异常」要分开：Liu 等 2014 年说的是微分电阻在零偏压附近几十毫伏内的尖峰，他们自己把它和几百毫伏上磁电阻的缓慢下降分开讲；原文说的是磁电阻随电压的整个下降，包括更宽电压范围，所以他们自称的「确证」即使成立也只回答一部分。2026 年综述讲零点异常时归于磁子和磁性杂质，我在其缓存全文里没有搜到 Altshuler 或 electron-electron 字样，也就是没有看到它采用或反驳电子相互作用的说法。Liu 等的作者里有张晓光（X.-G. Zhang），他也是 2026 年综述的第一作者，而综述没有重复电子相互作用的归因。成书时的基线：磁子说（Zhang 等 1997）、磁性杂质说（Appelbaum，1960 年代，凭记忆）成书前都有。原文作者小组的 2010 年 2 月论文与成书相距不到一年，按同期工作处理，不改变判定。"
+}

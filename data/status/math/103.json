@@ -1,0 +1,130 @@
+{
+  "id": "math-103",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "把打了结的绳圈画在纸上，线条总要交叉几次；所有画法里最少的交叉次数叫这个纽结的交叉点数。原文讲两个问题：给一个纽结，怎样实际算出交叉点数；把两个纽结接成一个，新纽结的交叉点数是否正好等于两者之和（可加性）。可加性是一百多年的老问题。2026 年 7 月底修订的一篇专门论文仍写它没有解决；同年 8 月日本纽结学者 Akio Kawauchi 贴出预印本，声称对所有纽结和链环证明了可加性，至今没有查到别人确认，也没有发表。计算方面没有通用而高效的算法，但能精确定出交叉点数的纽结种类多了，判断一个图是否能解开的软件和理论也进步很大。整篇记未解决。",
+  "frontier": "（1）可加性：完整证明的声称只有 Kawauchi 2026 年 8 月 13 日的预印本（定理 1.4），没有查到复述、沿用或指出错误的工作；2026 年 4 月的低维拓扑问题集 K3 仍把它列为问题 1.1，早于这份声称。还缺评审发表或别的纽结理论学者的核对，有了就应改记已解决。此前的确认结果是下界：Lackenby 的论文（2008 年 5 月贴出，原文已引）给出和的 1/152，Qiu 与 Wang 改进到大于 1/16（2024 年贴出，2026 年 7 月修订的预印本）；Weinstein 2025 年的预印本证明只用一组受限的 Reidemeister 移动时交叉数降不到和以下。可加性对交错结、适当（adequate）结、环面结等类别成立。（2）计算：Kalfagianni 与 Lee 用彩色 Jones 多项式定出了几大族非适当卫星结的交叉点数（Adv. Math. 2023）；素纽结已列表到 20 个交叉。平凡结判定（交叉点数是否为 0）是其中最简单的情形：是否有多项式时间算法仍不知道，Lackenby 2021 年宣布了拟多项式时间算法；原文举的例子（判断 30 个交叉的图是不是平凡结）如今在实践中通常不难：Burton 与 Özlen 2012 年给出结论总是确定、实验上呈多项式时间的算法，并说平凡结一般用快速化简就能认出。相关的纽结分解算法（He、Sedgwick、Spreer 2025 年的预印本）已在最多 152 个交叉的合成纽结上跑通。",
+  "subproblems": [
+    {
+      "name": "交叉点数在连通和下的可加性",
+      "statement": "对任意两个纽结 K₁、K₂，是否总有 c(K₁#K₂)=c(K₁)+c(K₂)？（≤ 是显然的，问题在于能否更小。）",
+      "posed": "至今, 数学家们不能证明, 也不能给出反例.",
+      "status": "claimed",
+      "progress": "Kawauchi 2026 年 8 月的预印本声称对任意纽结和链环证明等式成立：先证明链环的交叉点数等于它在四维球面里的旋转环面链环的「弦指数」，再用后者推出可加性。单一作者，未见评审发表，未查到别人确认。2026 年 7 月底修订的 Qiu–Wang 论文仍称未解决，它们证明的一般下界是 c(K)>(c(K₁)+…+c(Kₙ))/16。"
+    },
+    {
+      "name": "实用地计算任意纽结的交叉点数",
+      "statement": "任给一个纽结，用实用的办法确定它所有纽结图中最小的交叉点数。已知有算法，但不实用；原文没有给出算到什么程度才算实用。",
+      "posed": "但是那些方法实用性不强",
+      "status": "open_direction",
+      "progress": "没有查到对任意纽结高效计算交叉点数的算法。能精确定出交叉点数的族扩大了（适当结的卫星结等），平凡结判定的软件和复杂度理论进步明显，是否有多项式时间算法仍不知道。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2608.13789",
+      "title": "Kawauchi: The crossing numbers of knots and links via 4D topology (arXiv:2608.13789v1)",
+      "year": 2026,
+      "quote": "Let k1 #k2 be a connected sum of any knots or links ki (i = 1, 2). Then the identity c(k1 #k2 ) = c(k1 ) + c(k2 ) holds.",
+      "supports": "一手来源：可加性的完整证明声称（定理 1.4）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.10467",
+      "title": "Qiu, Wang: A lower bound of the crossing number of composite knots (arXiv:2407.10467v2，2026-07-31)",
+      "year": 2026,
+      "quote": "As a famous old question in knot theory, whether c(K1 #K2 ) = c(K1 ) + c(K2 ) is still unsolved.",
+      "supports": "声称贴出前两周修订的专门论文仍称未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.10467",
+      "title": "Qiu, Wang（同上）",
+      "year": 2026,
+      "quote": "The result improves a well-known lower bound of c(K) given by Lackenby.",
+      "supports": "一般下界的改进（系数 1/16）。"
+    },
+    {
+      "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+      "title": "K3: A New Problem List in Low-Dimensional Topology（Baykur、Kirby、Ruberman 主编，美国数学会，作者预印版），问题 1.1",
+      "year": 2026,
+      "quote": "Is the crossing number additive under connected sum",
+      "supports": "2026 年 4 月的领域问题集把可加性列为第一个未解决问题，评注里一般情形只有 Lackenby 的 1/152（早于 Kawauchi 的声称）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.10467",
+      "title": "Qiu, Wang（同上，引言）",
+      "year": 2026,
+      "quote": "At present, we know that it is true for some special classes of knots, including the alternating knots",
+      "supports": "可加性已知成立的类别（后文接着列适当结和零亏量结，后者含环面结）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0805.4706",
+      "title": "Lackenby: The crossing number of composite knots (arXiv:0805.4706)",
+      "year": 2008,
+      "quote": "We prove that c(K#K') is at most c(K) + c(K') and at least (c(K) + c(K'))/152.",
+      "supports": "成书时的基线，即原文文献 [8]。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.18016",
+      "title": "Weinstein: Additivity of Crossing Number via Restricted Reidemeister Moves (arXiv:2511.18016)",
+      "year": 2025,
+      "quote": "It is a long-standing open question whether the minimal crossing number of a composite knot is equal to the sum of the minimal crossing numbers of its factors.",
+      "supports": "2025 年 11 月仍称公开；该文给出受限移动下的结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.18016",
+      "title": "Weinstein（同上，摘要）",
+      "year": 2025,
+      "quote": "using those moves, then the crossing number of $K$ is at least $c(K_0)+c(K_1)$",
+      "supports": "受限移动下交叉数不小于两者之和。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.12391",
+      "title": "Kalfagianni, Lee: Jones diameter and crossing number of knots (arXiv:2108.12391；Adv. Math. 2023)",
+      "year": 2021,
+      "quote": "As an application of our result we determine the crossing numbers of broad families of non-adequate prime satellite knots.",
+      "supports": "能精确定出交叉点数的纽结族扩大。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.08508",
+      "title": "He, Lunel: Hard knot diagrams and hard triangulations (arXiv:2612.08508)",
+      "year": 2026,
+      "quote": "the tabulation of prime knots up to 20 crossings",
+      "supports": "素纽结列表已到 20 个交叉。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.03942",
+      "title": "He, Sedgwick, Spreer: A Practical Algorithm for Knot Factorisation (arXiv:2504.03942)",
+      "year": 2025,
+      "quote": "Lackenby has announced a quasipolynomial-time algorithm [26]. It remains unknown whether there is a (deterministic) polynomial-time algorithm for Unknot Recognition.",
+      "supports": "平凡结判定的复杂度现状。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2504.03942",
+      "title": "He, Sedgwick, Spreer（同上）",
+      "year": 2025,
+      "quote": "composite knots constructed by summing up to 8 knots sampled from the census (hence, knots with up to 152 crossings)",
+      "supports": "相邻任务（把纽结分解成素纽结）的实用算法已处理的规模；不是平凡结判定，也不是计算交叉点数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1211.1079",
+      "title": "Burton, Özlen: A fast branching algorithm for unknot recognition with experimental polynomial-time behaviour (arXiv:1211.1079)",
+      "year": 2012,
+      "quote": "In practice, trivial knots (which can be untangled) are typically easy to identify using fast simplifica- tion techniques",
+      "supports": "原文举例的平凡结判定在实践中通常不难；该文给出总能得出结论的算法。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: crossing number composite knots；additivity crossing number connected sum、crossing number additive、computing crossing number knots、crossing number connected sum（math.GT，按日期）；crossing number knot NP-hard（0 条）；crossing number additivity Kawauchi；unknot polynomial time；de Paiva Liu unknot；Jones diameter crossing number",
+    "lit.py wiki: Crossing number (knot theory)",
+    "lit.py search: Jones diameter and crossing number of knots（退到 Crossref）",
+    "tinyfish（2024-06-01 之后）: crossing number of knots additive under connected sum proved OR counterexample 2025 2026",
+    "tinyfish（research_paper，2022 年起）: additivity of crossing number under connected sum knots conjecture",
+    "tinyfish（2020 年起）: computational complexity of determining crossing number, unknot recognition quasi-polynomial",
+    "tinyfish（2026-08-01 之后）: Kawauchi crossing numbers via 4D topology error OR gap OR still open",
+    "tinyfish（research_paper，2019 年起）: computing the crossing number of a knot no efficient algorithm known",
+    "lit.py fetch: K3 低维拓扑问题集（查 math-104 时找到，回头补入本条）"
+  ],
+  "notes": "可加性记 claimed 占门槛 (a)：具名作者不带保留地断言已证，稿件贴出四个多月，不属于「近几周」。全文 11 页翻过，决定性的定理 1.2、1.4 写了论证，不是只有断言，但几步写得很简略；我没有判断它对不对。它引同一作者 2024 年用类似四维方法处理三维庞加莱猜想的文章作为同类方法。把握记中而不是高，是因为这份声称还没有任何第三方反应。\n整篇按固定规则取：一条 claimed、一条 open_direction，记 unsolved；没有已确认闭合的子问题。计算一条记 open_direction，因为「实用」没有给出完成标准；若记 unsolved，整篇不变。\n原文「给定一个 30 交叉点的纽结图判断它是否是平凡结，现在的计算机都不能胜任」是用来说明算法不实用的例子，按规程写进 frontier 当里程碑，没有单列成已解决的子问题；若单列，整篇会变成部分解决。这句话在成书时是否属实也可疑：Burton 与 Özlen 2012 年的论文说平凡结实践中通常很容易用快速化简认出（arXiv:1211.1079），难的是证明非平凡。\n基线：没有查到成书前对可加性的证明或反例。Lackenby 的论文 2008 年 5 月贴出、2009 年底正式发表（J. Topology 2），原文已引。\n注意不要与 math-104 混淆：2025 年被反例否定的是解结数的可加性，不是交叉点数。de Paiva 2026 年 12 月的预印本只是把平凡结的多项式时间判定等价地改写成一个分类问题，没有解决它。Lackenby 的拟多项式时间算法只查到讲座稿和别人的转述，没有查到论文。"
+}

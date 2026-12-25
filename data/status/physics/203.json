@@ -1,0 +1,135 @@
+{
+  "id": "physics-203",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文讲的是怎样造出一台真正能用的通用量子计算机：物理系统要同时满足七条基本条件（可扩展、可初始化、相干时间够长、门操作通用、可测量，再加量子比特与光子互换、在异地之间传送）。原文没有说要扩展到多大才算数，称它是「长远的目标」，所以记开放方向；事情本身还没有做成。成书后各条都有了实验，难的是「可扩展」和其余各条同时成立。已有 98 比特、门误差很低的离子阱处理器，也有实验在 448 个原子上运行几十个受保护的逻辑量子比特；2026 年的专家报告仍把大规模、完全容错的量子计算机列为长期目标，并说通向规模化的最佳路线还没有定下来。",
+  "subproblems": [
+    {
+      "name": "造出同时满足 DiVincenzo 七条判据、可扩展的量子计算系统",
+      "statement": "找到一种物理系统，既能扩展到有用的规模，又同时满足初始化、相干性、通用门、测量以及飞行量子比特转换与传送的条件。",
+      "posed": "就现在的科学和技术发展水平而言,还很难制备出能同时满足上述基本条件的物理系统。",
+      "status": "open_direction",
+      "progress": "各条分别有了大进展，合在一起还没有做到。超导：2024 年的实验做到低于门限的表面码纠错，距离 7 的逻辑量子比特寿命是最好物理量子比特的 2.4 倍。离子阱：98 比特、任意两比特可直接作用的 Helios 处理器，两比特门误差约万分之八；2024 年有实验用光链路把相距约 2 米的两个离子阱模块连起来，把受控门确定性地传送过去，对应判据 6、7，但保真度只有 86%。中性原子：2025 年用最多 448 个原子演示了通用容错架构的各个关键部件；另有实验囚禁 6100 多个原子，相干时间 12.6 秒，但那是原子阵列，不是能运行通用线路的计算机。缺口是规模：2026 年的专家报告说大规模容错演示仍然遥不可及，最佳的扩展路线尚未确定。"
+    }
+  ],
+  "frontier": "（1）量子优越性：2019 年用 53 个超导量子比特完成随机线路抽样，原文没有问这件事。（2）纠错：2024 年低于门限的表面码；2026 年离子阱上的逻辑错误率比物理线路基线改善 11 到 800 倍。（3）规模与质量：98 比特离子阱处理器；6100 原子的光镊阵列。（4）通用容错的部件：2025 年中性原子实验。（5）分布式：两个离子阱模块的光链路。（6）没做完的：大规模、完全容错的机器，哪条硬件路线最合适也没有定论；2026 年维基百科的条目仍写量子计算机还不能用于实际应用。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2601.20247",
+      "title": "Palsberg et al.: Computer Science Challenges in Quantum Computing: Early Fault-Tolerance and Beyond (arXiv:2601.20247，专家报告)",
+      "year": 2026,
+      "quote": "Still, large-scale demonstrations of fault-tolerant quantum computation remain elusive as the best approaches leading to system scaling have yet to be defined.",
+      "supports": "2026 年：大规模容错演示还没做到，扩展的最佳路线未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.20247",
+      "title": "Palsberg et al.: Computer Science Challenges in Quantum Computing: Early Fault-Tolerance and Beyond",
+      "year": 2026,
+      "quote": "While large-scale, fully fault-tolerant quantum computers remain a long-term objective",
+      "supports": "大规模、完全容错的量子计算机仍是长期目标。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2601.20247",
+      "title": "Palsberg et al.: Computer Science Challenges in Quantum Computing: Early Fault-Tolerance and Beyond (arXiv:2601.20247，专家报告)",
+      "year": 2026,
+      "quote": "Every existing qubit platform has unique strengths, and no single quantum technology will likely dominate all aspects of quantum computing.",
+      "supports": "哪种物理体系胜出仍无定论。"
+    },
+    {
+      "url": "https://quantumworldcongress.com/news/john-preskill-says-quantum-computing-is-beginning-its-pivot-beyond-nisq",
+      "title": "Quantum World Congress: John Preskill Says Quantum Computing Is Beginning Its Pivot Beyond NISQ（演讲报道）",
+      "year": 2026,
+      "quote": "“Our field is in the early stages of a pivot from NISQ to fault-tolerant quantum computing,” Preskill told the Quantum World Congress 2026 audience.",
+      "supports": "2026 年专家判断：刚开始从含噪阶段转向容错阶段。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+      "title": "Wikipedia: Quantum computing",
+      "year": 2026,
+      "quote": "Quantum computers are not yet practical for real-world applications.",
+      "supports": "2026 年仍不能实用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.13687",
+      "title": "Acharya et al.: Quantum error correction below the surface code threshold (Nature 638, 920)",
+      "year": 2024,
+      "quote": "This logical memory is also beyond break-even, exceeding its best physical qubit's lifetime by a factor of 2.4 $\\pm$ 0.3.",
+      "supports": "超导：低于门限的纠错。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.20661",
+      "title": "Bluvstein et al.: Architectural mechanisms of a universal fault-tolerant quantum computer",
+      "year": 2025,
+      "quote": "Here we utilize reconfigurable arrays of up to 448 neutral atoms to implement all key elements of a universal, fault-tolerant quantum processing architecture and experimentally explore their underlying working mechanisms.",
+      "supports": "中性原子：演示通用容错架构的关键部件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.20661",
+      "title": "Bluvstein et al.: Architectural mechanisms of a universal fault-tolerant quantum computer",
+      "year": 2025,
+      "quote": "enabling deep-circuit protocols with dozens of logical qubits and hundreds of logical teleportations",
+      "supports": "几十个逻辑量子比特的深线路。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.05465",
+      "title": "Ransford et al.: Helios: A 98-qubit trapped-ion quantum computer",
+      "year": 2025,
+      "quote": "We report on Quantinuum Helios, a 98-qubit trapped-ion quantum processor based on the quantum charge-coupled device (QCCD) architecture.",
+      "supports": "离子阱：98 比特处理器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.05465",
+      "title": "Ransford et al.: Helios: A 98-qubit trapped-ion quantum computer",
+      "year": 2025,
+      "quote": "we achieve average infidelities of $2.5(1)\\times10^{-5}$ for single-qubit gates, $7.9(2)\\times10^{-4}$ for two-qubit gates",
+      "supports": "离子阱的门误差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.00835",
+      "title": "Main et al.: Distributed Quantum Computing across an Optical Network Link",
+      "year": 2024,
+      "quote": "By using heralded remote entanglement between the network qubits, we deterministically teleport a controlled-Z gate between two circuit qubits in separate modules, achieving 86% fidelity.",
+      "supports": "用光子连接两个离子阱模块，对应原文第 6、7 条判据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.12021",
+      "title": "Manetsch et al.: A tweezer array with 6100 highly coherent atomic qubits",
+      "year": 2025,
+      "quote": "we experimentally realize an array of optical tweezers trapping over 6,100 neutral atoms in around 12,000 sites",
+      "supports": "中性原子阵列的规模。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-10628-y",
+      "title": "Improved quantum processor logical error rates via correction and detection (Nature)",
+      "year": 2026,
+      "quote": "improvements in logical error rates ranging from 11× to 800× compared with several physical circuit baselines",
+      "supports": "2026 年离子阱上的逻辑错误率改善。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-019-1666-5",
+      "title": "Arute et al.: Quantum supremacy using a programmable superconducting processor (Nature 574, 505)",
+      "year": 2019,
+      "quote": "Here we report the use of a processor with programmable superconducting qubits2,3,4,5,6,7 to create quantum states on 53 qubits",
+      "supports": "2019 年的量子优越性实验。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DiVincenzo%27s_criteria",
+      "title": "Wikipedia: DiVincenzo's criteria",
+      "year": 2026,
+      "quote": "The first five conditions regard quantum computation itself. Two additional conditions regard implementing quantum communication",
+      "supports": "七条判据的含义，与原文所列一致。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起）: fault-tolerant quantum computer not yet realized scalable platforms comparison review 2026",
+    "tinyfish（research_paper，2026 年起）: logical qubits fault-tolerant universal gate set demonstration quantum processor milestone",
+    "tinyfish（research_paper，2021 年起）: DiVincenzo criteria satisfied all seven criteria platform flying qubits scalability",
+    "tinyfish（web，2026-05 以后）: 2026 experiment quantum computer dozens of logical qubits below break-even fault-tolerant",
+    "lit.py arxiv（按日期排序）: logical qubits fault-tolerant experiment；quantum computer logical qubits demonstration",
+    "lit.py wiki: DiVincenzo's criteria；Quantum computing；Timeline of quantum computing and communication",
+    "lit.py fetch: 2303.04061、2601.20247、2407.00835、2506.20661、2511.05465、2403.12021、1910.11333、2602.04831，Nature 2019、2026 两篇，Preskill 演讲报道"
+  ],
+  "notes": "判法：立一条子问题，用原文「还很难制备出能同时满足上述基本条件的物理系统」这一句。按「通用、可扩展的机器」判，不按「首次演示」判，依据是判据第 1 条「可扩展的……即物理可扩展性」和结束语「作为一个长远的目标，我们应该发展具有可扩展性的量子计算技术」。为什么记 open_direction 而不是 unsolved：原文虽然列出七条具名判据，但第 1 条「可扩展」没有数目，其余各条也没有指标，定不出哪一天算做完，结束语也称它是「长远的目标」，按规程从严。这是边界情形，所以可信度记中：若认为七条判据已算具体指标，这一条和整篇都是 unsolved；两种记法都表示没有做成。没有记 solved 或 partially_solved 的理由：2019 年的量子优越性、2024 年低于门限的纠错都不是原文提出的问题；七条判据在小规模上分别或部分满足，按规程「小规模或特例上演示过」只算进展。2023 年 Cheng 等的综述（Noisy intermediate-scale quantum computers）的检索摘录提到各平台 demonstrated the fulfillment of DiVincenzo criteria，只在检索摘录里见到，没读到上下文，没有作为证据；它说的是含噪中等规模机器。不单列的句子：「对何种物理体系最终有可能研制成功量子计算机尚未定论」是让步从句，同一个问题的另一面，现状写在进展里（2026 年仍无定论）；离子阱「主要困难是物理扩展问题」和传统光腔品质因子难以提高，是同一问题在各体系上的表现；「一旦研制成功，RSA 等都将被攻破」是预言。证据的局限：Preskill 的话来自会议方的演讲报道，不是本人论文；Main 等、Bluvstein 等只读到 arXiv 摘要；arXiv:1910.11333 新版摘要页只是补充材料说明，2019 年的结果改引 Nature 页面。"
+}

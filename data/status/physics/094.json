@@ -1,0 +1,124 @@
+{
+  "id": "physics-094",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：怎样由散射体外测到的声波直接反推它的内部结构，特别是把「真正的逆散射模型」从一维推广到实用的二维、三维。查到的进展没有达到「实用」：二维已有严格考虑多次散射、不用迭代的泛函算法，数值模拟中能重建强散射体，但读到的论文没有给出它在实测数据上稳定可用的结果；它不能直接推广到三维，三维算法仍要迭代，计算量大。地震勘探用的马琴科方法已推广到三维，但要先给平滑速度模型。实际应用主要靠迭代反演，超声全波形反演在三维脑成像的模拟上进展明显，临床采集条件和计算量仍是障碍。",
+  "subproblems": [
+    {
+      "name": "实用的二维、三维真正逆散射模型",
+      "statement": "原文：另一个思想是建立以散射体结构函数为表征量的真正逆散射模型，但这方面的研究只停留在一维；如何建立实用的二维、三维模型是声逆散射问题的关键。",
+      "posed": "但目前这方面的研究仅仅停留在一维情况，离实际应用相差甚远。如何建立实用的二维、三维模型，是声逆散射问题的关键所在。",
+      "status": "unsolved",
+      "progress": "有推广，没有达到实用。（1）泛函算法：俄罗斯学者把诺维科夫等人为量子散射建立的严格算法用于声学。二维算法只解线性方程，又严格计入多次散射；2022 年的数值比较表明，它对强散射体的重建优于迭代算法。但同一论文说，这类算法的多通道版本用于海洋层析时，在实验条件下并不总能达到所需精度；2024 年的论文说二维算法不能直接推广到三维，三维算法含非线性关系，要靠迭代，计算量大，并且假定能从四周照射和接收。（2）盖尔范德—列维坦—马琴科路线：2023 年的博士论文说，经由薛定谔方程的做法只限一维或横向分层介质；2023 年的综述另给出二维类比方程，算例把二维问题近似成有限个一维问题。（3）地震勘探的马琴科方法已推广到三维声学介质并有实测结果，但需要平滑的宏观速度模型作输入，取回的是地下格林函数。"
+    },
+    {
+      "name": "近似与迭代方法的适用范围和计算量",
+      "statement": "原文：建立在正散射模型上的近似方法，要么只适用于散射体尺寸较小或散射较弱的情况，要么计算量大甚至出现混沌，需要改进模型和重建算法。这是改进方向，没有给出完成指标。",
+      "posed": "但这些方法在应用中都存在严重问题，要么对散射体要求苛刻，仅适用于散射体尺寸较小或散射强度较弱的情况；要么计算量大，甚至出现混沌。",
+      "status": "open_direction",
+      "progress": "全波形反演从地球物理移植到医学超声：2020 年的论文用计算机模拟证明可以透过完整颅骨得到亚毫米分辨率的三维脑图像，并用离体颅骨和活体信号核对了穿透和信噪比。但 2025 年的论文仍说它在颅脑上受衰减、波型转换和无法全孔径采集的限制。用神经网络修正玻恩近似可以越出弱散射范围，代价是对训练数据分布敏感、可能产生虚假结构。"
+    }
+  ],
+  "frontier": "（1）直接反演：二维泛函算法在数值模拟中可重建强散射体（2022 年），三维算法可行但要迭代、计算量大，读到的结果以数值模拟为主（2024 年）；马琴科方法已从一维推广到三维声学、弹性和电磁介质，用于地震重定位和去除层间多次波。（2）迭代反演：三维超声全波形反演在模拟中可透过颅骨得到亚毫米分辨率的脑图像（2020 年），临床条件下仍受信号弱、孔径不全限制（2025 年）。（3）神经网络与波动方程结合，用来提速或补偿非线性；2026 年的论文说散射变强时玻恩反演的精度会变差，用神经网络求逆可能产生虚假结构。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2201.04542",
+      "title": "Shurup: Numerical comparison of iterative and functional-analytical algorithms for inverse acoustic scattering (arXiv:2201.04542)",
+      "year": 2022,
+      "quote": "advantages of the functional-analytical approach in recovering strong scatterers are demonstrated",
+      "supports": "二维数值模拟：泛函算法重建强散射体优于迭代算法。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.04542",
+      "title": "Shurup: Numerical comparison of iterative and functional-analytical algorithms for inverse acoustic scattering (arXiv:2201.04542)",
+      "year": 2022,
+      "quote": "for experimental conditions it is not always possible to obtain reconstruction results with the desired accuracy",
+      "supports": "泛函算法的多通道版本在实验条件下并不总能达到所需精度。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2822/1/012002/pdf",
+      "title": "Zotov, Dmitriev, Rumyantseva: Reconstruction of sound speed and absorption coefficient of soft biological tissues by ultrasound tomography (J. Phys.: Conf. Ser. 2822, 012002)",
+      "year": 2024,
+      "quote": "there is no direct generalization of the discussed two- dimensional functional algorithms to the three-dimensional case",
+      "supports": "二维严格算法不能直接推广到三维。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2822/1/012002/pdf",
+      "title": "Zotov, Dmitriev, Rumyantseva: Reconstruction of sound speed and absorption coefficient of soft biological tissues by ultrasound tomography (J. Phys.: Conf. Ser. 2822, 012002)",
+      "year": 2024,
+      "quote": "Computational costs are due to both the three-dimensionality of the problem and the need to involve iterations.",
+      "supports": "三维算法要迭代，计算量大。"
+    },
+    {
+      "url": "https://research-portal.uu.nl/ws/files/205254945/thesisandreastataris%20-%206548e4adb1074.pdf",
+      "title": "Tataris: Gelfand-Levitan-Marchenko and model order reduction methods in inverse scattering（乌得勒支大学博士论文）",
+      "year": 2023,
+      "quote": "Although this approach is known for a very long time, it is only limited to the 1D case. In higher dimensional media it is impossible to transform the Helmholtz equation to the Schrödinger equation.",
+      "supports": "经典直接反演路线只限一维。"
+    },
+    {
+      "url": "https://research-portal.uu.nl/ws/files/205254945/thesisandreastataris%20-%206548e4adb1074.pdf",
+      "title": "Tataris: Gelfand-Levitan-Marchenko and model order reduction methods in inverse scattering（乌得勒支大学博士论文）",
+      "year": 2023,
+      "quote": "the most significant limitation of GLM-like approaches for the Helmholtz equation is the difficulty of extending them in higher dimensional media",
+      "supports": "推广到二维、三维仍是最主要的困难。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.05214",
+      "title": "Oyekan: Marchenko Theory, Algorithms, and Applications: A Review (arXiv:2608.05214)",
+      "year": 2026,
+      "quote": "The method originates in one-dimensional quantum mechanical inverse scattering and has been generalised over the past two decades to three-dimensional acoustic media using acoustic reciprocity theorems",
+      "supports": "马琴科方法已推广到三维声学介质。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.05214",
+      "title": "Oyekan: Marchenko Theory, Algorithms, and Applications: A Review (arXiv:2608.05214)",
+      "year": 2026,
+      "quote": "The only model information it requires is a smooth macro-velocity model, used to estimate the direct-wave traveltime from the surface to a virtual point at depth.",
+      "supports": "它需要平滑速度模型作输入，取回的是格林函数。"
+    },
+    {
+      "url": "https://www.mdpi.com/2227-7390/11/21/4458",
+      "title": "Kabanikhin et al.: Spectral, Scattering and Dynamics: Gelfand–Levitan–Marchenko–Krein Equations (Mathematics 11, 4458)",
+      "year": 2023,
+      "quote": "The two-dimensional inverse problem is approximated via a finite system of one-dimensional inverse problems",
+      "supports": "二维算例把问题近似成有限个一维反问题。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060331/",
+      "title": "Guasch et al.: Full-waveform inversion imaging of the human brain (npj Digit. Med. 3, 28)",
+      "year": 2020,
+      "quote": "We use in silico simulations to demonstrate that full-waveform inversion, a computational technique originally developed in geophysics, is able to generate accurate three-dimensional images of the brain with sub-millimetre resolution.",
+      "supports": "迭代反演的里程碑：模拟中得到亚毫米分辨率三维脑图像。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.20029",
+      "title": "Chen et al.: BrainPuzzle: Hybrid Physics and Data-Driven Reconstruction for Transcranial Ultrasound Tomography (arXiv:2510.20029)",
+      "year": 2025,
+      "quote": "Traditional physics-based full-waveform inversion (FWI) is limited by weak signals caused by skull-induced attenuation, mode conversion, and phase aberration, as well as incomplete spatial coverage since full-aperture arrays are clinically impractical.",
+      "supports": "颅脑全波形反演在实际条件下的限制。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.32764",
+      "title": "Ma, Desai, Lahivaara, Monk: Born approximation guided neural networks for inverse scattering (arXiv:2610.32764)",
+      "year": 2026,
+      "quote": "Hallucinations and instability can occur when a neural network is used to compute this inverse",
+      "supports": "神经网络求逆可能产生虚假结构和不稳定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.32764",
+      "title": "Ma, Desai, Lahivaara, Monk: Born approximation guided neural networks for inverse scattering (arXiv:2610.32764)",
+      "year": 2026,
+      "quote": "we move out of the weak-scattering regime, the accuracy of the regularized inverse Born approximation deteriorates",
+      "supports": "散射变强时玻恩反演精度变差。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: Marchenko three-dimensional inverse scattering；Gelfand-Levitan 多维降阶模型（0 条）；acoustic inverse scattering review；ultrasound full-waveform inversion brain；ultrasound tomography breast（按日期）；Novikov 多通道声层析（0 条）；降阶模型波形反演（2022–2026）",
+    "tinyfish（research_paper）4 次: 多维 Gelfand-Levitan-Marchenko 直接反演 2018 年起；声逆散射与全波形反演综述 2024 年起；三维脑或乳腺全波形反演临床结果 2024 年起（几乎无结果）；诺维科夫泛函算法的二维、三维声层析 2009 年起",
+    "lit.py fetch: nature.com 上的 npj Digital Medicine 原文返回 503，改读 PMC 版；Shurup 2024 年综述 Acoustic Tomography of Natural Media（Springer）503，没读到"
+  ],
+  "notes": "第一条子问题的判据是「实用的二维、三维真正逆散射模型」有没有。「实用」没有数字指标，这是 confidence 记 medium 的原因。原文说「仅仅停留在一维」与文献不完全相符：二维泛函算法的数学基础在 1986、1992 年已有，三维算法的声学数值模拟 2008 年已发表（见 2024 年论文的文献表），都早于成书，所以不能算成书后的突破，也没有据此记部分解决；判的是「实用」这一步。支持泛函算法的论文都出自莫斯科大学同一组，没有找到组外综述说它已经实用。「马琴科方法不算原文所说的真正逆散射模型」是我的推断，理由是它要先给平滑速度模型、取回的是格林函数而不是散射体结构。博士论文说这条路线只限一维，2023 年的综述又列有多维类比，两者不矛盾：前者指经由薛定谔方程变换的做法。降阶模型波形反演（Borcea 等，2022–2026）只看了摘要，没有写进进展。第二条是方法改进方向，记 open_direction。原文「具有实际应用价值的声逆散射问题，至今尚无确切的物理和数学模型」是总述，由第一条承担；随后列的几个关键问题（区分正逆问题、建立模型、重建算法、辐射源与探测）是同一问题的各个步骤，没有单列。博士论文的引文取自大学成果库的 PDF 直链，成果页只有摘要、没有这两句；2024 年论文的引文取自期刊 PDF，文章页只读到摘要。没有找到 2024 年以后关于临床三维全波形反演的综述。"
+}

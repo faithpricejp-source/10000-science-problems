@@ -1,0 +1,120 @@
+{
+  "id": "physics-150",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "原文问两件事。一是找到一种新的办法来描述「拓扑量子相变」（没有对称性破缺、没有局域序参量的零温相变），既能说清相变的动力学行为，又能说清不同拓扑序之间的联系。成书后出现了几套有力的工具：纠缠序参量、弦序参量的标度，以及把对称性概念推广后的「广义朗道范式」，许多例子已能纳入；但专家 2025 年仍说，有强相互作用时理解有限，相变是否连续、由哪种场论描述、临界性质如何都还开放。二是在实验上获得非阿贝尔任意子。2022–2023 年在超导和离子阱量子处理器上制备出了这类态并演示了编织，但那是用几十个量子比特的线路搭出来的波函数；原文点名的 5/2 分数量子霍尔态等真实材料里，到 2026 年仍没有直接看到非阿贝尔编织。所以这一件记做成了一部分，整篇记部分解决。",
+  "subproblems": [
+    {
+      "name": "找到新的表征拓扑量子相变（和拓扑序之间关联）的方式",
+      "statement": "原文：用整数型拓扑指数表征拓扑序，无法反映相变的动力学行为，也无法反映不同拓扑有序相之间的关联；需要一种能像朗道理论里的序参量那样起作用的新表征方式。",
+      "posed": "但这种表征方式无法反映相变的动力学行为，也无法反映不同拓扑有序相之间的关联。要克服这种困难，需要找到一种新的表征拓扑量子相变的方式。",
+      "status": "unsolved",
+      "progress": "有了几种能用的表征，没有普遍成立的理论。Iqbal 与 Schuch（2021）用张量网络构造「纠缠序参量」，定量研究拓扑相变的临界行为；Xu、Pollmann、Knap（2024–2025）发现一种非局域弦序参量在临界点附近有普适标度。2022 年起的「广义朗道范式」把许多超出朗道理论的相和相变重新解释成广义对称性的破缺。Xie Chen 2025 年的展望文章认为它大大扩展了朗道范式的适用范围，同时说强相互作用下的理解仍然有限，相变是否必然连续、由什么场论描述、普适临界性质是什么都还开放。"
+    },
+    {
+      "name": "从实验上获得非阿贝尔任意子",
+      "statement": "原文：要实现拓扑量子计算，首先要从实验上获得非阿贝尔任意子（准粒子激发）；当时只有「可能具有」它的体系：5/2 或 12/5 分数量子霍尔态和自旋极化的 p_x+ip_y 超导涡旋态。",
+      "posed": "要实现拓扑量子计算，首先是要从实验上获得非阿贝尔任意子。目前已知的可能具有非阿贝尔任意子的物理系统包括填充因子为5/2或12/5的分数量子霍尔态",
+      "status": "partially_solved",
+      "progress": "做成的一半：非阿贝尔拓扑序的态和非阿贝尔编织已在量子处理器上演示。没做成的一半：原文点名的材料体系里还没有。量子处理器上：谷歌小组 2022 年在超导芯片上用推广的稳定子码制备并编织了投影型的伊辛任意子；Quantinuum 等 2023 年在离子阱处理器上用 27 个量子比特制备 D₄ 非阿贝尔拓扑序的基态波函数，作者称为首次明确实现。这些是用线路制备的小规模态。真实材料里：5/2 态的热霍尔电导测到半整数，被看作非阿贝尔任意子的迹象，但数值与理论预期的态对不上，2025–2026 年仍在找解释；石墨烯偶数分母态的干涉实验 2024 年起看到相干干涉和 e/4 准粒子的迹象，但主干涉信号没有显示非阿贝尔统计，2026 年 3 月的实验论文仍写非阿贝尔编织的直接观测「remains elusive」。"
+    }
+  ],
+  "frontier": "（1）表征：从「没有序参量」走到有纠缠序参量、弦序参量标度和广义对称性破缺等工具，一批例子（尤其是低维、可映射到熟知普适类的）已能描述；强相互作用下的一般理论仍缺。（2）非阿贝尔任意子：量子处理器上已制备并编织（超导 2022 年，离子阱 27 比特 2023 年）；分数量子霍尔体系有半整数热霍尔电导、e/4 电荷、可控局域任意子等间接或部分证据，2026 年已能分辨 e/2 准粒子绕 e/4 准粒子的 π/2 编织相位，但决定性的非阿贝尔编织还没有看到。2026 年 10 月还有理论计算认为，多数配对态里的准粒子会结合成阿贝尔的「分子」，把非阿贝尔统计遮住，只有宽量子阱的 1/2 态例外。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2511.19793",
+      "title": "Xie Chen: Essay: Generalized Landau Paradigm for Quantum Phases and Phase Transitions (arXiv:2511.19793；Phys. Rev. Lett. 2025)",
+      "year": 2025,
+      "quote": "In the presence of strong interactions, however, our understanding remains limited.",
+      "supports": "强相互作用下哪些相能以连续相变相接、普适特征是什么，理解仍有限。"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.19793",
+      "title": "Xie Chen: Essay: Generalized Landau Paradigm for Quantum Phases and Phase Transitions (arXiv:2511.19793；Phys. Rev. Lett. 2025)",
+      "year": 2025,
+      "quote": "Is the transition inherently continuous, or does it require extra symmetry to ensure its continuousness? What type of field theory describes the transition? What are the universal critical properties across the transition?",
+      "supports": "广义朗道范式下仍开放的问题：连续性、场论、临界性质。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.03045",
+      "title": "McGreevy: Generalized Symmetries in Condensed Matter（综述，arXiv:2204.03045）",
+      "year": 2022,
+      "quote": "Recent advances in our understanding of symmetry in quantum many-body systems offer the possibility of a generalized Landau paradigm that encompasses all equilibrium phases of matter.",
+      "supports": "广义朗道范式被提出作为统一框架，措辞是「有可能」。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.06611",
+      "title": "Iqbal, Schuch: Entanglement order parameters and critical behavior for topological phase transitions and beyond (Phys. Rev. X 11, 041014, 2021)",
+      "year": 2020,
+      "quote": "In this paper, we develop a unified framework based on variational iPEPS for the quantitative study of both topological and conventional phase transitions through entanglement order parameters.",
+      "supports": "用纠缠序参量定量研究拓扑相变的框架。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.00127",
+      "title": "Xu, Pollmann, Knap: Critical behavior of Fredenhagen-Marcu string order parameters at topological phase transitions (npj Quantum Inf. 11, 74, 2025)",
+      "year": 2024,
+      "quote": "In this work, we find that the FM string order parameter exhibits universal scaling behavior near critical points of",
+      "supports": "非局域弦序参量在拓扑相变临界点附近有普适标度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.10255",
+      "title": "Andersen, Lensky, Kechedzhi et al. (Google Quantum AI): Non-Abelian braiding of graph vertices in a superconducting processor (arXiv:2210.10255)",
+      "year": 2022,
+      "quote": "This allows us to experimentally verify the fusion rules of the anyons and braid them to realize their statistics.",
+      "supports": "超导量子处理器上制备并编织投影型伊辛任意子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.03766",
+      "title": "Iqbal, Tantivasadakarn, Verresen et al.: Non-Abelian Topological Order and Anyons on a Trapped-Ion Processor (Nature 626, 505, 2024)",
+      "year": 2023,
+      "quote": "we create the ground state wavefunction of $D_4$ TO on a kagome lattice of 27 qubits, with fidelity per site exceeding $98.4\\%$.",
+      "supports": "离子阱处理器上 27 比特的 D₄ 非阿贝尔拓扑序。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2603.11182",
+      "title": "Henzinger, Ehrets, Fushio, Dong et al.: Controlled localization of anyons in a graphene quantum Hall interferometer (arXiv:2603.11182)",
+      "year": 2026,
+      "quote": "observing unitary evolution from braiding non-abelian anyons remains elusive.",
+      "supports": "2026 年：分数量子霍尔体系里非阿贝尔编织仍未被观测到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.11162",
+      "title": "Kim, Shaer, Kumar, Ilin, Watanabe et al.: Selective braiding of different anyons in the even-denominator fractional quantum Hall effect (arXiv:2603.11162)",
+      "year": 2026,
+      "quote": "Our work addresses one of the two key challenges in observing non-Abelian braiding, which requires control of both localized and interfering anyon types.",
+      "supports": "2026 年：石墨烯偶数分母态里已能控制局域任意子，还差控制干涉的任意子类型这一步。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.19886",
+      "title": "Kim, Dev, Shaer et al.: Aharonov-Bohm Interference in Even-Denominator Fractional Quantum Hall States (arXiv:2412.19886；Nature 2026)",
+      "year": 2024,
+      "quote": "at which the interference does not carry signatures of non-Abelian statistics.",
+      "supports": "偶数分母态的主干涉信号没有显示非阿贝尔统计。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.07161",
+      "title": "Lotrič, Wang, Zaletel, Simon, Parameswaran: Majorana edge reconstruction and the ν=5/2 non-Abelian thermal Hall puzzle (PNAS 2026)",
+      "year": 2025,
+      "quote": "However, the experimentally observed value of $κ$ corresponds to the 'PH-Pfaffian' state, in tension with numerical studies which instead favor either the Pfaffian or the AntiPfaffian.",
+      "supports": "5/2 态的热霍尔测量与理论预期之间的矛盾仍在解释中。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.12645",
+      "title": "Gattu, Jain: Search for free non-Abelian anyons in paired composite-fermion states (arXiv:2610.12645)",
+      "year": 2026,
+      "quote": "find that their elementary QPs and QHs in general bind to form Abelian molecules, thus obscuring non-Abelian braid statistics.",
+      "supports": "2026 年 10 月的理论：多数候选态的准粒子会结合成阿贝尔分子。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起）: review non-Abelian anyons experimental status 5/2 fractional quantum Hall, topological superconductors, quantum processors",
+    "tinyfish（research_paper，2021 年起）: phase transitions between topological orders beyond Landau paradigm generalized symmetries",
+    "tinyfish（research_paper，2025 年起）: non-Abelian statistics even-denominator interferometer evidence not yet confirmed",
+    "lit.py arxiv --sort date: non-Abelian anyons 5/2 interferometry；non-Abelian even-denominator fractional quantum Hall braiding observation",
+    "lit.py arxiv: entanglement order parameters topological phase transitions；Topological characterization of quantum phase transitions in a spin-1/2 model；--id 2305.03766、2210.10255、2204.03045；lit.py wiki: Topological order",
+    "lit.py fetch: nature.com/articles/s41467-026-69659-8（整数量子霍尔态的半整数热导，503，没读到，没有引用）"
+  ],
+  "notes": "二审后改判（2026-12-25 晚）：非阿贝尔任意子一条由未解决改部分解决，整篇随之改部分解决。Gemini、Kimi 两家都把这一条判已解决、整篇部分解决（GPT 还没回）。做成的具名命题：在量子处理器上制备出非阿贝尔拓扑序的态并演示了非阿贝尔编织（Google 的预印本 2022 年、Quantinuum 的预印本 2023 年，记录的证据里引的是这两份；Kimi 说两篇分别于 2023、2024 年发表在 Nature，发表年份没有另核；两个独立小组、两种硬件）。没有记已解决的理由：原文点名的是 5/2、12/5 分数量子霍尔态和 p 波超导涡旋这类材料体系，目的是靠能隙保护做拓扑量子计算；处理器上的态没有哈密顿量能隙保护，材料体系里至今只有预印本级的证据（Kimi 举的 2026 年 8 月 ν=5/2 预印本 arXiv:2608.12897 没有回一手核）。成书前基线：2009 年以前没有任何体系演示过非阿贝尔编织（原文自己说「首先是要从实验上获得」）。Kimi 另举 Xu 等 2024 年 Nature Physics 的 Fibonacci 任意子实验，没有回一手核，没有列进证据。判法。第一条：是「找到新的表征方式」，有了工具但没有公认的一般理论，与 physics-141（拓扑量子相变的普适规律）的判定一致，记 unsolved。成书时基线：原文作者自己的小组 2006–2007 年已在一个自旋 1/2 模型里用非局域弦序参量刻画过拓扑量子相变（Feng、Zhang、Xiang，arXiv:cond-mat/0610626），拓扑纠缠熵也在成书前。第二条是原文说「首先是要」做到的任务，单列。原文要的是「准粒子激发」，点名的是材料体系，目的是靠整体拓扑性质抗局域扰动；所以按「在有能隙保护的物理体系里得到非阿贝尔准粒子」来判，不按「在量子处理器上制备出波函数」来判。处理器上的演示是几十个比特的小规模态，按规程「小规模演示过」只算进展，记 unsolved。这是本篇最可能有争议的一处：Iqbal 等人在 Nature 上称这是非阿贝尔拓扑序的首次明确实现，若二审认为原文只要求首次演示，这一条可改记 solved，整篇就成 partially_solved。没有单列的句子：量子临界物态「对于这一新物态的理解，将会丰富……」「或许能为人们解释……奇异金属态」是研究意义的展望，没有说成具体未决命题；「量子计算到目前为止还很难实现」是背景。12/5 态和 p+ip 超导涡旋近年的实验没有专门检索。"
+}

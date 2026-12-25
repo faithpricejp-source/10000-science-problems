@@ -1,0 +1,90 @@
+{
+  "id": "math-053",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：有限域 F_q 上的曲线，亏格趋于无穷时「点数除以亏格」的上极限 A(q)（现称 Ihara 常数）等于多少。q 是平方数时早已知道 A(q)=√q−1；q 是素数的奇数次方幂时，原文说确切值未知。到 2026 年 10 月仍然没有任何一个非平方数 q 的 A(q) 被定出来，最好的上界也还是 1983 年的 Drinfeld–Vladut 界 √q−1，成书后的进展都是把下界往上推。",
+  "posed": "剩下的问题是: 如果 $q = p^{2n+1}$, 其中 $p$ 为素数, 目前只知 Gilbert-Varshamov 界 $A(q) \\leqslant \\sqrt{q} - 1$, 不知 $A(q)$ 的确切值.",
+  "frontier": "上界没有动过，仍是 √q−1。下界的推进：（1）q=p^(2m+1)、m≥1（素数的三次以上奇次幂）：Bassa、Beelen、Garcia、Stichtenoth 2012 年用与 Drinfeld 模簇有关的递归函数域塔，给出 A(q) ≥ 2(p^(m+1)−1)/(p+1+ζ)，其中 ζ=(p−1)/(p^m−1)；p^5 及更高的奇次幂上比此前所有下界都有大幅改进，p^3 上与 Zink 1985 年的界相同。最小的未知非素数情形是 q=8，只知 3/2 ≤ A(8) ≤ √8−1≈1.828。（2）q 是素数：最难，主要还是靠原文提到的 Serre 类域塔方法。Duursma 和 Mak 2013 年给出 A(2)≥0.316999、A(3)≥0.492876；2026 年 10 月 Ma、Xing（邢朝平）、Xing 的预印本推到 A(2)≥0.317779、A(3)≥0.496074，并指出 2013 年论文里 A(3) 那一步有缺口。Drinfeld–Vladut 界在 q=2 时约为 0.414，在 q=3 时约为 0.732，差距仍大。2020 年 Bassa 和 Ritzenthaler 在素数域上造出显式的好的递归塔（2022 年综述说这是唯一已知的一例），但数值不如类域塔。原文末尾还提到构造达到 Weil 上界的极大曲线，说它是「感兴趣的问题」，没有给出判据；这方面仍在逐类找显式方程，2026 年 12 月有预印本宣布证明了关于极大曲线亏格的 Korchmáros–Torres 猜想。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2610.33649",
+      "title": "Ma, Xing, Xing: Zassenhaus Filtrations and Golod-Shafarevich Methods for Ihara Constants (arXiv:2610.33649v2)",
+      "year": 2026,
+      "quote": "For any non-square q, the exact value of A(q) is still unknown.",
+      "supports": "到 2026 年 10 月，任何非平方数 q 的 A(q) 确切值仍未知，即原文所问的情形全部开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.33649",
+      "title": "Ma, Xing, Xing: Zassenhaus Filtrations and Golod-Shafarevich Methods for Ihara Constants (arXiv:2610.33649v2)",
+      "year": 2026,
+      "quote": "The main open problem of determining its exact value and obtaining better bounds",
+      "supports": "确定 A(q) 的确切值仍是主要的公开问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.33649",
+      "title": "Ma, Xing, Xing: Zassenhaus Filtrations and Golod-Shafarevich Methods for Ihara Constants (arXiv:2610.33649v2)",
+      "year": 2026,
+      "quote": "Theorem 1.2. The Ihara constants A(2) and A(3) are lower bounded by A(2) ≥ 0.317779 · · · and A(3) ≥ 0.496074 · · · .",
+      "supports": "q=2、3 的最新下界（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.33649",
+      "title": "Ma, Xing, Xing: Zassenhaus Filtrations and Golod-Shafarevich Methods for Ihara Constants (arXiv:2610.33649v2)",
+      "year": 2026,
+      "quote": "In 2013, Duursma and Mak [10] summarized the Kuhnt’s idea and obtained the improved lower bounds A(2) ≥ 0.316999 · · · and A(3) ≥ 0.492876 · · · .",
+      "supports": "成书后、2026 年之前 q=2、3 的最好下界（Duursma–Mak 2013）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.33649",
+      "title": "Ma, Xing, Xing: Zassenhaus Filtrations and Golod-Shafarevich Methods for Ihara Constants (arXiv:2610.33649v2)",
+      "year": 2026,
+      "quote": "Moreover, we note a gap in [10, Proposition 5.6], which may lead to a smaller lower bound for A(3) than 0.492876 · · · .",
+      "supports": "2013 年 Duursma–Mak 的 A(3) 下界证明里被指出有缺口。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.03310",
+      "title": "Beelen: A survey on recursive towers and Ihara's constant (arXiv:2203.03310v1)",
+      "year": 2022,
+      "quote": "For all other values of q, the precise value of Ihara’s constant is not known to this date. The Drinfeld–Vladut bound is the best upper bound for A(q) currently known.",
+      "supports": "2022 年的专家综述：q 非平方数时确切值未知，Drinfeld–Vladut 界仍是最好的上界。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.03310",
+      "title": "Beelen: A survey on recursive towers and Ihara's constant (arXiv:2203.03310v1)",
+      "year": 2022,
+      "quote": "Zink’s bound A(8) ≥ 3/2 is currently the best known lower bound for A(8)",
+      "supports": "最小的未知非素数情形 q=8 的最好下界。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2203.03310",
+      "title": "Beelen: A survey on recursive towers and Ihara's constant (arXiv:2203.03310v1)",
+      "year": 2022,
+      "quote": "The tower is interesting on its own right, since it is the only known example of a recursive, good tower over a prime field.",
+      "supports": "素数域上唯一已知的好的递归塔（Bassa–Ritzenthaler 2020）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1202.5922",
+      "title": "Bassa, Beelen, Garcia, Stichtenoth: Towers of Function Fields over Non-prime Finite Fields (arXiv:1202.5922)",
+      "year": 2012,
+      "quote": "Thus we obtain a substantial improvement on all known lower bounds for Ihara's quantity $A(\\ell)$, for $\\ell = p^n$ with $p$ prime and $n>3$ odd.",
+      "supports": "成书后最大的一步：素数的五次以上奇次幂上，下界大幅改进。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02651",
+      "title": "Tafazolian: A proof of the Korchmáros–Torres conjecture on the genus of maximal curves (arXiv:2612.02651)",
+      "year": 2026,
+      "quote": "We prove the Korchmáros--Torres conjecture on the genus of maximal curves over finite fields.",
+      "supports": "极大曲线方面 2026 年的进展（预印本，未经评审）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序）: Ihara's constant；Ihara constant towers function fields；Drinfeld-Vladut bound；curves many rational points genus asymptotic finite fields——查 2024–2026 年进展",
+    "tinyfish（research_paper，2022 年起）: Ihara constant A(q) non-square q exact value unknown lower bound tower",
+    "tinyfish（2024 年起）: Ihara's quantity A(q) Drinfeld–Vladut bound attained non-square prime field 2025 2026 proof",
+    "lit.py arxiv: towers of function fields over non-prime finite fields；maximal curves finite field Hermitian（按日期排序）",
+    "lit.py fetch: arXiv PDF 2610.33649、2203.03310 全文；lit.py wiki: Drinfeld–Vladut bound（没有对应条目）"
+  ],
+  "notes": "按规程「界有改进但没有闭合任何一个陈述出来的问题」记 unsolved；没有哪个非平方数 q 的值成为定理，所以不算部分解决。没有查到声称定出某个非平方数 q 的 A(q) 的稿件。极大曲线那一段原文只说「也是信息应用领域中感兴趣的问题」，没有说哪件事还没做到，按规程不立子问题，进展写进 frontier。Drinfeld–Vladut 界在 q=2、3 的数值 0.414、0.732 是我用 √q−1 算的。A(p^3) 与 Zink 界相同是把公式代 m=1 算出的：2(p²−1)/(p+2)。"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "physics-219",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "posed": "因此，如何获得第一个测试标准是光电子器件测试中必须解决的问题。我们将这个问题称为“鸡和蛋”的问题。到现在为止，对这个问题还没有找到满意的答案。",
+  "summary": "原文问：测激光器、调制器要先有一个响应已知的光探测器，反过来测探测器又要先有响应已知的光源，那么第一个标准从哪里来。2021 年原文作者（通讯作者）与人合写的综述仍说，这个「不确定性问题」在多数光电器件测量中依然存在，可取的出路还是原文那条：把标准从光域转到电域。成书后出现了不需要外部光电标准的「自校准」测法，能在同一条链路里分别测出调制器和探测器的响应，但查到的都来自一个研究组，还没有看到别家综述或计量机构把它当作问题已解决。",
+  "frontier": "（1）电域标准这条路：美、英、德三国计量院用电光采样（用飞秒激光直接测电脉冲波形）做一级标准，校准一只光电二极管，再用它去校准光波元件分析仪，频率到 110 GHz；这条路线成书前就有，2012 年三家已把它做成对外的可溯源服务。中国计量科学研究院 2025 年仍在改进这种系统，称探测器带宽已超过 100 GHz、达到太赫兹量级。（2）绕开标准的路：电子科技大学小组 2017 年起提出外差频谱搬移、低速光子采样等自校准方法，靠选取特定的频率分量把另一只器件的响应消掉；2021 年在 50 GHz 以内分别测出一只调制器和一只探测器，与常规方法一致。（3）现状：2021 年的综述写明，完整校准仍至少需要一个「光电直通标准」，不确定性问题在多数测量中仍以不同形式存在。",
+  "evidence": [
+    {
+      "url": "https://opg.optica.org/abstract.cfm?uri=jlt-39-12-3687",
+      "title": "Zhang, Li, Chen, Zhang, Zhu: Accurate Calibration and Measurement of Optoelectronic Devices (J. Lightwave Technol. 39, 3687)",
+      "year": 2021,
+      "quote": "The indetermination problem still exists in most O/E and E/O device characterization, which appears in different forms for different measurement techniques.",
+      "supports": "原文作者为通讯作者的 2021 年综述：问题在多数测量中仍然存在。"
+    },
+    {
+      "url": "https://opg.optica.org/abstract.cfm?uri=jlt-39-12-3687",
+      "title": "Zhang, Li, Chen, Zhang, Zhu: Accurate Calibration and Measurement of Optoelectronic Devices (J. Lightwave Technol. 39, 3687)",
+      "year": 2021,
+      "quote": "full calibrated E/O or O/E measurement requires at least an optoelectronic thru standard for the conversion between optical and electrical domains",
+      "supports": "完整校准仍离不开至少一个光电标准。"
+    },
+    {
+      "url": "https://opg.optica.org/abstract.cfm?uri=jlt-39-12-3687",
+      "title": "Zhang, Li, Chen, Zhang, Zhu: Accurate Calibration and Measurement of Optoelectronic Devices (J. Lightwave Technol. 39, 3687)",
+      "year": 2021,
+      "quote": "Therefore, the calibration standard transfer from optical to electrical domain is a prominent approach to solve the indetermination problem.",
+      "supports": "推荐的出路与原文相同：把标准转到电域。"
+    },
+    {
+      "url": "https://www.nist.gov/document/06251033pdf",
+      "title": "Hale et al.: Traceability of High-Speed Electrical Waveforms at NIST, NPL, and PTB (CPEM 2012)",
+      "year": 2012,
+      "quote": "national metrology institutes of the United States of America, the United Kingdom, and Germany offer measurement services based on electro-optic sampling that can be used to establish a",
+      "supports": "三国计量院以电光采样提供可溯源的高速波形测量服务。"
+    },
+    {
+      "url": "https://www.researching.cn/ArticlePdf/m00098/2021/42/4/042303.pdf",
+      "title": "Wang, Zhang, Liu et al.: High-frequency characterization of high-speed modulators and photodetectors in a link with low-speed photonic sampling (J. Semicond. 42, 042303)",
+      "year": 2021,
+      "quote": "In the proof-of-concept experiment, a 96.9 MS/s MLLD is used for measuring a MZM and a PD within the frequency range up to 50 GHz.",
+      "supports": "自校准测法的原理演示：同一链路内分别测出调制器和探测器，到 50 GHz。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.678777/full",
+      "title": "Wang, Xu, He et al.: Self-Calibrated Measurement of Frequency Response for Broadband Photodetectors Based on Two-Tone Photonic Sampling (Front. Phys. 9, 678777)",
+      "year": 2021,
+      "quote": "However, the widely used electro-optical swept frequency method needs intense calibration to subtract the effect of the assisted modulator",
+      "supports": "当时通用的扫频法仍需额外校准辅助调制器。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2967/1/012021/pdf",
+      "title": "Chen, Zhao, Li et al.: Improvement Measurement of Photodetectors Response Characteristics Based on Electro-Optic Sampling (J. Phys. Conf. Ser. 2967, 012021)",
+      "year": 2025,
+      "quote": "Recently, working bandwidth of photodetectors has exceeded 100 gigahertz and reached terahertz level.",
+      "supports": "中国计量科学研究院 2025 年仍在改进电光采样系统；探测器带宽已超过 100 GHz。"
+    },
+    {
+      "url": "https://www.researching.cn/ArticlePdf/m00098/2021/42/4/042303.pdf",
+      "title": "Wang, Zhang, Liu et al. (J. Semicond. 42, 042303) 参考文献 [24]",
+      "year": 2021,
+      "quote": "spectrum mapping. J Lightwave Technol, 2017, 35(10), 1952",
+      "supports": "外差频谱搬移的自校准方法发表于 2017 年。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper）: electro-optic sampling traceable photodiode frequency response calibration primary standard photodetector 110 GHz national metrology comparison",
+    "tinyfish（research_paper）: self-calibrated measurement of high-speed photodetector electro-optic modulator frequency response without calibration standard Zhang Shangjian",
+    "tinyfish（research_paper）: photodiode frequency response electro-optic sampling NIST traceable magnitude and phase calibration lightwave component analyzer 2006 2008",
+    "tinyfish（research_paper，2024 年起）: calibration-free absolute frequency response photodetector modulator measurement 2024 2025 2026 self-calibrated（没有相关结果）",
+    "tinyfish（web）: Zhang Shangjian Zhu Ning Hua Accurate calibration and measurement of optoelectronic devices indetermination problem",
+    "lit.py search: indetermination problem optoelectronic device calibration standard；self-calibrated frequency response measurement high-speed photodetectors（两次都因 OpenAlex 限流退到 Crossref，无用）；lit.py arxiv: photodetector frequency response calibration、self-calibrated electro-optic modulator frequency response（无相关结果）",
+    "lit.py fetch: JLT 2021 摘要、NIST/NPL/PTB 2012、J. Semicond. 2021、Front. Phys. 2021、NIM 2025；Applied Optics 2025、JLT 2017（Optica 返回验证码页）、IEEE TIM 2025 11072195（只有页脚）、Springer 2026 专著章节（503）没读到"
+  ],
+  "notes": "判法：原文问的是第一个标准从哪里来，有没有满意的办法。判 unsolved 的主要依据是 2021 年综述，作者里有原文撰稿人祝宁华（资料称他是通讯作者，来自检索摘录），等于原作者自己说还没解决；这份综述只读到摘要。没有记 claimed 的理由：自校准论文说「不需要任何额外校准」，但同组同年参与写的综述没有说问题已解决，而且只做到 50 GHz 的原理演示，没有看到别的小组重复。成书时的基线：电光采样校准光电二极管在成书前就有（美国 NIST 2004 年技术报告 TN 1535 报到 110 GHz，见检索摘录；2009 年 10 月 IEEE TIM 论文也在用），所以 2012 年三国计量院的说明不算新突破；它给出的正是原文所说「把标准从光域转到电域」。若把「计量院已能溯源地校准第一只光电二极管」当作今天的通行答案，这一条会是 solved、整篇也变成已解决，但主要工作在成书前，且原文作者当时知道这类方法仍说不满意。原文另一句「对光电子器件而言，这个问题能否被解决，人们还没有十分清楚的认识」与上面是同一个问题，不单列。电子科技大学小组 2017 年的起点只据检索摘录和参考文献，没读到原文。归类：这一条不属于「今天已有通行答案、主要工作在成书前」那一类，因为 2021 年的综述明说问题在多数测量中仍然存在，没有通行答案。"
+}

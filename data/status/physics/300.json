@@ -1,0 +1,108 @@
+{
+  "id": "physics-300",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文说，非线性波遇到两种介质的界面时，什么时候反射、什么时候折射，还没有普遍规律；它问能否把这类问题归成若干普适类，并说明各类的规律、条件和机制。原文没有限定是哪些非线性波，定不出哪一天算做完，所以记研究方向；也没有查到把各种非线性波统一分类的结果。成书后的进展是按体系逐个得到的：光学克尔孤子、颗粒介质里的孤立波、受拓扑保护的孤立波各有自己的「斯涅尔定律」式的规律，振荡介质里的波能由色散关系和界面选择来预测。",
+  "subproblems": [
+    {
+      "name": "非线性波界面效应的普适类、规律和机制",
+      "statement": "原文：对非线性波界面效应还没有普遍性规律的认识；能否将非线性波界面问题归为若干具有共性的普适类，如能，描述各类的规律、出现条件、物理机制和定量关系。",
+      "posed": "至今，对非线性波界面效应还不存在普遍性规律的认识，如我们甚至还不能一般性的说明什么时候非线性波在界面上会或不会发生反射和折射(如何时仅有反射；仅有折射；二者都有；或二者都无等)，如会发生反射和折射它们又具有什么性质等",
+      "status": "open_direction",
+      "progress": "没有可判定的完成点。个别体系已有各自的规律：克尔介质中的亮、暗孤子（2010 年），颗粒介质中的孤立波（2013 年），受拓扑保护的孤立波（2020 年），振荡介质中的界面选择波（2008 年提出，2020 年用于非均匀介质）。没有查到把它们归成一套普适类的工作。"
+    }
+  ],
+  "frontier": "成书前已有的个别规律：1993 年实验证明化学波的折射服从斯涅尔定律，但反射不是镜面反射，只有一个等于临界角的反射角；2007、2008 年原文作者胡岗小组给出振荡介质中的非线性负折射和「界面选择波」；2008 年 Kominis 等给出晶格孤子在界面上反射、透射、俘获的条件。成书后：（1）光学：2010 年 Sánchez-Curto 等把暗孤子和亮孤子的折射规律合并成一条广义斯涅尔定律，限于克尔介质。（2）颗粒介质：2013 年 Tichler 等把孤立波当作准粒子，预言斜入射到界面后的折射角和反射角，在临界值以下成立一条用孤立波速度代替声速的斯涅尔定律。（3）受拓扑保护的孤立波：2020 年 Lizunova 与 Gamayun 对 φ⁴ 和正弦-戈登两个模型给出同一个末速度公式和完全反射的临界速度，这最接近原文说的「一类波共用一条规律、并说明何时只反射、何时只透射」，但前提是波形受拓扑保护。（4）振荡介质：2020 年 Huang 等用界面选择波理论预测了非均匀介质自发产生的波的频率和波数，同时说这方面的研究比均匀介质少得多。（5）时间界面：2026 年有论文把非线性反射、折射推广到相互作用突变的时间边界，结果依赖振幅。这些规律各有自己的适用模型，没有看到把它们归成一套普适类的工作。",
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.1526",
+      "title": "Zhabotinsky, Eager, Epstein: Refraction and reflection of chemical waves (Phys. Rev. Lett. 71, 1526)",
+      "year": 1993,
+      "quote": "The waves do not show specular reflection, but rather exhibit a single reflection angle, equal to the critical angle.",
+      "supports": "成书前基线：化学波的反射规律（前文说折射服从斯涅尔定律）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0701103",
+      "title": "Cao, Zhang, Hu: Negative refraction in nonlinear wave systems (EPL 79, 34002)",
+      "year": 2007,
+      "quote": "this phenomenon can be observed in wide range of oscillatory media under the Hopf bifurcation condition",
+      "supports": "成书前基线，原文文献 [6]：非线性负折射的条件（前一句主语是 negative refraction of nonlinear waves）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0806.3312",
+      "title": "Cui, Huang, Cao, Zhang, Hu: Novel interface-selected waves and their influences on wave competitions（后发表于 Phys. Rev. E 78, 026202）",
+      "year": 2008,
+      "quote": "The frequency and wave number of these interface-selected waves (ISWs) are predicted explicitly.",
+      "supports": "成书前基线：原文作者小组的界面选择波理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0810.1620",
+      "title": "Kominis, Hizanidis: Reflection, Transmission and Trapping Dynamics of Lattice Solitons at Interfaces",
+      "year": 2008,
+      "quote": "The global reflection, transmission and trapping characteristics are obtained in direct analogy to linear Snell's laws for homogeneous media.",
+      "supports": "成书前基线：晶格孤子这一类的界面规律。"
+    },
+    {
+      "url": "https://doi.org/10.1364/ol.35.001347",
+      "title": "Sánchez-Curto, Chamorro-Posada, McDonald: Dark solitons at nonlinear interfaces (Optics Letters 35, 1347)",
+      "year": 2010,
+      "quote": "A new law, governing refraction of black solitons, is combined with one describing bright soliton refraction to yield a generalized Snell's law whose validity is verified numerically.",
+      "supports": "克尔介质中亮、暗孤子的广义斯涅尔定律。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1303.5890",
+      "title": "Tichler et al.: Transmission and reflection of strongly nonlinear solitary waves at granular interfaces (Phys. Rev. Lett. 111, 048001, 2013；读的是 arXiv 版)",
+      "year": 2013,
+      "quote": "the angle of refraction and reflection of a solitary wave follows, below a critical value, an analogue of Snell's law in which the solitary wave speed replaces the speed of sound",
+      "supports": "颗粒介质中孤立波的界面规律及其适用范围。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2010.03385",
+      "title": "Lizunova, Gamayun: Solitary wave propagation in media with step-like inhomogeneities（预印本）",
+      "year": 2020,
+      "quote": "Due to topological protection, the solitary wave retains its form. This allows us to give model-independent predictions about its final velocity",
+      "supports": "受拓扑保护的孤立波有不依赖具体模型的规律。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2010.03385",
+      "title": "Lizunova, Gamayun: Solitary wave propagation in media with step-like inhomogeneities（预印本）",
+      "year": 2020,
+      "quote": "the wave is either elastically reflected from the boundary or completely transmitted",
+      "supports": "这一类波要么完全反射、要么完全透射，由初速度和参数比决定。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1367-2630/aba022",
+      "title": "Huang, Huang, Zhang, Cui: Waves induced by heterogeneity in oscillatory media (New Journal of Physics, 2020)",
+      "year": 2020,
+      "quote": "Various behaviours of nonlinear wave propagation and competition have been discussed and investigated extensively and meticulously, especially when the media are homogeneous. However, corresponding studies in heterogeneous media are much scarcer.",
+      "supports": "2020 年仍说非均匀介质中非线性波的研究少得多。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1367-2630/aba022",
+      "title": "Huang, Huang, Zhang, Cui: Waves induced by heterogeneity in oscillatory media (New Journal of Physics, 2020)",
+      "year": 2020,
+      "quote": "With the theory of interface-selected waves, we can theoretically predict the frequencies and wavenumbers under several conditions.",
+      "supports": "界面选择波理论的可预测范围是若干条件下。"
+    },
+    {
+      "url": "https://doi.org/10.1103/hn3c-ghrb",
+      "title": "Chen, Zhou, Luo: Reflection and refraction at nonlinear temporal boundaries in synthetic lattices (Phys. Rev. A, 2026)",
+      "year": 2026,
+      "quote": "Our results extend temporal reflection and refraction from dispersion-quenched linear systems to interaction-quenched nonlinear media",
+      "supports": "2026 年推广到非线性时间边界，仍是特定可解模型。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: nonlinear waves reflection refraction at interface general theory soliton nonlinear Snell's law review",
+    "tinyfish（research_paper，2009 年以前，查成书前基线）: chemical waves refraction reflection at interface reaction-diffusion Snell's law excitable media",
+    "tinyfish（research_paper，2006 年起，查原文作者小组）: Hu Gang interface-selected waves negative refraction nonlinear oscillatory media",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: nonlinear wave scattering at interface between two nonlinear media 2025 reflection transmission solitary waves universal",
+    "tinyfish（research_paper，2019 年起）: solitary wave or chemical wave at interface between dissimilar nonlinear media remains poorly understood no general theory",
+    "tinyfish（research_paper，2012 年起）: Waves spontaneously generated by heterogeneity in oscillatory media 及后续",
+    "lit.py arxiv: refraction chemical waves；nonlinear waves interface reflection transmission；soliton interface transmission reflection；nonlinear Snell's law；solitary waves granular interface；solitonic dispersive hydrodynamics；dispersive shock interface",
+    "lit.py search: nonlinear waves at interfaces reflection refraction review（2019 年起）；Dark solitons at nonlinear interfaces；Waves spontaneously generated by heterogeneity"
+  ],
+  "notes": "判法：原文问「能否将非线性波界面问题归为若干具有共性的普适类」，但没有限定是哪些非线性波、哪些介质，不先挑定范围就写不出「哪一天算归类完成」，所以记研究方向，与同卷 physics-270（把求解技巧推广到更广泛的模型）、physics-297（没有系统的图像和范式）同口径。最容易被反对的一点：它是「能否」式的是非问，也可以记 question / unsolved；两种记法都表示没有解决。按「首次演示」读，拓扑孤立波和克尔孤子已各成一类，可以主张部分解决；这里按原文「普遍性规律」「一般性的说明」读，要的是覆盖各种非线性波的分类，单个体系的规律只算进展，何况这类单体系规律成书前就有。没有拆子问题：「甚至还不能一般性的说明什么时候……发生反射和折射」是没有普适规律的表现，和「能否归为普适类」是同一个问题；「描述这些普适类的规律」「揭示物理机制和定量关系」以前一问成立为前提。开头说的非线性负波和负折射是背景，原文自己说已经发现。成书前基线：化学波折射反射的实验（1993）、胡岗小组 2007 年和 2008 年两篇、晶格孤子（2008 年 10 月）都早于 2009 年 5 月；原文作者知道前几项仍说没有普遍规律。「没有查到统一分类的工作」是检索的结果，不是综述的结论：没有找到一篇近年综述直接说这个问题仍开放，所以置信度记中等。Huang 等 2020 年论文的末位作者 Xiaohua Cui 是原文作者胡岗小组 2008 年论文的第一作者，不算独立评价。Lizunova、Gamayun 一文读的是 ar5iv 上的预印本，没有查正式出版信息。相邻但没有当作答案的工作：Maiden 等 2018 年（PRL）的孤子-平均流理论给出孤子被流体动力学状态俘获或透过的普适判据，讲的是同一介质中的平滑膨胀波和色散激波，不是两种介质的界面。来源问题：nature.com 上 Cui 等 2016 年论文返回 503，只见 Crossref 摘要，没有引用；若干论文只读了摘要（2010 年光学快报、2020 年 NJP、2026 年 PRA）。"
+}

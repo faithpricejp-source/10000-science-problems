@@ -1,0 +1,127 @@
+{
+  "id": "physics-272",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问夸克和胶子怎样构成质子、中子，说至今没有定论，并举出一个有争议的线索：有实验说质子的奇异磁矩为正，但可靠性受到质疑。成书后，总的问题仍没有定论，质子的自旋、质量从何而来仍是建造中的电子—离子对撞机要回答的问题。那条线索没有得到支持：2011 年起，实验数据合起来与「奇异夸克没有贡献」相容；格点计算给出的奇异磁矩很小，而且是负的。但实验本身的误差仍大，还不能独立定出符号。",
+  "subproblems": [
+    {
+      "name": "夸克和胶子怎样构成核子（总的结构图像）",
+      "statement": "原文：至今为止，关于夸克和胶子是如何构成核子的仍没有定论。原文没有说描述到什么程度才算有定论。",
+      "posed": "至今为止，关于夸克和胶子是如何构成核子的仍没有定论。",
+      "status": "open_direction",
+      "progress": "仍没有完整图像，但能算和能测的多了很多。格点计算已能把核子的动量和自旋分摊到各种夸克和胶子上，2025 年的会议综述给出的初步结果是胶子约占 45%。2021 年 SeaQuest 实验在很宽的动量范围内测到反下夸克多于反上夸克，重新引起对几种机制的兴趣，但还没有分出是哪一种。综述把自旋结构、质量来源仍列为要靠电子—离子对撞机回答的基本问题。"
+    },
+    {
+      "name": "质子奇异磁矩为正、奇异电形状因子为负的实验迹象是否可靠",
+      "statement": "原文：最近的电弱相干实验声称观测到质子的奇异磁矩为正、奇异电形状因子为负的迹象，与五夸克成分的夸克对图像预期一致，但其可靠性仍受到置疑。",
+      "posed": "这些实验结果与五夸克成分的夸克对图象预期的相一致，但其可靠性仍受到置疑[4]。",
+      "status": "unsolved",
+      "progress": "这一迹象没有被后来的数据支持，但符号还没有由实验定下来。HAPPEX 实验 2011 年报告，世界数据合起来与零相容，奇异夸克的贡献不超过质子形状因子的百分之几。2014 年一项对全部数据的统计分析反而偏向磁的为负、电的为正，与原文所说的迹象相反。两家小组的格点计算（一家 2015 年，另一家 2020、2026 年）都得到显著不为零、数值很小的结果，2026 年给出奇异磁矩约 −0.018；同一篇论文也写明，多个实验不排除磁矩为零，实验误差很大。"
+    }
+  ],
+  "frontier": "（1）奇异形状因子，实验：G0 前向实验（2005 年）报告不为零；G0 后向实验（2010 年发表）把贡献限制在 10% 以内；HAPPEX（2011 年）在 Q²=0.624 GeV² 测得的组合与零相容，并说世界数据整体与零相容。（2）奇异形状因子，格点计算：2015 年 Green 等首次得到显著不为零的结果；2020 年 Alexandrou 等得奇异磁矩 −0.017(4)；2026 年取连续极限后约 −0.018。（3）反夸克不对称：SeaQuest（2021 年）在宽动量范围确认反下夸克多于反上夸克，起因仍有几种候选机制。（4）质子自旋和动量的分解：2025 年的格点综述给出初步结果，胶子约占 45%。（5）没有定论的：核子的整体图像、自旋和质量的来源，有待电子—离子对撞机。",
+  "evidence": [
+    {
+      "url": "https://pos.sissa.it/518/001/pdf",
+      "title": "Alexandrou: Hadron Structure from lattice QCD in the context of the Electron-Ion Collider (PoS LATTICE2025, 001)",
+      "year": 2025,
+      "quote": "These measurements are central to addressing fundamental questions in QCD, such as the spin structure of the proton, the origin of its mass, and its mechanical properties.",
+      "supports": "质子的自旋结构、质量来源仍是待回答的基本问题。"
+    },
+    {
+      "url": "https://pos.sissa.it/518/001/pdf",
+      "title": "Alexandrou: Hadron Structure from lattice QCD in the context of the Electron-Ion Collider (PoS LATTICE2025, 001)",
+      "year": 2025,
+      "quote": "Gluons contribute about 45% to the total momentum and spin sums with the up-quark being the other main contributor.",
+      "supports": "格点计算对核子动量和自旋的分解（初步结果）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2103.04024",
+      "title": "SeaQuest 合作组 (Dove et al.): The Asymmetry of Antimatter in the Proton (Nature 590, 561)，ar5iv 版",
+      "year": 2021,
+      "quote": "we still have an incomplete theoretical and experimental understanding of how these particles and their dynamics give rise to the quantum bound state of the proton",
+      "supports": "2021 年实验组明说：夸克和胶子怎样形成质子，理解仍不完整。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.04024",
+      "title": "SeaQuest 合作组 (Dove et al.): The Asymmetry of Antimatter in the Proton (Nature 590, 561)，摘要",
+      "year": 2021,
+      "quote": "These results revive interest in several proposed mechanisms as the origin of this antimatter asymmetry in the proton that had been disfavored by the previous results and point to the future measurements that can distinguish between these mechanisms.",
+      "supports": "反夸克不对称的起因仍有几种候选机制，尚未区分。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-ex/0506021",
+      "title": "G0 合作组: Strange Quark Contributions to Parity-Violating Asymmetries in the Forward G0 Electron-Proton Scattering Experiment (Phys. Rev. Lett. 95, 092001)",
+      "year": 2005,
+      "quote": "The results indicate non-zero, Q^2 dependent, strange quark contributions",
+      "supports": "成书时的基线：原文参考文献 [2] 报告的迹象。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0909.5107",
+      "title": "G0 合作组: Strange Quark Contributions to Parity-Violating Asymmetries in the Backward Angle G0 Electron Scattering Experiment (Phys. Rev. Lett. 104, 012001, 2010)",
+      "year": 2009,
+      "quote": "The results indicate strange quark contributions of < 10% of the charge and magnetic nucleon form factors at these four-momentum transfers.",
+      "supports": "G0 后向实验：贡献小于 10%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1107.0913",
+      "title": "HAPPEX 合作组: New Precision Limit on the Strange Vector Form Factors of the Proton",
+      "year": 2011,
+      "quote": "the world data on strange contributions to nucleon form factors are seen to be consistent with zero and not more than a few percent of the proton form factors",
+      "supports": "世界数据与零相容，不支持显著的奇异贡献。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1403.5119",
+      "title": "González-Jiménez, Caballero, Donnelly: Global analysis of parity-violating asymmetry data for elastic electron scattering (Phys. Rev. D 90, 033002)",
+      "year": 2014,
+      "quote": "our estimates appear to favor non-zero vector strangeness, specifically, positive (negative) values for the electric (magnetic) strange form factors",
+      "supports": "另一项全局分析偏向电正磁负，与原文所说的迹象相反。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1505.01803",
+      "title": "Green, Meinel, Engelhardt, Krieg, Laeuchli et al.: High-precision calculation of the strange nucleon electromagnetic form factors (Phys. Rev. D 92, 031501)",
+      "year": 2015,
+      "quote": "For the first time, both $G_E^s$ and $G_M^s$ are shown to be nonzero with high significance.",
+      "supports": "另一小组的格点计算：两种形状因子都不为零。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.10744",
+      "title": "Alexandrou, Bacchio, Constantinou, Finkenrath, Hadjiyiannakou et al.: Nucleon strange electromagnetic form factors (Phys. Rev. D 101, 031501, 2020)",
+      "year": 2019,
+      "quote": "We obtain for the strange magnetic moment $μ^s=-0.017(4)$",
+      "supports": "格点计算：奇异磁矩小而为负。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2603.26591",
+      "title": "Alexandrou, Bacchio, Bode, Finkenrath, Herten et al.: Nucleon strange electromagnetic form factors from Nf=2+1+1 lattice QCD（ar5iv 版）",
+      "year": 2026,
+      "quote": "do not exclude a zero value for the strange magnetic moment",
+      "supports": "到 2026 年，实验仍不排除奇异磁矩为零，即实验没有定出符号。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2603.26591",
+      "title": "Alexandrou, Bacchio, Bode, Finkenrath, Herten et al.: Nucleon strange electromagnetic form factors from Nf=2+1+1 lattice QCD（ar5iv 版）",
+      "year": 2026,
+      "quote": "the uncertainty associated with these measurements is indeed very large owing to the indirect measurement through the asymmetry cross section",
+      "supports": "实验误差仍很大。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2603.26591",
+      "title": "Alexandrou, Bacchio, Bode, Finkenrath, Herten et al.: Nucleon strange electromagnetic form factors from Nf=2+1+1 lattice QCD（ar5iv 版）",
+      "year": 2026,
+      "quote": "\\displaystyle\\mu^{s}=-0.01792(195)(18)",
+      "supports": "2026 年格点计算的奇异磁矩约 −0.018（−0.01792）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Proton spin crisis",
+    "lit.py arxiv --id: 1505.01803、1909.10744、2603.26591、nucl-ex/0506021、0909.5107、1107.0913、1403.5119、2103.04024、2009.01291、2409.18407",
+    "lit.py arxiv: strange quark contributions parity-violating asymmetries backward angle G0；strange quark vector form factors proton HAPPEX 0.62；strange form factors global analysis parity violating；proton spin decomposition review 2025；nucleon spin mass puzzle status review",
+    "tinyfish（research_paper）: strange electromagnetic form factors proton … review consistent with zero（2015 年起）；Maas Paschke Strange nucleon form-factors review；how quarks and gluons make up the proton open questions review 2025（2024 年起，查最新进展）；SeaQuest dbar ubar … review（返回 0 条）",
+    "lit.py fetch: MDPI Symmetry 17, 512（Thomas 2025 年综述）、PoS LATTICE2025 001、ar5iv 2103.04024 与 2603.26591",
+    "lit.py wiki --lang zh: 质子自旋危机"
+  ],
+  "notes": "拿不准的是第二条。原文问的是一组实验迹象可不可靠；若把「没有得到后来数据支持」当作答案，这条可以记 solved，整篇会变成 partially_solved。这里记 unsolved，理由有三：实验是零结果，只是把界压低；2026 年的论文仍说实验不排除零、误差很大；符号目前靠格点计算给出，没有读到实验方面的综述把负号当既成事实（Maas 与 Paschke 2017 年综述没有检索到，Souder 与 Paschke 2016 年综述在 Springer 返回 503，没读到）。支持另一种读法的来源：Thomas 2025 年综述（MDPI Symmetry 17, 512）说早年的理论预言与后来的实验「excellent agreement」，但作者就是这些预言的提出者。第二条单列，是因为原文明说「可靠性仍受到置疑」，有具体对象；它也可以看作总问题的一个例子，不单列则整篇会变成 direction / open_direction。第一条记 open_direction：没有说做到什么算有定论（physics-271 第二条同样写「没有定论」却记 unsolved，因为中子星物态是具体、可测的对象）。成书时的基线：Mainz 的 A4 实验 2009 年 3 月贴出的后向测量（arXiv:0903.2733）在 Q²=0.22 GeV² 得到磁的 −0.14、电的 0.050，误差内与零相容，与成书差不多同时；G0 后向结果 2009 年 9 月贴出，在成书之后。介子云与五夸克两种图像哪个对，原文没有说成单独的待答问题，并入总问题；反夸克不对称的起因写进进展。奇异夸克与反夸克的分布不对称是下一篇 physics-273 的题目，两篇不是重复。"
+}

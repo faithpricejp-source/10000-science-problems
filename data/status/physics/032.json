@@ -1,0 +1,112 @@
+{
+  "id": "physics-032",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "玻恩-奥本海默近似把分子里电子的运动和原子核的运动分开处理，是分子物理和化学计算的基础，但在光化学、电荷转移、表面反应等过程里会失效。原文综述的是「失效时怎么办」这个研究方向，没有提出可判定完成的具体问题，只预言随着技术发展「许多重要问题将被有效地解决」。成书后，最简单的分子（氢分子、氢分子离子）已经能不用这个近似算到与实验在极高精度上吻合；实验上直接拍到了原子核波包在势能面交叉处分成两路，也在化学反应里看到了几何相位效应；原文寄望的阿秒激光获得 2023 年诺贝尔物理学奖。但对一般的多原子分子，2025 年的领域路线图仍说理论预言是否可靠「常常难以判断」，缺少公认的检验标准。",
+  "frontier": "（1）最简单的体系：2019 年，氢分子能量的量子电动力学修正做到了不对电子—质子质量比作展开（即不依赖玻恩-奥本海默近似的那种展开）算出，离解能的理论精度达到 1 MHz；同期的测量值 35999.582834(11) cm⁻¹ 与理论值 35999.582820(26) cm⁻¹ 相符。原文提到 20 世纪 60 年代就有人对氢分子离子做这类求解；2020 年氢分子离子 HD⁺ 的振动跃迁测到万亿分之 2.9 的不确定度，配合高精度计算可以反过来定出质子—电子质量比，精度达万亿分之 21。（2）势能面交叉（锥形交叉，原文称角锥交叉）：2018 年用超快电子衍射在 CF₃I 分子里直接测出核波包的真实空间轨迹，并看到它在锥形交叉处分到两个势能面上。（3）化学反应：2018 年交叉分子束实验在 H + HD → H₂ + D 反应里看到几何相位效应，只有计入这一效应，计算才与实验相符。（4）表面过程：2015 年的实验和模拟表明，氢原子打到金表面时靠激发电子—空穴对损失大量能量，这正是核运动直接带动电子的非绝热过程。（5）阿秒技术：原文说它「有望能够直接观测电子的运动过程」；2023 年诺贝尔物理学奖授予产生阿秒光脉冲、用于研究电子动力学的实验方法。2026 年的阿秒科学路线图说，阿秒 X 射线吸收谱已经直接跟踪了分子里相继发生的锥形交叉，但阿秒技术大多仍限于研究气相中被光电离的分子，而多数天然光化学过程发生在中性分子里。（6）仍缺的：2025 年非绝热分子动力学路线图说，这一领域「仍面临相当大的挑战」，理论预言的可靠性常常难以评估；常用的面跳跃方法在概念基础和算法上都还有许多未决问题。",
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30932623/",
+      "title": "Puchalski, Komasa, Czachorowski, Pachucki: Nonadiabatic QED Correction to the Dissociation Energy of the Hydrogen Molecule (Phys. Rev. Lett.；PubMed 摘要页)",
+      "year": 2019,
+      "quote": "The quantum electrodynamic correction to the energy of the hydrogen molecule has been evaluated without expansion in the electron-proton mass ratio. The obtained results significantly improve the accuracy of theoretical predictions reaching the level of 1 MHz for the dissociation energy",
+      "supports": "氢分子的非绝热计算不对电子—质子质量比作展开，离解能精度达到 1 MHz。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.09471",
+      "title": "Hölsch, Beyer, Salumbides et al.: Benchmarking theory with an improved measurement of the ionization and dissociation energies of H₂ (Phys. Rev. Lett. 122, 103002；arXiv:1902.09471)",
+      "year": 2019,
+      "quote": "The new result of 35999.582834(11) cm$^{-1}$ is in remarkable agreement with the theoretical result of 35999.582820(26) cm$^{-1}$",
+      "supports": "氢分子离解能的测量与理论在误差内相符。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Proton-electron+mass+ratio+from+laser+spectroscopy+of+HD%2B+at+the+part-per-trillion+level",
+      "title": "Patra et al.: Proton-electron mass ratio from laser spectroscopy of HD⁺ at the part-per-trillion level (Science；PubMed 摘要页)",
+      "year": 2020,
+      "quote": "of this spectrum with an uncertainty of 2.9 parts per trillion. By leveraging high-precision ab initio calculations, we converted our measurement to tight constraints on the proton-electron and deuteron-proton mass ratios",
+      "supports": "HD⁺ 光谱测量的精度，以及理论计算足以用它定出质量比。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Proton-electron+mass+ratio+from+laser+spectroscopy+of+HD%2B+at+the+part-per-trillion+level",
+      "title": "Patra et al.: Proton-electron mass ratio from laser spectroscopy of HD⁺ at the part-per-trillion level (Science；PubMed 摘要页)",
+      "year": 2020,
+      "quote": "This results in a precision of 21 parts per trillion for the value of the proton-electron mass ratio.",
+      "supports": "由 HD⁺ 得到的质子—电子质量比精度。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29976821/",
+      "title": "Yang et al.: Imaging CF₃I conical intersection and photodissociation dynamics with ultrafast electron diffraction (Science 2018；PubMed 摘要页)",
+      "year": 2018,
+      "quote": "we have mapped out the real-space trajectories of a coherent nuclear wave packet, which bifurcates onto two potential energy surfaces when passing through a conical intersection.",
+      "supports": "直接测出核波包在锥形交叉处分成两路。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30545885/",
+      "title": "Yuan, Guan, Chen et al.: Observation of the geometric phase effect in the H + HD → H₂ + D reaction (Science 362, 1289；PubMed 摘要页)",
+      "year": 2018,
+      "quote": "The experimental results agree with adiabatic quantum dynamical calculations only when the GP effect is included.",
+      "supports": "化学反应里观测到由锥形交叉引起的几何相位效应。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26612832/",
+      "title": "Bünermann et al.: Electron-hole pair excitation determines the mechanism of hydrogen atom adsorption (Science 2015；PubMed 摘要页)",
+      "year": 2015,
+      "quote": "H-atom collisions with the bare gold surface exhibit a large loss of translational energy that can be reproduced by an atomic-level simulation describing electron-hole pair excitation.",
+      "supports": "金表面上氢原子的能量损失来自电子—空穴对激发（表面反应中的非绝热过程）。"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/2023/press-release/",
+      "title": "The Royal Swedish Academy of Sciences: Press release, The Nobel Prize in Physics 2023",
+      "year": 2023,
+      "quote": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+      "supports": "2023 年诺贝尔物理学奖授予阿秒脉冲方法，原文寄望的技术已经成熟。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.15085",
+      "title": "2026 Roadmap on Attosecond Science (Journal of Optics；arXiv:2604.15085)",
+      "year": 2026,
+      "quote": "The method directly tracked sequential conical intersections, revealed site-specific quantum beats across different carbon atoms, and captured the transition from electronic to vibrational coherence.",
+      "supports": "阿秒 X 射线吸收谱在分子里直接跟踪了相继的锥形交叉。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.15085",
+      "title": "2026 Roadmap on Attosecond Science (Journal of Optics；arXiv:2604.15085)",
+      "year": 2026,
+      "quote": "attosecond techniques have largely been limited to studying photoionized molecules in the gas phase, whereas most natural photochemical processes involve neutral",
+      "supports": "阿秒技术目前的主要限制：多用于气相光电离分子，而天然光化学过程多在中性分子里。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.14569",
+      "title": "Cigrang, Curchod, Ingle, Kelly, Mannouch et al.: Roadmap for Molecular Benchmarks in Nonadiabatic Dynamics (arXiv:2502.14569；J. Phys. Chem. A 129, 7023)",
+      "year": 2025,
+      "quote": "the field of NAMD still faces considerable challenges",
+      "supports": "非绝热分子动力学（NAMD）领域仍面临相当大的挑战。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.14569",
+      "title": "Cigrang, Curchod, Ingle, Kelly, Mannouch et al.: Roadmap for Molecular Benchmarks in Nonadiabatic Dynamics (arXiv:2502.14569；J. Phys. Chem. A 129, 7023)",
+      "year": 2025,
+      "quote": "the reliability and trustworthiness of theoretical predictions often remain difficult to assess",
+      "supports": "理论预言的可靠性常常难以评估。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.14569",
+      "title": "Cigrang, Curchod, Ingle, Kelly, Mannouch et al.: Roadmap for Molecular Benchmarks in Nonadiabatic Dynamics (arXiv:2502.14569；J. Phys. Chem. A 129, 7023)",
+      "year": 2025,
+      "quote": "there remain many open questions in terms of conceptual grounds",
+      "supports": "常用的面跳跃方法在概念基础和最优算法上仍有许多未决问题。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: nonadiabatic dynamics roadmap（得到 2502.14569）；hydrogen molecule … nonadiabatic dissociation energy、… without Born-Oppenheimer explicitly correlated（0 条）；HD+ laser spectroscopy proton-electron mass ratio three-body",
+    "tinyfish（research_paper，2024 年起）: beyond Born-Oppenheimer nonadiabatic molecular dynamics review 2025 open challenges conical intersections benchmark",
+    "tinyfish（research_paper，2016 年起）: direct observation conical intersection ultrafast electron diffraction OR attosecond transient absorption; geometric phase effect H+HD reaction observation",
+    "tinyfish（research_paper，2025 年起）: attosecond pulses observe coupled electron nuclear motion molecule charge migration conical intersection experiment 2025 2026（得到 2604.15085）",
+    "lit.py fetch: PubMed 上按题名查 CF₃I 锥形交叉、H+HD 几何相位、H₂ 非绝热 QED 修正、HD⁺ 光谱、氢原子在金表面的吸附；诺贝尔奖官网 2023 年新闻稿",
+    "lit.py fetch: arXiv 2502.14569、2604.15085 的 PDF；ar5iv 的 2502.14569 没有正文，nature.com 返回 503，没读到",
+    "tinyfish（research_paper）3 次，按题名核对作者和年份：HD⁺ 光谱（Patra 等）、CF₃I 锥形交叉（Yang 等）、氢原子在金表面的吸附（Bünermann 等）"
+  ],
+  "notes": "判 direction 的理由：全文没有一句说某件具体的事「还没做到」或「还不知道」。最接近的四句都不能立子问题：「这种近似在一些相关的物理和化学现象的解释中……都出现不适用的情况」说的是近似的适用范围，是已知事实；「更精确的处理非 Born-Oppenheimer 近似问题需要完全脱离这种近似来解 Schrödinger 方程」是方法上的要求，原文接着说「多年以来这种尝试取得了很大进展」；阿秒技术「使得人们有望能够直接观测电子的运动过程」和末句「可以预见……许多重要问题将被有效地解决」是展望和预言，按规程写进 frontier。首段「只有少数最简单情况下可以精确求解」是量子力学方程的一般背景。原文点到的高温超导只是近似失效的一个例子，没有单独去查。推断与说明：（a）把「不对电子—质子质量比作展开」解释成「不依赖玻恩-奥本海默近似的那种展开」、把「电子—空穴对激发」解释成非绝热过程，是我按定义作的说明，摘要没有这样逐字写。（b）「一般多原子分子还没有公认可靠的方法」依据的是 2025 年路线图的整体说法。（c）H + HD 反应发生在单一（基）势能面上，几何相位来自附近的锥形交叉，因此它是锥形交叉的后果，不是发生了面间跃迁；原实验用的是绝热量子动力学计算。（d）HD⁺ 那篇（Patra 等，Science 2020，PubMed 32732278）的固定网址被拦，证据里用的是 PubMed 按题名检索的地址，页面返回的是这一篇的摘要；其余三篇已换成固定网址。正文上标没有引用文献 [10]–[12]，也是原书如此。"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "physics-247",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文关心的是：把两个或更多中子放进原子核的环境里，它们怎样结成对。两个自由中子不会束缚，但在锂-11、氦-6 这类「双中子晕核」的表面会挤成紧密的「双中子」。原文说这种耦合方式还很不清楚、理论只能靠唯象方法，没有给出算做完的标准，是研究方向。成书后进展很大：实验证实双中子集中在核的表面，在几个晕核里都一样；氦-8 里四个中子结成两对的激发态也已测到。多中子体系和不带唯象假设的理论仍在探索。",
+  "subproblems": [
+    {
+      "name": "核物质环境中价中子的耦合方式",
+      "statement": "原文：至今大家对核物质中价中子的耦合方式仍然很不清楚；两个价中子怎样随背景密度结成紧密的双中子，推广到 4 个、6 个价中子（氦-8、铍-12、碳-16、铍-14 等）又是什么形态，都值得从实验和理论两方面深入研究。",
+      "posed": "但是至今大家对于核物质中的价中子的耦合方式仍然很不清楚。",
+      "status": "open_direction",
+      "progress": "两个价中子的情形已相当清楚：2020 年对锂-11 的质子敲出实验显示，双中子只出现在核芯表面，核芯内部和离得很远处都没有；2023 年推广到铍-14 和硼-17，结论相同，支持「低密度处普遍形成双中子」的预言。2026 年综述认为氦-6、锂-11 的紧密双中子图像已经确立。四个价中子的情形刚起步：2023 年首次测到氦-8 的第二个 0⁺ 态，性质与预言的「氦-4 核芯加两个双中子」的类凝聚结构一致；2022 年用氦-8 敲出 α 粒子后看到的四中子峰，是真的共振态还是初态里双中子之间的关联，仍有争论。多双中子体系还有待研究。"
+    },
+    {
+      "name": "中子之间的相互作用随背景而变的理论解释",
+      "statement": "原文：两个自由中子不束缚，放进核环境就束缚并变得空间紧密，说明中子间相互作用与背景有关，但理论解释仍然比较困难，基本上只能采用唯象的方法。",
+      "posed": "但理论解释仍然比较困难，目前为止基本上只能采用唯象的方法。",
+      "status": "open_direction",
+      "progress": "通行的机制解释来自三体模型，成书前就有，属于原文说的唯象方法：两个价中子的波函数混合了奇、偶两种宇称的单粒子组态，就会在空间上靠到一起。成书后的进展在从头计算：只用两体和三体手征核力作输入的从头计算（无芯壳模型加连续态）已能算氦-6，但 2026 年的综述仍说把氦-6 当作三体晕核来描述有困难，锂-11 的完整三体计算还在准备阶段。"
+    }
+  ],
+  "frontier": "（1）锂-11：2020 年用准自由敲出反应测出双中子只在核芯表面出现，2023 年在铍-14、硼-17 中得到同样结果。（2）氦-8：2023 年北京大学等首次测到第二个 0⁺ 态，符合「氦-4 加两个双中子」的类凝聚图像；这正是原文结尾所说「更重要的当然还是实验检测」的事。（3）滴线外：铍-16 基态有双中子关联的迹象，氧-26 的测量还没有结论；2023 年观测到放出四个中子的氧-28。（4）理论：三体模型仍是通行工具，不靠唯象势的从头计算开始覆盖氦-6。（5）未决：四中子峰的含义、氦-8 基态里两对双中子的结构、多个双中子能否形成凝聚态，都要靠分辨率更高的中子探测器阵列。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2606.28950",
+      "title": "Nakamura, Hagino, Kondo: Dineutron clusters（综述，Eur. Phys. J. A 2026）",
+      "year": 2026,
+      "quote": "have played central roles in establishing the compact dineutron picture in halo nuclei, such as 6He and 11Li.",
+      "supports": "氦-6、锂-11 中紧密双中子的图像已由库仑破裂和电荷半径测量确立。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.28950",
+      "title": "Nakamura, Hagino, Kondo: Dineutron clusters（综述，Eur. Phys. J. A 2026）",
+      "year": 2026,
+      "quote": "The dineutron disappears not only within the core but also far from it.",
+      "supports": "锂-11 的双中子只出现在核芯表面。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.28950",
+      "title": "Nakamura, Hagino, Kondo: Dineutron clusters（综述，Eur. Phys. J. A 2026）",
+      "year": 2026,
+      "quote": "In the future, multi-dineutron systems should be investigated to clarify the nature of this novel bosonic state.",
+      "supports": "多个双中子的体系仍待研究。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.28950",
+      "title": "Nakamura, Hagino, Kondo: Dineutron clusters（综述，Eur. Phys. J. A 2026）",
+      "year": 2026,
+      "quote": "Dineutron-correlation experiments for unbound nuclei are still scarce.",
+      "supports": "滴线外原子核的双中子关联实验仍很少。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.125.252501",
+      "title": "Kubota et al.: Surface Localization of the Dineutron in 11Li (Phys. Rev. Lett. 125, 252501)",
+      "year": 2020,
+      "quote": "The formation of a dineutron in the Li11 nucleus is found to be localized to the surface region.",
+      "supports": "锂-11 双中子集中在表面的原始实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.06083",
+      "title": "Corsi et al.: Searching for universality of dineutron correlation at the surface of Borromean nuclei (Phys. Lett. B 840, 137875)",
+      "year": 2023,
+      "quote": "This result reinforces the prediction that the formation of the dineutron is universal in environments with low neutron density, such as the surface of neutron-rich Borromean nuclei.",
+      "supports": "锂-11、铍-14、硼-17 中表现一致，支持低密度处普遍形成双中子。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.242501",
+      "title": "Yang, Ye et al.: Observation of the Exotic 0+2 Cluster State in 8He (Phys. Rev. Lett. 131, 242501)",
+      "year": 2023,
+      "quote": "We show that this state is characterized by a spin parity of 0+, a large isoscalar monopole transition strength, and the emission of a strongly correlated neutron pair, in line with theoretical predictions.",
+      "supports": "氦-8 第二个 0⁺ 态首次测到，符合类凝聚的双中子团簇预言。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.28950",
+      "title": "Nakamura, Hagino, Kondo: Dineutron clusters（综述，Eur. Phys. J. A 2026）",
+      "year": 2026,
+      "quote": "Theoretically, it is shown that the dineutron is partially due to the admixture of different-parity configurations for the two valence neutrons.",
+      "supports": "双中子的部分成因：不同宇称组态的混合（三体模型的图像，成书前已有）。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/57",
+      "title": "Navrátil, Quaglioni, Hupin, Gennari et al.: Halo Nuclei from Ab Initio Nuclear Theory (Particles 9, 57)",
+      "year": 2026,
+      "quote": "With chiral two- and three-nucleon interactions as the only input, we can predict the structure and dynamics of halo and other light nuclei",
+      "supports": "已有不靠唯象势的从头计算。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/57",
+      "title": "Navrátil, Quaglioni, Hupin, Gennari et al.: Halo Nuclei from Ab Initio Nuclear Theory (Particles 9, 57)",
+      "year": 2026,
+      "quote": "We highlight the challenges of a description of 6He as a Borromean n-n-4He system.",
+      "supports": "从头计算描述氦-6 这样的三体晕核仍有困难。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: dineutron correlation neutron-rich nuclei；8He dineutron cluster；6He ab initio halo continuum no-core shell model；dineutron 11Li surface localization quasi-free",
+    "tinyfish（research_paper，2022 年起，找 2024–2026）: dineutron correlation in halo nuclei review status open question 2024 2025 2026 11Li 6He 8He experimental evidence",
+    "tinyfish（research_paper，2019 年起）: 8He condensate-like dineutron cluster 0+2 state observation Yang Ye alpha + 2n + 2n",
+    "lit.py fetch: 2606.28950（2026 年综述全文）、PRL 125 252501、PRL 131 242501、2571-712X/9/2/57（从头计算综述）、科学通报 2026 年集团结构综述；lit.py wiki: Halo nucleus",
+    "tinyfish: 双中子关联 晕核 价中子 耦合 8He 双中子凝聚 叶沿林 杨再宏 实验进展 2024 2025"
+  ],
+  "notes": "为什么记方向：原文两句说「不清楚」「困难」的话都没有限定到哪一步算完（哪种核、什么精度、什么算解释了），按从严的分法记 open_direction。另一种读法：把第一句缩成「双中子晕核里两个价中子是双中子态还是雪茄型」，那今天的综述已说图像确立；但原文自己说几组分析都已得出氦-6 以双中子态为主，这不是它留下的问题。结尾「更重要的当然还是实验检测」（氦-8 的两个双中子对）是展望，没有单列；它后来做成了，写进里程碑；若单列，因为没有查到别的小组独立重复那次氦-8 实验，按规程只能记 claimed，整篇会变成 question / unsolved，不会是部分解决。成书时的基线：锂-11 库仑破裂给出的双中子关联（Nakamura 等 2006 年）、氦-6 和氦-8 的电荷半径（Mueller 等 2007 年）、三体模型的宇称混合图像（Hagino 和 Sagawa 2005 年）、密度依赖的理论（Hagino 等 2007 年）都在成书前，前两篇我只从综述的转述里见到。利益关系：氦-8 实验由原文作者之一叶沿林的小组领衔。四中子峰的争论来自综述对 Duer 等 2022 年实验和 Lazauskas 等 2023 年理论文章的转述，没有读原文。"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "physics-180",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文介绍怎样把扫描隧道显微镜的操纵、测量能力和透射电镜的原子级成像结合起来，逐个研究纳米结构的性质；最后提出下一个课题：在高空间分辨的基础上，怎样测量随时间变化的动态物理性质。这是一个研究方向，原文没有给出达到什么时间或空间分辨率算完成。成书后进展很大：太赫兹脉冲驱动的扫描隧道显微镜已能在原子尺度上看亚皮秒的动态，近红外单周期脉冲把它推到阿秒时标；超快透射电镜能对单个纳米结构成像，分辨飞秒级的变化。还没做到的是在同一次测量里兼有原子分辨和阿秒时间分辨的稳定成像，以及在复杂环境或外场下同时测多种性质。",
+  "subproblems": [
+    {
+      "name": "具有时间分辨的单个纳米结构动态物性测量",
+      "statement": "原文：在高空间分辨纳米操纵和性质测量的基础上，如何测量具有时间分辨的动态物理性质，是实验科学的又一个新课题。",
+      "posed": "在高空间分辨纳米操纵和性质测量的基础上,如何测量具有时间分辨的动态物理性质是实验科学的又一个新课题。",
+      "status": "open_direction",
+      "progress": "成书前已有起点：Zewail 组 2005 年用飞秒激光产生电子脉冲，使电镜达到亚皮秒时间分辨。成书后，扫描隧道显微镜一路：全电子泵浦-探测达到纳秒至毫秒；2016 年 Cocker 等用太赫兹脉冲首次测到单个吸附分子中飞秒级的单电子隧穿及其振动；2025 年贴出的工作用近红外单周期脉冲在原子分辨下看到短于 1 fs 的电子波包。透射电镜一路：用飞秒洛伦兹电镜直接成像单个纳米结构的超快退磁，空间分辨优于 100 nm、时间分辨 700 fs；用光学门控得到 625 阿秒的探测脉冲。2026 年两篇综述列出的困难是电子束亮度低，时间与空间分辨率难以同时优化。"
+    }
+  ],
+  "frontier": "（1）扫描隧道显微镜：从电子学响应限制的微秒级，发展到全电子脉冲（纳秒级）、太赫兹脉冲（亚皮秒）和近红外脉冲（飞秒以下）。2026 年的预印本用太赫兹扫描隧道显微镜跟踪了砷化镓表面单个缺陷附近的飞秒载流子动态。（2）超快透射电镜：可以研究单个纳米颗粒，时间分辨率从 2005 年的亚皮秒推进到光学门控下的 625 阿秒，但只有约 0.1% 的电子能被门控。（3）仍缺的：阿秒条件下稳定的原子分辨；复杂环境或外场下的原位测量；结构、电子和磁性动态的同步测量；每个脉冲只含少数电子的频闪式泵浦-探测，主要适合可逆过程。",
+  "evidence": [
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "This pioneering concept, demonstrated by the Zewail group, led to the realization of sub-picosecond temporal resolution in electron microscopy",
+      "supports": "成书前的基线：2005 年电镜已达到亚皮秒时间分辨（年份见同段前文 In 2005）。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "the UTEM platform allows for kinetic studies at small-sized samples, including individual nanoparticles.",
+      "supports": "超快透射电镜可研究单个纳米颗粒的动态。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "used a polarization gating (PG) process to generate a 625 attosecond optical gating pulse so that they can image the field-induced electron dynamics in neutral multilayer graphene with attosecond time resolution",
+      "supports": "光学门控把时间分辨推到 625 阿秒。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "But only 0.1% of the total electrons can be gated.",
+      "supports": "阿秒门控只能利用约 0.1% 的电子。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "One key challenge in UTEM is the low brightness of the electron beam in UTEM mode, which can impact the quality of images and diffraction patterns obtained.",
+      "supports": "超快透射电镜的主要困难之一：电子束亮度低。"
+    },
+    {
+      "url": "https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2026.032301",
+      "title": "Ji, Sun, Liu, Guo, Tong, Deng et al.: Ultrafast transmission electron microscopy: Principles and applications (Frontiers of Physics 2026)",
+      "year": 2026,
+      "quote": "is primarily suited for studying reversible processes where the excited state fully recovers between two consecutive pump pulses.",
+      "supports": "泵浦-探测方式主要适合可逆过程。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/microstructures.2025.180",
+      "title": "Liu, Liu, Chen, Tong, Ji, Fu: Principles and applications of ultrafast transmission electron microscopy (Microstructures 2026)",
+      "year": 2026,
+      "quote": "This work achieved direct imaging of the ultrafast demagnetization process in a single nanostructure with a spatial resolution better than 100 nm and a temporal resolution as high as 700 fs",
+      "supports": "单个纳米结构超快退磁过程的直接成像。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/microstructures.2025.180",
+      "title": "Liu, Liu, Chen, Tong, Ji, Fu: Principles and applications of ultrafast transmission electron microscopy (Microstructures 2026)",
+      "year": 2026,
+      "quote": "However, achieving robust atomic-resolution operation under attosecond conditions remains a central open challenge.",
+      "supports": "阿秒条件下稳定的原子分辨仍是核心难题。"
+    },
+    {
+      "url": "https://www.oaepublish.com/articles/microstructures.2025.180",
+      "title": "Liu, Liu, Chen, Tong, Ji, Fu: Principles and applications of ultrafast transmission electron microscopy (Microstructures 2026)",
+      "year": 2026,
+      "quote": "several challenges remain in UTEM: improving temporal resolution to the attosecond regime while maintaining atomic spatial resolution; enhancing in situ characterization under complex environments or external fields; and integrating multimodal probing to simultaneously measure structural, electronic, and magnetic dynamics.",
+      "supports": "2026 年综述列出的未决困难。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10227725/",
+      "title": "Liang, Bi, Zhu, Zhou et al.: Ultrafast Dynamics Revealed with Time-Resolved Scanning Tunneling Microscopy: A Review (ACS Applied Optical Materials 2023)",
+      "year": 2023,
+      "quote": "in most cases, the time resolution of STM is limited to the microsecond scale by the response time of its feedback electronics",
+      "supports": "普通扫描隧道显微镜的时间分辨限于微秒级。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10227725/",
+      "title": "Liang, Bi, Zhu, Zhou et al.: Ultrafast Dynamics Revealed with Time-Resolved Scanning Tunneling Microscopy: A Review (ACS Applied Optical Materials 2023)",
+      "year": 2023,
+      "quote": "This all-electronic pump–probe approach has readily achieved a time resolution in the nanosecond to millisecond range",
+      "supports": "全电子泵浦-探测达到纳秒至毫秒。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10227725/",
+      "title": "Liang, Bi, Zhu, Zhou et al.: Ultrafast Dynamics Revealed with Time-Resolved Scanning Tunneling Microscopy: A Review (ACS Applied Optical Materials 2023)",
+      "year": 2023,
+      "quote": "for the first time detected the femtosecond-scale single electron tunneling from a surface-adsorbed molecule and recorded the vertical molecular vibration excited by the THz pulses.",
+      "supports": "2016 年 Cocker 等：单个吸附分子的飞秒级单电子隧穿与振动。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.10206",
+      "title": "Maier, Spachtholz, Glöckl, Bustamante, Lingl et al.: Attosecond charge transfer in atomic-resolution scanning tunnelling microscopy",
+      "year": 2025,
+      "quote": "Our joint theory-experiment campaign shows that single-cycle near-infrared pulses can drive isolated electronic wave packets shorter than 1 fs.",
+      "supports": "近红外单周期脉冲把扫描隧道显微镜推进到短于 1 fs。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.25146",
+      "title": "Cleland-Host, Jelic, Adams, Hassan, Conley et al.: Femtosecond tunneling spectroscopy of ultrafast band bending dynamics at the atomic limit",
+      "year": 2026,
+      "quote": "we image the resulting femtosecond carrier dynamics by tracking the transient photocurrents produced by ultrafast shifts in the energy alignment of surface and bulk electronic states near individual surface defects.",
+      "supports": "2026 年：太赫兹扫描隧道显微镜跟踪单个表面缺陷附近的飞秒载流子动态。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起，含 2024–2026 年）: review ultrafast scanning tunneling microscopy terahertz STM time-resolved atomic scale dynamics single nanostructure in situ ultrafast transmission electron microscopy",
+    "tinyfish（research_paper，2011 年以前，查成书时基线）: 4D ultrafast electron microscopy imaging in space and time single nanostructure mechanical resonance Zewail nanoscale drumming",
+    "tinyfish（research_paper，2021 年起）: in situ transmission electron microscopy scanning probe ultrafast time-resolved electrical optical measurement individual nanostructure challenges review Bai Xuedong",
+    "lit.py arxiv: terahertz STM atomic resolution（按日期排序）；ultrafast transmission electron microscopy review（按日期排序）",
+    "lit.py fetch: PMC10227725、Frontiers of Physics 2026、Microstructures 2026 两篇超快电镜综述；lit.py wiki（中文）扫描隧道显微镜"
+  ],
+  "notes": "判法：原文唯一直接说成还没做到的是末句「如何测量具有时间分辨的动态物理性质是实验科学的又一个新课题」。它没有说要多快、多小、测什么算完成，所以记 open_direction，没有因为太赫兹扫描隧道显微镜或超快电镜的演示记 solved。若把它理解成「能不能首次做到」，2005 年亚皮秒电镜已在成书前，也不算成书后的解决。第一段「如何做到纳米结构的可控从而实现性质可控是当前面临的困难」是引出单个纳米结构测量的背景，没有单列。检索里看到 Zewail 组 2008–2009 年用四维电镜拍单个纳米结构的机械振动（Nano Letters）以及 2010 年的 Science 综述，与成书同期，但 pubs.acs.org 和 science.org 被拦截，没有读到正文，所以只在这里提。原文作者白雪冬小组 2021 年关于电镜内高时间分辨原位光谱的论文（Rev. Sci. Instrum. 92, 013704）和 Nature Reviews Physics 2026 年的太赫兹扫描隧道显微镜综述同样没读到，未写进 frontier。Cocker 2016 年的结果引自 2023 年综述的转述，原文在 nature.com 上返回 503。"
+}

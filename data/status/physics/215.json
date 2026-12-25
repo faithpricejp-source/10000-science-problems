@@ -1,0 +1,206 @@
+{
+  "id": "physics-215",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲能不能用表面等离子体（沿金属表面传播的光与电子的混合波，可把光压到纳米尺度）做量子信息器件，并列出当时的难处：光转换成表面等离子体的效率低、传播损耗大；单光子晶体管要把量子点和金属纳米线精确地放在一起；没有能精确描述这种效应的量子理论。成书后，单个表面等离子体的激发、干涉、纠缠和远程控制都做成了实验，发光点的定位也有了可靠办法。但用表面等离子体做的单光子晶体管没有查到实现，损耗仍是主要障碍；量子理论有了通行的做法，对有限大小的金属结构是否成立还有争论。",
+  "subproblems": [
+    {
+      "name": "用表面等离子体实现单光子晶体管",
+      "statement": "能不能用金属纳米线上的表面等离子体与单个量子点的强耦合，做出由一个光子控制另一束光通断的单光子晶体管？",
+      "posed": "在利用表面等离子体实现单光子晶体管器件的研究中,一方面元件尺寸在纳米量级,给我们的操作带来了极大的困难;另一方面,信号强度也在单光子量级,我们还必须克服极低的激发和耦合效率带来的影响。",
+      "status": "unsolved",
+      "progress": "没有查到实现的报道。原文担心的定位问题有了办法：2010 年起用扫描探针把选定的单个发光点推到银纳米线旁；2013 年能在选定的发光点上直接刻出金属线；2019 年用光聚合把量子点固定在银纳米线的指定位置。耦合也提高了：2021 年综述收集的各种结构里，发光点进入波导模式的比例可达 0.9 以上。波导里也看到了一种非线性：2021 年综述介绍，间隙型等离子体波导中的单个分子可用第二束激光脉冲引发受激发射；这是用激光脉冲控制单个分子，不是用一个光子控制另一束光（后半句是核查者的说明）。但 2024 年的固体量子非线性光学综述说，等离子体纳米腔虽已多次报告单个发光体的强耦合，仍没有见到量子非线性光学现象的报道，金属损耗是重大障碍；而单光子晶体管靠的正是这种非线性（后半句是核查者的说明）。"
+    },
+    {
+      "name": "表面等离子体的量子化理论",
+      "statement": "有没有一个量子化的理论模型，能精确描述表面等离子体效应？",
+      "posed": "目前还没有一个量子化的理论模型，可以给出表面等离子体效应的精确描述。",
+      "status": "unsolved",
+      "progress": "今天已有通行答案，但主要工作在成书前：把有损耗的金属当作吸收介质来做量子化的「宏观量子电动力学」，2008 年已有系统综述；同年也有人给出单光子激发表面等离子体的完全量子化处理。成书后，2018 年发展出针对有损耗金属谐振腔的模式量子化方法；2020 年的综述说宏观量子电动力学能给任何几何形状的结构（包括有损耗材料）提供量子化办法。各家说法不一：2019 年的批评性综述认为，常用模型是按无限大介质推出来的，用到有限大小的金属结构上会得出不自洽的结果。"
+    },
+    {
+      "name": "用表面等离子体波导在量子器件之间传信号",
+      "statement": "原文：光激发表面等离子体的效率低、传输损耗大，表面等离子体波导还不能承担在量子器件之间传送信号的任务。原文没有给出要达到的效率或距离。",
+      "posed": "然而不幸的是，由于激发表面等离子体的效率很低，而且传输损耗很大，目前的表面等离子体波导还不能承担这一重任。",
+      "status": "open_direction",
+      "progress": "单个表面等离子体已能在波导里传播和干涉：2012 年用单光子激发，2014 年测到两个表面等离子体的量子干涉（可见度 72%）。介质加载型波导的传播长度约 20 微米。2026 年的预印本用设计好的结构增强了芯片上相隔发光点之间的能量传递，两点间的纠缠仍只是理论预测。没有闭合：2016 年的综述说损耗是扩大规模时最大的难题之一，必须解决。"
+    },
+    {
+      "name": "表面等离子体与量子纠缠的相互控制",
+      "statement": "原文：怎样有效地用表面等离子体控制量子纠缠，以及用量子纠缠控制表面等离子体的激发（如远程控制），需要进一步研究。原文没有给出完成标准。",
+      "posed": "也需要我们的进一步研究",
+      "status": "open_direction",
+      "progress": "两个方向都有了演示。用纠缠控制表面等离子体：2016 年法国小组的预印本报告，测量纠缠光子对中的一个，就能远程决定另一个变成的表面等离子体怎样干涉；2017 年另一小组的预印本用同样办法远程控制金属薄膜是否吸收光子。用等离子体产生或调节量子态：2017 年两个表面等离子体干涉产生的纠缠得到层析验证；2018 年用激光加热调节金属纳米棒阵列对单光子偏振态的作用。"
+    }
+  ],
+  "frontier": "（1）单光子晶体管：2007 年提出方案，至今没有查到用表面等离子体做成的；2024 年综述说等离子体腔里还没有量子非线性光学现象的报道。（2）发光点定位：从成书时靠运气，进步到能对选定的单个发光点做可控放置或对准加工。（3）量子性质：单个表面等离子体的激发（2012 年）、两个之间的量子干涉（2014 年）、纠缠的产生与验证（2017 年）、用纠缠远程控制（2016–2017 年）都已做出。（4）理论：宏观量子电动力学是通行工具，2018 年起有针对有损耗谐振腔的量子化方法；对有限大小的金属是否严格成立仍有批评。（5）损耗：介质加载型波导的传播长度约 20 微米，仍是做成大规模量子线路的主要障碍；2026 年的预印本仍在预测（而不是测到）芯片上两个发光点经表面等离子体产生的纠缠。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2411.06630",
+      "title": "Kala 等: Opportunities and challenges of solid-state quantum nonlinear optics（ACS Nano 2025，综述全文）",
+      "year": 2024,
+      "quote": "Even though several reports of single-emitter strong coupling involving plasmonic nanocavities have been made, there have not yet been reports of qNLO phenomena in these systems.",
+      "supports": "等离子体腔里还没有单光子级非线性现象的报道。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2411.06630",
+      "title": "Kala 等: Opportunities and challenges of solid-state quantum nonlinear optics（ACS Nano 2025，综述全文）",
+      "year": 2024,
+      "quote": "The lossy nature of the plasmonic cavities remains a significant obstacle",
+      "supports": "损耗仍是重大障碍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.4335",
+      "title": "Chang 等: A single-photon transistor using nano-scale surface plasmons（Nature Physics 2007，arXiv 摘要）",
+      "year": 2007,
+      "quote": "Here we describe a novel approach to realize strong nonlinear interactions at the single-photon level.",
+      "supports": "成书前的基线：单光子晶体管是理论方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1012.4416",
+      "title": "Huck 等: Controlled coupling of a single nitrogen-vacancy center to a silver nanowire（PRL 2011，arXiv 摘要）",
+      "year": 2010,
+      "quote": "We are thus able to control the coupling of this particular emitter to the nanowire and directly compare the photon emission properties before and after the coupling.",
+      "supports": "可控地把选定的单个发光点放到银纳米线旁。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1301.1939",
+      "title": "Pfaff 等: Top-down fabrication of plasmonic nanostructures for deterministic coupling to single quantum emitters（J. Appl. Phys. 2013，arXiv 摘要）",
+      "year": 2013,
+      "quote": "Here we demonstrate deterministic and scalable top-down fabrication of metal wires onto preselected nitrogen vacancy centers in nanodiamonds using clean room nano-fabrication methods.",
+      "supports": "另一小组用微纳加工实现确定性对准。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.10703",
+      "title": "Broussier 等: Hybrid plasmonic nanosystem with controlled position of nanoemitters（APL 2019，arXiv 摘要）",
+      "year": 2019,
+      "quote": "We report on the use of two-photon photopolymerization process to strategically position quantum dots on nanowires at controlled sites.",
+      "supports": "把量子点固定在银纳米线的指定位置。"
+    },
+    {
+      "url": "https://www.sdu.dk/-/media/files/om_sdu/centre/nanooptics/publications/2021/25_aqt21_singlephotonemitterscoupledplasmonicwaveguides.pdf",
+      "title": "Kumar, Bozhevolnyi: Single photon emitters coupled to plasmonic waveguides: A review（Advanced Quantum Technologies 2021，作者单位存档全文）",
+      "year": 2021,
+      "quote": "NV-GapNW 2.1 22.7 0.91 8.3 700",
+      "supports": "间隙型银纳米线结构的耦合比例 0.91。"
+    },
+    {
+      "url": "https://www.sdu.dk/-/media/files/om_sdu/centre/nanooptics/publications/2021/25_aqt21_singlephotonemitterscoupledplasmonicwaveguides.pdf",
+      "title": "Kumar, Bozhevolnyi: Single photon emitters coupled to plasmonic waveguides: A review（Advanced Quantum Technologies 2021，作者单位存档全文）",
+      "year": 2021,
+      "quote": "A few applications have been demonstrated such as non-linearity at single molecule level",
+      "supports": "等离子体波导里已演示单分子层面的非线性，不是单光子晶体管。"
+    },
+    {
+      "url": "https://www.sdu.dk/-/media/files/om_sdu/centre/nanooptics/publications/2021/25_aqt21_singlephotonemitterscoupledplasmonicwaveguides.pdf",
+      "title": "Kumar, Bozhevolnyi: Single photon emitters coupled to plasmonic waveguides: A review（Advanced Quantum Technologies 2021，作者单位存档全文）",
+      "year": 2021,
+      "quote": "With 𝛽 = 0.58 ± 0.03, propaga- ded, hydrogen silsesquioxane (HSQ) was used. HSQ is a nega- tion length Lp = 20 ± 5 μm",
+      "supports": "介质加载型波导的传播长度约 20 微米（双栏 PDF 抽字，两栏交错）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0902.3586",
+      "title": "Scheel, Buhmann: Macroscopic QED - concepts and applications（Acta Physica Slovaca 2008，arXiv 摘要）",
+      "year": 2009,
+      "quote": "The theory generalises the standard mode expansion of the electromagnetic fields in free space to allow for the presence of absorbing bodies.",
+      "supports": "成书前的基线：吸收介质的量子化理论已有系统综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0809.1766",
+      "title": "Tame 等: Single-photon excitation of surface plasmon polaritons（PRL 2008，arXiv 摘要）",
+      "year": 2008,
+      "quote": "Using a fully quantized treatment of the fields, we introduce the Hamiltonian for their interaction",
+      "supports": "成书前已有表面等离子体的完全量子化处理。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.06392",
+      "title": "Franke 等: Quantization of quasinormal modes for open cavities and plasmonic cavity-QED（PRL 2019，arXiv 摘要）",
+      "year": 2018,
+      "quote": "The theory enables the construction of multi-plasmon/photon Fock states for arbitrary three-dimensional dissipative resonators",
+      "supports": "成书后的新量子化方法。"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2020-0451/html",
+      "title": "Feist 等: Macroscopic QED for quantum nanophotonics（Nanophotonics 2020，全文）",
+      "year": 2020,
+      "quote": "Macroscopic QED provides a recipe for quantizing the EM field in any geometry, including with lossy materials.",
+      "supports": "一方的说法：量子化办法已经具备。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1911.03134",
+      "title": "Dorier 等: Critical review of quantum plasmonic models for finite-size media（Nanophotonics 2020，全文）",
+      "year": 2019,
+      "quote": "the formulas obtained for bulk systems cannot be applied to systems with a finite medium",
+      "supports": "另一方的说法：常用公式不能用到有限大小的介质上。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1204.1487",
+      "title": "Di Martino 等: Quantum Statistics of Surface Plasmon Polaritons in Metallic Stripe Waveguides（Nano Lett. 2012，arXiv 摘要）",
+      "year": 2012,
+      "quote": "Single surface plasmon polaritons are excited using photons generated via spontaneous parametric down-conversion.",
+      "supports": "单个表面等离子体的激发与传播。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1402.0813",
+      "title": "Di Martino 等: Observation of quantum interference in the plasmonic Hong-Ou-Mandel effect（arXiv 摘要）",
+      "year": 2014,
+      "quote": "we measure a coincidence dip with a visibility of 72%, a key signature that SPPs are bosons",
+      "supports": "两个表面等离子体的量子干涉。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.01962",
+      "title": "Dieleman 等: Experimental verification of entanglement generated in a plasmonic system（Nano Lett. 2017，arXiv 摘要）",
+      "year": 2017,
+      "quote": "its presence is verified using quantum state tomography",
+      "supports": "等离子体系统里产生的纠缠得到验证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.07493",
+      "title": "Vest 等: Non-Local Control of Single Surface Plasmon（预印本，arXiv 摘要）",
+      "year": 2016,
+      "quote": "A projective measurement on the polarization of the photon allows the non-local control of the interference state of the plasmon.",
+      "supports": "用纠缠远程控制表面等离子体。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.05357",
+      "title": "Altuzarra 等: Nonlocal control of dissipation with entangled photons（预印本，arXiv 摘要）",
+      "year": 2017,
+      "quote": "we use polarization-entangled photon pairs to demonstrate a nonlocal control of absorption of light in a plasmonic structure",
+      "supports": "另一小组的远程控制实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.03752",
+      "title": "Uriri 等: Active control of a plasmonic metamaterial for quantum state engineering（PRA 2018，arXiv 摘要）",
+      "year": 2018,
+      "quote": "Using an external laser we control the temperature of the metamaterial and carry out quantum process tomography on single-photon polarization-encoded qubits sent through",
+      "supports": "用外部手段调节等离子体结构对量子态的作用。"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2015-0153/html",
+      "title": "Huck, Andersen: Coupling single emitters to quantum plasmonic circuits（Nanophotonics 2016，综述全文）",
+      "year": 2016,
+      "quote": "one of the biggest challenges that we are faced with when trying to scale the circuits is loss",
+      "supports": "损耗是扩大规模的最大难题之一。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.24090",
+      "title": "Kan 等: Integrated nanophotonic platform for on-chip quantum emitter interactions and entanglement（预印本，arXiv 摘要）",
+      "year": 2026,
+      "quote": "we predict transient entanglement between spatially separated QEs with concurrence peaking at 0.493",
+      "supports": "2026 年两发光点经表面等离子体的纠缠仍是预测。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: quantum plasmonics review；quantum plasmonics（按日期）；single-photon transistor surface plasmon；silver nanowire NV center controlled coupling；quantum emitters deterministic plasmonic waveguide coupling（按日期）；single-photon excitation of surface plasmon polaritons；quantized quasinormal modes plasmonic Franke；Hong-Ou-Mandel surface plasmons interference；quantum plasmonic models finite-size media；Macroscopic quantum electrodynamics Scheel Buhmann；quantum dot positioning silver nanowire；plasmonic waveguide single plasmon low loss quantum（按日期）；plasmon entanglement control（按日期，含 2026 年）",
+    "tinyfish（research_paper，2023 年起）: quantum plasmonics review 2024 2025 challenges loss single-photon transistor not yet realized quantum emitters plasmonic waveguides",
+    "tinyfish（research_paper，2009 年起）: deterministic positioning single quantum emitter (or two emitters) coupled to same metal nanowire surface plasmon",
+    "tinyfish（research_paper，2019 年起）: single-photon transistor surface plasmon nanowire quantum emitter experimental demonstration not yet demonstrated",
+    "tinyfish（research_paper，2018 年起）: quantization of plasmons lossy dispersive metal nanostructures quantum theory macroscopic QED review",
+    "tinyfish（research_paper，2010 年起）: nonlocal control of plasmon excitation dissipation with entangled photons",
+    "lit.py fetch: 1312.6806（PDF）、2411.06630 与 1911.03134（ar5iv）、Nanophotonics 2015-0153 与 2020-0451、SDU 存档的 2021 年综述；Springer 2026 年综述（s11734-025-02066-0）503，没读到；hal 论文 tel-05623894 只读到题录页",
+    "lit.py wiki --lang zh: 表面等离子体激元（落到「等离子激元」条目，只有概述）"
+  ],
+  "notes": "理论一条的基线：原文说「目前还没有一个量子化的理论模型」，而宏观量子电动力学（2008 年综述）和 Tame 等的完全量子化处理（2008 年 9 月预印本）都在成书前。若按今天有没有公认答案判，这一条可能记 solved，整篇会变成 partially_solved；没有这样判，除了主要工作在成书前，还因为综述说法不一（Feist 等 2020 说任何几何形状都能量子化，Dorier 等 2019 说不能用到有限介质），后来这场争论有没有了结没有查到。这一条没有记 open_direction，是因为原文说的是一件具体的缺失（没有量子化理论模型），虽然「精确描述」没有给出精度；它记 unsolved 还是 open_direction，整篇都仍是 unsolved。单光子晶体管一条是有名有姓的具体器件，原文说「在理论上证明……可以实现」并列出做不成的原因，所以记 unsolved 而不是方向。「没有查到实现」是负面检索结果，没有哪篇来源直接写「至今没有等离子体单光子晶体管」；最接近的是 2024 年综述关于等离子体腔的那句话，它说的是腔，不是波导，由此推到晶体管是核查者的推断。两篇更对题的来源没读到：2025 年关于等离子体纳米线波导量子电动力学的博士论文（HAL tel-05623894）只抓到题录页，Türschmann 等 2019 年的综述被站点拦截。2021 年综述用的是作者单位存档的 PDF，期刊页没有抓。用别的平台（光子晶体、介质波导、里德堡原子）做的单光子开关或晶体管不是原文要的器件，没有写进判定。没有单列的句子：量子点与纳米线距离「很难精确控制」和「如何提高探针的收集效率」是做晶体管的一步，并进第一条；其中前者单独看，对单个发光点已由多个小组做到（所用多为金刚石色心，不是量子点），若单列会让整篇变成部分解决，原文说的把两个或更多量子点精确关联到同一根纳米线，没有查到专门的结果；探针收集效率没有检索。第三、四条没有效率、距离或功能指标，记 open_direction；远程控制一项已有两个小组的演示，但原文只说「需要进一步研究」，所以写成里程碑。原文作者之一任希锋后来参与过这个领域的综述（Xu 等 2018），只见到检索结果，没有读。多数里程碑只核到 arXiv 摘要。"
+}

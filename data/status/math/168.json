@@ -1,0 +1,117 @@
+{
+  "id": "math-168",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "AdS/CFT 对应说的是：某种弯曲时空里的弦理论，和它边界上的一种规范场论（四维 N=4 超对称规范理论）其实是同一个理论。「可积」指理论有无穷多个守恒量，因而许多量可以精确算出来。原文问：弦理论在经典层面已证明可积，量子层面还可积吗；规范理论一侧是否真的量子可积；还有三圈水平上对应关系为什么失效。成书后，假定量子可积就能算出整个能谱的方程（量子谱曲线）已经建立并经大量检验，但量子可积性本身至今没有证明，2023–2025 年的文献仍把它称作猜想或假设。三圈那个差异，成书前文献已给出解释。",
+  "subproblems": [
+    {
+      "name": "AdS5×S5 弦理论的可积性在量子水平上是否保持",
+      "statement": "AdS5×S5 上 IIB 型超弦的世界面 σ 模型已知经典可积（有平坦联络和无穷多守恒量）；问这些守恒结构在量子化之后是否仍然成立。",
+      "posed": "对此问题的回答牵涉到弦理论在 $AdS_{5}xS^{5}$ 空间中的量子化问题, 是 AdS/CFT 对应关系研究中尚未解决的核心问题.",
+      "status": "unsolved",
+      "progress": "仍未证明。2025 年的综述性论文写明：平面极限下弦的 σ 模型预期是量子可积的，但仍未被证明；已有的是强耦合展开次领头阶以内没有粒子产生、多体散射可分解的检验，以及守恒荷在单圈以内的确认。2024 年的论文把「可积性在量子水平上保持」当作假设来使用，由此导出的热力学 Bethe 拟设和量子谱曲线给出能谱。"
+    },
+    {
+      "name": "平面极限下 N=4 超对称规范理论是否量子可积",
+      "statement": "在大 N（平面）极限下，四维 N=4 超对称杨–米尔斯理论的反常量纲问题对所有圈阶（有限耦合）是否都由一个量子可积系统给出。",
+      "posed": "人们普遍相信 $N = 4$ 超对称规范理论是量子可积的, 也提出了相应的渐进 Bethe 方程, 并检验了其正确性.",
+      "status": "unsolved",
+      "progress": "计算工具大进，证明仍缺。Gromov、Kazakov、Leurent、Volin 2013 年提出量子谱曲线（2014 年发表），用一组黎曼–希尔伯特型方程给出平面 N=4 理论局域算子的精确谱；据 2019 年的综述，弱耦合可解析算到十圈以上，数值精度极高。但同一综述说，严格证明可积性、从规范理论导出量子谱曲线还只是将来的希望；2023 年的综述说，有限耦合下可积性对整个 AdS/CFT 系统仍是猜想。"
+    },
+    {
+      "name": "三圈水平上对应关系不再成立的原因",
+      "statement": "原文说：单圈、双圈水平上反常量纲矩阵与可积自旋链对应，三圈水平上此对应关系不再成立，原因不清楚。对照文献，这指弦的能量与规范理论反常量纲在三阶的不一致（three-loop discrepancy）。",
+      "posed": "然而在三圈水平, 此对应关系不再成立, 其中的原因还不清楚.",
+      "status": "unsolved",
+      "progress": "成书前文献里已有解释，因此按现行规则不算成书后的进展。Beisert 和 Tseytlin 2005 年指出它可能是两种极限次序不同造成的；Beisert、Eden、Staudacher 2006 年给出规范理论一侧的修饰相位，并说这可能消除规范理论与弦理论之间长期存在的不一致。后者还写明 Bethe 拟设在三圈以内是牢固成立的，也就是可积自旋链的描述在三圈并未失效。"
+    }
+  ],
+  "frontier": "（1）量子谱曲线（2013–2014 年）：假定可积后，平面 N=4 规范理论局域算子的精确谱归结为有限个函数的黎曼–希尔伯特问题，弱耦合解析计算到十圈以上，有限耦合可作高精度数值计算。（2）证明一侧进展有限：弦的 σ 模型只在强耦合展开的低阶检验过可分解散射，守恒荷在单圈以内确认过；2019 年的综述提到，N=4 理论的一种简化变形（渔网模型）可以从费曼图出发几乎按第一性原理推出对应的弦状模型和 Baxter 方程，由此设想将来能严格证明 N=4 理论的可积性。（3）没有查到 2024–2026 年声称证明量子可积性的论文。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2501.11985",
+      "title": "Linardopoulos: String theory methods for defect CFTs (arXiv:2501.11985v1)",
+      "year": 2025,
+      "quote": "This is still unproven however.",
+      "supports": "上一句：弦的 σ 模型 (2.9) 预期在 AdS5×S5 和 AdS4×CP3 两个超陪集上描述量子可积的弦态；本句说这仍未被证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.11985",
+      "title": "Linardopoulos（同上）",
+      "year": 2025,
+      "quote": "the absence of particle production/annihilation and the factorization of multi-particle scattering has",
+      "supports": "已有的检验：无粒子产生、散射可分解，做到强耦合展开的次领头阶。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2403.07365",
+      "title": "Idiab, van Tongeren: On exactly solvable Yang-Baxter models and enhanced symmetries (arXiv:2403.07365v3)",
+      "year": 2024,
+      "quote": "under the assumption that integrability persists at the quantum level",
+      "supports": "2024 年的研究论文把量子可积性写成假设，能谱结果建立在它之上。"
+    },
+    {
+      "url": "https://openaccess.city.ac.uk/id/eprint/30134/1/s11734-023-00769-w.pdf",
+      "title": "Bliard, Costa, Forini: Holography on the lattice: the string worldsheet perspective (Eur. Phys. J. Spec. Top. 232 (2023) 339–353，综述)",
+      "year": 2023,
+      "quote": "grability remains a conjecture for the whole AdS/CFT",
+      "supports": "有限耦合下可积性对整个 AdS/CFT 系统仍是猜想（双栏排版，原句以 At finite coupling, inte- 开头，引文从断行处起）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1911.13065",
+      "title": "Levkovich-Maslyuk: A review of the AdS/CFT Quantum Spectral Curve (arXiv:1911.13065v2)",
+      "year": 2019,
+      "quote": "integrability could one day be proven rigorously and in particular the QSC could be derived from\ngauge theory.",
+      "supports": "综述把严格证明可积性、从规范理论导出量子谱曲线说成将来的设想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1305.1939",
+      "title": "Gromov, Kazakov, Leurent, Volin: Quantum spectral curve for AdS_5/CFT_4 (Phys. Rev. Lett. 112, 011602 (2014))",
+      "year": 2013,
+      "quote": "It takes a concise form of a non-linear matrix Riemann-Hilbert problem in terms of a few Q-functions.",
+      "supports": "成书后的主要里程碑：平面 N=4 理论谱问题的量子谱曲线表述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-th/0509084v3",
+      "title": "Beisert, Tseytlin: On quantum corrections to spinning strings and Bethe equations (Phys. Lett. B 2005; hep-th/0509084v3)",
+      "year": 2005,
+      "quote": "between string and gauge theory as an order-of-limits effect.",
+      "supports": "成书前：三圈差异可能是极限次序造成的。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0610251",
+      "title": "Beisert, Eden, Staudacher: Transcendentality and crossing (hep-th/0610251)",
+      "year": 2006,
+      "quote": "resolve the long-standing AdS/CFT discrepancies between gauge and string theory.",
+      "supports": "成书前：修饰相位的提议可能消除规范理论与弦理论之间的不一致。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1911.13065",
+      "title": "Levkovich-Maslyuk（同上，引言）",
+      "year": 2019,
+      "quote": "calculations to 10+ loops at weak coupling, numerics with huge precision",
+      "supports": "量子谱曲线的成果：弱耦合解析计算到十圈以上，高精度数值。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1911.13065",
+      "title": "Levkovich-Maslyuk（同上，结语）",
+      "year": 2019,
+      "quote": "That dual theory can be quantized\nessentially from first principles",
+      "supports": "渔网模型的对偶弦状模型可以几乎按第一性原理量子化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.11985",
+      "title": "Linardopoulos（同上）",
+      "year": 2025,
+      "quote": "has been confirmed up to one loop in [36].",
+      "supports": "上文：守恒荷对 α′ 的所有阶存在只是猜想；本句说只确认到单圈。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: quantum integrability AdS5 superstring proof（0 条）；planar N=4 super Yang-Mills integrability proof（按日期）；quantum spectral curve review（多为不相干）；Quantum spectral curve planar N=4 Gromov Kazakov Leurent Volin；另两条超时或 429",
+    "tinyfish 5 次：review/conjectured（2022 年起论文，0 条）；three-loop discrepancy；has not been proven（arxiv.org，2021 年起）；proof 2025 2026；assuming / not been proven（2023 年 6 月起）",
+    "lit.py fetch: arXiv 2501.11985、2403.07365、1911.13065、1012.3982、2610.28725、1310.4854、hep-th/0610251、hep-th/0509084v3；City 大学存档的 2023 年综述；期刊 J. Phys. A 44 124002（只读到摘要页）"
+  ],
+  "notes": "判法：题名是研究领域，但原文有三句明说未解决、不清楚或只是相信的话，各立一条。「对应关系猜测」本身（AdS/CFT 是否成立）是背景，不单列；末段展望不单列。\n为什么量子可积性两条不记 solved：物理学界普遍当它成立，通行计算也以它为前提，但 2023、2024、2025 年的文献分别写明它是猜想、假设、尚未证明，按规程「综述写明已有公认答案才记 solved」不够；原文问的正是能否在量子化后保持，所以没有因计算成功而升档。量子谱曲线是假定可积之后的结果，没有单列为子问题，写进进展（原文未点名）。\n三圈一条属于「成书前已有答案」：按现行规则记 unsolved；若按今天有没有公认答案判，大概率应记 solved（2011 年 J. Phys. A 的一篇综述的检索摘录说此不一致与 AdS/CFT 不矛盾，但正文没能读到，未当证据），整篇会随之变成 partially_solved。照字面读，原文「三圈水平与可积自旋链不再对应」与文献不符：Beisert–Eden–Staudacher 说 Bethe 拟设在三圈以内已牢固确立；与文献一致的读法是弦能量与反常量纲在三阶不一致。\n检索中 sciencedirect 一个页面因阅读接口当日限额用尽没有读到。\nhep-th/0610251 的编号是凭记忆写的，打开后题目、作者、内容都对得上。"
+}

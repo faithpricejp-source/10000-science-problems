@@ -1,0 +1,90 @@
+{
+  "id": "physics-130",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍一个研究方向：在表面做出微米、纳米结构，让发热物体只在选定的波段和方向上辐射或吸收，用于热光电转换和红外探测。文中没有给出能判定「做完没有」的问题，只说高温性能没测、精密光栅难加工、负磁导率薄膜难实用。成书后进展很大：能在上千摄氏度长期工作的选择性发射体已经做出，热辐射可以被做成有方向的光束，2026 年又有实验报道让热辐射聚焦和成全息图。剩下的主要是极高温下的寿命、规模化加工和器件集成。",
+  "frontier": "（1）高温：原文说他们的器件没有做高温测试，并把高温相干热源列为今后方向。2022 年 BZHO/MgO 氧化物光子晶体在空气中稳定到 1100 °C；2025 年一种氧化锆颗粒加钨镜的二维光子晶体发射体在 1400 °C 高真空下光谱稳定 2 小时、结构稳定 14 小时，在 1050 °C 下耐受超过 6 个月和 200 次热循环。2023 年的展望文章仍说难熔金属和氧化物、氮化物的二维三维纳米结构在寿命上不够可靠。（2）相干与方向控制：2024 年综述说定向热发射已在实验上实现，而热聚焦和热全息在实验上仍困难；2026 年 10 月的预印本报告用非局域超表面在实验上做出了热光束偏转、聚焦和矢量全息，尚未见同行评审。（3）加工：2025 年的论文把电子束、聚焦离子束光刻等昂贵费时的工艺列为产业化的核心障碍，自己改用自组装的大面积工艺。（4）磁响应：由金属—绝缘层—金属构成的超表面靠强磁共振得到接近完全的吸收和窄带发射，已是常用结构；这不等于做成了原文说的实用负磁导率薄膜，后者没有查到公认的实现。",
+  "evidence": [
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2023-0754/html",
+      "title": "Chu, Zhong, Shang, Zhang, Zhu 等: Controlling thermal emission with metasurfaces and its applications (Nanophotonics 综述)",
+      "year": 2024,
+      "quote": "Coherent thermal emission is the key point for realizing directional thermal emission, thermal focusing and holography. The former has been experimentally achieved while the latter two are still challenging in experiments.",
+      "supports": "定向热发射已实验实现；热聚焦、热全息到 2024 年仍困难。"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2023-0754/html",
+      "title": "Chu, Zhong, Shang, Zhang, Zhu 等: Controlling thermal emission with metasurfaces and its applications (Nanophotonics 综述)",
+      "year": 2024,
+      "quote": "are frequently utilized to realize near-unity absorption through strong magnetic resonances. Thus, MIM metasurfaces are suitable for realizing the demanded thermal emitter.",
+      "supports": "靠磁共振的金属—绝缘层—金属超表面已是常用的热发射体结构。"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2023-0754/html",
+      "title": "Chu, Zhong, Shang, Zhang, Zhu 等: Controlling thermal emission with metasurfaces and its applications (Nanophotonics 综述)",
+      "year": 2024,
+      "quote": "there are still several challenges to be resolved for on-chip thermal emission tuning",
+      "supports": "片上集成仍有多项难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.10287",
+      "title": "He, Jing, Guizzardi, Yin, Riva 等: Thermal Holography with Nonlocal Metasurfaces (arXiv:2610.10287)",
+      "year": 2026,
+      "quote": "We exemplify the wavefront-shaping capabilities of our approach by demonstrating thermal beam steering, spin-momentum-locked thermal focusing and the generation of a thermal vectorial hologram",
+      "supports": "2026 年预印本：演示热光束偏转、热聚焦和矢量热全息。"
+    },
+    {
+      "url": "https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(25)00449-7",
+      "title": "Chirumamilla 等: 2D photonic crystal emitter at 1,400°C for thermophotovoltaic energy harvesting (Cell Reports Physical Science)",
+      "year": 2025,
+      "quote": "The emitter demonstrates spectral stability for 2 h and structural stability for 14 h at 1,400°C under high vacuum",
+      "supports": "1400 °C 高真空下的光谱与结构稳定时间。"
+    },
+    {
+      "url": "https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(25)00449-7",
+      "title": "Chirumamilla 等: 2D photonic crystal emitter at 1,400°C for thermophotovoltaic energy harvesting (Cell Reports Physical Science)",
+      "year": 2025,
+      "quote": "Long-term durability exceeds 6 months and 200 thermal cycles at 1,050°C",
+      "supports": "1050 °C 下的长期耐久性。"
+    },
+    {
+      "url": "https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(25)00449-7",
+      "title": "Chirumamilla 等: 2D photonic crystal emitter at 1,400°C for thermophotovoltaic energy harvesting (Cell Reports Physical Science)",
+      "year": 2025,
+      "quote": "time-consuming top-down techniques such as electron/focused-ion beam lithography or reactive-ion etching.39,47,48 These drawbacks form the cornerstone challenges for developing spectrally selective TPV energy-harvesting systems for industrial applications.",
+      "supports": "纳米结构加工昂贵费时，仍是产业化的核心障碍。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41565-022-01205-1",
+      "title": "McSherry 等: Nanophotonic control of thermal emission under extreme temperatures in air (Nature Nanotechnology)",
+      "year": 2022,
+      "quote": "Here we show an epitaxial heterostructure of perovskite BaZr0.5Hf0.5O3 (BZHO) and rocksalt MgO that is stable up to 1,100 °C in air.",
+      "supports": "空气中稳定到 1100 °C 的纳米光子异质结构。"
+    },
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00361-6",
+      "title": "Dias, Gong, Duncan 等: Photonics roadmap for ultra-high-temperature thermophotovoltaics (Joule)",
+      "year": 2023,
+      "quote": "suffer from longevity robustness. Alternatively, we suggest a simpler but mechanically more robust structure consisting of a thin-film layer on a substrate",
+      "supports": "难熔金属和氧化物、氮化物的二维三维纳米结构寿命不够可靠（主语见原句前半）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2401.10001",
+      "title": "Vázquez-Lozano, Liberal: A Review on the Scientific and Technological Breakthroughs in Thermal Emission Engineering (arXiv:2401.10001)",
+      "year": 2024,
+      "quote": "Due to these features, ultimately tied to its inherently incoherent nature, taming the thermal radiation constitutes a challenging issue.",
+      "supports": "2024 年综述：驾驭热辐射仍是有挑战的课题。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: review thermal photonics controlling thermal emission nanostructures metasurfaces high-temperature emitters stability challenges thermophotovoltaics（含 2024–2026 年）",
+    "tinyfish（research_paper，2019 年起）: optical negative permeability metamaterial visible frequency magnetic response losses practical limitations review large-area fabrication",
+    "tinyfish（research_paper，2013 年起）: nanophotonic thermal emitter experimentally stable at 1400 °C photonic crystal selective emission",
+    "lit.py arxiv（--sort date，看到 2026 年 12 月）: thermal emission photonic structures review；thermal metasurface emission control；selective emitter thermophotovoltaic high temperature stability；magnetic polariton thermal emission；optical magnetism negative permeability visible",
+    "lit.py wiki: Negative-index metamaterial",
+    "中文：lit.py wiki --lang zh 热光伏（跳到「光伏电站」，无关）；lit.py search 热辐射 超表面 调控 进展（退到 Crossref，见到 2024 年《热辐射方向调控研究进展》等题名，无摘要，没有读）"
+  ],
+  "notes": "判 direction 的理由：全文最像「没做到」的三句都没有可判定的终点。「他们没有测试该器件在高温条件下的性能」说的是一个具体器件没做的测试；「加工具有纳米精度的复杂光栅仍然是一个艰巨的工作」「实现实用意义上的具有负磁导率的薄膜材料仍然是一项艰巨的工作」只说难，没有给指标，「实用」也没有定义；末段自称「今后的研究方向」。所以不立子问题，成书后的结果都写成里程碑。成书时的基线：原文作者小组 2008 年已发表用磁极化激元实现相干热发射的论文（Lee, Wang, Zhang, Opt. Express 16, 11328，只见于 2024 年综述的文献表，没读原文），所以磁共振热发射的想法不算成书后的进展。「没有查到公认的负磁导率实用薄膜」是检索所见，不是来源原话，confidence 因此记 medium。没读到的：1400 °C 自组装光子晶体（Nature Communications 2013，只见检索摘录，没有写进进展）；Advanced Photonics 2026 年综述（返回验证码页，未引用）。我的推断：frontier（1）列的耐高温器件主要是波长选择性发射体，不等于原文所说的相干热源都已能耐高温。"
+}

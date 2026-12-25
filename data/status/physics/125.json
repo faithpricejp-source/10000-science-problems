@@ -1,0 +1,115 @@
+{
+  "id": "physics-125",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文以质子交换膜燃料电池为主例，问怎样把从原子尺度的反应到毫米尺度流道的过程放进一套耦合的多尺度、多物理场模型里算，并指出模型的可靠性无从真正考核。成书之后，跨尺度的燃料电池模型已经大量出现，但多数只是把小尺度算出的参数单向交给电池尺度模型；2024—2026 年的综述仍说，宏观模型的电化学参数还要靠拟合实验，两个尺度的双向耦合很少有人做，模型验证也不充分。原文列的三条难点都没有公认的解决办法。",
+  "subproblems": [
+    {
+      "name": "质子交换膜燃料电池从微观到宏观的多尺度耦合建模（原文难点 1、2）",
+      "statement": "怎样把微观模型与宏观模型结合起来，用第一性原理减少经验参数，并让微观计算区与宏观计算区高效、稳定地耦合，用现有计算机算得动。原文说当时还没有见到针对燃料电池全过程的多尺度建模和计算。",
+      "posed": "发生在 PEMFC 中的过程是一个典型的多尺度过程，但到目前为止还未见针对这一过程的多尺度建模和数值计算。",
+      "status": "open_direction",
+      "progress": "「还没有人做」这一点早已改观：2014 年的专家综述已把「微观三维模型定参数，再交给宏观模型」列为一类现成做法。但原文要的是少用经验参数、两头真正耦合，这没有做到：2025 年的综述说电化学参数仍要靠拟合实验，离真正由第一性原理驱动的多尺度模型还有缺口；2024 年的综述说电池尺度结果再反馈给孔尺度模型的双向耦合很少有人报道，是将来要做的事。这一条是「怎样做得更好」，没有明确的完成判据，所以记研究方向。"
+    },
+    {
+      "name": "考核模型可靠性与准确性的准则（原文难点 3）",
+      "statement": "用什么准则或条件来考核多物理场模型。原文指出，只拿电压-电流曲线对比不够，因为两组不同的经验参数可以给出几乎一样的曲线。",
+      "posed": "由于宏观模型中包含了众多的经验参数, 于是出现了两组不同的参数会导致几乎一样的电压-电流曲线的情形, 无法真正考核所建的模型。",
+      "status": "unsolved",
+      "progress": "原文说的困难还在。2014 年的综述主张子模型先各自独立验证，再用电池运行中的多种观测（如含水量）一起核对，这是方向性的建议。2020 年英国国家物理实验室的综述仍把「不同模型换一套参数后对某些实验数据拟合得一样好」列为主要困难，并把「各种模型和参数化的可靠范围有多大」列为未决问题；2026 年的展望文章仍把验证不充分列为三维燃料电池模型的长期毛病。"
+    }
+  ],
+  "frontier": "（1）燃料电池多尺度模型从少见变为常见，通行做法是孔尺度模拟算出有效传输系数，再交给电池尺度模型；反方向的反馈很少有人做（2024 年综述）。（2）经验参数仍未摆脱：综述指出流体力学模型里的电化学动力学参数要靠拟合实验得到（2025 年）。（3）机器学习被用来加速小尺度计算、代替部分方程求解，综述把它列为今后突破的方向，不是已完成的结果。（4）验证：公认应当用多种局部观测而不只是电压-电流曲线，但没有统一准则，2026 年仍被点名为短板。（5）原文举的另一个例子是芯片电泳里纳米厚的双电层：直接求解双电层的耦合方程组（离子输运加流动）已可用加密网格做到，2020 年的预印本还给出了不必完全加密边界层、误差仍小的算法，难点仍是双电层太薄、网格代价大。",
+  "evidence": [
+    {
+      "url": "https://media.sciltp.com/articles/2509001591/2509001591.pdf",
+      "title": "Hu, Li, Tian, Chen: Multiscale Simulation in Fuel Cell and Electrolyzer Systems: A Review of Methods, Applications, and Future Prospects (Sustain. Eng. Novit 1(1), 5)",
+      "year": 2025,
+      "quote": "This reliance on fitting to experimental data indicates a current gap in achieving truly first-principles-\ndriven multiscale modeling, where parameters would ideally be passed directly from lower-scale simulations.",
+      "supports": "2025 年综述：宏观模型的参数仍靠拟合实验，还没有做到由第一性原理驱动的多尺度建模。原句的上文说这一点在固体氧化物电池上尤其突出。"
+    },
+    {
+      "url": "https://media.sciltp.com/articles/2509001591/2509001591.pdf",
+      "title": "Hu, Li, Tian, Chen: Multiscale Simulation in Fuel Cell and Electrolyzer Systems (Sustain. Eng. Novit 1(1), 5)",
+      "year": 2025,
+      "quote": "Therefore, establishing a cross-scale verification\nmechanism to ensure the accuracy of parameter transfer from microscopic properties to macroscopic behavior is\nthe key to improving the practicality of CFD modeling.",
+      "supports": "跨尺度的参数传递怎样核验，仍是待建立的东西。"
+    },
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00490-7",
+      "title": "Zhang, Qu, Tao et al.: Advancing next-generation proton-exchange membrane fuel cell development in multi-physics transfer (Joule)",
+      "year": 2024,
+      "quote": "To resolve this issue, a two-way coupling between the pore- and cell-scale models is desirable in the future",
+      "supports": "孔尺度与电池尺度模型的双向耦合在 2024 年仍是将来要做的事。"
+    },
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00490-7",
+      "title": "Zhang, Qu, Tao et al.: Advancing next-generation proton-exchange membrane fuel cell development in multi-physics transfer (Joule)",
+      "year": 2024,
+      "quote": "the distributions of variables such as gas concentration, water, and voltage obtained in the cell-scale model can be treated as the input for the pore-scale model, which has seldom been reported in the literature.",
+      "supports": "从大尺度向小尺度反馈这一步，文献里很少有人做过。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1149/2.0751412jes/meta",
+      "title": "Weber, Borup, Darling et al.: A Critical Review of Modeling Transport Phenomena in Polymer-Electrolyte Fuel Cells (J. Electrochem. Soc. 161, F1254)",
+      "year": 2014,
+      "quote": "there are 3-D models at the microscale that can determine properties which are subsequently used in a macroscale model that maybe is a 1-D model.",
+      "supports": "到 2014 年，「微观模型定参数、宏观模型使用」已是一类现成的多尺度做法。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1149/2.0751412jes/meta",
+      "title": "Weber, Borup, Darling et al.: A Critical Review of Modeling Transport Phenomena in Polymer-Electrolyte Fuel Cells (J. Electrochem. Soc. 161, F1254)",
+      "year": 2014,
+      "quote": "models rely on input parameters of the correct properties, and should be validated by both local and global cell performance and distributions of variables.",
+      "supports": "专家对考核准则的建议：局部和整体性能、变量分布都要对得上，不能只看整体曲线。"
+    },
+    {
+      "url": "https://eprintspublications.npl.co.uk/8841/1/MAT93.pdf",
+      "title": "Dickinson: Review of Methods for Modelling Two-Phase Phenomena in a Polymer Electrolyte Membrane Fuel Cell (NPL Report MAT 93)",
+      "year": 2020,
+      "quote": "An additional, major challenge is that different models may fit certain experimental data sets equally\nwell, subject to different parameterisation.",
+      "supports": "原文难点 3 说的情形（不同参数给出一样好的拟合）在 2020 年仍被列为主要困难。"
+    },
+    {
+      "url": "https://eprintspublications.npl.co.uk/8841/1/MAT93.pdf",
+      "title": "Dickinson: Review of Methods for Modelling Two-Phase Phenomena in a Polymer Electrolyte Membrane Fuel Cell (NPL Report MAT 93)",
+      "year": 2020,
+      "quote": "What are the bounds on reliability of the various models and parameterisations discussed?",
+      "supports": "模型可靠性的范围被该综述列为未决科学问题。"
+    },
+    {
+      "url": "https://pubs.rsc.org/ee/article-abstract/19/1/126/891495",
+      "title": "Zhang, Qu, Zheng et al.: Advancing next-generation proton exchange membrane fuel cell design through multi-physics and AI modeling (Energy Environ. Sci. 19, 126)",
+      "year": 2026,
+      "quote": "it faces persistent challenges, including a major theoretical gap in channel two-phase flow physics, oversimplified representations of catalyst layer (CL) microstructures, outdated membrane correlations, inadequate validation, and lack of consideration on material degradation.",
+      "supports": "2026 年：三维全尺寸燃料电池模型仍有催化层结构过度简化、验证不充分等长期问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.08778",
+      "title": "Kim, Khanwale, Anand et al.: Modeling electrochemical systems with weakly imposed Dirichlet boundary conditions (arXiv:2010.08778)",
+      "year": 2020,
+      "quote": "Accurately computing the current flux is challenging due to the small critical dimension of the boundary layers (small Debye layer) that require fine mesh resolution at the boundaries.",
+      "supports": "原文另一例（纳米厚双电层）：耦合方程组可以直接求解，难处在双电层薄、网格要很密。"
+    },
+    {
+      "url": "https://media.sciltp.com/articles/2509001591/2509001591.pdf",
+      "title": "Hu, Li, Tian, Chen: Multiscale Simulation in Fuel Cell and Electrolyzer Systems (Sustain. Eng. Novit 1(1), 5)",
+      "year": 2025,
+      "quote": "The growing use of AI is expected to transform modeling approach, from using ML to accelerate DFT\n    calculations, to the development of data-drive surrogate models that replace traditional partial differential\n    equation solvers",
+      "supports": "机器学习加速小尺度计算、代替方程求解，被综述列为今后突破的方向。"
+    }
+  ],
+  "searches": [
+    "lit.py search: multiscale modeling proton exchange membrane fuel cell review（2019 年起；OpenAlex 限流，退到 Crossref）；multiscale coupling finite volume lattice Boltzmann（只得题录）；model parameterization uncertainty identifiability",
+    "lit.py arxiv: multiscale fuel cell modeling",
+    "tinyfish（research_paper，2021 年起）: multiscale modeling of proton exchange membrane fuel cells review atomistic to continuum coupling challenges",
+    "tinyfish（2018 年起）: PEM fuel cell model validation polarization curve non-unique parameters",
+    "tinyfish（2010—2023）: multiscale simulation PEM fuel cell first-principles lattice Boltzmann coupled cell-scale CFD（0 条）",
+    "tinyfish（2012 年起）: electric double layer electroosmotic flow Poisson-Nernst-Planck Navier-Stokes multiscale chip electrophoresis",
+    "tinyfish: Franco multiscale model PEM fuel cell ab initio MEMEPhys",
+    "tinyfish（2024—2026 专门查）: multiscale model PEM fuel cell coupling DFT molecular dynamics pore-scale to full cell simulation"
+  ],
+  "notes": "判法：原文有两句明说「还没有」「无法」的话，所以拆成子问题。第一句「还未见多尺度建模和数值计算」若只按字面看，早已被后来的工作改变；但原文真正的难点是减少经验参数和两头耦合，那没有完成判据，所以记研究方向，没有因为「有人做了」就记已解决。也可以把全篇看成研究方向，信心因此记中。基线：检索看到 Franco 的 MEMEPhys 多尺度模型（自称 2002 年起开发）和他 2010 年的论文，说明成书时「未见」这句话本身可能不全；论文页面只抓到很短的占位页，没有读到正文，这一点是检索摘录里的线索。2013 年 Chen 等人耦合有限体积法与格子玻尔兹曼法的燃料电池多尺度论文只见到题录，没有当证据。芯片电泳是用来引出问题的实例，没有单列。Joule 与 Energy Environ. Sci. 两篇的第一作者相同，不算两份独立意见；后者只读到摘要。"
+}

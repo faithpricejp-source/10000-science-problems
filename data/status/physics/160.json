@@ -1,0 +1,96 @@
+{
+  "id": "physics-160",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍一个研究方向：硅便宜、产业成熟，但导热太好，做热电材料（用温差发电）效率很低；把硅做成纳米结构，也许能挡住传热而不太影响导电。它没有给出要达到的指标，所以没有「解决没有」可判。成书后这条路走通了一部分：多孔硅纳米线的热电优值 ZT 在 700 K 达到 0.71，用标准芯片工艺做出了硅的温差发电芯片；作为对照，原文写商用碲化铋的 ZT 在 0.7~1.0。电学性能受损的机理和器件的散热问题还在研究。",
+  "frontier": "（1）材料：成书前的基线是 2008 年粗糙硅纳米线在室温达到 ZT 约 0.6（原文文献 [2]）。成书后，纳米晶块体硅在 1100 K 达到 0.70（Bux 等）；2021 年劳伦斯伯克利国家实验室等的多孔硅纳米线在 700 K 平均达到 0.71；打孔的硅薄膜室温约 0.4。（2）机理：原文设想纳米化只降热导、基本不影响电学性质，还会使 Seebeck 系数更大。2020 年在同一样品上测全部性质的实验发现，打孔硅膜的电导率确实接近体材料，但热电势明显变小，最佳掺杂下功率因子只有体材料的约一半，作者归因于声子拖曳（声子流推着电子走的贡献）消失。（3）器件：2022 年用与芯片工艺兼容的方法做出带孔单晶硅温差发电器，温差几开到 200 K 时输出每平方厘米几微瓦到几毫瓦；2023 年平面型硅器件在室温附近的归一化功率达到 1.3 μW/(cm²·K²)，此前同类没有超过 0.1，实地测试为 100 微瓦级。（4）2026 年综述比较架空平台上的硅与硅锗纳米线器件，认为输出功率主要受热交换效率限制而不是材料本身；单晶硅纳米结构系统的设计仍有困难要解决。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225643/",
+      "title": "Yang et al.: High thermoelectric figure of merit of porous Si nanowires from 300 to 700 K (Nature Communications 12, 3926)",
+      "year": 2021,
+      "quote": "The average ZT reaches 0.71 at 700 K.",
+      "supports": "多孔硅纳米线在 700 K 的热电优值。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225643/",
+      "title": "Yang et al.: High thermoelectric figure of merit of porous Si nanowires from 300 to 700 K (Nature Communications 12, 3926)",
+      "year": 2021,
+      "quote": "only Bux et al. showed a ZT of nanobulk Si reaching 0.70 at 1100 K",
+      "supports": "纳米晶块体硅在 1100 K 达到 0.70。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2021.611078/full",
+      "title": "Li, Wang, Akbari-Saatlu, Procek, Radamson: Si and SiGe Nanowire for Micro-Thermoelectric Generator（Frontiers in Materials，综述）",
+      "year": 2021,
+      "quote": "Silicon (Si) NWs exhibited a ZT of 0.6 at 300 K (~0.01 for bulk Si) without degeneration of the Seebeck coefficient and electrical conductivity (Hochbaum et al., 2008).",
+      "supports": "成书前的基线：2008 年粗糙硅纳米线室温 ZT 0.6，体硅约 0.01。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.01232",
+      "title": "Ma, Gelda, Valavala, Sinha: Peak thermoelectric power factor of holey silicon films (J. Appl. Phys. 128, 115109)",
+      "year": 2020,
+      "quote": "The thermoelectric properties of nanostructured silicon are not fully understood despite their initial promise.",
+      "supports": "2020 年：纳米结构硅的热电性质仍未完全弄清。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.01232",
+      "title": "Ma, Gelda, Valavala, Sinha: Peak thermoelectric power factor of holey silicon films (J. Appl. Phys. 128, 115109)",
+      "year": 2020,
+      "quote": "we show that though these films possess electrical conductivity close to that in the bulk at comparable doping, they exhibit considerably smaller thermopower. The data are consistent with loss of phonon drag.",
+      "supports": "打孔硅膜电导率接近体材料，热电势却明显变小，与原文设想的「更大的 Seebeck 系数」不符。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.00535",
+      "title": "Bah et al.: Single-Crystal Silicon Thermoelectrics by Phonon Engineering (arXiv:2207.00535)",
+      "year": 2022,
+      "quote": "The devices were fabricated using CMOS compatible processes and exhibited power generation from a few microWatts per cm^2 to a few milliWatts per cm^2 under temperature differences from a few K to 200 K across the thermopiles.",
+      "supports": "纳米结构单晶硅做成了与芯片工艺兼容的温差发电器。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.11382",
+      "title": "Yanagisawa et al.: Planar-type silicon thermoelectric generator with phononic nanostructures for 100 μW energy harvesting (arXiv:2307.11382)",
+      "year": 2023,
+      "quote": "The increase in thermoelectric performance of Si by nanostructuring based on the phonon-glass electron-crystal concept and optimized three-dimensional heat-guiding structures resulted in a significant power factor.",
+      "supports": "平面型硅温差发电器的性能提升来自纳米结构和导热结构设计；同一摘要给出 1.3 μW/(cm²·K²) 与 100 微瓦级。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6528/ae6fc4",
+      "title": "Masci, Dimaggio, Pennelli: Nanostructured silicon devices for thermoelectric applications (Nanotechnology 37, 222001，综述)",
+      "year": 2026,
+      "quote": "silicon nanostructures exhibit remarkably low thermal conductivity, and the silicon power factor can be optimized by adjusting the doping level, with further improvements possible through energy-filtering techniques which can be implemented with standard silicon processing.",
+      "supports": "2026 年综述总结硅纳米结构热电的主要进展。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6528/ae6fc4",
+      "title": "Masci, Dimaggio, Pennelli: Nanostructured silicon devices for thermoelectric applications (Nanotechnology 37, 222001，综述)",
+      "year": 2026,
+      "quote": "as the dominant limitation arises from heat-exchange efficiency rather than intrinsic material properties.",
+      "supports": "2026 年综述：架空平台上的硅锗与硅纳米线器件，输出功率的主要限制是热交换效率。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6528/ae6fc4",
+      "title": "Masci, Dimaggio, Pennelli: Nanostructured silicon devices for thermoelectric applications (Nanotechnology 37, 222001，综述)",
+      "year": 2026,
+      "quote": "We examine the challenges associated with designing monocrystalline nanostructured silicon thermoelectric systems and outline the most effective strategies for their fabrication.",
+      "supports": "2026 年仍把单晶硅纳米结构热电系统的设计当作待解决的难题。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6528/ae6fc4",
+      "title": "Masci, Dimaggio, Pennelli: Nanostructured silicon devices for thermoelectric applications (Nanotechnology 37, 222001，综述)",
+      "year": 2026,
+      "quote": "Figure of merit of ZT around 0.4 at room temperature has been achieved.",
+      "supports": "打孔硅膜的室温热电优值约 0.4。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2021 年起）: review nanostructured silicon thermoelectric materials ZT nanowires nanomeshes progress challenges",
+    "tinyfish（research_paper，2009 年起）: High thermoelectric figure of merit of porous Si nanowires from 300 to 700 K; nanostructured bulk silicon ZT 0.7",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026 年）: silicon nanostructure thermoelectric generator integrated CMOS nanowire phononic crystal power density",
+    "lit.py arxiv: silicon nanowires thermoelectric；nanostructured silicon thermoelectric figure of merit；silicon phononic crystal thermoelectric generator；zT holey silicon",
+    "lit.py wiki: Thermoelectric materials"
+  ],
+  "notes": "判法：全文没有一句说某件具体的事还没做到、尚不知道或尚未证明。最接近的两句是「考虑能否将硅做成各种纳米结构的硅材料，……」和「为了进一步得到热电性能较好的各种结构硅材料……也对材料的制备提出了挑战」，前者是设想，且原文自己引的 2008 年硅纳米线实验已经部分做到，后者是研究任务，没有指标；所以记 direction / open_direction，不立子问题。成书时基线：Hochbaum 等（原文文献 [2]）和 Boukai 等 2008 年的硅纳米线，不算成书后的进展；硅锗合金纳米晶块体（ZT 约 1.3，1173 K，2008 年）也在成书前，且不是纯硅。Bux 等的 0.70 原论文没有找到可读的页面，发表年份凭记忆是 2009 年，与成书差不多同时，数值转引自 Yang 等 2021 年一文。硅的 0.71 与原文写的碲化铋 0.7~1.0 只能粗略对照（推断）：硅要到 700 K 以上才达到，两种材料的工作温区也不同，不能直接当成优劣结论。多孔纳米线的 ZT 是单根纳米线上测的，不是器件的效率。APL Materials 2023 年的专题综述 pubs.aip.org 拒绝自动访问，没有读到。"
+}

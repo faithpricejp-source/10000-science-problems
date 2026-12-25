@@ -1,0 +1,210 @@
+{
+  "id": "physics-023",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问湍流这个世纪难题到底难在哪，自己的回答是：难在流动结构太多样，又没有办法从描述微小流体团的基本方程（NS 方程）推出大尺度运动的规律。原文明说还没做到的几件事——对难题本质的共识、令人满意的统一理论、封闭问题、层次相似律的基本原理证明、大尺度方程的推导——到 2026 年一件也没有闭合。2025 年《凝聚态物理年评》有一篇综述题目几乎就是原文的问题，它说没有哪一个单一问题能被公认为「湍流问题」，也不大可能一举解决。近年 Migdal 声称解出了自由衰减湍流的能谱，他自己的综述承认还有关键一步没有证明。",
+  "subproblems": [
+    {
+      "name": "湍流问题的本质和难点是什么（有没有共识）",
+      "statement": "原文的核心问题：湍流问题的本质何在，科学上难在哪里。原文说国际上没有共识，撰稿人自己主张根本在于湍流结构的多样性。",
+      "posed": "对这两个问题，国际学术界还没有形成共识。",
+      "status": "unsolved",
+      "progress": "仍没有共识。Sreenivasan 和 Schumacher 2025 年的综述专门讨论「什么是湍流问题、什么时候算解决」，结论是没有哪一个单一问题能被普遍当作湍流问题，对数学家、物理学家、工程师都算胜利的答案不存在；他们归纳出三类互相关联的核心问题：方程单个解的性质、远离平衡的强耦合统计问题、实际计算。"
+    },
+    {
+      "name": "有没有令人满意的（统一的）湍流理论",
+      "statement": "原文的标准：正确的理论应能由流动的宏观特性给出脉动结构的性质，并对各个尺度的结构给出自洽的说明。原文说这样的理论不存在，是否可能有统一理论，许多学者持怀疑态度。",
+      "posed": "从这一价值观来判断，确实不存在令人满意的湍流理论，湍流这一世纪难题一直在人们心中留存。",
+      "status": "unsolved",
+      "progress": "仍不存在。2025 年的综述说高雷诺数极限下没有封闭形式的解，湍流问题不大可能一举解决，要靠一批有难度的子问题逐个推进。最引人注意的声称来自 Alexander Migdal：2023 年起他把自由衰减的不可压缩湍流化成一个可解的数论系综（欧拉系综），给出不带可调参数的能谱，2024 年发表在 Physics of Fluids；2026 年他与合作者拿它与 4096³ 网格的直接数值模拟比较，称外推到无穷大雷诺数后在能谱主体部分相差 1%（拟合时调归一化和尺度，形状不调）。但它只讲均匀的自由衰减湍流，不是原文要的一般理论；他自己的综述（2026 年 6 月版）也写明，连续极限的存在性仍是未证明的数学问题，解的全局唯一性也没有证明。"
+    },
+    {
+      "name": "湍流封闭问题",
+      "statement": "对湍流统计量列方程，未知量总比方程多，必须补一条合适的物理限制。原文说已有的封闭理论（DIA、EDQNM、重正化群等）假设难以验证，适用范围没有弄清，多数只能处理均匀各向同性湍流，突破的希望一直渺茫。",
+      "posed": "于是，湍流封闭问题的突破，希望一直比较渺茫。",
+      "status": "unsolved",
+      "progress": "没有闭合。2026 年发表的一篇论文开头就说，研究了一个多世纪，从第一性原理推出湍流封闭的一般框架仍然没有，只能大量依赖半经验和临时拼凑的模型。这十几年的主要新路子是机器学习：2026 年的综述认为封闭建模仍是计算流体力学的核心难题之一，数据驱动的封闭反复栽在同一处，即训练时逐点比对的目标与放进求解器后要长期统计稳定的要求不一致。"
+    },
+    {
+      "name": "能否从基本原理证明层次相似律，并揭示背后的普适规律",
+      "statement": "原文介绍了撰稿人与 Leveque 1994 年的层次结构（SL）模型，说实验支持不同强度的脉动之间有一条层次相似律，但它还没有从基本原理得到证明，是下一阶段的「新高峰」。",
+      "posed": "是否能够从某些基本原理出发证明这一点，并由此揭示出隐藏在湍流自组织系综背后的普适规律，将成为下一阶段湍流统计唯象理论发展的新高峰。",
+      "status": "unsolved",
+      "progress": "没有查到从 NS 方程出发的证明；查到的是等价改写（2017 年证明 SL 标度等价于一个跳跃型马尔可夫过程）。反而出现了不利的证据：近年的测量显示横向速度结构函数和拉格朗日结构函数的标度指数在十阶左右就不再增长（饱和），2025 年的综述点名说 SL 等现有模型没有把这种饱和算进去。"
+    },
+    {
+      "name": "从 NS 方程推导湍流的大尺度运动方程",
+      "statement": "原文所说的第二类复杂性：工程上只关心大尺度，应该有一套只含大尺度的动力学方程，但从包含全部自由度的 NS 方程推出它，类似从牛顿力学推出统计力学，理论上没有成熟方法；大涡模拟用的亚格子模型是人为封闭的。",
+      "posed": "从全自由度的NS方程推导大尺度运动方程类似于从微观大数粒子牛顿力学方程推导宏观统计动力学方程，现今在理论上没有成熟的方法。",
+      "status": "unsolved",
+      "progress": "实用进展很大，理论推导没有。2025 年的综述说大涡模拟与雷诺平均的混合方法已能算飞机绕流里不稳定的边界层分离，但各种模型的潜在缺陷是近似没有得到充分控制，靠近壁面的那部分边界层怎么模拟仍不确定。2026 年有论文为二维湍流找到了稳定、准确的四阶亚格子封闭，属于特定流动里的结果，作者同时写明一般框架仍然没有。"
+    },
+    {
+      "name": "湍流结构的统计描述与分类（结构系综）",
+      "statement": "原文说，对复杂流动系统里的充分发展湍流还没有有效的描述工具，开发湍流结构的统计描述方法是当务之急，并提出撰稿人自己的「结构系综」纲领。原文没有给出做到什么程度算完成。",
+      "posed": "对于描述复杂流动系统中的充分发展湍流还没有掌握有效的工具。",
+      "status": "open_direction",
+      "progress": "撰稿人一方把纲领做成了一套理论：2011 年起用李群对称性分析给出壁湍流平均速度的多层解析公式，用直接数值模拟的数据核对；2023 年推广到有逆压梯度的平衡边界层，用五套已发表的模拟和实验数据核对。这些结果针对的是壁湍流的平均流，按原文设想覆盖各类流动的普适分类方法没有查到。"
+    }
+  ],
+  "frontier": "（1）难在哪里：2025 年的专题综述仍说没有哪一个单一问题能被公认为湍流问题。（2）统计理论：标度指数偏离 K41 已成定论，但指数的多重分形谱还不能从理论上算出；新测量看到的高阶指数饱和，包括 SL 模型在内的现有模型都没有算进去。（3）精确解的声称：Migdal 的欧拉系综给出自由衰减湍流的无参数能谱，2024 年正式发表，2026 年与 4096³ 直接数值模拟比较称主体部分相差 1%；他自己承认连续极限的存在性和全局唯一性没有证明，查到的正面比较都有他本人参与，所以没有当作已解决，也不够「完整证明」。（4）封闭：机器学习的亚格子和雷诺平均封闭是最活跃的路子，但一般的第一性原理框架仍然没有。（5）工程计算：混合模拟已能算客机标准模型机翼与平尾周围的复杂绕流，近似的控制仍是短板。（6）撰稿人一方的结构系综动力学已用于壁湍流平均流和有压力梯度的边界层。",
+  "evidence": [
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "There is no single problem that can be regarded universally as constituting the turbulence problem.",
+      "supports": "对「湍流问题的本质」至今没有共识。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "The turbulence problem is unlikely to be solved with grand aplomb but via solutions to many excellent and challenging subproblems. Although grand and complete clarity may emerge one day, if there were to be one, it appears to be some time in the future.",
+      "supports": "湍流问题仍未解决，也不大可能一举解决。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "Although it remains unsolved in the sense that closed form solutions of the equations do not exist in the limit of high Reynolds numbers",
+      "supports": "高雷诺数极限下没有封闭形式的解，这个意义上仍未解决。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "In this article, we have outlined three classes of interrelated problems: (a) One that treats turbulence as an individual solution to the NS equations",
+      "supports": "综述归纳的三类核心问题（后两类是远离平衡的强耦合问题、实际计算）。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "Recent measurements show that transverse exponents (80) and Lagrangian structure functions (87) attain saturation within a moment-order of about 10, which are readily measurable.",
+      "supports": "横向与拉格朗日结构函数的标度指数在约十阶处饱和。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "Existing models (e.g., 71, 89) do not account for the saturation of exponents.",
+      "supports": "现有模型没有考虑指数饱和；文献表里 89 就是 She 与 Leveque 1994 年的层次结构模型。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "89. She Z-S, Leveque E. 1994. Phys. Rev. Lett. 72:336–39",
+      "supports": "确认上一条所说的模型 89 是原文介绍的 SL 模型。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "which is not known theoretically. 3.5.2. Circulation.",
+      "supports": "前半句是「标度指数可由多重分形谱 [h, D(h)] 表示」，这里说该谱不能从理论上得知（引文从公式之后开始）。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "the lurking drawback is that the approximations are not adequately controlled.",
+      "supports": "工程湍流模型虽能用于一系列实际问题，但近似没有得到充分控制。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "there is uncertainty in modeling the part of boundary layers that are very close to solid walls.",
+      "supports": "大涡模拟的共同困难之一：近壁边界层的模拟不确定。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-conmatphys-031620-095842?crawler=true&mimetype=application/pdf",
+      "title": "Sreenivasan, Schumacher: What Is the Turbulence Problem, and When May We Regard It as Solved? (Annu. Rev. Condens. Matter Phys. 16, 121–143，综述)",
+      "year": 2025,
+      "quote": "The simulations are based on a delayed detached eddy simulation method, a numerical scheme that combines Reynolds-averaged Navier–Stokes equations and large eddy simulation.",
+      "supports": "混合方法已能模拟客机标准模型机翼与平尾周围的复杂流动（图 5 说明）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.20365",
+      "title": "Jakhar, Guan, Hassanzadeh: An Analytical and AI-discovered stable, accurate, and generalizable subgrid-scale closure for geophysical turbulence (Phys. Rev. Lett. 2026；arXiv:2509.20365v3，2026 年 1 月)",
+      "year": 2026,
+      "quote": "Despite over a century of research, a general framework for deriving turbulence closures from first principles has remained elusive, resulting in the widespread reliance on semi-empirical and ad-hoc models",
+      "supports": "从第一性原理推导湍流封闭的一般框架仍然没有。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article-abstract/38/9/091302/3404733",
+      "title": "Hu, Yang: Bridging physics and data: A review of machine learning approaches for turbulence closure modeling (Phys. Fluids 38, 091302，综述摘要)",
+      "year": 2026,
+      "quote": "Turbulence closure modeling remains one of the central challenges in computational fluid dynamics.",
+      "supports": "2026 年综述：封闭建模仍是核心难题。"
+    },
+    {
+      "url": "https://pubs.aip.org/aip/pof/article-abstract/38/9/091302/3404733",
+      "title": "Hu, Yang: Bridging physics and data: A review of machine learning approaches for turbulence closure modeling (Phys. Fluids 38, 091302，综述摘要)",
+      "year": 2026,
+      "quote": "a mismatch between the pointwise, offline objective on which data-driven closures are trained and the solver-coupled, multi-scale, statistically stationary way they must perform",
+      "supports": "机器学习封闭的共同障碍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.15470",
+      "title": "Migdal: Quantum Solution of Classical Turbulence. Decaying Energy Spectrum (Phys. Fluids 36, 095161, 2024；arXiv 2023 年版)",
+      "year": 2023,
+      "quote": "we obtain an analytic formula for the observable energy spectrum -- a complete solution of decaying turbulence derived entirely from first principles without the need for approximations or fitted dimensionless parameters.",
+      "supports": "声称：自由衰减湍流的完整解析解。"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.02165",
+      "title": "Migdal: Geometric Solution of Turbulence as Diffusion in Loop Space (arXiv:2511.02165v4，2026 年 6 月；作者自己的综述)",
+      "year": 2026,
+      "quote": "remains an open mathematical problem, their result provides a firm mathematical foundation for the core of the theory.",
+      "supports": "作者自己承认：最后一步（连续极限的存在性）仍是未决的数学问题（引文从公式之后开始；前文说 Brue 与 De Lellis 只证明了离散方程的情形）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.02165",
+      "title": "Migdal: Geometric Solution of Turbulence as Diffusion in Loop Space (arXiv:2511.02165v4，2026 年 6 月；作者自己的综述)",
+      "year": 2026,
+      "quote": "Proving the global uniqueness of the probability measure on the (loop) space of trajectories for appropriately chosen ensemble of initial conditions",
+      "supports": "作者列出的另一个未解决点：全局唯一性。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07433",
+      "title": "Migdal, Wang: Number Theory of Decaying Turbulence 3: Comparing with Physical and Numerical Experiments (arXiv:2610.07433)",
+      "year": 2026,
+      "quote": "extrapolated to infinite Reynolds number, it agrees with the theory to 1% in the bulk of the enstrophy range, below the dissipation range.",
+      "supports": "2026 年与 4096³ 直接数值模拟的比较（作者之一就是理论提出者）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1112.6312",
+      "title": "She, Chen, Hussain: Quantifying wall turbulence via a symmetry approach. Part I. A Lie group theory (arXiv:1112.6312)",
+      "year": 2011,
+      "quote": "A combination of these three expressions yields a multi-layer formula covering the entire flow domain, identifying three important parameters: scaling exponent, layer thickness, and transition sharpness.",
+      "supports": "撰稿人一方：用李群对称性得到壁湍流平均速度的多层公式。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.15217",
+      "title": "Bi, Chen, She: Quantifying equilibrium pressure-gradient turbulent boundary layers via a symmetry approach (arXiv:2311.15217)",
+      "year": 2023,
+      "quote": "The predictions are validated with five published DNS, LES, and experimental databases on the equilibrium APG TBLs.",
+      "supports": "推广到有逆压梯度的平衡湍流边界层。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.05766",
+      "title": "Nickelsen: Master equation for She-Leveque scaling and its classification in terms of other Markov models of developed turbulence (J. Stat. Mech. 073209)",
+      "year": 2017,
+      "quote": "We derive the Markov process equivalent to She-Leveque scaling in homogeneous and isotropic turbulence.",
+      "supports": "SL 标度的等价改写（跳跃型马尔可夫过程），不是从 NS 方程的证明。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2024 年起，2024–2026 专项）: \"What is the turbulence problem, and when may we regard it as solved?\" Sreenivasan Schumacher Annual Review of Condensed Matter Physics（全文读到）",
+    "tinyfish（research_paper，2024 年起）: subgrid-scale closure large-eddy simulation open problem first principles derivation machine learning closure review 2024 2025 generalization limits",
+    "tinyfish（research_paper，2015 年起）: She Chen Hussain \"structural ensemble dynamics\" theory wall turbulence symmetry Lie group multilayer mean velocity prediction review",
+    "lit.py arxiv: Migdal decaying turbulence Euler ensemble；Euler ensemble turbulence Riemann zeta；Navier-Stokes loop equation momentum loop mathematical（专找解决声称和独立核对）",
+    "lit.py arxiv: She-Leveque model derivation（专找层次相似律的基本原理证明，没有）；Quantifying wall turbulence via a symmetry approach；structural ensemble dynamics wall turbulence She（0 条）"
+  ],
+  "notes": "1) 五个可判定的子问题都是原文自己写明「没有」「不存在」「渺茫」「没有成熟方法」的事，第六条（结构的统计描述）没有完成判据，记方向。2) Migdal 的工作没有记 claimed：它给的是均匀自由衰减湍流的解，不是原文要的一般理论，也不是原文所说的封闭；他本人的综述承认连续极限和唯一性没有证明，达不到「完整的解决」。只读了他那篇综述（2026 年 6 月版）的相关段落和其余各篇的摘要，没有逐步核对推导；Brue 与 De Lellis 的论文没有直接读到，只见于 Migdal 的转述。3) 撰稿人自己的结构系综纲领后来的成果，按规程当里程碑写，不算解决。4) 没有单列的几句：「如何构建能够精确预测各种工况下宏观湍流运动特性的模型一直是工程设计的难题」并入封闭和大尺度方程两条；「EDQNM……也缺乏相应的实验验证」并入封闭一条；「我们缺乏的是……推导出大尺度宏观结构作用原理的形式多样的方程的能力」与大尺度方程一条同义；「在可预见的未来还难以实现对一个飞行器开展完整的流动计算模拟」是对计算能力的预言，没有专门查。5) NS 方程解的正则性（千禧年问题）、Onsager 猜想原文没有提，没有列，前者见数学卷。6)「没有查到层次相似律从 NS 方程出发的证明」是检索为空，不是来源明说没有。7) 「作者自己参与了所有查到的正面比较」只就我看到的几篇而言。"
+}

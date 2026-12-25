@@ -1,0 +1,148 @@
+{
+  "id": "physics-059",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "旋转黑洞的转动能量能不能取出来、是不是黑洞喷流的动力？原文说布兰福德—日纳杰（BZ）过程，即用穿过视界的大尺度磁场抽取能量，还没有取得共识，并列出强磁场的有无和来源、喷流怎样准直、粒子怎样加速三个难点。成书后 BZ 过程在数值模拟中得到有力支持，已被多数人当作首选机制；事件视界望远镜也看到 M87 黑洞附近有有序磁场。但直接的观测证据还不够，2024 年的综述仍说 M87 的能量外流是否由黑洞自转驱动没有定论，其余三个难点也都开放。",
+  "subproblems": [
+    {
+      "name": "BZ 过程是不是黑洞喷流的能量来源",
+      "statement": "BZ 过程能否自洽地抽取黑洞转动能量，并且确实是活动星系核、微类星体和伽马射线暴喷流的动力？",
+      "posed": "虽然 BZ 过程在解释黑洞系统的喷流方面取得了一定的成功, 这个能量机制还没有在学术界取得共识。",
+      "status": "unsolved",
+      "progress": "理论一侧进展很大：2011 年的三维广义相对论磁流体模拟里，自转参数 0.99 的黑洞流出的能量约为流入的 1.4 倍，只能来自黑洞自转。2024 年的论文（2025 年正式发表）称 BZ 过程「被广泛认为」是喷流的动力。观测一侧没有闭合：2024 年的 M87 综述说，事件视界望远镜的偏振结果意味着有电磁能量外流，但是否由自转驱动没有定论；2021 年的综述也说喷流如何形成、与黑洞自转有何关系，看法不太一致。"
+    },
+    {
+      "name": "强的有序磁场是否存在、如何起源",
+      "statement": "驱动活动星系核喷流约需 10⁴ G、驱动伽马射线暴约需 10¹⁵ G 的有序磁场，它们存在吗？从哪里来？",
+      "posed": "如此强大的有序磁场是否存在, 又如何起源?",
+      "status": "unsolved",
+      "progress": "有部分线索。事件视界望远镜 2021 年由偏振推得 M87 黑洞附近磁场约 1–30 G，图样可能来自有序的极向磁场，相符的模型都是磁通量堆积到能阻碍吸积的磁阻塞盘；但 M87 是低光度源，这不直接检验原文说的 10⁴ G。起源方面，双中子星并合（2023 年）和坍缩星（2026 年预印本）的模拟显示发电机过程能自己产生大尺度磁场，并推动相对论性外流；2026 年的论文仍说坍缩星中这种磁场的来源不确定。"
+    },
+    {
+      "name": "喷流如何准直",
+      "statement": "喷流是如何准直的？",
+      "posed": "另外喷流是如何准直的?",
+      "status": "unsolved",
+      "progress": "M87 喷流的形状已测得很清楚：从约 400 到 4×10⁵ 个引力半径呈近抛物线形，过了邦迪半径后变为锥形，说明准直与外部气体环境有关。2018 年的综述（2019 年正式发表）主张由盘风的磁应力在黑洞附近准直。2023 年有人指出，M87 喷流根部比二维 BZ 喷流模拟所预言的宽得多，准直程度也高得多。2026 年的综述仍把准直机制列为未定。"
+    },
+    {
+      "name": "喷流中的高能粒子如何加速",
+      "statement": "喷流中的高能粒子是如何加速的？",
+      "posed": "喷流中的高能粒子是如何加速的?",
+      "status": "unsolved",
+      "progress": "2022 年 X 射线偏振卫星 IXPE 测到耀变体 Mrk 501 的 X 射线偏振，结果指向激波加速。但 2024 年汇总多个源之后，偏振方向并不总与喷流平行，磁重联仍是备选解释。2026 年的综述说磁重联在真实喷流中的效率和能达到的最高能量仍不确定。"
+    }
+  ],
+  "frontier": "（1）数值模拟：2011 年首次在天体物理上合理的设置中得到净能量抽取（效率约 140%）。（2）事件视界望远镜：M87 视界附近磁场 1–30 G，磁阻塞盘模型相符；能量外流的方向与电磁驱动一致，但是否由黑洞自转驱动没有定论，要靠下一代望远镜看更靠近视界的偏振。（3）磁场起源：并合星和坍缩星的模拟能由发电机自生大尺度磁场。（4）准直：M87 的近抛物线到锥形的转折已测准，机制未定。（5）加速：X 射线偏振支持激波，磁重联未排除。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2412.07083",
+      "title": "Hada, Asada, Nakamura, Kino: M 87: a cosmic laboratory for deciphering black hole accretion and jet formation (Astron. Astrophys. Rev. 32, 5; arXiv:2412.07083)",
+      "year": 2024,
+      "quote": "Thus whether this energy outflow is spin-powered or not remains inconclusive.",
+      "supports": "M87 的能量外流是否由黑洞自转驱动，没有定论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.09993",
+      "title": "Toma, Takahara, Nakamura: On the mechanism of black hole energy reduction in the Blandford-Znajek process (PTEP 2025, 033E02)",
+      "year": 2024,
+      "quote": "widely believed to drive relativistic jets. This process is successfully demonstrated in general relativistic magnetohydrodynamic (MHD) simulations",
+      "supports": "BZ 过程被广泛认为驱动喷流，并在模拟中得到演示。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.08839",
+      "title": "Davis, Tchekhovskoy: Magnetohydrodynamic Simulations of Active Galactic Nucleus Disks and Jets (Annu. Rev. Astron. Astrophys.)",
+      "year": 2021,
+      "quote": "However, there has been less agreement about how jets form in accretion flows, their possible relationship to black hole spin, and how they interact with the surrounding medium.",
+      "supports": "喷流如何形成、与黑洞自转的关系，看法不太一致。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1108.0412",
+      "title": "Tchekhovskoy, Narayan, McKinney: Efficient Generation of Jets from Magnetically Arrested Accretion on a Rapidly Spinning Black Hole (MNRAS Lett. 2011)",
+      "year": 2011,
+      "quote": "Thus the a = 0.99 simulation represents an unambiguous demonstration, within an astrophysically plausible scenario, of the extraction of net energy from a spinning BH via the Penrose-Blandford-Znajek mechanism.",
+      "supports": "模拟中明确得到从旋转黑洞抽取净能量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.01173",
+      "title": "Event Horizon Telescope Collaboration: First M87 Event Horizon Telescope Results. VIII. Magnetic Field Structure near The Event Horizon",
+      "year": 2021,
+      "quote": "magnetic field strength B of order 1-30 G, and electron temperature Te of order (1-12) x 10^10 K of the radiating plasma in a simple one-zone emission model. We show that the net azimuthal linear polarization pattern may result from organized, poloidal magnetic fields in the emission region.",
+      "supports": "M87 视界附近磁场约 1–30 G，偏振图样可能来自有序极向磁场。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.15721",
+      "title": "Kiuchi, Reboul-Salze, Shibata, Sekiguchi: A large-scale magnetic field produced by a solar-like dynamo in binary neutron star mergers (Nature Astronomy)",
+      "year": 2023,
+      "quote": "builds up the large-scale magnetic field inside the long-lived binary neutron star merger remnant",
+      "supports": "双中子星并合模拟中由发电机过程产生大尺度磁场。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.12931",
+      "title": "Chan, Gottlieb, Jacquemin-Ide, Cantiello, Renzo: Jets from Scratch: Dynamo-Generated Poloidal Magnetic Fields in 3D Collapsar Simulations",
+      "year": 2026,
+      "quote": "The origin of the large-scale poloidal magnetic field required to power relativistic jets in collapsars remains uncertain.",
+      "supports": "坍缩星喷流所需大尺度极向磁场的来源仍不确定。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.07083",
+      "title": "Hada, Asada, Nakamura, Kino: M 87: a cosmic laboratory for deciphering black hole accretion and jet formation (Astron. Astrophys. Rev. 32, 5; arXiv:2412.07083)",
+      "year": 2024,
+      "quote": "while it changes into a conical stream z ∝ R0.96 (solid line in Fig. 8 upper panel) beyond the Bondi radius.",
+      "supports": "M87 喷流过邦迪半径后由近抛物线形变为锥形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.06025",
+      "title": "Blandford, Meier, Readhead: Relativistic Jets in Active Galactic Nuclei (Annu. Rev. Astron. Astrophys. 57)",
+      "year": 2018,
+      "quote": "AGN jets are collimated close to the black hole by magnetic stress associated with a disk wind",
+      "supports": "综述作者主张的准直机制：盘风的磁应力。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.09353",
+      "title": "Punsly: The cylindrical jet base of M87 within 100 μas of the central engine (Astron. Astrophys. 679, L1)",
+      "year": 2023,
+      "quote": "It was shown to be much wider and much more collimated than 2D simulations of electromagnetic (Blandford-Znajek) jets from the event horizon predicted.",
+      "supports": "M87 喷流根部与二维 BZ 喷流模拟的预言不符。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/1/24",
+      "title": "Ribeiro, da Rocha: Future Perspectives on Black Hole Jet Mechanisms (Universe 12, 24)",
+      "year": 2026,
+      "quote": "the physical mechanisms underlying jet launching, collimation, and energy dissipation remain unsettled.",
+      "supports": "2026 年综述：喷流的发射、准直和能量耗散机制均未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.06227",
+      "title": "Liodakis, Marscher, Agudo et al.: Polarized Blazar X-rays imply particle acceleration in shocks (Nature 2022)",
+      "year": 2022,
+      "quote": "This points to a shock front as the source of particle acceleration, and also implies that the plasma becomes increasingly turbulent with distance from the shock.",
+      "supports": "Mrk 501 的 X 射线偏振指向激波加速。"
+    },
+    {
+      "url": "https://www.mdpi.com/2075-4434/12/4/50",
+      "title": "Marscher, Di Gesu, Jorstad, Kim et al.: X-ray Polarization of Blazars and Radio Galaxies Measured by the Imaging X-ray Polarimetry Explorer (Galaxies 12, 50)",
+      "year": 2024,
+      "quote": "However, the 2–8 keV polarization electric vector is not always aligned with the jet direction as one would expect unless the shock is oblique. Magnetic reconnection may provide an alternative explanation.",
+      "supports": "多个源的偏振并不都符合简单激波图像，磁重联仍是备选。"
+    },
+    {
+      "url": "https://www.mdpi.com/2218-1997/12/1/24",
+      "title": "Ribeiro, da Rocha: Future Perspectives on Black Hole Jet Mechanisms (Universe 12, 24)",
+      "year": 2026,
+      "quote": "the efficiency of reconnection in realistic jet environments and its ability to accelerate particles to the highest observed energies remain uncertain",
+      "supports": "磁重联加速的效率和最高能量仍不确定。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序）: Blandford-Znajek jet launching review；relativistic jets active galactic nuclei review；origin of large-scale magnetic field black hole accretion disk；particle acceleration relativistic jets review；Blandford-Znajek evidence observations black hole spin jet power；Event Horizon Telescope M87 jet base Blandford-Znajek",
+    "tinyfish（research_paper，2023 年起）: Blandford-Znajek process jet launching mechanism consensus still debated review black hole spin energy extraction evidence",
+    "tinyfish（research_paper，2024 年起，专查 2024–2026）: relativistic jets open questions launching collimation particle acceleration mechanism review 2024 2025 2026",
+    "tinyfish（research_paper，2023 年起）: particle acceleration in AGN jets shocks versus magnetic reconnection IXPE polarization review open question mechanism",
+    "lit.py wiki: Blandford–Znajek process；布兰福德-日纳杰过程（中文，只命中布兰福德本人的条目）",
+    "lit.py fetch: arXiv 1812.06025、2105.01173、1108.0412、2101.08839、2306.15721、2605.12931、2310.09353、2209.06227；2412.07083 全文；MDPI Universe 12, 24 与 Galaxies 12, 50"
+  ],
+  "notes": "判法：四条子问题都取自原文末段。第一条是解释性问题，规程要求近年综述写明已有公认解释才记 solved；现有说法从「被广泛认为」到「没有定论」都有，所以记 unsolved。原文顺带提到「理论本身的自洽性」，没有另立一条：模拟已多次演示净能量抽取，但模拟在成书前就有（Toma 等 2025 年正式版的引言说始于 2000 年代），且没有综述专门宣布自洽性问题了结。第二条的 1–30 G 是低光度源 M87 的数，与原文 10⁴ G 的要求不能直接比，这一句是我的说明。没有单列的句子：「很难想象天体物理过程能使粒子产生如此巨大的相对速度」是对机械的 Penrose 过程的否定评价，不是待解问题。"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "physics-235",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：氦-6 这类结合很松的原子核撞上靶核时，反应常常分几步走，这些多步过程怎么弄清、怎么算。最具体的一问是低于势垒的能量下熔合为什么会增强，是不是先转移中子、再熔合的「两步过程」造成的。至今没有定论：支持两步过程的 2006 年铅-206 实验，2011 年重测时没有得到同样结果；2009 年用氦-8 打金靶的精确测量显示，氦-8 与氦-6 的垒下熔合截面差不多，都比氦-4 大得多，但 2022 年的专家综述仍说，把密度弥散、破裂、转移这些效应统一算进去的理论还没有。转移反应一侧，2014 年的实验分析给出氦-6 的两个中子以同时转移为主，但同一模型解释不好另一能量的数据。",
+  "subproblems": [
+    {
+      "name": "弱束缚核垒下熔合增强是否由「先转移中子、再熔合」的两步过程引起",
+      "statement": "原文：氦-6 打铋-209 的垒下熔合截面明显增大，有人提出是两步过程；但氦-6 打铀-238 的较精细实验没有看到明显增强。两步过程仍需更多体系的实验和理论来判定。",
+      "posed": "关于此增大效应的理论众说纷纭，这主要是因为在此反应能区转移反应与破碎反应的截面较大，以致实验中难以排除众多反应道包括连续态的影响。",
+      "status": "unsolved",
+      "progress": "实验多了，机制没有定论，原文引用的关键数据还受到了挑战：2011 年 Wolski 等人重测氦-6 加铅-206，结果与 2006 年的大幅增强不符，较符合只考虑密度的势垒穿透模型。2009 年 11 月发表的氦-8 加金-197 实验给出当时最精确的熔合与中子转移截面。2011 年的综述说，氦-8 与氦-6 的垒下熔合截面出奇地接近，都远大于氦-4。2021 年的论文说晕结构对熔合的影响已经确立，但还没有完全弄懂。2022 年的专家综述列出三种互相牵扯的效应（势垒降低、破裂、转移），说能把它们统一起来的理论模型仍有待建立。"
+    },
+    {
+      "name": "含连续态的多反应道理论怎样描述多步过程",
+      "statement": "原文：理论上要解耦合道薛定谔方程；价核子还会被激发到连续态，当时只能把连续态切成小块做近似。没有说做到什么精度算完成。",
+      "status": "open_direction",
+      "progress": "把连续态切块的近似方法（CDCC）在 2011 年与可精确求解的三体 Faddeev 方程作了对照：氘核引起的转移反应在每核子约 10 MeV 时两者符合得好，能量越高差别越大；破裂反应则在较低能量处不符。2019–2020 年出现了能分别算完全熔合与不完全熔合的量子力学方法，与锂-7 加铋-209 等数据符合得好。2018 年底的另一项工作认为完全熔合被压低主要来自非弹性破裂（如弹核只被俘获一部分）。"
+    },
+    {
+      "name": "弱束缚核转移反应中的多步过程",
+      "statement": "原文：单步近似很难符合实验，两个价中子是成团转移还是依次转移，反映氦-6 的内部结构；这方面的研究还要不断深入。没有给出完成判据。",
+      "status": "open_direction",
+      "progress": "2011 年的综述总结两个独立实验（氦-6 的双中子转移和核破裂），都指向氦-6 里两个中子靠得很近的「双中子」构型占主导。2014 年发表的碳-12 加氦-6（30 MeV）实验用真实的三体模型同时计入「同时转移」和「依次转移」，结论是同时转移为主；但同一模型对 18 MeV 的旧数据描述得不好，结果对光学势也敏感。2022 年的综述指出，要定量算出这类晕核的双中子转移截面，必须计入经过不束缚中间态的依次转移。"
+    }
+  ],
+  "frontier": "（1）熔合：氦-8 加金-197 的精确测量（2009 年底）、氦-4/6/8 的系统对比（2011 年综述）、氦-6 加铅-206 的重测与旧结果不符（2011 年）。（2）理论：CDCC 与精确三体解的对照（2011 年）；分别计算完全熔合与不完全熔合的方法（2019–2020 年），主要用于锂-7，不是氦-6 这类双中子晕核。（3）转移：氦-6 双中子转移以同时转移为主的证据（2014 年），但模型在不同能量间不自洽。（4）2022 年专家综述的判断：统一计入各种效应的理论模型仍有待建立。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2201.08061",
+      "title": "Hagino: Sub-barrier Fusion Reactions（Handbook of Nuclear Physics 综述章，arXiv:2201.08061）",
+      "year": 2022,
+      "quote": "A theoretical model which coherently incor- porates all of these effects has still yet to be developed, even though the continuum discretized coupled-channels (CDCC) method has been developed for the breakup process [53]",
+      "supports": "统一计入势垒降低、破裂、转移的弱束缚核熔合理论仍未建立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2201.08061",
+      "title": "Hagino: Sub-barrier Fusion Reactions（Handbook of Nuclear Physics 综述章，arXiv:2201.08061）",
+      "year": 2022,
+      "quote": "the transfer processes. Since the Q-value is positive for neutron-rich nuclei, it may significantly affect the fusion process [51, 52].",
+      "supports": "转移对熔合的影响仍以「可能显著」表述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.05693",
+      "title": "Linares, Sinha, Cardozo, Guimarães, Rogachev et al.: Elastic scattering measurements for the 10C + 208Pb system (Phys. Rev. C 103, 044613)",
+      "year": 2021,
+      "quote": "The influence of halo structure of $^6$He, $^8$B, $^{11}$Be and $^{11}$Li nuclei in several mechanisms such as direct reactions and fusion is already established, although not completely understood.",
+      "supports": "晕结构对熔合与直接反应的影响已确立，但没有完全弄懂。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.96.162701",
+      "title": "Penionzhkevich, Zagrebaev, Lukyanov, Kalpakchieva: Deep Sub-Barrier Fusion Enhancement in the 6He+206Pb Reaction",
+      "year": 2006,
+      "quote": "This enhancement is most likely due to the mechanism of “sequential fusion” with an intermediate neutron transfer from He6 to the Pb nucleus with positive Q values.",
+      "supports": "成书前基线：两步（依次）熔合的提法，即原文文献 [2]。"
+    },
+    {
+      "url": "https://doi.org/10.1140/epja/i2011-11111-7",
+      "title": "Wolski, Martel, Standyło, Acosta, Aguado et al.: Sub-barrier fusion of 6He with 206Pb (Eur. Phys. J. A 47, 111)",
+      "year": 2011,
+      "quote": "The results are at variance with the earlier experimental data and rather in accord with the predictions of a density-dependent barrier penetration model",
+      "supports": "氦-6 加铅-206 的重测与 2006 年的大幅增强不符。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.103.232701",
+      "title": "Lemasson, Shrivastava, Navin et al.: Modern Rutherford Experiment: Tunneling of the Most Neutron-Rich Nucleus",
+      "year": 2009,
+      "quote": "Using a novel off-beam technique the most precise and accurate measurements of fusion and neutron transfer involving reaccelerated unstable beams are reported.",
+      "supports": "2009 年 11 月发表的氦-8 加金-197 熔合与中子转移测量。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1012.4367",
+      "title": "Navin, de Oliveira Santos, Roussel-Chomaz, Sorlin: Nuclear structure and reaction studies at SPIRAL（综述，J. Phys. G 38, 024004）",
+      "year": 2010,
+      "quote": "At energies below the barrier the fusion cross sections, for 8 He and 6 He [97] are surprisingly similar and, as expected, are much larger than for 4 He [98].",
+      "supports": "氦-8 与氦-6 的垒下熔合截面相近，都远大于氦-4。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1012.4367",
+      "title": "Navin, de Oliveira Santos, Roussel-Chomaz, Sorlin: Nuclear structure and reaction studies at SPIRAL（综述，J. Phys. G 38, 024004）",
+      "year": 2010,
+      "quote": "Both experiments discussed in this section, which employed independent approaches, indicate of a dominant di-neutron configuration in 6 He.",
+      "supports": "两个独立实验都指向氦-6 以双中子构型为主。"
+    },
+    {
+      "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.89.024602",
+      "title": "Smalley, Sarazin, Nunes, Brown et al.: Two-neutron transfer reaction mechanisms in 12C(6He,4He)14C using a realistic three-body 6He model",
+      "year": 2014,
+      "quote": "The reaction model provides a good description of the 30-MeV data set and shows that the simultaneous process is the dominant transfer mechanism.",
+      "supports": "30 MeV 数据：同时转移为主。"
+    },
+    {
+      "url": "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.89.024602",
+      "title": "Smalley, Sarazin, Nunes, Brown et al.: Two-neutron transfer reaction mechanisms in 12C(6He,4He)14C using a realistic three-body 6He model",
+      "year": 2014,
+      "quote": "A reanalysis of data measured previously at Elab=18 MeV, however, is not as well described by the same reaction model, suggesting that one needs to include higher-order effects in the reaction mechanism.",
+      "supports": "同一模型解释不好 18 MeV 的数据，需要更高阶的多步效应。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.06281",
+      "title": "Bazin, Becker, Bonaiti, Elster, Fossez et al.: Perspectives on Few-Body Cluster Structures in Exotic Nuclei（综述，arXiv:2211.06281）",
+      "year": 2022,
+      "quote": "requires the consideration of the successive transfer contribution through the intermediate, one-neutron transfer, unbound channel [225, 226].",
+      "supports": "双中子晕核的转移截面要定量，必须计入依次转移。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1112.5338",
+      "title": "Upadhyay, Deltuva, Nunes: Testing the continuum discretized coupled channel method for deuteron induced reactions",
+      "year": 2011,
+      "quote": "For transfer cross sections at low energy $\\sim$10 MeV/u, CDCC is in good agreement with the Faddeev-type results and the discrepancy increases with beam energy.",
+      "supports": "连续态切块近似与精确三体解的对照：低能转移符合得好，高能变差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.07925",
+      "title": "Rangel, Cortes, Lubian, Canto: Quantum theory of complete and incomplete fusion in collisions of weakly bound nuclei",
+      "year": 2019,
+      "quote": "The method is applied to the $^{7}{\\rm Li}+^{209}{\\rm Bi}$ system and the results are compared to experimental data. The overall agreement between theory and experiment is very good, above and below the Coulomb barrier.",
+      "supports": "能分别计算完全与不完全熔合的量子力学方法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.11248",
+      "title": "Lei, Moro: The puzzle of complete fusion suppression in weakly-bound nuclei: a Trojan Horse effect?",
+      "year": 2018,
+      "quote": "we find that the suppression of complete fusion is mostly caused by the flux associated with non-elastic breakup modes, such as the partial capture of the projectile (incomplete fusion), whereas the elastic breakup mode is found to play a minor role.",
+      "supports": "完全熔合受压低的来源：非弹性破裂为主。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: weakly bound nuclei fusion review complete fusion suppression sub-barrier enhancement neutron halo 6He transfer two-step open questions",
+    "tinyfish（research_paper，2010 年起）: 6He two-neutron transfer dineutron cigar configuration one-step two-step sequential transfer reaction",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026 年进展）: fusion of halo nuclei 6He 11Li sub-barrier enhancement or suppression unresolved recent experiment theory 2024 2025 2026（只返回 1 条，不相关）",
+    "tinyfish（research_paper，2012 年起）: CDCC compared with Faddeev/AGS continuum discretization validity transfer breakup halo nuclei",
+    "tinyfish（research_paper，2009 年起）: review fusion weakly bound light nuclei total fusion sub-barrier enhancement 6He 8He neutron transfer coupling",
+    "tinyfish（research_paper，2011 年起）: two-neutron transfer borromean halo 6He 11Li sequential simultaneous DWBA CRC dineutron cigar",
+    "lit.py search: Sub-barrier fusion of 6He with 206Pb（2009 年起；查到 2011 年的重测）；lit.py arxiv: 6He fusion（按日期）；lit.py wiki --lang zh: 晕核（中文维基没有这个条目）、原子核结构（只到「原子核物理学」条，没写反应机制）",
+    "lit.py arxiv: fusion weakly bound projectiles halo（按日期）；halo nuclei fusion Coulomb barrier review（按日期）；weakly bound complete fusion Canto Lubian Rangel；complete fusion suppression weakly bound Trojan Horse；6He fusion sub-barrier enhancement",
+    "lit.py search（都退到 Crossref，无摘要）: Elastic scattering, fusion, and breakup of light exotic nuclei；Recent developments in fusion and direct reactions with weakly bound nuclei；fusion halo nuclei sub-barrier 6He"
+  ],
+  "notes": "判法：第一条按「解释性问题说法不一」判：现象（垒下熔合增强）和候选解释（两步过程）都是具体的，原文自己说「众说纷纭」，今天综述仍说没有统一的理论，记 unsolved；若二审认为它也只是方向，则三条全是 open_direction，整篇会变成 direction / open_direction；后两条原文只说「很大的挑战」「不断深入」，定不出哪天算做完，记 open_direction。原文「两个价中子以集团转移或依次转移反映氦-6 的结构」是说明方法，没有说自己不知道答案，所以不单列；双中子构型占主导的结论只当里程碑，其中一个关键实验（氦-6 加铜-65）据记忆 2008 年已发表，早于成书。Wolski 等 2011 年的结果只读到摘要（检索记录），有没有第三次独立测量没有查到，所以不说两步过程已被否定。三个 APS 网页带登录提示，只读到摘要。氦-8 实验 2009 年 11 月发表，晚于成书半年，按成书后的进展写。没有读到的综述：Canto 等 2015 年 Physics Reports、Kolata 等 2016 年 EPJA（只见题录）；Signorini 等 2022 年手册章（Springer 503），检索摘录说总熔合在垒下有清楚增强，因没读到上下文没有引用。2023 年以后专门讨论氦-6 垒下熔合机制的论文没有找到，最新依据是 2021、2022 年的两篇。"
+}

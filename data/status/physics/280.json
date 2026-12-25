@@ -1,0 +1,140 @@
+{
+  "id": "physics-280",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "超对称说的是：每种已知粒子都应有一个自旋差二分之一的伙伴粒子。原文问自然界是不是真的这样，并指望当时正在建造的大型强子对撞机在 10¹² 电子伏附近找到这些伙伴。到 2026 年仍没有答案。对撞机前两轮运行没有看到任何伙伴粒子，胶子的伙伴在有利的假设下已排除到约 2.4 倍的 10¹² 电子伏。这使原来最简单、最自然的设想很紧张，但没有否定超对称本身：伙伴粒子可能更重，或衰变方式不易察觉。",
+  "subproblems": [
+    {
+      "name": "超对称是不是自然界的一个基本对称性",
+      "statement": "原文：超对称会不会是自然界的一个基本对称性，只不过以某种方式被掩盖起来了？不限能量。",
+      "posed": "超对称会不会是自然界的一个基本对称性呢？只不过它以某种方式被掩盖起来了？",
+      "status": "unsolved",
+      "progress": "没有任何实验证据，也没有被排除。2026 年版的粒子数据综述仍写「如果超对称成立，它必定是破缺的」。只要伙伴粒子足够重，现有实验就碰不到，所以零结果不能否定它。"
+    },
+    {
+      "name": "在 10¹² 电子伏附近能不能找到超对称粒子",
+      "statement": "原文：还没有直接找到过超对称粒子；寻找在 10¹² 电子伏的能量上出现的超对称，是大型强子对撞机的主要目标之一。",
+      "posed": "虽然没有直接找到过超对称粒子",
+      "status": "unsolved",
+      "progress": "没有找到，也还不能说一定没有。7、8 和 13 TeV 的运行都没有看到新现象。在各种假设下，胶子的伙伴排除到约 2.45 TeV，前两代夸克的伙伴约 1–1.9 TeV，第三代约 0.6–1.2 TeV；成书前后费米实验室的下限约 0.38 TeV。换一套假设，这些下限会明显变弱。2025 年 12 月修订的理论综述说，现在就排除整个框架为时过早，但理论预期与零结果之间的紧张必须面对。13.6 TeV 的数据还在分析。"
+    },
+    {
+      "name": "超对称怎样破缺、在什么能量破缺",
+      "statement": "原文：超对称在什么能量标度下破缺仍然不能从超弦方案得出；超对称的破缺问题值得深入研究。原文没有说做到什么算完成。",
+      "posed": "由于量子引力理论还未被真正建立起来，超对称在什么能量标度下破缺仍然不能从超弦方案得出。",
+      "status": "open_direction",
+      "progress": "仍不知道。通行做法是在方程里加入一批破缺项，2025 年的理论综述说，这些项只是把我们对破缺根本机制的无知写成参数。也有人用弦论的大量可能真空去估计破缺能量，但只是模型。"
+    }
+  ],
+  "frontier": "（1）直接寻找：下限从费米实验室的约 0.38 TeV（夸克的伙伴）推进到对撞机第二轮运行后的约 1–1.9 TeV，胶子的伙伴约 2.45 TeV，全是零结果；CMS 2025 年对第二轮运行的总结也没有看到显著偏离。第三轮运行 2022 年 7 月开始，到 2025 年 8 月 ATLAS 和 CMS 已取得近 240 fb⁻¹ 数据，还在分析。（2）希格斯粒子：原文说超对称预言轻的希格斯粒子，2012 年 ATLAS 和 CMS 找到了它（ATLAS 测得约 126 GeV），但没有超对称也能有这样的粒子，不算证据。（3）自然性：伙伴粒子越重，用超对称解释希格斯粒子为什么这么轻就越勉强；有人据此提出更宽松的「自然」标准。（4）宇宙学常数：有把破缺能量和宇宙学常数联系起来的弦论模型（2020 年），没有定论。",
+  "evidence": [
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "The fact that such particles are not yet observed leads to the conclusion that, if supersymmetry is realized, it is a broken symmetry.",
+      "supports": "伙伴粒子还没有看到；超对称是否成立仍是「如果」。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "given the absence of any experimental evidence for SUSY so far",
+      "supports": "至今没有任何实验证据。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "Inclusive searches probe production of gluinos at about 2.45 TeV, first and second generation squarks in the range of about 1 to 1.9 TeV, third generation squarks at scales around 600 GeV to 1.2 TeV",
+      "supports": "对撞机搜索达到的质量范围。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "depending on the assumptions made on the underlying SUSY spectrum these limits can also weaken considerably",
+      "supports": "下限依赖假设，可以明显变弱。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "set by the Tevatron experiments assume the CMSSM, and amount to lower limits of about 380 GeV for all gluino masses",
+      "supports": "费米实验室的下限，作为对照的起点。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "Analyses on the Run 3 datasets are still in progress",
+      "supports": "第三轮运行的数据还在分析。"
+    },
+    {
+      "url": "http://pdgweb.lbl.gov/2026/reviews/rpp2026-rev-susy-2-experiment.pdf",
+      "title": "D'Onofrio, Moortgat: Supersymmetry, Part II (Experiment)（Particle Data Group 2026 年版，2025 年 8 月修订）",
+      "year": 2025,
+      "quote": "Almost 240 fb−1 of data have been collected by ATLAS and CMS at the time of writing (August 2025)",
+      "supports": "第三轮运行的数据量。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.03827v3",
+      "title": "Allanach, Haber: Supersymmetry, Part I (Theory)（Particle Data Group 综述，arXiv 第 3 版）",
+      "year": 2025,
+      "quote": "It is therefore premature to rule out the entire framework of weak-scale supersymmetry based on current LHC searches for supersymmetric particles",
+      "supports": "不能据此排除 10¹² 电子伏附近的超对称。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.03827v3",
+      "title": "Allanach, Haber: Supersymmetry, Part I (Theory)（Particle Data Group 综述，arXiv 第 3 版）",
+      "year": 2025,
+      "quote": "one must confront the tension that exists between the theoretical expectations for the magnitude of the SUSY-breaking parameters and the non-observation of supersymmetric phenomena at colliders",
+      "supports": "理论预期与零结果之间的紧张。"
+    },
+    {
+      "url": "https://arxiv.org/html/2401.03827v3",
+      "title": "Allanach, Haber: Supersymmetry, Part I (Theory)（Particle Data Group 综述，arXiv 第 3 版）",
+      "year": 2025,
+      "quote": "These terms parameterize our ignorance of the fundamental mechanism of supersymmetry breaking.",
+      "supports": "破缺机制仍不知道。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17971",
+      "title": "Sekmen: Supersymmetry searches in CMS Run 2: A complete review (Highlights in High-Energy Physics 1(2), 18)",
+      "year": 2025,
+      "quote": "No significant deviations from standard model predictions were observed",
+      "supports": "CMS 第二轮运行的完整总结：没有显著偏离。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.03013",
+      "title": "Baer, Barger, Salam, Sengupta, Sinha: Midi-review: Status of weak scale supersymmetry after LHC Run 2 and ton-scale noble liquid WIMP searches",
+      "year": 2020,
+      "quote": "These limits contradict older simplistic notions of naturalness that emerged in the 1980s-1990s",
+      "supports": "零结果与旧的自然性标准矛盾；该文作者主张更宽松的标准。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.7214",
+      "title": "ATLAS 合作组: Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC (Phys. Lett. B 716, 1)",
+      "year": 2012,
+      "quote": "Clear evidence for the production of a neutral boson with a measured mass of 126.0 +/- 0.4(stat) +/- 0.4(sys) GeV is presented.",
+      "supports": "2012 年找到轻的希格斯粒子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.16620",
+      "title": "Qiu, Tye: Linking the Supersymmetric Standard Model to the Cosmological Constant (JHEP 01 (2021) 117)",
+      "year": 2020,
+      "quote": "Here we consider a model that links the supersymmetric electroweak phenomenology (bottom up) to the string theory motivated flux compactification approach (top down).",
+      "supports": "把超对称与宇宙学常数联系起来的一个模型。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki 条目: Supersymmetry（经 fetch，只作线索）、中文「超对称」；lit.py search（2010 年起，按日期）: search for supersymmetry LHC Run 3（没有可用的）",
+    "lit.py arxiv: supersymmetry status LHC review（按日期）；CMS supersymmetry searches Run 3 13.6 TeV（按日期）；supersymmetry breaking cosmological constant string landscape（按日期）；supersymmetry cosmological constant problem（按日期）；supersymmetry LHC Run 3 13.6 TeV search squarks gluinos ATLAS（按日期，没有第三轮运行的结果）",
+    "lit.py arxiv --id: 1207.7214",
+    "lit.py fetch: Particle Data Group 2026 年版「Supersymmetry, Part II (Experiment)」全文；arXiv 2401.03827v3（同书理论部分，2025 年 12 月修订）",
+    "tinyfish: supersymmetry status 2025 2026 review no evidence LHC …（research_paper，2024 年起，查最新进展）；Particle Data Group review Supersymmetry Part II 2025"
+  ],
+  "notes": "两种读法：题名问的是任何能量上有没有超对称，现有实验无法否定，记 unsolved；原文给的具体能量是 10¹² 电子伏，对撞机已经查到这个能量以上，但下限依赖假设，综述说还不能排除整个框架，也记 unsolved。零结果只是把界压低，不算否证。成书前的基线：LEP 和费米实验室都没有找到超对称粒子，成书后没有改变这个答案。原文说超对称要求重的顶夸克、预言轻的希格斯粒子、允许暗物质、支持大统一，都是间接支持的理由，不是未决问题；轻的希格斯粒子 2012 年找到，写进 frontier 当里程碑。末段「会不会和宇宙学常数问题相关」是假设找不到超对称之后的展望，没有判据，不单列。标准模型的自然性问题、广义相对论与量子力学的矛盾是动机，不列。Particle Data Group 实验综述的正文写 2025 年 8 月修订，页脚日期是 2026 年 6 月，年份按正文取 2025；其中的 TeV 数值是在简化模型下的 95% 置信下限。CMS 也在 2012 年找到希格斯粒子一句，没有另引来源（凭记忆）。没有查到第三轮运行里报告超对称信号的结果。"
+}

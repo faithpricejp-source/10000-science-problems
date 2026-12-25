@@ -1,0 +1,121 @@
+{
+  "id": "math-106",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "给你两个三维空间（三维流形），能不能用一套固定步骤判断它们其实是不是同一个？能不能列出一张不重复、不遗漏的三维流形总表？原文说几何化猜想解决后有很大进展，但问题还有很多。成书之后，对「闭的、可定向的」三维流形（没有边界、能区分左右手的那一类，也是最主要的一类），Kuperberg 2019 年发表了完整证明：判断同胚的算法存在，列表的办法随之而来。不可定向的情形他明说留待以后，没有查到完整的书面证明；而且已知算法慢得没法实际使用。所以记部分解决。",
+  "subproblems": [
+    {
+      "name": "判断两个三维流形是否同胚（同胚问题）",
+      "statement": "给出一个算法：输入任意两个（用有限三角剖分给出的）三维流形 M、N，有限步内判定它们是否同胚。原文没有限定可定向、无边界。",
+      "posed": "取得了一定进展, 但问题还有很多",
+      "status": "partially_solved",
+      "progress": "闭可定向情形已解决：Kuperberg 2015 年贴出、2019 年发表于 Pacific J. Math.，由几何化定理出发给出一篇之内的完整证明，并证明运行时间不超过有限层指数塔。此前 2014 年的专家综述还说，可约（能拆成连通和）的三维流形的同胚问题仍然开放。Scott 与 Short 2014 年给出双曲及其他几何流形的另一套算法。Lackenby 2020 年的综述写成「紧致可定向三维流形的同胚问题可解」，把带边情形也算在内。没有闭合的是不可定向情形：Kuperberg 明说留待以后，没有查到后来补全的论文。"
+    },
+    {
+      "name": "列出两两不同的三维流形总表",
+      "statement": "给出一种方法，能列出所有三维流形，并且表中任两个互不同胚。",
+      "posed": "取得了一定进展, 但问题还有很多",
+      "status": "partially_solved",
+      "progress": "与上一条等价：先按三角剖分逐个写出，再用判定算法删去与前面重复的。Kuperberg 的论文写明了这层等价，所以闭可定向情形同时得到解决。不可定向情形同样没有查到完整证明。实际列出的表只覆盖小的情形，例如 Burton 2006 年列出十个四面体以内的 136 个闭不可定向 P²-不可约流形（成书前）。"
+    }
+  ],
+  "frontier": "（1）闭可定向情形：同胚问题和列表问题都已解决，2026 年的说明性文章也当作既成事实引用。（2）还缺什么：不可定向的三维流形，难处在于可能含有双侧的射影平面和克莱因瓶；2014 年的综述还说，据作者所知不可定向情形的几何化定理本身也没有完整写出证明。带边情形 Kuperberg 没有处理，Lackenby 的综述把紧致可定向带边情形算作可解。（3）速度：已证的一般上界是有限层指数塔；Scull 2021 年的预印本把闭双曲情形降到双重指数一类的界。有没有实用的快速算法仍不知道。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1508.06720",
+      "title": "Kuperberg: Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization (Pacific J. Math. 301, 2019; arXiv:1508.06720v4，2017-08-24)",
+      "year": 2017,
+      "quote": "the geometrization theorem implies that there is an algorithm for the homeomorphism problem for closed, oriented, triangulated 3-manifolds. We give a self-contained proof",
+      "supports": "闭可定向情形的完整证明。"
+    },
+    {
+      "url": "https://arxiv.org/html/1508.06720v4",
+      "title": "Kuperberg: Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization (Pacific J. Math. 301, 2019; arXiv:1508.06720v4，2017-08-24)",
+      "year": 2017,
+      "quote": "one purpose of our proof of Theorem 1.1 is to give a complete proof in one paper, as requested by Aschenbrenner-Friedl-Wilton [4].",
+      "supports": "此前只有分散的部分证明，这篇补成完整证明。"
+    },
+    {
+      "url": "https://arxiv.org/html/1508.06720v4",
+      "title": "Kuperberg: Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization (Pacific J. Math. 301, 2019; arXiv:1508.06720v4，2017-08-24)",
+      "year": 2017,
+      "quote": "We leave the non-orientable versions of Theorems 1.1 and 1.2 for future work.",
+      "supports": "不可定向情形没有处理。"
+    },
+    {
+      "url": "https://arxiv.org/html/1508.06720v4",
+      "title": "Kuperberg: Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization (Pacific J. Math. 301, 2019; arXiv:1508.06720v4，2017-08-24)",
+      "year": 2017,
+      "quote": "algorithmically generate a standard list of closed 3-manifolds without repetition",
+      "supports": "原文第（2）问（不重复的总表）在这篇里列为分类的条件之一，论文说明它与同胚算法等价。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1405.6274",
+      "title": "Aschenbrenner, Friedl, Wilton: Decision problems for 3-manifolds and their fundamental groups（综述，arXiv:1405.6274，2014）",
+      "year": 2014,
+      "quote": "phism Problem for 3-manifolds is still open for reducible 3-manifolds.",
+      "supports": "成书后五年专家仍认为可约情形开放，说明答案不是成书前就有的。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1405.6274",
+      "title": "Aschenbrenner, Friedl, Wilton: Decision problems for 3-manifolds and their fundamental groups（综述，arXiv:1405.6274，2014）",
+      "year": 2014,
+      "quote": "The Geometrization Conjecture has also been formulated for non-orientable 3-manifolds; we refer to [Bon02, Conjecture 4.1] for details. To the best of our knowledge this has not been fully proved yet.",
+      "supports": "不可定向情形的几何化当时没有完整证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.02179",
+      "title": "Lackenby: Algorithms in 3-manifold theory（综述，Surveys in Differential Geometry 25；arXiv:2002.02179，2020）",
+      "year": 2020,
+      "quote": "The problem of deciding whether two compact orientable 3-manifolds are homeomorphic is solvable.",
+      "supports": "作者以外的专家综述把可定向情形列为定理，并引 Kuperberg 和 Scott–Short。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.02179",
+      "title": "Lackenby（同上）",
+      "year": 2020,
+      "quote": "the complexity of the problem is a long way from being understood.",
+      "supports": "算法速度问题仍远未弄清。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.23630",
+      "title": "Friedl, Hirsch, Kegel: The Unsolvability of the Homeomorphism Problem (arXiv:2603.23630v2，2026-11-26)",
+      "year": 2026,
+      "quote": "phism and diffeomorphism problem is solved for closed orientable manifolds of dimension less than or equal to 3, see for example [Kup19].",
+      "supports": "2026 年的说法：已解决，但限定为闭可定向。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1211.0264",
+      "title": "Scott, Short: The homeomorphism problem for closed 3-manifolds (Algebr. Geom. Topol. 14, 2014; arXiv:1211.0264)",
+      "year": 2013,
+      "quote": "We give a more geometric approach to an algorithm for deciding whether two hyperbolic 3-manifolds are homeomorphic.",
+      "supports": "几何流形的另一套算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.00779",
+      "title": "Scull: The Homeomorphism Problem For Hyperbolic Manifolds I (arXiv:2108.00779)",
+      "year": 2021,
+      "quote": "We give a bounded runtime solution to the homeomorphism problem for closed hyperbolic 3-manifolds.",
+      "supports": "闭双曲情形的明确时间上界（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0604584",
+      "title": "Burton: Enumeration of non-orientable 3-manifolds using face pairing graphs and union-find (Discrete Comput. Geom. 38, 2007; arXiv:math/0604584)",
+      "year": 2006,
+      "quote": "we catalogue all 136 closed non-orientable P^2-irreducible 3-manifolds that can be formed from at most ten tetrahedra.",
+      "supports": "成书前小规模的实际列表。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Homeomorphism problem（没有对应条目）",
+    "lit.py arxiv: homeomorphism problem 3-manifolds（按日期）；homeomorphism problem non-orientable 3-manifolds；homeomorphism problem compact 3-manifolds boundary algorithm；computational complexity homeomorphism 3-manifolds；census closed 3-manifolds enumeration；homeomorphism problem hyperbolic 3-manifolds bounded；decision problems 3-manifolds fundamental groups；--id 1508.06720、1211.0264",
+    "tinyfish（web）: homeomorphism problem for compact 3-manifolds solved algorithm geometrization enumeration without duplication survey",
+    "tinyfish（research_paper，2019 年起）: homeomorphism problem compact non-orientable 3-manifolds with boundary decidable algorithm（没有查到不可定向情形的完整证明）",
+    "tinyfish（2024 年以后）: 3-manifolds homeomorphism problem 2025 2026 non-orientable / with boundary open question",
+    "tinyfish（web）: Lackenby Algorithms in 3-manifold theory; geometrization non-orientable 3-manifolds proof homeomorphism algorithm",
+    "lit.py show: openai/math 的 CONTENTS.md（只查已有缓存，按 3-manifold、three-manifold、homeomorphism problem 查，没有涉及本篇问题的稿件）"
+  ],
+  "notes": "为什么算原文自己提出的未决问题：两问在原文里编号（1）（2）单列，末句说「对于以上问题的解决有了很大进展……但问题还有很多」。原文把几何化猜想当作已解决的前提，所以几何化不另立子问题。两条子问题在数学上等价，状态相同，整篇的「部分解决」实际只靠「闭可定向三维流形的同胚问题」这一个命题撑着；它在文献里有固定名称，并且 2014 年的综述明说当时在可约情形仍开放。\n基线：Kuperberg 自己说这个结论「半是历史」，应大体归功于 1970 年代的 Riley 和 Thurston；他也写明成书前后一直有人当作民间定理，有人当作未决问题。不可约的闭可定向情形，据 Scott–Short 引言，在 Perelman 之后已由 Jaco 的讲义和 Bessières 等人的书写出；连通和的定向问题是 Wilton 后来指出的缺口。所以不按「成书前已有答案」处理：完整证明 2015 年贴出、2019 年发表。\n两种读法：原文写「任给两个三维流形」，没有限定。取通行的说法（闭可定向，或 Lackenby 综述的紧致可定向），两问都可记 solved；照字面包含不可定向情形，就没有闭合。拿不准取严的一档，记部分解决。最容易被反对的就是这一点。Lackenby 综述引言里不加「可定向」地说紧致三维流形的同胚问题可解，正文定理 3.1 则写明可定向，这里以定理为准。\n核查者自己的推断，未经人核对：若把非紧流形（原文举了三维欧氏空间）也算进来，它们一般没有有限描述，「算法」和「总表」都无从谈起，所以按紧致流形理解。\nKuperberg 引文取自 arXiv 的 HTML 版；PDF 是双栏，文字交错。没有逐条核对他的证明。"
+}

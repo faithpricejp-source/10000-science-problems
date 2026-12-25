@@ -1,0 +1,135 @@
+{
+  "id": "physics-151",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "经典混沌可以用李雅普诺夫指数来刻画，量子系统没有直接对应的量；原文问该怎么刻画量子混沌，并说「信用度」（同一个态在两个略有不同的演化下还有多像）虽然好用，问题仍没有解决。到 2026 年还是如此：成书后最重要的新工具是「非时序关联函数」，它在有经典对应的混沌系统里能给出类似李雅普诺夫指数的增长率，但后来发现没有混沌的系统也会这样增长，有些有随机矩阵能谱特征的系统反而不增长。2026 年发表的论文明说，没有哪个单一指标能完整刻画量子混沌，要几种一起用。原文列举的信用度的几个具体未研究情形，成书前后陆续有了部分答案，但没有把主问题推进到闭合。",
+  "subproblems": [
+    {
+      "name": "量子混沌该用什么量来刻画",
+      "statement": "原文：信用度是很好的量，可以用来研究量子混沌，但量子混沌的刻画问题仍没有解决。",
+      "posed": "虽然信用度是一个很好的量，可以用它来研究量子混沌，但量子混沌的刻画问题仍没有解决",
+      "status": "unsolved",
+      "progress": "没有公认的单一判据。对单粒子、有混沌经典对应的系统，劳施密特回波（即随时间的信用度）的行为到 2012 年已相当清楚；多体系统里则所知很少。2015 年前后兴起的非时序关联函数一度被看作量子版的李雅普诺夫指数，2019–2020 年 Xu、Scaffidi、Cao 证明它的指数增长不必然意味着混沌，可积系统的不稳定点也会造成。2022 年（2026 年修订）的综述说这个量是用来「帮助刻画并重新定义」量子混沌的；2026 年的研究论文总结：没有单一指标能完整刻画，静态和动态的指标要一起用。"
+    },
+    {
+      "name": "信用度方法在几种没研究过的情形下怎么用（简并基态、混态或叠加初态、拓扑量子相变）",
+      "statement": "原文举例说还没有研究和解决的：量子相变系统基态有简并时如何用信用度；量子混沌系统初态是混态或宏观可分辨叠加态时如何；能不能用信用度来刻画拓扑量子相变，等等。",
+      "posed": "但是有好多问题没有研究和解决，例如，在量子相变系统基态有简并的情况如何利用信用度来研究；量子混沌系统初态是混态或宏观可分辨叠加态情况如何；能不能用信用度来刻画拓朴量子相变等。",
+      "status": "open_direction",
+      "progress": "这是一串以「如何」「等」收尾的研究题目，没有统一的完成判据。其中：拓扑相变一项，2008 年到 2009 年初（本卷出版前夕）已有几个小组在 Kitaev 模型等例子里表明信用度能定出相变点和临界指数，成书后又用到二维拓扑绝缘体、超导体等；但信用度能看到相变，不等于能认出它是拓扑的，2007–2008 年的研究说只有拓扑熵能把它与普通相变区分开。简并基态一项，2008 年的综述给出过用基态混合态或算符信用度的处理办法。叠加初态一项，2002 年已有工作指出回波衰减会加快、加快的程度由经典李雅普诺夫指数决定。"
+    }
+  ],
+  "frontier": "（1）工具：能谱统计、劳施密特回波之外，成书后最受关注的是非时序关联函数。（2）局限：非时序关联函数的指数增长既不是混沌的充分条件（可积系统的不稳定点也会产生），也不是必要条件（有的系统能谱符合随机矩阵却没有指数增长）。（3）2026 年发表于 Phys. Rev. B 的论文把「量子系统如何从可积变到完全混沌」称为核心未决问题，并主张多种指标合用。（4）信用度方法：2023 年的综述称信用度敏感率已成为量子临界性的普适探针，连缺乏明显序参量的系统也适用；劳施密特回波在多体系统里的理论，2012 年综述说所知很少。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2511.04762v3",
+      "title": "Pascual Solis, Windey, Bandyopadhyay, Legramandi, Hauke: From single-particle to many-body chaos in Yukawa–SYK (arXiv:2511.04762v3；Phys. Rev. B 113, 184121, 2026)",
+      "year": 2026,
+      "quote": "As these considerations suggest, no single diagnostic fully captures the multifaceted nature of quantum chaos, and complementary tools—static and dynamical—must be used together for a reliable diagnosis.",
+      "supports": "2026 年：没有单一指标能完整刻画量子混沌。"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.04762v3",
+      "title": "Pascual Solis, Windey, Bandyopadhyay, Legramandi, Hauke: From single-particle to many-body chaos in Yukawa–SYK (arXiv:2511.04762v3；Phys. Rev. B 113, 184121, 2026)",
+      "year": 2026,
+      "quote": "Understanding how quantum systems evolve from integrable to fully chaotic behavior remains a central open problem in physics.",
+      "supports": "从可积到混沌的演变仍是核心未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/html/2511.04762v3",
+      "title": "Pascual Solis, Windey, Bandyopadhyay, Legramandi, Hauke: From single-particle to many-body chaos in Yukawa–SYK (arXiv:2511.04762v3；Phys. Rev. B 113, 184121, 2026)",
+      "year": 2026,
+      "quote": "Conversely, some non-integrable systems with clear random matrix spectral statistics do not show an exponential growth of",
+      "supports": "有随机矩阵能谱特征的非可积系统也可能没有非时序关联函数的指数增长（引文截在公式之前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.07965",
+      "title": "García-Mata, Jalabert, Wisniacki: Out-of-time-order correlators and quantum chaos（综述，v2 2026 年 11 月修订）",
+      "year": 2026,
+      "quote": "The growing interest in quantum many-body systems, with no obvious classical meaning has led to consider time-dependent quantities that can help to characterize and redefine Quantum Chaos.",
+      "supports": "综述：多体系统促使人们寻找能刻画并重新定义量子混沌的量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.11063",
+      "title": "Xu, Scaffidi, Cao: Does scrambling equal chaos? (arXiv:1912.11063v2)",
+      "year": 2020,
+      "quote": "also known as scrambling, does not necessitate chaos. Indeed, scrambling can simply result from the presence of unstable fixed points in phase space, even in a classically integrable model.",
+      "supports": "非时序关联函数的指数增长不必然意味着混沌。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1206.6348",
+      "title": "Goussev, Jalabert, Pastawski, Wisniacki: Loschmidt Echo（综述，arXiv:1206.6348）",
+      "year": 2012,
+      "quote": "However, theoretically little is know about the behavior of the Loschmidt echo in many-body systems.",
+      "supports": "2012 年综述：多体系统里劳施密特回波的理论所知很少。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/0811.3127",
+      "title": "Shi-Jian Gu: Fidelity approach to quantum phase transitions（综述，arXiv:0811.3127；Int. J. Mod. Phys. B 24, 4371, 2010）",
+      "year": 2008,
+      "quote": "The three groups drew a similar conclusion that the fidelity can describe the topological phase transitions occurring in the both models.",
+      "supports": "成书前的综述：三个小组表明信用度能描述两个 Kitaev 模型里的拓扑相变。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/0811.3127",
+      "title": "Shi-Jian Gu: Fidelity approach to quantum phase transitions（综述，arXiv:0811.3127；Int. J. Mod. Phys. B 24, 4371, 2010）",
+      "year": 2008,
+      "quote": "In its approach to quantum phase transitions, it is a good indicator regardless of the ground-state degeneracy.",
+      "supports": "成书前的综述：算符信用度不受基态简并影响，是量子相变的好指标。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1206.6348",
+      "title": "Goussev, Jalabert, Pastawski, Wisniacki: Loschmidt Echo（综述，arXiv:1206.6348）",
+      "year": 2012,
+      "quote": "The behavior of the Loschmidt echo is fairly well understood for single-particle quantum systems whose dynamics is fully chaotic in the classical limit.",
+      "supports": "2012 年综述：经典极限完全混沌的单粒子系统里，劳施密特回波已相当清楚。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0901.3807",
+      "title": "Garnerone, Abasto, Haas, Zanardi: Fidelity in topological quantum phases of matter (Phys. Rev. A 79, 032302, 2009)",
+      "year": 2009,
+      "quote": "we apply this method to spin systems in two and three dimensions and show that the fidelity susceptibility can be used to determine the boundary between different topological phases particular to these models",
+      "supports": "2009 年 1–2 月：信用度敏感率能定出不同拓扑相之间的边界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0705.0026",
+      "title": "Hamma, Zhang, Haas, Lidar: Entanglement, fidelity and topological entropy in a quantum phase transition to topological order (Phys. Rev. B 77, 155111, 2008)",
+      "year": 2008,
+      "quote": "Only the topological entropy distinguishes the TOQPT from a standard QPT",
+      "supports": "信用度能看到相变，但分不清它是不是拓扑相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.05021",
+      "title": "Amin, Mera, Vlachou, Paunković, Vieira: Fidelity and Uhlmann connection analysis of topological phase transitions in two dimensions (Phys. Rev. B 98, 245141)",
+      "year": 2018,
+      "quote": "we use the fidelity and a quantity closely related to the Uhlmann factor in order to detect phase transitions at zero and finite temperature for topological insulators and superconductors.",
+      "supports": "成书后信用度被用于探测二维拓扑绝缘体和超导体的相变。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/aceb14",
+      "title": "Lambert, Sørensen: From classical to quantum information geometry: a guide for physicists（综述，New J. Phys. 25, 081201）",
+      "year": 2023,
+      "quote": "the fidelity susceptibility has gained prominence as a universal probe of quantum criticality, even for systems that lack an obviously discernible order parameter.",
+      "supports": "2023 年综述：信用度敏感率已是量子临界性的通用探针。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nlin/0203052",
+      "title": "Jacquod, Adagideli, Beenakker: Decay of the Loschmidt Echo for quantum states with sub-Planck scale structures (Phys. Rev. Lett. 89, 154103)",
+      "year": 2002,
+      "quote": "While we do find an accelerated decay of the Loschmidt Echo for an extended state in comparison to a localized wavepacket, the acceleration is described entirely by the classical Lyapunov exponent",
+      "supports": "成书前：在相空间中铺开的初态，回波衰减加快由经典李雅普诺夫指数决定。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2022 年起）: what is quantum chaos definition no consensus diagnostics out-of-time-order correlator Loschmidt echo review",
+    "tinyfish（research_paper，2024 年起）: \"quantum chaos\" lacks a universally accepted definition many-body systems 2025 2026",
+    "tinyfish（research_paper，2009 年起）: fidelity susceptibility degenerate ground states generalized fidelity",
+    "tinyfish（research_paper）: Loschmidt echo initial state mixed or cat state sub-Planck structure；tinyfish（arxiv.org）: Yukawa-SYK no single diagnostic",
+    "lit.py arxiv: fidelity topological quantum phase transition；ground state fidelity degenerate quantum phase transition；definition of quantum chaos review（--sort date）；Loschmidt echo mixed initial state chaotic；其余几条 arXiv 接口限流或超时，没有结果",
+    "lit.py wiki: Quantum chaos；Loschmidt echo（返回的是 Loschmidt's paradox，不相关）",
+    "lit.py fetch: link.springer.com 上的 Towards the web of quantum chaos diagnostics（2022，503，没读到，没有引用）"
+  ],
+  "notes": "判法：题目和结尾都是「量子混沌的刻画」，整篇按这条判。基线：本卷 2009 年 5 月出版（见 physics-128 的记录）。原文列举的「能不能用信用度来刻画拓扑量子相变」，在 2008 年 3 月（Abasto 等，arXiv:0803.2243）、2008 年 11 月的综述和 2009 年 1–2 月（Garnerone 等；Eriksson 与 Johannesson，arXiv:0902.3848）已有肯定的例子，按规程成书前已有的答案不算成书后的进展，所以没有把它单列成 solved 来把整篇抬成部分解决。若二审认为「能不能」应单独成条并按「能，但有适用范围」记 solved，整篇就会变成 partially_solved；这是本篇最拿不准的一处。原文把三种情形写在同一句里并以「等」收尾，合成一条，记 open_direction 是我的取舍。混态初态的情形没有查到专门的综述结论，照实不写。原文作者王晓光自己 2007 年就发表过混态信用度（原文文献 [6]），那是有限温度的量子临界，不是混沌系统的混态初态。「深入研究信用度的普适性问题，有助于解决……」是意义说明，不单列。「2015 年前后兴起」是常识性的时间说法，没有单独查证。"
+}

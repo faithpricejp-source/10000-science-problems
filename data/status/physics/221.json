@@ -1,0 +1,84 @@
+{
+  "id": "physics-221",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问：精细结构常数 α（决定电磁力强弱的一个纯数）会不会随时间慢慢变化。至今没有闭合。成书后测量精度大幅提高，但没有得到公认的变化信号：德国用同一个镱离子的两条光学跃迁多年比对，给出的年变化率是 (1.8±2.5)×10⁻¹⁹，误差比原文引用的 2008 年结果小约两个数量级；对几十亿年前气体谱线的观测，也把单个天体上的可能变化压到百万分之一以下。2010—2011 年有人报告 α 可能随天空方向变化，但作者自己就说不能排除系统误差，后来没有成为定论。零结果只能把可能的变化越压越小，不能证明完全不变。",
+  "posed": "早日解开基本常数是否随时间变化之谜，是我们当前应努力奋斗的目标之一。",
+  "frontier": "（1）实验室光钟：成书时原文记录的最好结果是铝离子/汞离子光钟比对的 (−1.6±2.3)×10⁻¹⁷ 每年。德国联邦物理技术研究院（PTB）比对镱离子的两条跃迁，2021 年发表 1.0(1.1)×10⁻¹⁸ 每年，2023 年又改进，到 1.8(2.5)×10⁻¹⁹ 每年，与零一致。同一批工作还把质子与电子质量比的变化率限制到 −8(36)×10⁻¹⁸ 每年，这正是原文说可以间接检验 α 的那个量。（2）类星体吸收线：2022 年发表的 ESPRESSO 光谱仪结果 Δα/α = (1.3±1.3±0.4)×10⁻⁶；2026 年用 ALMA 比较 CH 与水分子谱线，在约为宇宙年龄一半的回溯时间上给出 3σ 上限 0.55×10⁻⁶ 和 1.5×10⁻⁶。（3）更早的宇宙：2024 年用韦布望远镜的 578 个星系，在红移 2.5—9.5 上没有看到 α 随时间变化，精度约 10⁻⁴。（4）异常报告：Webb 等 2010—2011 年报告 α 有空间偶极分布（4.2σ），同时写明可能来自尚未发现的系统效应；同一批作者 2023 年底又报告同一条视线上两团气体的 α 相差 7σ（按地球镁同位素丰度算），但承认同位素丰度不同就能大体消解，也不能排除别的系统误差。（5）2025 年的一篇综述仍写长期变化没有得到实验确认，同时提到仍有未解决的问题。",
+  "evidence": [
+    {
+      "url": "https://repo.uni-hannover.de/items/a62ee27b-fb9e-4976-9b5e-09724b2c6056",
+      "title": "Filzinger: Searching for variations of fundamental constants and ultralight dark matter with optical clocks（汉诺威大学博士论文，PTB）",
+      "year": 2026,
+      "quote": "improves the best constraints on a linear drift of the fine-structure constant α to (1/α)(dα/dt) = 1.8(2.5) × 10−19/yr",
+      "supports": "光钟比对给出的 α 年变化率 1.8(2.5)×10⁻¹⁹，与零一致（10−19 是 10 的负 19 次方）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.03433",
+      "title": "Filzinger et al.: Improved limits on the coupling of ultralight bosonic dark matter to photons from optical atomic clock comparisons (Phys. Rev. Lett. 130, 253001)",
+      "year": 2023,
+      "quote": "to improve existing limits on a linear temporal drift of",
+      "supports": "同一结果的期刊论文：用镱离子两条跃迁的多年比对改进 α 线性漂移的限制（数值在正文式 (9)，与上一条相同；引文截在公式前）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.06620",
+      "title": "Lange et al.: Improved limits for violations of local position invariance from atomic clock comparisons (Phys. Rev. Lett. 126, 011102)",
+      "year": 2020,
+      "quote": "We improve by factors of about 20 and 2 the limits for fractional temporal variations of the fine structure constant $α$ to $1.0(1.1)\\times10^{-18}/\\mathrm{yr}$ and of the proton-to-electron mass ratio $μ$ to $-8(36)\\times10^{-18}/\\mathrm{yr}$.",
+      "supports": "2021 年发表的上一轮限制：α 与质子电子质量比的年变化率。"
+    },
+    {
+      "url": "https://www.aanda.org/articles/aa/abs/2026/02/aa57492-25/aa57492-25.html",
+      "title": "Muller et al.: A sub-ppm upper limit on the cosmological variations of the fine structure constant α (A&A 706, A365)",
+      "year": 2026,
+      "quote": "These constraints on |Δ*α*/*α*|, at look-back times of about half the present age of the Universe, are two to four times deeper than previous constraints on any other single high-*z* system.",
+      "supports": "2026 年最严的单个高红移天体限制；上一句给出 3σ 上限 0.55 ppm 和 1.5 ppm。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.05819",
+      "title": "Murphy et al.: Fundamental physics with ESPRESSO: Precise limit on variations in the fine-structure constant towards the bright quasar HE 0515−4414 (A&A 658, A123)",
+      "year": 2021,
+      "quote": "present here the first constraint on relative variations in $\\alpha$ with parts-per-million (ppm) precision from the new ESPRESSO spectrograph: $\\Delta\\alpha/\\alpha = 1.3 \\pm 1.3_{\\rm stat} \\pm 0.4_{\\rm sys}\\,{\\rm ppm}$.",
+      "supports": "ESPRESSO 的类星体吸收线结果，与零一致。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.08977",
+      "title": "Jiang et al.: Constraints on the variation of the fine-structure constant at 3<z<10 with JWST emission-line galaxies",
+      "year": 2024,
+      "quote": "suggesting no time variation in $α$ above a level of $(1-2) \\times10^{-4}$ ($1σ$) in the past 13.2 billion years.",
+      "supports": "韦布望远镜星系样本：过去 132 亿年内没有看到 10⁻⁴ 以上的变化。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1008.3907",
+      "title": "Webb et al.: Indications of a spatial variation of the fine structure constant (Phys. Rev. Lett. 107, 191101)",
+      "year": 2011,
+      "quote": "Although the pattern could be due to as yet undetected systematic effects, with the systematics as presently understood the combined dataset fits a spatial dipole, significant at the 4.2-sigma level",
+      "supports": "空间偶极的报告，作者自己说可能是未发现的系统效应。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.00888",
+      "title": "Webb et al.: The Mystery of Alpha and the Isotopes (MNRAS Letters 539, L1, 2025)",
+      "year": 2023,
+      "quote": "We cannot rule out other systematics that are unaccounted for in our study that could masquerade as a varying alpha signal.",
+      "supports": "同一批作者后来的 7σ 差异报告，也承认不能排除系统误差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.18328",
+      "title": "Bronnikov, Ivashchuk, Khruschov: The fine structure constant: a review of measurement results and possible space-time variations",
+      "year": 2025,
+      "quote": "Despite the absence of experimentally confirmed long-term variations of the fine structure constant at a high level of accuracy",
+      "supports": "2025 年综述：没有经实验确认的长期变化；同一摘要也说仍有未解决的问题。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: fine structure constant temporal variation（按日期）；ESPRESSO fine-structure constant quasar（按日期）；spatial variation fine-structure constant dipole Webb；Oklo fine structure constant；thorium-229 nuclear clock fine-structure constant sensitivity",
+    "lit.py arxiv --id 2010.06620、2301.03433；lit.py wiki: Fine-structure constant",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026）: improved limits temporal variation fine-structure constant optical clock comparison drift per year 2024 2025 2026",
+    "tinyfish（research_paper，2021 年起）: quasar absorption spectra fine-structure constant variation ESPRESSO HIRES dipole constraint review 2022-2026",
+    "tinyfish（research_paper，2023 年起）: varying fundamental constants review status 2024 2025 fine-structure constant no evidence of variation",
+    "lit.py fetch: Uzan 2025 年 Living Reviews 综述（Springer 页面，按词查阅，未作引文）"
+  ],
+  "notes": "判法：原文问的是「是否随时间变化」，成书后全是零结果或作者自己都不敢断定的异常，界往下推约两个数量级，按规程「界有改进但没有闭合」记 unsolved，与 physics-003 同样处理。全篇只有这一个问题，没有拆子问题。基线：2008 年铝/汞光钟结果是原文自己引用的，不算成书后进展；Webb 等 1999 年起用凯克望远镜数据报告 α 过去略小（据维基百科条目），也早于成书，原文「不同测量有不同结果」应指这类情况（我的推断）。2025 年综述的摘要还提到远古时 α 略低于今天的可能性，没有当作定论。不单列的：原文介绍的冷分子、Feshbach 共振、光晶格分子等方案是测量手段和建议，不是独立问题；「不断提高测量精度」没有终点。Webb 等的空间偶极是随方向变化，不是随时间变化，作者也只说是迹象（indications），所以不记 claimed。「约两个数量级」是我用 2.3×10⁻¹⁷ 与 2.5×10⁻¹⁹ 相除得到的。「没有成为定论」是我根据 2025 年综述摘要的措辞作的归纳。2023 年 PTB 论文的数值与 2026 年博士论文的数值相同，已在 2301.03433 的 PDF 正文式 (9) 核对。A&A 2026 年论文只读到摘要页，PDF 返回 403。钍 229 核钟对 α 更敏感，但没有查到用它给出的更严限制，故未写进 frontier。"
+}

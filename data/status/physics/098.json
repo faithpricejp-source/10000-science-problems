@@ -1,0 +1,80 @@
+{
+  "id": "physics-098",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文说还没解决的是：很强的声波打到水滴（例如人工增雨时云里的水滴）上，水滴自己会作非线性振动，散射出来的声波也是非线性的，这个过程该怎么算。没有查到完整的解。最接近的是 2026 年的一篇论文，它第一次把变形物体周围流体的非线性计入散射计算，但算的是按给定规律胀缩的理想球，不是被声波推动而变形、破碎的水滴；作者自己说文献里还没有解析解、数值模拟或实验数据可以用来检验它。",
+  "subproblems": [
+    {
+      "name": "高强度声作用下水滴的非线性振动与非线性散射",
+      "statement": "原文：声功率增大后，水滴不仅自己作非线性振动，还会产生非线性散射；非线性散射既包括散射体非线性振动的辐射，又包括散射波在传播中的非线性增长。通用可行的只有微扰法，而它只针对弱非线性。怎样求解这个问题？",
+      "posed": "在高强度声的作用下，水滴自己不仅产生非线性振动，而且会出现非线性散射。这个问题尚没有解决，甚至连文献都很少。",
+      "status": "unsolved",
+      "progress": "振动一侧有不少实验和综述：声悬浮液滴的振动、并合、变形和雾化都已有观察和解释，2018 年的综述也指出液滴像气泡一样有很强的非线性响应，但常呈复杂的非球形。散射一侧仍很薄弱：De Rubeis 等 2026 年用边界元加谐波平衡的迭代法，同时计入物体变形和周围流体两种非线性，算出单频平面波打在胀缩球上会散射出多个谐波，几次迭代即收敛；但球的胀缩是事先给定的，流体按无黏气体处理，辐射声本身的非线性不可忽略的情形留待以后，计算也没有可供检验的解析解或实验。云中水滴在强声下的完整问题没有查到有人解出。"
+    }
+  ],
+  "frontier": "（1）散射理论：2026 年 De Rubeis 等给出变形物体非线性声散射的数值方法，自称首次考察物体变形引起的流体非线性对散射的影响；目前只对给定胀缩规律的球算过，尚无解析解、其他数值结果或实验可供对照。（2）液滴响应：声悬浮实验把液滴的振动、并合和雾化研究得较细，2024 年有综述；理论上已知液滴对声的响应与气泡相似、非线性很强，但形状复杂得多。（3）应用：声波增雨的研究走的是另一条路，算的是声波怎样增加微液滴的碰撞并合（同向碰并和声波尾流），不处理非线性散射；2025 年的论文仍说声波作用下液滴碰并的研究相对较少。",
+  "evidence": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022460X26003159",
+      "title": "De Rubeis, Gennaretti, Poggi, Bernardini: A boundary-field integral formulation for nonlinear scattering of acoustic waves by deforming bodies (Journal of Sound and Vibration)",
+      "year": 2026,
+      "quote": "to the authors’ knowledge, neither analytical solutions, numerical simulations, nor experimental data are available in the literature for its validation.",
+      "supports": "2026 年：变形物体非线性声散射没有解析解、数值模拟或实验数据可供检验，说明这类问题的研究仍很少。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022460X26003159",
+      "title": "De Rubeis, Gennaretti, Poggi, Bernardini: A boundary-field integral formulation for nonlinear scattering of acoustic waves by deforming bodies (Journal of Sound and Vibration)",
+      "year": 2026,
+      "quote": "to the authors’ knowledge, the effect on sound scattering of fluid nonlinearities due to body deformation has been examined here for the first time.",
+      "supports": "物体变形引起的流体非线性对散射的影响，作者称此文首次考察。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022460X26003159",
+      "title": "De Rubeis, Gennaretti, Poggi, Bernardini: A boundary-field integral formulation for nonlinear scattering of acoustic waves by deforming bodies (Journal of Sound and Vibration)",
+      "year": 2026,
+      "quote": "The numerical investigation studies the sound scattered by a pulsating sphere impinged by a plane wave. It shows that the proposed iterative solution algorithm is able of providing convergent nonlinear scattered solution in a few iterations.",
+      "supports": "计算对象是平面波打在胀缩球上，迭代解几步收敛；不是水滴。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022460X26003159",
+      "title": "De Rubeis, Gennaretti, Poggi, Bernardini: A boundary-field integral formulation for nonlinear scattering of acoustic waves by deforming bodies (Journal of Sound and Vibration)",
+      "year": 2026,
+      "quote": "Scatterer deformations for which the nonlinear terms associated with the radiated sound are non-negligible will be addressed in future studies.",
+      "supports": "辐射声自身非线性不可忽略的情形尚未处理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.05661",
+      "title": "Maksymov, Greentree: Coupling light and sound: giant nonlinearities from oscillating bubbles and droplets (Review)",
+      "year": 2018,
+      "quote": "liquid droplets oscillate in response to sound similar to gas bubbles and they also exhibit strong nonlinear properties analogous to those of oscillating gas bubbles",
+      "supports": "综述：液滴在声作用下的振动有很强的非线性。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/dro2.95",
+      "title": "Chen, Hong, Zang: New insights into suspended drops: When soft matter meets acoustic levitation (Droplet)",
+      "year": 2024,
+      "quote": "We first introduce the dynamics of the acoustically levitated drops, including drop oscillation, coalescence, and the associated capillary phenomena.",
+      "supports": "2024 年综述：强声场（声悬浮）中液滴的振动、并合已有系统的研究。"
+    },
+    {
+      "url": "http://jbse.net/cn/article/pdf/preview/10.16058/j.issn.1005-0930.2025.04.008.pdf",
+      "title": "陈国昕、李铁键、晏涤然、魏加华：声波作用下云层液滴碰并效率研究（应用基础与工程科学学报 33 卷 4 期）",
+      "year": 2025,
+      "quote": "关于声波作用下液滴碰并的研究相对较少",
+      "supports": "2025 年：声波对云滴作用的研究仍较少，且该文处理的是碰并而不是非线性散射。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: nonlinear acoustic scattering by liquid droplet high-intensity sound field droplet nonlinear oscillation theory harmonics scattering",
+    "tinyfish（research_paper，2021 年起，查 2024–2026 年进展）: strong acoustic wave cloud droplets coalescence breakup acoustic rain enhancement mechanism review 2024 2025 2026",
+    "tinyfish（中文）: 强声波 云滴 水滴 非线性振动 非线性散射 声波增雨 机理 研究进展",
+    "tinyfish（research_paper，2012 年起）: nonlinear acoustic scattering from fluid sphere drop second harmonic scattered field finite amplitude incident wave analytical solution beyond perturbation",
+    "tinyfish: \"nonlinear scattering\" acoustic waves deforming bodies boundary-field integral formulation De Rubeis Gennaretti",
+    "lit.py search: nonlinear acoustic scattering liquid droplet air large amplitude oscillation（OpenAlex 503，退到 Crossref）",
+    "lit.py arxiv: droplet nonlinear acoustic scattering；nonlinear scattering acoustic deforming bodies（均 0 条）；nonlinear scattering sound sphere（无关）；Maksymov droplet acoustic nonlinear",
+    "lit.py wiki: Acoustic scattering droplet nonlinear acoustics（没有对应条目）"
+  ],
+  "notes": "「水滴的非线性散射至今没有完整的解」是从检索结果推断的：没有来源专就水滴这样说；2026 年论文的原话针对的是一般变形物体，比水滴更宽、情形更简单（给定胀缩规律、无黏气体），简单情形尚且刚起步，水滴情形按未解决判。「通用可行的仅是微扰法，但它针对的只是弱非线性问题」与上一句说的是同一件事，没有单列。原文第三段说大颗粒的线性散射要用数值解（T 矩阵方法），第四段说分形表面散射，都没有说成未解决，没有列子问题。气泡的非线性声散射文献很多，但不是原文问的水滴，没有当作本题进展。Crossref 上看到 2026 年 De Rubeis 和 Gennaretti 的「大振幅胀缩球线性声散射的精确解析解」（10.1016/j.jsv.2026.120106），只见题录，且入射波一侧是线性的，没有写进进展。2018 年综述的期刊版（Nanophotonics）被站点拦截，引文取自 arXiv 版。「声波作用下云层液滴碰并效率研究」的引文在正文里，文章页（http://jbse.net/cn/article/doi/10.16058/j.issn.1005-0930.2025.04.008）只有摘要，所以网址用的是期刊网站的 PDF。"
+}

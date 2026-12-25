@@ -1,0 +1,132 @@
+{
+  "id": "physics-264",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "原文问：在相对论平均场理论里加进交换（Fock）项，自洽地考虑 π 介子和张量力之后，除了再现已知的壳结构演化，还会带来什么新物理。这是一个没有完成判据的研究方向。成书前，作者的合作小组已经用相对论 Hartree-Fock 理论说明了 π 交换对 Z=50、N=82 附近能级演化的作用，并消除了两个假壳。成书后，框架推广到轴对称形变核、不稳定核和自旋同位旋激发，被用来解释钙同位素的新幻数、晕核和核内的 α 集团；张量力的强度怎么定仍在调整。",
+  "frontier": "（1）框架：Ebran 等人 2010 年另行给出轴对称形变核的相对论 Hartree-Fock-Bogoliubov 模型；龙文辉小组 2022 年给出含 ρ 张量耦合的形变版本；2024 年又与组态相互作用结合，算氖同位素的低激发谱。（2）张量力的识别：2018 年的工作指出，除 σ 标量耦合外，所有介子–核子耦合的交换项都产生张量力，并定量给出它的影响：对结合能的贡献一般很小，8 和 20 的幻数能隙对它敏感，28 的不敏感。（3）壳结构演化：2021 年发表的工作发现，适度加大 π 介子–核子耦合强度能明显改善 Z=50、N=82 两条链的描述。（4）新现象：2022 年的综述（龙文辉小组自己写的）称，交换项特别是 ρ 张量耦合能统一解释 ⁵²,⁵⁴Ca 的新幻数，并改善赝自旋对称性的恢复；2024 年用于 ¹⁹C 单中子晕核，但作者说其中 π 耦合带来的张量力作用不如预期显著；2025 年用于 ²⁰Ne 的 α 集团。（5）未定之处：同一综述说，在非相对论模型里张量力的强度乃至符号仍是未决问题；Nakada 等 2024 年用非相对论计算指出赝自旋对称性随质子数、中子数的变化可能与张量力有关，但说下结论还太早。",
+  "evidence": [
+    {
+      "url": "https://ctp.itp.ac.cn/EN/PDF/10.1088/1572-9494/ac70ae",
+      "title": "Long, Geng, Liu, Wang: Relativistic Hartree–Fock model and its recent progress on the description of nuclear structure (Commun. Theor. Phys. 74, 097301)",
+      "year": 2022,
+      "quote": "uniformly interpreting the emergence of new magicity in 52,54Ca.",
+      "supports": "龙文辉小组的综述称：交换项能统一解释 ⁵²,⁵⁴Ca 的新幻数。"
+    },
+    {
+      "url": "https://ctp.itp.ac.cn/EN/PDF/10.1088/1572-9494/ac70ae",
+      "title": "Long, Geng, Liu, Wang: Relativistic Hartree–Fock model and its recent progress on the description of nuclear structure (Commun. Theor. Phys. 74, 097301)",
+      "year": 2022,
+      "quote": "a complete RHF framework is now available for exploring the tensor force effects in both ground state and excited states of unstable nuclei.",
+      "supports": "同一综述称：可用于不稳定核基态和激发态张量力效应的框架已经齐备。"
+    },
+    {
+      "url": "https://ctp.itp.ac.cn/EN/PDF/10.1088/1572-9494/ac70ae",
+      "title": "Long, Geng, Liu, Wang: Relativistic Hartree–Fock model and its recent progress on the description of nuclear structure (Commun. Theor. Phys. 74, 097301)",
+      "year": 2022,
+      "quote": "remains as an open question on the strength and even the sign",
+      "supports": "非相对论模型里张量力的强度乃至符号仍是未决问题（原句：… of tensor force within the non-relativistic models）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.11270",
+      "title": "Wang, Zhao, Liang, Long: Quantitative analysis of tensor effects in the relativistic Hartree-Fock theory",
+      "year": 2018,
+      "quote": "It is found that all the meson-nucleon couplings, except the $σ$-scalar one, give rise to the tensor force.",
+      "supports": "各介子耦合的交换项对张量力的贡献被逐一识别。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.11270",
+      "title": "Wang, Zhao, Liang, Long: Quantitative analysis of tensor effects in the relativistic Hartree-Fock theory",
+      "year": 2018,
+      "quote": "The $Z,\\,N = 8$ and $20$ gaps are sensitive to the tensor force, but the $Z,\\,N = 28$ gaps are not.",
+      "supports": "张量力对各幻数能隙的影响。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.13143",
+      "title": "Wang, Naito, Liang, Long: Tensor-force effects on shell-structure evolution in N=82 isotones and Z=50 isotopes in the relativistic Hartree-Fock theory (Phys. Rev. C 103, 064326)",
+      "year": 2020,
+      "quote": "It is found that moderately increasing the coupling strength of pion-nucleon coupling, i.e., $f_π$, will significantly improve the description of the shell-structure evolution.",
+      "supports": "原文点名的 Z=50、N=82 壳演化：加大 π 耦合强度后描述明显改善。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1010.4720",
+      "title": "Ebran, Khan, Pena Arteaga, Vretenar: Relativistic Hartree-Fock-Bogoliubov model for deformed nuclei (Phys. Rev. C 83, 064323)",
+      "year": 2010,
+      "quote": "The Relativistic Hartree-Fock-Bogoliubov model for axially deformed nuclei (RHFBz) is introduced.",
+      "supports": "另一个小组独立做出形变核的含交换项模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.00482",
+      "title": "Geng, Long: Relativistic Hartree-Fock-Bogoliubov model for axially deformed nuclei",
+      "year": 2022,
+      "quote": "the degree of freedom associated with the $ρ$-tensor ($ρ$-T) coupling is implemented",
+      "supports": "龙文辉小组的形变版本，含 ρ 张量耦合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.05370",
+      "title": "Liu, Niu, Long: Configuration interaction relativistic Hartree-Fock model (Chin. Phys. C 49, 064104)",
+      "year": 2024,
+      "quote": "both the bulk properties and low-lying spectra of even-even nuclei $^{18\\sim 28}$Ne have been well reproduced",
+      "supports": "与组态相互作用结合，算氖同位素。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.09766",
+      "title": "An, Lu, Long, Zhang: Exploration on 1n halo nucleus 19C from D-RHFB structure to reaction observables",
+      "year": 2024,
+      "quote": "one- and two-neutron separation energies of neutron-rich carbon isotopes agree well with measured data",
+      "supports": "用于 ¹⁹C 等丰中子碳同位素。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.09766",
+      "title": "An, Lu, Long, Zhang: Exploration on 1n halo nucleus 19C from D-RHFB structure to reaction observables",
+      "year": 2024,
+      "quote": "However, the tensor force components carried by the $π$-coupling are not as significant as anticipated.",
+      "supports": "反面结果：在 ¹⁹C 里 π 耦合的张量力作用不如预期。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.16947",
+      "title": "Chen, Sun: Impact of pion tensor force on alpha clustering in 20Ne (Phys. Lett. B 869, 139830)",
+      "year": 2025,
+      "quote": "the role of tensor force embedded in the Fock diagram of $π$-pseudovector ($π$-PV) coupling is revealed.",
+      "supports": "2025 年用于 ²⁰Ne 的 α 集团结构。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.05524",
+      "title": "Nakada, Inakura: Significance of tensor force in pseudo-spin symmetry",
+      "year": 2024,
+      "quote": "Even though it is too early to be conclusive, this result elucidates the significance of the tensor force when discussing the PSS.",
+      "supports": "别的小组（非相对论）：张量力与赝自旋对称性的关系还下不了结论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0609076",
+      "title": "Long, Sagawa, Meng, Van Giai: Evolution of Nuclear Shell Structure due to the Pion Exchange Potential (Europhys. Lett. 82, 12001)",
+      "year": 2006,
+      "quote": "It is shown that the inclusion of $π$-coupling plays a central role to provide realistic isospin dependence of the energy differences.",
+      "supports": "成书前的基线：π 交换对 N=82、Z=50 能级差演化的作用。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.3497",
+      "title": "Long, Sagawa, Van Giai, Meng: Shell Structure and ρ-Tensor Correlations in Density-Dependent Relativistic Hartree-Fock theory (Phys. Rev. C 76, 034314)",
+      "year": 2007,
+      "quote": "PKA1 cures a common disease of the existing DDRHF and RMF Lagrangians, namely the artificial shells at 58 and 92",
+      "supports": "成书前的基线：假壳 58、92 已被消除。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0808.3159",
+      "title": "Liang, Van Giai, Meng: Spin-isospin resonances: A self-consistent covariant description (Phys. Rev. Lett. 101, 122502)",
+      "year": 2008,
+      "quote": "The dominant contribution of the exchange diagrams is demonstrated.",
+      "supports": "成书前的基线：自旋同位旋共振里交换项起主要作用。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2015 年起）: relativistic Hartree-Fock theory finite nuclei exchange Fock terms tensor force shell evolution pion review pseudospin",
+    "tinyfish（research_paper，2024 年起，专搜 2024–2026）: relativistic Hartree-Fock-Bogoliubov Fock terms new magicity N=32 N=34 superheavy … neutron star symmetry energy（1 条，不是这套理论）",
+    "tinyfish（research_paper，2025 年起，专搜 2025–2026）: deformed relativistic Hartree-Fock Bogoliubov … exchange terms halo shell nuclear mass localized exchange（0 条）",
+    "lit.py arxiv: relativistic Hartree-Fock tensor force（按日期排序，看到 2025 年 6 月）；density-dependent relativistic Hartree-Fock shell structure；relativistic Hartree-Fock Gamow-Teller spin-isospin resonances；Relativistic Hartree-Fock-Bogoliubov model deformed nuclei Ebran；relativistic Hartree-Fock localized exchange point-coupling",
+    "lit.py wiki: Relativistic mean field theory（没有对应条目，返回无关页面）",
+    "lit.py fetch: Commun. Theor. Phys. 2022 年综述 PDF（读到）；ScienceDirect 上 López-Quelle 等 2018 年论文（403，没读到）"
+  ],
+  "notes": "题名是问句，仍记 direction：原文的问题是「还会给我们带来什么样的新物理和新现象呢」，结尾是「还有许多工作要做」，都定不出哪一天算做完，所以没有立子问题。【基线】原文点名的具体缺陷，即不能再现 Z=50、N=82 附近的壳演化、给出假壳，作者自己的合作小组在 2006–2008 年已发表针对性结果（arXiv 2006 年 9 月，Europhys. Lett. 2008；Phys. Rev. C 2007 年；自旋同位旋共振的 Phys. Rev. Lett. 2008 年），原文只引了 2006 年建立理论的那篇。这些不算成书后的进展；如果有人把「原有理论不能解释壳演化和假壳」单列成子问题，按现行做法也只能记 unsolved（答案在成书前），若按今天有没有答案判则接近 solved，整篇会变成 partially_solved。没有这样列，因为原文把它当作引入交换项的理由，问的是「除此之外」还有什么。与成书差不多同时的还有 Phys. Lett. B 680, 428（2009 年 6 月贴出，讲 Z=64 子壳），按基线处理。【推断】2021 年发表的工作要加大 π 耦合强度才明显改善壳演化的描述，可见成书前的参数还不够好；这一句是核查者的推断，来源没有直接这样说。【来源的局限】大部分里程碑出自龙文辉、梁豪兆、孟杰这一条合作线，2022 年综述也是解法一方自己写的，文中「能统一解释新幻数」是该综述的说法；独立来源只核到 Ebran 等（同类模型）和 Nakada 等（非相对论）。检索摘录里见到一篇 2027 年卷期的 Chinese Physics C 形变相对论 Hartree-Fock-Bogoliubov 质量表论文，没有读到原文，没有写进进展。"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "physics-126",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文说，燃料电池内部传热与电化学反应互相牵制，还伴随水的蒸发冷凝，既缺少成熟的理论来描述，也没有办法在微观上准确测到电池内的温度分布和反应。成书之后，蒸发-冷凝怎样搬运热量和水已经弄清不少，也进了常用模型；测温手段增加了热成像、插入式热电偶和光学传感器。但 2024 年的综述仍称，对催化层里气、液、热、电子、质子的耦合传递了解不足，现有测温方法的空间分辨率仍远粗于催化层的孔结构，所以两件事都没有做完。",
+  "subproblems": [
+    {
+      "name": "伴随相变的传热与电化学反应耦合的理论",
+      "statement": "为跨尺度多孔电极里伴随蒸发冷凝、与电化学反应耦合的传热过程建立成熟的理论描述。",
+      "posed": "尤其是对燃料电池中这样一个跨尺度多孔介质内的伴随有相变的热传输与电化学反应耦合的复杂过程，更是缺少相应的成熟理论体系对其进行描述",
+      "status": "open_direction",
+      "progress": "进展：温度梯度驱动水蒸发、在冷侧冷凝放热的机制（相变诱导流动，类似热管）已写进专家综述，据称 60 °C 以上就足以带走全部生成水；2020 年的综述引中子成像结果说，80 °C 以上这一机制开始主导排水，并写明两相传输与传热不能分开处理。没做到的：同一份综述指出，多孔介质两相模型里相变与动量交换的基本处理还没有公认答案；2024 年的综述仍说，催化层里「气-液-热-电子-质子」传递的知识不足。「成熟的理论体系」没有明确的完成判据，因此这一条记研究方向。"
+    },
+    {
+      "name": "电池内温度分布和电化学反应的准确微观测量",
+      "statement": "在工作着的燃料电池内部，准确地、在微观尺度上观察和测量温度分布与电化学反应。",
+      "posed": "人们还无法对燃料电池内的温度分布和电化学反应进行准确的微观观察和测量。",
+      "status": "unsolved",
+      "progress": "层与层之间的温度成书时已经能测：2009 年 6 月发表的实验把微型热电偶插进各层之间，发现阴极催化层温度最高。成书后手段增多，2020 年的综述比较了热成像（空间分辨率约 0.3 mm）、电热成像（约 78 μm）和光学传感器（分辨率更低），插入热电偶还得改动电池结构；这些都比催化层厚度（约 10 μm 量级）粗。同一综述说电堆运行时面内温度分布的资料很少。分块测量板已能同时绘出电流密度和温度分布图，但那是电池尺度的，不是微观的。"
+    }
+  ],
+  "frontier": "（1）机理：相变诱导流动（蒸发-冷凝搬运热和水）已成为综述里的标准内容，2020 年的综述认为它在约 80 °C 以上成为气体扩散层排水的主要方式。（2）综述给出的典型数字：电池里最热处在催化层，可比双极板高约 10 °C。（3）测量：热成像约 0.3 mm、电热成像约 78 μm 的空间分辨率；插入热电偶可测垂直于膜方向的温度，但要改动电池；印刷电路板式测量板可同时给出电流密度和温度分布。（4）缺口：催化层内部的耦合传递机理、受损催化层结构对局部传热的影响（综述称文献很少报道）、大面积电堆运行时的面内温度分布。",
+  "evidence": [
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00490-7",
+      "title": "Zhang, Qu, Tao et al.: Advancing next-generation proton-exchange membrane fuel cell development in multi-physics transfer (Joule)",
+      "year": 2024,
+      "quote": "knowledge with respect to the “gas-liquid-heat-electron-proton” transfer in fresh CLs and the microstructure evolution of degraded CLs is currently inadequate for further CL advancement.",
+      "supports": "2024 年：催化层里气、液、热、电子、质子耦合传递的知识仍然不足。"
+    },
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00490-7",
+      "title": "Zhang, Qu, Tao et al.: Advancing next-generation proton-exchange membrane fuel cell development in multi-physics transfer (Joule)",
+      "year": 2024,
+      "quote": "the highest temperature usually occurs within the CL in a fuel cell and can be about 10°C higher than the bipolar plate (BP).",
+      "supports": "电池内温度分布的基本图像：催化层最热，比双极板高约 10 °C。"
+    },
+    {
+      "url": "https://www.cell.com/joule/fulltext/S2542-4351(23)00490-7",
+      "title": "Zhang, Qu, Tao et al.: Advancing next-generation proton-exchange membrane fuel cell development in multi-physics transfer (Joule)",
+      "year": 2024,
+      "quote": "damaged Pt/C skeleton and CL microstructure in degraded CLs can influence local heat transfer, which is seldom reported in the present literature.",
+      "supports": "催化层微结构对局部传热的影响很少有人报道。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1149/2.0751412jes/meta",
+      "title": "Weber, Borup, Darling et al.: A Critical Review of Modeling Transport Phenomena in Polymer-Electrolyte Fuel Cells (J. Electrochem. Soc. 161, F1254)",
+      "year": 2014,
+      "quote": "the liquid water is near equilibrated with water vapor and the temperature distribution induces a water vapor-pressure gradient. The water is transported along that gradient and condenses and gives off heat at the gas channel or cooler flowfield rib",
+      "supports": "相变诱导流动：温度分布驱动水蒸气迁移并在冷侧冷凝放热，传热与传质由此耦合。"
+    },
+    {
+      "url": "https://eprintspublications.npl.co.uk/8841/1/MAT93.pdf",
+      "title": "Dickinson: Review of Methods for Modelling Two-Phase Phenomena in a Polymer Electrolyte Membrane Fuel Cell (NPL Report MAT 93)",
+      "year": 2020,
+      "quote": "the intrinsic\ntemperature-dependence of driving forces and rates for evaporation and condensation mean that two-phase transport phenomena cannot be decoupled from heat transfer phenomena occurring in the fuel\ncell.",
+      "supports": "2020 年综述：两相传输与传热不能分开处理。"
+    },
+    {
+      "url": "https://eprintspublications.npl.co.uk/8841/1/MAT93.pdf",
+      "title": "Dickinson: Review of Methods for Modelling Two-Phase Phenomena in a Polymer Electrolyte Membrane Fuel Cell (NPL Report MAT 93)",
+      "year": 2020,
+      "quote": "This is a fundamental\nquestion in the theory of homogenised descriptions of multiphase porous media, to which no\nunambiguous solution has yet been provided in the literature.",
+      "supports": "多孔介质两相模型里，相间质量交换（相变）是否带来动量源项，还没有公认答案，说明理论未成熟。"
+    },
+    {
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/celc.202000588",
+      "title": "Lochner, Kluge, Fichtner et al.: Temperature Effects in Polymer Electrolyte Membrane Fuel Cells (ChemElectroChem, open-access review)",
+      "year": 2020,
+      "quote": "Optical sensors typically show low spatial resolution, compared to 0.3 mm and 78 μm for thermal and electro-thermal imaging, respectively.",
+      "supports": "现有测温方法的空间分辨率：0.3 mm、78 μm，光学传感器更低。"
+    },
+    {
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/celc.202000588",
+      "title": "Lochner, Kluge, Fichtner et al.: Temperature Effects in Polymer Electrolyte Membrane Fuel Cells (ChemElectroChem, open-access review)",
+      "year": 2020,
+      "quote": "In order to apply this technique, the setup of the fuel cell has to be redesigned",
+      "supports": "插入热电偶测各层温度时要改动电池结构。"
+    },
+    {
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/celc.202000588",
+      "title": "Lochner, Kluge, Fichtner et al.: Temperature Effects in Polymer Electrolyte Membrane Fuel Cells (ChemElectroChem, open-access review)",
+      "year": 2020,
+      "quote": "However, little information is given on in-plane temperature distributions during stack operation, which could serve as input for the electrochemical validation of novel fuel cell materials.",
+      "supports": "电堆运行时的面内温度分布资料很少。"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1073/18/1/111",
+      "title": "Cornet, Tardy, Poirot-Crouvezier, Bultel: Impact of Coolant Operation on Performance and Heterogeneities in Large PEM Fuel Cells: A Review (Energies 18, 111)",
+      "year": 2024,
+      "quote": "They can be used not only to map the current density but also the temperature distribution.",
+      "supports": "印刷电路板式测量板可同时给出电池尺度的电流密度和温度分布。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1149/1.3152331/meta",
+      "title": "Lee, Ito, Ohshima, Noda, Sasaki: In Situ Measurement of Temperature Distribution across a Proton Exchange Membrane Fuel Cell (Electrochem. Solid-State Lett. 12, B126)",
+      "year": 2009,
+      "quote": "The temperature distribution across a proton exchange membrane fuel cell was measured by inserting micro-thermocouples between layers such as a gas diffusion layer and membrane electrode assembly.",
+      "supports": "成书时的基线：微型热电偶已能测各层之间的温度。"
+    },
+    {
+      "url": "https://eprintspublications.npl.co.uk/8841/1/MAT93.pdf",
+      "title": "Dickinson: Review of Methods for Modelling Two-Phase Phenomena in a Polymer Electrolyte Membrane Fuel Cell (NPL Report MAT 93)",
+      "year": 2020,
+      "quote": "Neutron imaging results demonstrate a qualitative change in behaviour at T ≥ 80 °C, with an\nevaporation-driven heat pipe effect (“phase change-induced flow”) beginning to dominate droplet\nemergence as the chief mechanism for exhaust of liquid water from the GDL to the gas channels.",
+      "supports": "中子成像结果：80 °C 以上相变诱导流动开始成为扩散层排水的主要方式。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1149/2.0751412jes/meta",
+      "title": "Weber, Borup, Darling et al.: A Critical Review of Modeling Transport Phenomena in Polymer-Electrolyte Fuel Cells (J. Electrochem. Soc. 161, F1254)",
+      "year": 2014,
+      "quote": "Such an effect can be shown to be able to move all of the produced water when operating above temperatures of 60°C or so with typical component properties.",
+      "supports": "典型材料参数下，60 °C 以上相变诱导流动足以带走全部生成水。"
+    }
+  ],
+  "searches": [
+    "tinyfish（2019 年起）: in situ temperature distribution measurement catalyst layer PEM fuel cell heat transfer review",
+    "tinyfish（2023 年起，兼查 2024—2026）: heat and mass transfer phase change coupled electrochemical reaction fuel cell review thermal management 2024 2025",
+    "tinyfish（2010 年起）: operando microscopic temperature imaging inside polymer electrolyte fuel cell catalyst layer",
+    "tinyfish: measurement of temperature inside membrane electrode assembly PEM fuel cell thermocouple",
+    "tinyfish（2005—2012，查作者小组的基线）: Zhao Chen Yang direct methanol fuel cell non-isothermal model passive DMFC",
+    "lit.py search: direct methanol fuel cell heat transport model non-isothermal two-phase（2010 年起；OpenAlex 限流，Crossref 多无摘要）",
+    "lit.py fetch: Joule 2024、Lochner 2020、Weber 2014、Dickinson 2020、Energies 18/111 等综述"
+  ],
+  "notes": "基线：原文作者小组 2008 年已在 J. Power Sources 发表被动式直接甲醇燃料电池的二维两相传热模型（只见检索条目，没有读到正文），所以「有了耦合传热模型」不算成书后的进展；各层间插入微型热电偶测温的论文 2008 年 8 月投稿、2009 年 6 月发表，与成书（2009 年 5 月）同时。成书后用薄膜热电偶测阴极催化层温度的工作（2019、2023、2026 年）只见到检索条目，页面被拦，没有读到摘要，因此没有写进进展；即使算上，也是单点测量的演示，不等于准确的微观分布测量，不改变判定。近年综述多数讲氢-空气的质子交换膜燃料电池，原文以直接甲醇燃料电池为例；没有找到专讲后者热传输的近年综述，这是信心记中的原因。「比催化层厚度粗」是我用综述给的分辨率与常见的催化层厚度（综述称 10—30 μm）比较得出的推断。原文末段「需要从理论和实验两方面入手」是号召，不单列。"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "physics-165",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问两件事：尺寸进入 10 nm 以下以后，晶体管还能不能继续往前发展；碳纳米管或纳米线晶体管能不能取代传统硅晶体管。到 2026 年，硅晶体管没有停下来，靠换结构（鳍式、再到栅极四面环绕沟道的「纳米片」）一代代继续量产，「2 nm」工艺在 2025 年第四季度投产。但「2 nm」「3 nm」只是工艺代号，不是实际尺寸：业界 2023 年版路线图预计沟道长度会停在 12 nm 左右，平面方向的缩小在 2028 年前后饱和，之后转向立体堆叠。也就是说 10 nm 以下这道坎在量产器件上没有跨过去，往后走多远仍有争论。碳纳米管晶体管在实验室做到了 5 nm 栅长，离商用还有材料纯度、阵列均匀性、接触可靠性等障碍，没有取代硅。",
+  "subproblems": [
+    {
+      "name": "进入 10 nm 以下以后晶体管能否继续发展",
+      "statement": "原文：按当时的路线图晶体管 2016 年将到 9 nm，届时栅极漏电、掺杂原子数涨落、短沟道效应、源漏隧穿都成为严重问题；新结构（双门、柱形三维晶体管）已经提出，但进入 10 nm 以下后能不能更进一步，有很大争议。这里按「能否作为实用技术继续按摩尔定律缩小」来判，不按「实验室能否做出一只」来判。",
+      "posed": "但是进入小于10nm的亚纳米时代后，晶体管能否更进一步的发展是一个相当具有争议的问题。",
+      "status": "unsolved",
+      "progress": "发展没有停，但缩小的方式变了。栅极四面环绕沟道的纳米片晶体管已经量产，台积电的「2 nm」工艺 2025 年第四季度投产。这些代号与栅长等实际尺寸无关；IEEE 2023 年路线图预计沟道长度因静电控制变差而停在约 12 nm，平面尺寸缩小在 2028 年前后饱和，此后靠把 N 管、P 管上下叠放和三维集成继续提高密度。原文列的「源漏隧穿使晶体管关不断」仍是现实的物理障碍。所以 10 nm 以下的沟道能否成为实用技术、立体堆叠能走多远，都没有定论。"
+    },
+    {
+      "name": "碳纳米管或纳米线晶体管能否取代传统晶体管",
+      "statement": "原文：分子晶体管进展可喜，基于碳纳米管或纳米线的晶体管能否成功替代传统晶体管，还要拭目以待。",
+      "posed": "基于碳纳米管 $^{[7]}$ 或者纳米线的晶体管 $^{[8]}$ 能否成功替代传统晶体管值得我们拭目以待。",
+      "status": "unsolved",
+      "progress": "没有取代。碳纳米管：北京大学小组 2017 年做出 5 nm 栅长的器件，同尺寸下性能优于硅；2025 年的综述说它正从实验室走向产业，但接触电阻和漏电仍是实用化的关键障碍；2026 年修订的综述说材料提纯、阵列均匀性、接触可靠性和偏压温度不稳定性仍是商用的实际障碍。纳米线：原文指的是自下而上生长、再组装的硅纳米线，没有查到它进入量产逻辑芯片的来源；量产的环栅纳米片是用光刻刻出来的硅沟道，结构思想相近，但仍属硅工艺自身的演进。"
+    }
+  ],
+  "frontier": "（1）结构：栅极四面环绕沟道的纳米片晶体管接替鳍式晶体管，2024 年的综述称这是六十多年来金属氧化物半导体晶体管结构的第二次大转变；台积电「3 nm」（鳍式）2022 年量产，「2 nm」（第一代纳米片）2025 年第四季度量产。（2）极限：IEEE 2023 年路线图预计沟道长度停在约 12 nm、平面尺寸缩小在 2028 年前后饱和，此后转向三维集成。（3）碳纳米管：5 nm 栅长器件（2017 年）亚阈值摆幅约 73 mV/十倍频，优于同尺寸硅器件；商用障碍未除。",
+  "evidence": [
+    {
+      "url": "https://irds.ieee.org/images/files/pdf/2023/2023IRDS_MM.pdf",
+      "title": "IEEE International Roadmap for Devices and Systems 2023: More Moore",
+      "year": 2023,
+      "quote": "It is projected that physical channel length would saturate around 12nm due to worsening electrostatics",
+      "supports": "业界路线图：实际沟道长度预计停在约 12 nm，没有进入 10 nm 以下。"
+    },
+    {
+      "url": "https://irds.ieee.org/images/files/pdf/2023/2023IRDS_MM.pdf",
+      "title": "IEEE International Roadmap for Devices and Systems 2023: More Moore",
+      "year": 2023,
+      "quote": "Ground rule scaling is expected to slow down and saturate around 2028.",
+      "supports": "平面尺寸缩小预计在 2028 年前后饱和。"
+    },
+    {
+      "url": "https://irds.ieee.org/images/files/pdf/2023/2023IRDS_MM.pdf",
+      "title": "IEEE International Roadmap for Devices and Systems 2023: More Moore",
+      "year": 2023,
+      "quote": "Transition to 3D integration and use of beyond CMOS devices for complementary System-on-Chip (SoC) functions are projected after 2028.",
+      "supports": "之后转向三维集成和新型器件，属预测。"
+    },
+    {
+      "url": "https://tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm",
+      "title": "TSMC: Logic Technology（官网，无日期，页面最晚提到 2025 年第四季度）",
+      "year": 2025,
+      "quote": "TSMC’s 2nm (N2) technology has started volume production in 4Q25 as planned. N2 technology features industry-leading first-generation nanosheet transistor technology",
+      "supports": "「2 nm」纳米片工艺 2025 年第四季度量产。"
+    },
+    {
+      "url": "https://tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm",
+      "title": "TSMC: Logic Technology（官网，无日期，页面最晚提到 2025 年第四季度）",
+      "year": 2025,
+      "quote": "In 2022, TSMC became the first foundry to move 3nm FinFET (N3) technology into high-volume production.",
+      "supports": "「3 nm」鳍式工艺 2022 年量产。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2_nm_process",
+      "title": "Wikipedia: 2 nm process",
+      "year": 2026,
+      "quote": "has no relation to any actual physical feature (such as gate length, metal pitch or gate pitch) of the transistors",
+      "supports": "工艺代号与栅长等实际尺寸无关，不能当作「已做到 10 nm 以下」。"
+    },
+    {
+      "url": "https://www.mdpi.com/2072-666x/15/2/269",
+      "title": "Wang: A Review of Reliability in Gate-All-Around Nanosheet Devices (Micromachines 15, 269)",
+      "year": 2024,
+      "quote": "is poised to replace FinFET in the 3 nm CMOS technology node and beyond, marking the second seminal shift in device architecture across the extensive 60-plus-year history of MOSFET",
+      "supports": "环栅纳米片接替鳍式晶体管，是晶体管结构的第二次大转变。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28104886/",
+      "title": "Qiu, Zhang, Xiao, Yang, Zhong, Peng: Scaling carbon nanotube complementary transistors to 5-nm gate lengths (Science 355, 271)",
+      "year": 2017,
+      "quote": "High-performance top-gated carbon nanotube field-effect transistors (CNT FETs) with a gate length of 5 nanometers can be fabricated that perform better than silicon complementary metal-oxide semiconductor (CMOS) FETs at the same scale.",
+      "supports": "5 nm 栅长碳纳米管晶体管，实验室器件。"
+    },
+    {
+      "url": "https://www.mdpi.com/2072-666X/16/5/554",
+      "title": "Zhang, Zhang, Zhang: High-Performance Carbon Nanotube Electronic Devices: Progress and Challenges (Micromachines 16, 554)",
+      "year": 2025,
+      "quote": "yet optimizing contact resistance and suppressing leakage current remain critical hurdles for their practical application",
+      "supports": "碳纳米管晶体管实用化仍有关键障碍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.00947",
+      "title": "Bharadwaj et al.: Carbon nanotube field-effect transistors for the post-silicon era: A review (arXiv:2509.00947 v5)",
+      "year": 2026,
+      "quote": "Materials purification, array uniformity, contact reliability, and BTI remain the practical barriers to commercial adoption.",
+      "supports": "2026 年修订的综述：商用障碍仍在，没有取代硅。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/45_nm_process",
+      "title": "Wikipedia: 45 nm process",
+      "year": 2026,
+      "quote": "new fabrication materials (most significantly a hafnium-based dielectric)",
+      "supports": "英特尔 45 nm 处理器（2007 年 11 月出货）已用铪基高介电常数绝缘层，属成书时的基线。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: sub-10 nm transistor scaling limit review gate-all-around nanosheet carbon nanotube transistor replace silicon remains challenge",
+    "tinyfish（research_paper，2021 年起）: physical gate length limit silicon transistor 12 nm source-drain tunneling IRDS More Moore nanosheet CFET future scaling debate",
+    "tinyfish（web，查 2024–2026 年进展）: TSMC N2 2nm nanosheet gate-all-around volume production started transistor density",
+    "lit.py fetch: IRDS More Moore 2022、2023 年版；TSMC 官网；arXiv:2509.00947；PubMed 28104886；Micromachines 16:554 与 15:269；lit.py fetch 维基 2 nm / 3 nm / 45 nm process",
+    "lit.py arxiv: gate length scaling limit silicon transistor nanosheet 12 nm；carbon nanotube complementary transistors 5 nm gate lengths（都是 0 条）"
+  ],
+  "notes": "判法：第一条按「作为实用技术继续按摩尔定律缩小」判，依据是原文「为了使晶体管继续按照摩尔定律发展」一句；如果按字面「晶体管有没有停止发展」判，答案是没有停，但那不是原文说有争议的那件事。工艺代号「2 nm」不是原文说的 9 nm 那种尺寸，所以量产不记为已解决。没有单列的句子：「寻找拥有更高介电常数的绝缘材料来代替二氧硅是当前的一个难题之一」——英特尔 2007 年 11 月上市的 45 nm 处理器（原文自己也提到这款）已用铪基绝缘层，是成书前的基线；掺杂涨落、短沟道效应、源漏隧穿是「能否更进一步」这个问题的具体表现，并进第一条。原文的「纳米线」引的是自下而上组装的硅纳米线（文献 [8]），量产的环栅纳米片是光刻加工的硅沟道，把两者分开是我的判断；若把环栅纳米片算作纳米线晶体管，第二条可以改判为部分解决。没读到的：National Science Review 2026 年关于埃米节点二维集成电路的综述（牛津出版社页面拦截）。"
+}

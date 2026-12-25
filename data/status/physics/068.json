@@ -1,0 +1,120 @@
+{
+  "id": "physics-068",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "超弦理论把多出来的六个空间维度卷起来时，会得到数目极大的可能宇宙（约 10⁵⁰⁰ 个「真空」），这幅图象叫弦景观。原文留下三个问题，都还没有解决。哪一个真空是我们的宇宙、为什么是它：没有答案，连完整重现粒子标准模型和暗能量的真空都还没构造出来。景观所依赖的 KKLT 稳定机制能否经受住完整理论的检验：2024 年有人给出 30 个明确的候选例子，2026 年 12 月增加到约 116 万个，但作者自己说修正项还没算全，不能定论；另一批人猜想这类真空根本不存在。用景观解释宇宙学常数为什么那么小：仍依赖人择论证和尚无公认的概率算法。",
+  "subproblems": [
+    {
+      "name": "哪一个弦真空是我们的宇宙，自然为什么选中它",
+      "statement": "原文：KKLT 机制给出约 10⁵⁰⁰ 个四维弦真空，各有不同的粒子谱和相互作用；到底哪一个描写我们的宇宙，自然为什么选它？",
+      "posed": "人们不禁要问:到底是哪一个弦真空描写了我们观测到的 4 维宇宙呢？自然为什么选择了这个弦真空？",
+      "status": "unsolved",
+      "progress": "没有答案。2024 年的年评综述说，构造包含标准模型全部观测特征（汤川耦合、希格斯部分、超对称破缺、观测到的宇宙学常数等）的真空仍有许多困难。「为什么是它」要求在众多真空上定义概率，这个「测度问题」仍无公认解法：有人提出贝叶斯方案并称解决了它，2025 年仍有新的方案提出，彼此不同。"
+    },
+    {
+      "name": "KKLT 稳定机制能否在超弦理论的完整（非微扰）框架里成立",
+      "statement": "原文：KKLT 机制建立在低能超引力近似下，忽略了弦的尺度效应；它能否在超弦理论的非微扰框架里存活，尚无定论。",
+      "posed": "KKLT机制能不能最终在超弦理论的非微扰程式中存活下来尚无定论。",
+      "status": "unsolved",
+      "progress": "仍无定论，但已从设想走到具体例子。2021 年 Demirtas 等构造出按 KKLT 方式稳定全部模的明确例子（负宇宙学常数、保持超对称）。2024 年 McAllister 等给出 30 个「候选」正宇宙学常数真空，2026 年 12 月同一批作者等增加到 1 159 086 个，并处理了此前没弄清的通量量子化问题；论文写明这没有解决存在性问题，许多次级修正是估计而不是算出来的。反对的一方：2018 年 Obied 等猜想弦论不允许亚稳的正宇宙学常数真空；2026 年 12 月 Lüst 的数值解给出反膜数目的上限，说它严重限制 KKLT 类真空。"
+    },
+    {
+      "name": "弦景观怎样具体解释观测到的宇宙学常数，并排除其他可能",
+      "statement": "原文：景观图象有潜力解释宇宙学常数为什么比理论估计小约 120 个数量级，但具体如何实现、如何排除其他可能、机制本身的局限，仍是难题。",
+      "posed": "虽然该机制有潜力解释观察的宇宙学常数大小，但具体如何实现同时排除其他可能和该机制本身的一些局限仍是一个不可小看的课题。",
+      "status": "unsolved",
+      "progress": "还没有实现。2021 年的明确构造里宇宙学常数的绝对值可以小到 10⁻¹²³（普朗克单位）以下，说明极小的数值能从通量中自然产生，但那是负值，不是我们宇宙的正值。正值的例子仍只是候选。2022 年仍有论文说，在众多真空中按结构能否形成作人择筛选，是目前对这个极小正值的唯一理解，也就是没有替代的定量解释。"
+    }
+  ],
+  "frontier": "（1）候选真空：2024 年 30 个，2026 年 12 月 1 159 086 个，都只在两种展开的领头阶成立；控制近似好坏的参数由最好的 1.05 提高到 3.45。（2）争议：「沼泽地」猜想认为弦论没有亚稳的正宇宙学常数真空，既没有被证明也没有被推翻；要定论，需要在带通量的弯曲背景里直接计算弦的修正。（3）宇宙学常数：负值的例子已能小到 10⁻¹²³ 以下。（4）真空选择：测度问题没有公认解法，完整重现标准模型的真空还没有。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2612.06295",
+      "title": "Compagnin, MacFadden, McAllister, Moritz, Nally, Schachner: A Landscape from a Polytope: One Million Candidate de Sitter Vacua（arXiv:2612.06295）",
+      "year": 2026,
+      "quote": "Although this work is a step towards establishing the existence of de Sitter vacua of weakly coupled type IIB string theory, it does not settle the question. Many of the subleading corrections considered here and in [1] are modeled rather than computed",
+      "supports": "作者自己说没有解决正宇宙学常数真空的存在性，许多修正是估计的。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06295",
+      "title": "Compagnin, MacFadden, McAllister, Moritz, Nally, Schachner: A Landscape from a Polytope: One Million Candidate de Sitter Vacua（arXiv:2612.06295）",
+      "year": 2026,
+      "quote": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions.",
+      "supports": "约 116 万个候选真空，只在领头阶成立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.06295",
+      "title": "Compagnin, MacFadden, McAllister, Moritz, Nally, Schachner: A Landscape from a Polytope: One Million Candidate de Sitter Vacua（arXiv:2612.06295）",
+      "year": 2026,
+      "quote": "the best-controlled vacuum presented in [1] had gs M = 1.05, and the best-controlled vacuum constructed here has gs M = 3.45.",
+      "supports": "近似控制参数从 1.05 提高到 3.45。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.13751",
+      "title": "McAllister, Moritz, Nally, Schachner: Candidate de Sitter Vacua（arXiv:2406.13751）",
+      "year": 2024,
+      "quote": "Finding vacua that demonstrably survive subleading corrections, and in which the quantization conditions are completely understood, is an important open problem for which this work has prepared the foundations.",
+      "supports": "能经受次级修正的真空仍是重要的未决问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25294",
+      "title": "Lüst: How Many Anti-Branes Fit in a Klebanov-Strassler Throat?（arXiv:2612.25294）",
+      "year": 2026,
+      "quote": "This bound severely constrains KKLT-like de Sitter vacua in type IIB orientifold compactifications.",
+      "supports": "新的反膜数目上限严重限制 KKLT 类真空。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.08362",
+      "title": "Obied, Ooguri, Spodyneiko, Vafa: De Sitter Space and the Swampland（arXiv:1806.08362）",
+      "year": 2018,
+      "quote": "It has been notoriously difficult to construct a meta-stable de Sitter (dS) vacuum in string theory in a controlled approximation. This suggests the possibility that meta-stable dS belongs to the swampland.",
+      "supports": "反对方：亚稳的正宇宙学常数真空可能不存在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.09064",
+      "title": "Demirtas, Kim, McAllister, Moritz, Rios-Tascon: Small Cosmological Constants in String Theory（arXiv:2107.09064；JHEP）",
+      "year": 2022,
+      "quote": "We find extremely small cosmological constants, with magnitude $ < 10^{-123}$ in Planck units.",
+      "supports": "明确构造中宇宙学常数可极小（负值、超对称的例子）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.07046",
+      "title": "Baer, Barger, Martinez, Salam: Radiative natural supersymmetry emergent from the string landscape（arXiv:2202.07046）",
+      "year": 2022,
+      "quote": "anthropic selection for structure formation from a discretuum of vacuum energy values provides at present our only understanding of the tiny yet positive value of the cosmological constant.",
+      "supports": "对极小正宇宙学常数的理解仍只有人择筛选。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2401.01939",
+      "title": "Marchesano, Shiu, Weigand: The Standard Model from String Theory: What Have We Learned?（arXiv:2401.01939；Annual Review of Nuclear and Particle Science 2024）",
+      "year": 2024,
+      "quote": "there are still many challenges in constructing fully realistic string vacua that contain all its observed features including Yukawa couplings, the Higgs sector, supersymmetry breaking, the detailed structure of the SM parameters, and the observed cosmological constant.",
+      "supports": "还没有完整符合现实的弦真空。"
+    },
+    {
+      "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/36724/",
+      "title": "Friedrich: The Measure Problem and Challenges in String Compactifications（海德堡大学博士论文）",
+      "year": 2025,
+      "quote": "In a land- scape scenario, simple event counting is generally insuﬀicient for making predictions. A probability measure on the space of possible measurement outcomes is required.",
+      "supports": "测度问题：在景观里作预言需要概率测度；该文又提出一种新方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.11524",
+      "title": "Khoury, Wong: Bayesian Reasoning in Eternal Inflation: A Solution to the Measure Problem（arXiv:2205.11524）",
+      "year": 2022,
+      "quote": "a unique and unambiguous probability measure remains elusive.",
+      "supports": "唯一的概率测度仍未找到；该文提出贝叶斯方案。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: review de Sitter vacua string theory status KKLT controversy landscape swampland conjecture",
+    "tinyfish（research_paper，2024 年起，查近年进展）: string landscape vacuum selection measure problem standard model vacuum not found flux compactification search 2025 cosmological constant explanation",
+    "tinyfish（research_paper，2023 年起）: string theory landscape which vacuum describes our universe still unknown string phenomenology review",
+    "lit.py arxiv: KKLT de Sitter vacua（按日期，看到 2026 年 12 月）；Candidate de Sitter vacua；exponentially small cosmological constant string theory Demirtas；vacuum selection string landscape（按日期）；measure problem eternal inflation landscape predictions（按日期）",
+    "lit.py wiki: String theory landscape；Swampland (physics)",
+    "lit.py fetch: 2612.06295、2406.13751、2401.01939 全文，海德堡论文页"
+  ],
+  "notes": "三条子问题各对应原文的一句未决表述。第二条没有记 claimed：McAllister 等自称「候选」，并写明没有解决存在性问题，不够 claimed 的门槛；2021 年的负宇宙学常数例子也只在作者给出的近似和「对普法夫值的温和假设」下成立。Khoury 与 Wong 2022 年的论文题目自称解决了测度问题，但它只是一种概率定义方案，没有指出哪个真空是我们的宇宙，之后仍有人提出别的方案，所以没有记成声称解决。「彼此不同」「没有公认解法」是我根据两篇方案并存作的推断，没有找到近年综述的原话。不单列的：真空能理论值比观测大约 120 个数量级，是引出景观的背景；Bousso 和 Polchinski 的「各真空共存」设想是一种主张；「倘若出现新的稳定机制，图象会有脱胎换骨的改变」是假设句；第一条里粒子标准模型的构造是同一问题的一步。没有查暗能量随时间变化的观测，它与原文三问没有直接对应。"
+}

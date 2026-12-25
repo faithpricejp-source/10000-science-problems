@@ -1,0 +1,161 @@
+{
+  "id": "physics-228",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "有些丰中子原子核最外面的一两个中子绑得很松，散布在远处，像一圈「晕」。多数原子核不是球形，而是变形的。原文问：变形的原子核里到底有没有晕？当时理论上争议很大。成书后日本理化学研究所的实验给出了肯定的例子：2009 年底发现氖-31 有晕，2014 年确认它同时是变形的；同年又发现镁-37 有晕，综述也把它列为变形晕核。所以「有没有」已基本回答。至于变形核里的晕是怎样形成的、晕和核芯的形状会不会不一致，还在研究。",
+  "frontier": "（1）有没有：氖-31（2009、2014 年）和镁-37（2014 年）两例由实验给出，2025–2026 年的几篇综述把它们当作变形晕核；其中一篇措辞较保留，说氖-31 的变形是「据认为」的。两例都是单中子晕；双中子晕核氟-29 也有综述称为形变晕核，但它的形变来自理论预言。（2）理论：原文作者的小组 2009 年 9 月用自洽的相对论模型算出镁-44 的核芯是长椭球、晕却略扁，叫「形状退耦合」；这个模型当时只算了中子数为偶数的镁同位素，所以没有预言到镁-37 的晕，2023 年补算后不加自由参数重现了实验特征。（3）尚缺：形状退耦合还没有实验证据，2025 年综述把它列为对将来实验的期望；变形与晕的形成究竟怎样相连，要靠对氖-31 更完整的库仑离解测量，2026 年 8 月的综述说这种测量最近已在理化学研究所做过，有望说明两者的关系。（4）变形核里的双中子晕：2026 年 9 月有预印本算出碳-22 是变形的双中子晕核，但同一篇说碳-22 的结构至今没有定论。（5）更重的变形晕核（质量数 40–90）目前只有理论候选，例如硅-43、钛-69、铬-75。",
+  "subproblems": [
+    {
+      "name": "形变核中是否存在晕",
+      "statement": "变形的原子核里能不能出现晕？",
+      "posed": "对于其中的关键问题——形变核中是否存在晕——也出现了很多争议",
+      "status": "solved",
+      "progress": "存在。日本理化学研究所的 Nakamura 等 2009 年 12 月报告氖-31 有晕，2014 年由核破碎与库仑破碎两类反应数据的合并分析，定出它的中子分离能约 0.15 MeV、自旋宇称 3/2−，并确认它是变形的、有显著的 p 波晕成分；Kobayashi 等 2014 年报告镁-37 也有 p 波晕。作者以外的 2025 年综述写明氖-31 是「实验上确定的第一个形变晕核」。"
+    },
+    {
+      "name": "形变核中晕的形成机制",
+      "statement": "如果形变核中存在晕，它是怎样形成的，晕与核芯的形变怎样耦合？",
+      "status": "open_direction",
+      "progress": "原文放在存在性之后，没有给完成标准。现在的一种图像是：变形使低角动量（p 波）成分混入最外层中子的轨道，分离能越小这种成分越重要，于是变形推动晕形成；形状退耦合有理论预言，还没有实验证据。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.142501",
+      "title": "Nakamura 等: Deformation-Driven p-Wave Halos at the Drip Line: 31Ne（PRL 2014，摘要页）",
+      "year": 2014,
+      "quote": "Consistency of the data with reaction and large-scale shell-model calculations identifies Ne31 as deformed and having a significant p-wave halo component",
+      "supports": "实验与计算合起来确认氖-31 既变形又有晕。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.103.262501",
+      "title": "Nakamura 等: Halo Structure of the Island of Inversion Nucleus 31Ne（PRL 2009 年 12 月，摘要页）",
+      "year": 2009,
+      "quote": "These findings suggest that Ne31 is the heaviest halo system known.",
+      "supports": "2009 年 7 月投稿、12 月发表，首次报告氖-31 的晕。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.242501",
+      "title": "Kobayashi 等: Observation of a p-Wave One-Neutron Halo Configuration in 37Mg（PRL 2014，摘要页）",
+      "year": 2014,
+      "quote": "has a sizable p-wave neutron halo component, the heaviest such system identified to date",
+      "supports": "镁-37 有 p 波中子晕。"
+    },
+    {
+      "url": "https://doi.org/10.1360/TB-2024-0854",
+      "title": "孙叶磊: 丰中子晕核结构的实验研究进展与展望（科学通报 2025，70: 3298–3307，综述）",
+      "year": 2025,
+      "quote": "31Ne是实验上确定的第一个形变晕核",
+      "supports": "作者以外的综述把氖-31 当作实验上确定的形变晕核。"
+    },
+    {
+      "url": "https://doi.org/10.1360/TB-2024-0854",
+      "title": "孙叶磊: 丰中子晕核结构的实验研究进展与展望（科学通报 2025，70: 3298–3307，综述）",
+      "year": 2025,
+      "quote": "37Mg也被发现是一个形变晕核",
+      "supports": "同一综述把镁-37 也列为形变晕核。"
+    },
+    {
+      "url": "https://doi.org/10.1360/TB-2024-0854",
+      "title": "孙叶磊: 丰中子晕核结构的实验研究进展与展望（科学通报 2025，70: 3298–3307，综述）",
+      "year": 2025,
+      "quote": "期望能够在将来的实验上发现形状退偶相关的证据",
+      "supports": "形状退耦合的实验证据还有待将来。"
+    },
+    {
+      "url": "https://www.mdpi.com/2571-712X/9/2/50",
+      "title": "Sagawa, Lu, Zhou: A Halo: Triggering a New Era of Nuclear Correlations（Particles 2026，综述）",
+      "year": 2026,
+      "quote": "So far, two solid pieces of experimental evidence were found in 31Ne and 37Mg",
+      "supports": "综述称两例为可靠实验证据（原文作者周善贵是合作者之一）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.21730",
+      "title": "Barman 等: Deformation, halo, and bubble structure（Prog. Part. Nucl. Phys. 2026，综述）",
+      "year": 2026,
+      "quote": "while also possessing a supposedly deformed structure",
+      "supports": "这篇综述确认氖-31 的晕，但对变形的措辞较保留。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.12118",
+      "title": "Nakamura, Bertulani: Quasi-real photons as a probe of exotic nuclei（arXiv 2026）",
+      "year": 2026,
+      "quote": "is expected to clarify how deformation and halo formation are related",
+      "supports": "变形与晕形成的关系仍待新测量说明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.12118",
+      "title": "Nakamura, Bertulani: Quasi-real photons as a probe of exotic nuclei（arXiv 2026）",
+      "year": 2026,
+      "quote": "important as S n approaches zero. This mechanism may be referred to as a deformation-driven halo.",
+      "supports": "变形推动晕形成的图像。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0909.1600",
+      "title": "Zhou, Meng, Ring, Zhao: Neutron halo in deformed nuclei（PRC 2010，arXiv 摘要）",
+      "year": 2009,
+      "quote": "The core of this nucleus is prolate, but the halo has a slightly oblate shape. This indicates a decoupling of the halo orbitals from the deformation of the core.",
+      "supports": "原文作者小组预言形状退耦合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.16011",
+      "title": "Zhang 等: Missed prediction of the neutron halo in 37Mg（PLB 2023，arXiv 摘要）",
+      "year": 2023,
+      "quote": "The DRHBc theory investigated only even-even magnesium isotopes in previous works and for that reason missed predicting $^{37}$Mg as a halo nucleus before 2014.",
+      "supports": "理论起初漏掉了镁-37，后来补算重现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.20056",
+      "title": "Lu 等: Deformed neutron halo nuclei and soft dipole excitations in the 40<A<90 mass region（arXiv 摘要）",
+      "year": 2026,
+      "quote": "Experimental confirmation of the dipole strength in the low-energy region is highly desirable to explore possible deformed halo candidates in the medium-heavy mass region.",
+      "supports": "更重的变形晕核仍是理论候选。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0803.1376",
+      "title": "Zhou, Meng, Ring: Deformed relativistic Hartree-Bogoliubov model for exotic nuclei（arXiv 2008 年 3 月，摘要）",
+      "year": 2008,
+      "quote": "A deformed relativistic Hartree-Bogoliubov (DRHB) model is developed aiming at a proper description of exotic nuclei, particularly deformed ones with large spatial extension.",
+      "supports": "成书前的基线：原文作者小组的模型刚建立（即原文文献 [11]）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.39753",
+      "title": "Sun: Emergence of the nuclear halo in 22C: Bridging shape and shell（arXiv 摘要）",
+      "year": 2026,
+      "quote": "The structure of $^{22}$C remains unsettled more than a decade after the 2010 reaction-cross-section measurement.",
+      "supports": "变形双中子晕的候选核碳-22 结构仍未定论；同一摘要的计算给出变形的双中子晕。"
+    },
+    {
+      "url": "https://doi.org/10.1360/TB-2024-0854",
+      "title": "孙叶磊: 丰中子晕核结构的实验研究进展与展望（科学通报 2025，70: 3298–3307，综述）",
+      "year": 2025,
+      "quote": "29F是位于反转岛内的形变晕核",
+      "supports": "综述把双中子晕核氟-29 也称为形变晕核（同一综述另一处说它的形变是理论预言）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.2962",
+      "title": "Urata, Hagino, Sagawa: Reaction cross sections of the deformed halo nucleus 31Ne（PRC 2012，arXiv 摘要）",
+      "year": 2012,
+      "quote": "we calculate reaction cross sections for the deformed halo nucleus $^{31}$Ne",
+      "supports": "别的小组把氖-31 当作形变晕核来计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.00980",
+      "title": "Takatsu 等: Microscopic study of the deformed neutron halo of 31Ne（arXiv 摘要）",
+      "year": 2022,
+      "quote": "The properties of the deformed halo of 31Ne were discussed using the antisymmetrized molecular dynamics plus resonating group method (AMD+RGM).",
+      "supports": "另一组也把氖-31 的形变晕当作研究对象。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: 31Ne halo deformed；neutron halo in deformed nuclei；deformed halo nuclei review；deformed relativistic Hartree-Bogoliubov continuum halo（按日期）；shape decoupling halo core（按日期）；37Mg deformed p-wave halo（0 条）；--id 0803.1376、2607.11156、2609.39753",
+    "lit.py fetch: PRL 103.262501、112.142501、112.242501 摘要页；arXiv PDF 2607.21730、2608.12118；mdpi 2571-712X/9/2/50；科学通报 2025 年两篇综述 PDF",
+    "tinyfish（research_paper，2020 年起）: deformed halo nuclei 31Ne 37Mg experimental evidence p-wave halo review",
+    "tinyfish（research_paper，2019 年起）: two-neutron halo deformed core 44Mg 40Mg shape decoupling not yet observed experimentally",
+    "tinyfish（research_paper，2024 年起）: Coulomb dissociation 31Ne exclusive measurement deformed halo 2025 2026",
+    "lit.py wiki: Halo nucleus（没有谈到形变晕，未引用）；中文「晕核」没有对应条目"
+  ],
+  "notes": "整篇「部分解决」只靠「是否存在」这一条撑着：它是原文自己点名的「关键问题」，结尾又说要「回答形变核中是否存在晕现象的问题」，不是里程碑或背景。按「有没有至少一个被确认的例子」判，不要求每类变形核都有晕。成书时的基线：书 2009 年 5 月出版；作者小组的模型论文是 2008 年 3 月，算出形变晕的论文 2009 年 9 月贴出、2010 年发表；氖-31 的晕 2009 年 7 月投稿、12 月发表，它的变形 2014 年才确认，都在成书后。原文作者就是理论解法的提出者，所以 solved 不靠他的理论，靠日本小组的实验和作者以外的综述（孙叶磊 2025）；Sagawa 等 2026 综述有周善贵署名，只作旁证。对这一判定不利的几点：氖-31、镁-37 的实验都来自同一个合作组，变形是由实验数据和壳模型计算合起来推断的，不是直接量出来的；Barman 等 2026 综述用了「supposedly deformed」「proposed as」；所以置信度记 medium，若审稿人认为还不算同行公认，这条应降为 claimed、整篇随之变成 unsolved。没有因此降档，是因为孙叶磊 2025 年综述明说「实验上确定」，别的小组（Urata 等 2012、Takatsu 等 2022）也直接把它当形变晕核使用；Barman 等综述的两位合作者 Horiuchi、Kimura 也在 Takatsu 等那篇里。原文引的三体模型结论（形变会抑制双中子晕）没有因此被否证：已确认的两例都是单中子晕，双中子的变形晕核（氟-29、碳-22）没有查到同等分量的实验确认。没有单列的：铍-11、铍-14 是否为形变晕，是引出问题的实例（原文说铍-14 的「解释并不唯一」），没有专门查它的现状；近滴线氖核的理论分歧并入存在性一条；这里按「变形核能不能有晕」的一般命题判，没有核对氖-31 的单中子晕是不是原文文献 [9] 预言的那一种。氖-31 新测量有没有结果，没有查到。"
+}

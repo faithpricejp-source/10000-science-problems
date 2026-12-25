@@ -1,0 +1,192 @@
+{
+  "id": "physics-013",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文围绕量子测量列了三个问题（测量是否真的引起波包坍缩、结果是否依赖「主观介入」；退相干能否从根本上解决测量问题、它与坍缩是否等价；多世界和自洽历史能否客观描述测量），正文又点了两处「没有结论」：哥本哈根诠释与多世界诠释能否在理论或实验上甄别，量子与经典的边界在哪里。到 2026 年这五处都没有公认答案。2019 年和 2025 年的专题综述一致认为，退相干说清了「优选基」和「为什么看不到干涉」，但「每次测量为什么只出现一个确定结果」仍然开放；2025 年 Nature 对 1100 多名研究者的调查显示各诠释支持者分散，只有 24% 的人认为自己选的诠释是正确的。成书后的实质进展在实验一侧：客观坍缩模型成了可检验的理论并被排除了一部分，物质波干涉做到 17 万道尔顿的纳米颗粒，「维格纳的朋友」被写成可检验的不等式，量子达尔文主义有了实验验证。",
+  "subproblems": [
+    {
+      "name": "波包坍缩是否真实发生、测量结果是否依赖「主观介入」",
+      "statement": "原文问题 1：量子测量是否真的引起被测系统不可逆的改变（波包坍缩）？测量结果是否依赖人们对微观世界的「主观介入」？",
+      "posed": "量子测量是否真的引起被测量子系统不可逆的改变——波包坍缩(wave function collapse)? 进而，量子测量的结果是否依赖人们对微观世界的“主观介入”？",
+      "status": "unsolved",
+      "progress": "坍缩是不是一个真实的物理过程，仍无定论。把坍缩当作真实过程的客观坍缩模型（CSL、Diósi–Penrose）在成书后变成了可检验的理论：Gran Sasso 地下实验排除了不含自由参数的原始 Diósi–Penrose 模型，其余模型的参数空间被不断压缩，但没有被整体否定，也没有被证实。「意识引起坍缩」在 2025 年的综述里被称为已失去信誉的假说；但「观测事件是否对所有观察者绝对成立」重新成了问题：Bong 等 2020 年证明，如果量子演化在观察者尺度上可控，那么「无超决定论」「定域性」「观测事件的绝对性」三者必有一假，并用光子做了原理性演示（实验里充当「观察者」的只是光子的路径）。"
+    },
+    {
+      "name": "退相干能否从根本上解决测量问题、它与波包坍缩是否等价",
+      "statement": "原文问题 2：量子退相干能否给出更普适的量子力学诠释、从根本上解决量子力学测量问题？它与波包坍缩是否等价？",
+      "posed": "量子退相干(decoherence)能否给出更普适的量子力学诠释、从根本上解决量子力学测量问题？它与波包坍缩是否等价？",
+      "status": "unsolved",
+      "progress": "综述的主流说法是「只解决了一部分」：退相干能动力学地选出优选基、解释宏观干涉为什么看不到，但不能说明单次测量为什么只出现一个结果，所以它本身不等于坍缩，也不单独构成诠释（Schlosshauer 2019；Tomaz 等 2025）。这个看法并不是成书后才有的新结论（见 notes）；Zurek 一派仍在沿量子达尔文主义推进，2025 年的超导线路实验验证了它预言的冗余编码结构，作者自己的措辞是为解决测量问题「铺路」。所以这一问仍在争论中，记未解决。"
+    },
+    {
+      "name": "多世界、自洽历史等诠释能否客观描述量子测量过程",
+      "statement": "原文问题 3：哥本哈根诠释以外的其他诠释，如多世界理论和自洽历史方案，能否客观地描述量子测量过程？",
+      "posed": "量子力学的哥本哈根诠释(Copenhagen interpretation)以外的其他诠释，如多世界理论(many world theory)和自洽历史方案(consistent history)能否客观地描述量子测量过程？",
+      "status": "unsolved",
+      "progress": "多世界诠释仍被当作解决测量问题的重要候选，但它怎样给出玻恩概率规则，支持者内部没有一致意见（成书后有 Carroll–Sebens、Short 等新推导，也有 Kent 等人的反驳）。自洽历史方面，2019 年的综述指出一致性条件本身不够，多数自洽历史并不具有准经典性，需要借退相干的指针基来挑选。2025 年 Nature 调查里选多世界的占 15%，明确写自洽历史的只有 3 人。"
+    },
+    {
+      "name": "能否在理论或实验上甄别哥本哈根诠释与多世界诠释",
+      "statement": "原文正文：多世界理论没有预言与哥本哈根诠释不一样的实验结果；能否有更精致的理论分析检验这两种诠释的差别，或在实验上加以甄别，是一个目前没有任何结论的物理问题。",
+      "posed": "能否有更精致理论分析、检验这两种诠释之间的差别，或在实验上对此进行甄别，是一个意义重大但目前没有任何结论的物理问题。",
+      "status": "unsolved",
+      "progress": "没有查到能区分这两种诠释的实验。2025 年 Nature 调查文章的概括仍是「各种诠释大体上预言相同的结果」，58% 的受访者认为实验结果将来有助于在可行方案间取舍。成书后能被实验区分的只是对量子力学作了修改的理论（客观坍缩模型），以及 2025 年一项被认为与玻姆导航波理论预言不符的隧穿实验；这些都不是哥本哈根与多世界之间的判别。"
+    },
+    {
+      "name": "量子与经典的边界在哪里",
+      "statement": "原文结语：微观世界的秘密可能位于量子与经典的边界上，但到目前为止人们尚不能确切地知道这个边界究竟在哪里。",
+      "posed": "微观世界的秘密可能就是位于量子与经典的边界上，但到目前为止，人们尚不能确切地知道这个边界究竟在哪里。",
+      "status": "unsolved",
+      "progress": "实验上没有找到边界，只是把「仍然量子」的范围不断外推：2025 年维也纳组用含 7000 多个原子、质量超过 17 万道尔顿的钠纳米颗粒做出物质波干涉，宏观性指标 μ=15.5，比此前所有实验高一个量级。叠加原理是否适用于宏观物体，2022 年的综述仍称是基本的开放问题；2025 年 Nature 调查中认为量子与经典之间存在边界的占 45%，认为不存在的也占 45%。"
+    }
+  ],
+  "frontier": "（1）退相干的地位：2019 年 Schlosshauer 的综述和 2025 年 Tomaz 等的综述说法一致——退相干解决了优选基问题和「干涉为什么观察不到」的问题，「结果问题」（为什么只出现一个确定结果）仍然开放。（2）客观坍缩模型从思辨变成可检验：Gran Sasso 地下实验搜寻坍缩引起的自发辐射，排除了不含自由参数的原始 Diósi–Penrose 模型；带参数的模型未被整体排除。（3）宏观叠加：2025 年钠纳米颗粒（>7000 个原子、>17 万道尔顿）的物质波干涉给出 μ=15.5 的宏观性，没有看到量子力学失效。（4）观察者问题：2020 年的「维格纳的朋友」no-go 定理把「观测事件是否绝对」变成可用不等式检验的命题，并有光子原理性实验。（5）量子达尔文主义：2025 年超导线路实验观察到支撑经典性的分支态结构和量子互信息的饱和。（6）共识状况：2025 年 Nature 调查（1100 多人）中 36% 选哥本哈根诠释、15% 选多世界，只有 24% 认为自己选的诠释正确；量子–经典边界是否存在，正反各 45%。没有哪一种诠释被实验选出，也没有查到声称已解决测量问题并被同行接受的工作。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2502.19278v3",
+      "title": "Tomaz, Mattos, Barbatti: The Quantum Measurement Problem: A Review of Recent Trends (arXiv:2502.19278v3; Philosophical Magazine 2025)",
+      "year": 2025,
+      "quote": "In the previous section, we saw that decoherence clarifies a significant portion of the Measurement Problem. However, the problem of outcomes is still open: After the basis is chosen and quantum superpositions are suppressed, the system remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured.",
+      "supports": "2025 年综述：退相干澄清了测量问题的相当一部分，但「结果问题」仍然开放，退相干不说明为什么只测到一个结果。"
+    },
+    {
+      "url": "https://arxiv.org/html/2502.19278v3",
+      "title": "Tomaz, Mattos, Barbatti: The Quantum Measurement Problem: A Review of Recent Trends (arXiv:2502.19278v3; Philosophical Magazine 2025)",
+      "year": 2025,
+      "quote": "Why, after a century of quantum mechanics, do we still have no consensus on its most fundamental process?",
+      "supports": "2025 年综述：对测量这一最基本的过程至今没有共识。"
+    },
+    {
+      "url": "https://arxiv.org/html/2502.19278v3",
+      "title": "Tomaz, Mattos, Barbatti: The Quantum Measurement Problem: A Review of Recent Trends (arXiv:2502.19278v3; Philosophical Magazine 2025)",
+      "year": 2025,
+      "quote": "A historically relevant but discredited hypothesis is that consciousness causes collapse.",
+      "supports": "「意识（主观介入）引起坍缩」在 2025 年的综述里被称为已失去信誉的假说。"
+    },
+    {
+      "url": "https://arxiv.org/html/2502.19278v3",
+      "title": "Tomaz, Mattos, Barbatti: The Quantum Measurement Problem: A Review of Recent Trends (arXiv:2502.19278v3; Philosophical Magazine 2025)",
+      "year": 2025,
+      "quote": "an underground experiment at the Gran Sasso Laboratory searched for spontaneous radiation arising from collapse-induced diffusion, placing strong limits on the spatial resolution of mass density—enough to exclude the original parameter-free version of the Diósi-Penrose proposal [97].",
+      "supports": "Gran Sasso 地下实验排除了不含自由参数的原始 Diósi–Penrose 坍缩模型：客观坍缩模型已可被实验检验。"
+    },
+    {
+      "url": "https://arxiv.org/html/2502.19278v3",
+      "title": "Tomaz, Mattos, Barbatti: The Quantum Measurement Problem: A Review of Recent Trends (arXiv:2502.19278v3; Philosophical Magazine 2025)",
+      "year": 2025,
+      "quote": "Despite this perception, it is a serious contender among the proposed solutions to the Measurement Problem.",
+      "supports": "多世界诠释在 2025 年仍只是测量问题的候选解之一（「重要竞争者」），不是公认答案。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1911.06282",
+      "title": "Schlosshauer: Quantum Decoherence (Physics Reports 831, 1–57; arXiv:1911.06282)",
+      "year": 2019,
+      "quote": "Thus decoherence, by itself, cannot address the measurement problem in any substantial way.",
+      "supports": "2019 年综述：退相干本身不能实质性地解决测量问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1911.06282",
+      "title": "Schlosshauer: Quantum Decoherence (Physics Reports 831, 1–57; arXiv:1911.06282)",
+      "year": 2019,
+      "quote": "If one takes the quantum measurement problem to include the preferred-basis problem [9], and if the preferred-basis problem is understood in the sense defined in Sec. 2.4, then decoherence solves it",
+      "supports": "同一综述：若把优选基问题算作测量问题的一部分，这一部分由退相干解决。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1911.06282",
+      "title": "Schlosshauer: Quantum Decoherence (Physics Reports 831, 1–57; arXiv:1911.06282)",
+      "year": 2019,
+      "quote": "This, however, is not enough, as most consistent histories do not exhibit appropriate quasiclassicality for macroscopic systems",
+      "supports": "自洽历史诠释：一致性条件本身不够，多数自洽历史对宏观系统不具有准经典性，需要退相干的指针基来挑选。"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/",
+      "title": "Gibney: Physicists Can’t Agree on What Quantum Mechanics Says about Reality (Scientific American 转载 Nature 643, 1175–1179 的调查报道)",
+      "year": 2025,
+      "quote": "The largest chunk of responses, 36%, favoured the Copenhagen interpretation — a practical and often-taught approach. But the survey also showed that several, more radical, viewpoints have a healthy following. Asked about their confidence in their answer, only 24% of respondents thought their favoured interpretation was correct",
+      "supports": "2025 年 Nature 调查：36% 选哥本哈根诠释，只有 24% 的人认为自己选的诠释是正确的。"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/",
+      "title": "Gibney: Physicists Can’t Agree on What Quantum Mechanics Says about Reality (Scientific American 转载 Nature 643, 1175–1179 的调查报道)",
+      "year": 2025,
+      "quote": "The community was also split on whether there is a boundary between the quantum and classical worlds (45% of respondents said yes, 45% no and 10% were not sure).",
+      "supports": "量子与经典之间是否有边界：45% 说有，45% 说没有，10% 不确定。"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/",
+      "title": "Gibney: Physicists Can’t Agree on What Quantum Mechanics Says about Reality (Scientific American 转载 Nature 643, 1175–1179 的调查报道)",
+      "year": 2025,
+      "quote": "All interpretations, broadly, predict the same results. But that doesn’t mean that ways can’t be found to distinguish them.",
+      "supports": "各诠释大体上预言相同的结果：哥本哈根与多世界之间仍没有实验判别。"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/",
+      "title": "Gibney: Physicists Can’t Agree on What Quantum Mechanics Says about Reality (Scientific American 转载 Nature 643, 1175–1179 的调查报道)",
+      "year": 2025,
+      "quote": "Some 58% of respondents to Nature’s survey thought that experimental results will help to decide between viable approaches.",
+      "supports": "58% 的受访者认为实验结果将有助于在可行的诠释之间取舍（即目前尚未取舍）。"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality/",
+      "title": "Gibney: Physicists Can’t Agree on What Quantum Mechanics Says about Reality (Scientific American 转载 Nature 643, 1175–1179 的调查报道)",
+      "year": 2025,
+      "quote": "Then, in 1957, US physicist Hugh Everett came up with a wilder alternative, one that 15% of survey respondents favoured.",
+      "supports": "2025 年调查中选多世界诠释的占 15%。"
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-025-02342-y",
+      "title": "Gibney: Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows (Nature 643, 1175–1179)，更正说明",
+      "year": 2025,
+      "quote": "Three respondents wrote in free-text boxes that they preferred CH; of these, two had selected ‘other’ in their answer to the quantum interpretation they preferred, and one had selected the Copenhagen interpretation.",
+      "supports": "调查中明确写自洽历史（CH）的只有 3 人。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.05607",
+      "title": "Bong, Utreras-Alarcón, Ghafari, Liang, Tischler, Cavalcanti, Pryde, Wiseman: A strong no-go theorem on the Wigner's friend paradox (Nature Physics 16, 1199–1205, 2020)",
+      "year": 2019,
+      "quote": "we prove that if quantum evolution is controllable on the scale of an observer, then one of 'No-Superdeterminism', 'Locality' or 'Absoluteness of Observed Events' -- that every observed event exists absolutely, not relatively -- must be false.",
+      "supports": "「维格纳的朋友」no-go 定理：观察者尺度上量子演化可控时，三条假设必有一假；文中并有光子原理性实验。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.04231",
+      "title": "Carlesso, Donadi, Ferialdi, Paternostro, Ulbricht, Bassi: Present status and future challenges of non-interferometric tests of collapse models (Nature Physics 18, 243–250)",
+      "year": 2022,
+      "quote": "Whether the principle applies also to macroscopic systems or, instead, there is a progressive breakdown when moving to larger scales, is a fundamental and still open question.",
+      "supports": "2022 年综述：叠加原理是否适用于宏观系统仍是基本的开放问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.21211",
+      "title": "Pedalino, Ramírez-Galindo, Ferstl, Hornberger, Arndt: Probing quantum mechanics using nanoparticle Schrödinger cats (arXiv:2507.21211)",
+      "year": 2025,
+      "quote": "We specifically demonstrate quantum interference of sodium nanoparticles, which can each contain more than 7'000 atoms at masses greater than 170'000 dalton. They propagate in a Schrödinger cat state with a macroscopicity of $μ$ = 15.5, surpassing all previous experiments by an order of magnitude",
+      "supports": "2025 年：钠纳米颗粒（>7000 原子、>17 万道尔顿）物质波干涉，宏观性 μ=15.5，比此前实验高一个量级。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.00781",
+      "title": "Zhu, Salice, Touil, Bao, Song, et al.: Observation of Quantum Darwinism and the Origin of Classicality with Superconducting Circuits (arXiv:2504.00781; Science Advances 2025)",
+      "year": 2025,
+      "quote": "we observe the highly structured branching quantum states that support classicality and the saturation of quantum mutual information, establishing a robust verification of the foundational framework of quantum Darwinism",
+      "supports": "2025 年超导线路实验验证量子达尔文主义的基本框架（分支态结构、互信息饱和）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Measurement_problem",
+      "title": "Wikipedia: Measurement problem",
+      "year": 2026,
+      "quote": "However, proponents of the Everettian program have not yet reached a consensus regarding the correct way to justify the use of the Born rule to calculate probabilities.",
+      "supports": "多世界诠释如何给出玻恩规则，支持者内部尚无一致意见（二手来源，作线索）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Measurement problem",
+    "lit.py search --from-year 2019: quantum measurement problem interpretations review（OpenAlex 429，退到 Crossref，未采用其结果）",
+    "lit.py arxiv --id: 1911.06282（Schlosshauer 2019）、2203.04231（Carlesso 等 2022）、1907.05607（Bong 等 2020）",
+    "lit.py arxiv --sort date: nanoparticle Schrödinger cats；quantum Darwinism origin classicality superconducting circuits（另一条 quantum Darwinism superconducting 遇 429 未返回）",
+    "tinyfish (2025-01-01 之后): Nature survey 2025 physicists disagree on what quantum mechanics says about reality interpretations measurement problem",
+    "tinyfish (research_paper, 2024+): quantum measurement problem \"remains\" unsolved review collapse models tests macroscopic superposition Wigner's friend（2024–2026 专项）",
+    "tinyfish (zh, 2023-01-01 之后): 量子测量问题 量子力学诠释 退相干 多世界 仍无定论 进展 综述",
+    "tinyfish (research_paper, 2024+): quantum Darwinism experimental observation superconducting circuits redundancy classical objectivity"
+  ],
+  "notes": "1) 五个子问题里前三个是原文开头编号列出的，后两个是正文和结语里写明「没有任何结论」「尚不能确切地知道」的两处。它们都是解释性问题，按规程「还在几种解释之间争论的记 unsolved」。2) 子问题 2 的主流答案（退相干只解决一部分、不等于坍缩）成书前就有（2019 年综述的文献 [6] 是同一作者 2004 年在 Rev. Mod. Phys. 的同题综述；「2004 年已持此说」是凭记忆的判断，没有抓那篇原文核对），所以不算成书后解决；写成「仍在争论」的依据是 Zurek 一派 2025 年的实验论文仍把解决测量问题当作目标。4) Nature 调查原文页面只读到付费墙外的部分（含更正说明），调查数字引自 Scientific American 的全文转载。5) Bong 等论文读到的是 arXiv 摘要记录（2019 年提交），期刊版 2020 年发表。6) 没有专门核对成书后各诠释内部的全部技术进展（如多世界里玻恩规则的各种推导），只引了综述的概括。"
+}

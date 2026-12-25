@@ -1,0 +1,146 @@
+{
+  "id": "physics-006",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "这一篇是太赫兹（THz，0.1–10 THz）科学技术在 2009 年前后的概览：THz 源和探测器、时域谱、无源器件（波导等）和成像、通信应用。全文没有提出可以判真假的问题，也没有给出要达到的指标，只列了当时的水平（THz 量子级联激光器功率 250 mW、最高工作温度 186 K；0.12 THz、10 Gbit/s 的无线链路）并说波导「预计未来几年取得突破」。所以记为开放方向，只记录进展。到 2026 年：量子级联激光器脉冲峰值功率到 2.4 W、连续波 312 mW，最高工作温度到 261 K（脉冲），能用单级半导体制冷片工作，但 2023 年以后温度纪录没有再动，室温工作仍未实现；300 GHz 附近的光子学无线链路做到 100 米 1.034 Tbit/s、1 千米实时 50 Gbit/s；硅 CMOS 探测器阵列已可用于成像；THz 波导的实测损耗仍在每米几分贝，远距离传输靠的是自由空间链路而不是波导。",
+  "subproblems": [
+    {
+      "name": "THz 源：量子级联激光器的功率和工作温度",
+      "statement": "原文：THz 源和探测器的研制依然是本学科的核心研究内容；当时 THz 量子级联激光器（QCL）最大输出功率 250 mW，频率覆盖 1.2–5.0 THz，最高工作温度 186 K。原文没有给目标值。",
+      "status": "open_direction",
+      "progress": "功率：加大器件尺寸后脉冲峰值功率先过 1 W，再到单个约 24 μm 厚有源区的 2.4 W；连续波输出到 312 mW。温度：脉冲工作的最高温度从 186 K 升到 261 K（2023 年，两阱注入、直接声子退布居设计），进入单级半导体制冷片能覆盖的范围，不再需要低温制冷机；连续波工作温度低得多（混合型设计最高约 129 K）。2026 年的 QCL 路线图说温度性能「似乎已到平台期」，261 K 仍是纪录，而且这类器件阈值电流很高（约 10 A、40 V），对便携系统不实用。室温下能出 THz 的 QCL 只有另一条路线：中红外 QCL 腔内差频，3.5 THz 处脉冲峰值功率 1.9 mW，连续波十几微瓦。"
+    },
+    {
+      "name": "THz 探测器与阵列成像",
+      "statement": "原文：THz 量子阱探测器响应快、灵敏度高，在通信和实时成像上有价值；基于探测器阵列的 THz 时域谱成像是未来一个重要的发展方向；MIT 用 THz QCL 加红外焦平面阵列做了视频成像。原文没有给指标。",
+      "status": "open_direction",
+      "progress": "室温探测器里进展最大的是硅 CMOS 场效应管探测器：由商业晶圆厂流片，自带读出电路，可以做成成像阵列；2025 年的综述给出的水平是 1 THz 以下噪声等效功率 20 pW/√Hz，可探测到 30 THz。肖特基二极管在室温下可探测到 5 THz 以上、带宽超过 10 GHz，但噪声大，2 THz 以上少用。检索没有专门核对「基于探测器阵列的时域谱成像」这一具体技术走到哪一步。"
+    },
+    {
+      "name": "THz 波导与远距离传输",
+      "statement": "原文：大气对 THz 波吸收强烈，研制高效率的 THz 波导是实现远距离 THz 传播的关键；用光子晶体或金属表面等离子激元概念设计波导备受关注，预计未来几年能取得突破性进展。",
+      "status": "open_direction",
+      "progress": "波导损耗降下来了，但还在「每米几分贝」的量级，离远距离很远。2023 年一篇 3D 打印空芯反谐振波导的论文回顾：2008 年第一根空芯光子带隙 THz 波导损耗约 5 dB/m；该文自己实测的最低损耗是 0.01–0.03 cm⁻¹（约 4–13 dB/m，换算是本记录做的），并指出光子带隙型波导受带宽窄、结构复杂、难制造所限。实际的远距离 THz 传输走的是另一条路：选大气透过窗口、用高增益天线的自由空间链路，已到千米量级（见下一条）。"
+    },
+    {
+      "name": "THz 通信",
+      "statement": "原文：THz 通信等应用已取得较大进展，举的例子是日本 0.12 THz、10 Gbit/s 的无线通信系统和 2008 年基于 THz QCL 与量子阱探测器的通信演示。原文没有给目标。",
+      "status": "open_direction",
+      "progress": "速率和距离都上了几个量级。基于光子学（单行载流子光电二极管）的 300 GHz 链路 2024 年做到 100 米、合计净速率 1.034 Tbit/s；距离方面有 220 GHz、1 千米、50 Gbit/s 的实时外场试验和 125 GHz、4.6 千米、200 Gbit/s 的演示。2024 年 Proceedings of the IEEE 的综述说宽带 THz 信号已能在几千米外可靠接收，但给移动接入维持 100 米以上的覆盖仍是难题，波束跟踪、节点发现等问题没有解决。这些演示集中在 0.1–0.6 THz 的电子学和光子学器件上，不是原文侧重的 THz QCL 路线。"
+    }
+  ],
+  "frontier": "（1）源：THz 量子级联激光器脉冲峰值功率 250 mW → 2.4 W，连续波 312 mW；最高工作温度 186 K → 261 K（脉冲，2023 年），可用单级半导体制冷片，但 2026 年的路线图称性能似乎已到平台期，室温工作还需要新的有源区设计；室温下只有中红外腔内差频的 QCL 能出 THz（3.5 THz，脉冲峰值 1.9 mW）。2025 年的综述直说工作温度是 THz QCL 推广应用的障碍。（2）探测与成像：硅 CMOS 场效应管探测器可做成阵列用于成像，1 THz 以下噪声等效功率 20 pW/√Hz。（3）波导：空芯波导实测损耗在每米几分贝，没有出现能支撑远距离传输的 THz 波导；原文「未来几年取得突破性进展」的预期就远距离传输而言没有实现（这一句是本记录的推断）。（4）通信：300 GHz 附近 100 米 1.034 Tbit/s（2024）、220 GHz 1 千米实时 50 Gbit/s（2024）、125 GHz 4.6 千米 200 Gbit/s（2024）；移动接入的波束管理仍是开放问题。整体上「太赫兹空隙」被从两头挤窄了，但紧凑、室温、大功率的 THz 源仍然没有。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "while RP designs, although rarely operating in\nCW, have been demonstrated up to 261 K [5] in pulsed mode.",
+      "supports": "THz QCL（共振声子设计）脉冲工作的最高温度已到 261 K。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "To achieve room temperature operation in THz QCL, further research on active region designs is\nnecessary. A promising candidate is the two-well design with a current record of T_max = 261 K [10].",
+      "supports": "到 2026 年室温工作仍未实现，261 K 仍是纪录。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "However, performance appears to have plateaued.",
+      "supports": "温度性能似乎已到平台期（路线图中讨论各晶圆最高工作温度的一节）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "An alternative approach, scaling\nup device dimensions, first broke the 1 W barrier [1]. These inspired efforts to grow commensurately\nthick ARs monolithically, culminating in the demonstration of peak powers up to 2.4 W from a single,\n~24 µm-thick AR grown entirely by MBE [2]. In continuous wave (CW) mode, where thermal\nmanagement is critical, output power has also progressed steadily, recently reaching 312 mW [7].",
+      "supports": "功率里程碑：脉冲峰值过 1 W，再到 2.4 W；连续波 312 mW。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "Pulsed operation has nearly achieved room-temperature performance [5]; however, this\ncomes at the cost of a very high threshold current and voltage (10 A and 40 V), due to the short\nsuperlattice period in usually used two-well designs.",
+      "supports": "接近室温的脉冲工作以很高的阈值电流和电压（10 A、40 V）为代价。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.17042",
+      "title": "Silvestri, Rakić, Indjin, Khalatpour, …, Borri: Quantum cascade laser roadmap (Journal of Physics: Photonics 路线图稿；arXiv:2602.17042)",
+      "year": 2026,
+      "quote": "Current state-\nof-the-art results, demonstrated by Lu et al. from Northwestern University, are room-temperature\n(RT) 3.5 THz DFG-QCLs with THz peak power output of 1.9 mW (pulsed mode)",
+      "supports": "室温 THz 的另一条路线：中红外 QCL 腔内差频，3.5 THz 脉冲峰值功率 1.9 mW。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059585/",
+      "title": "Freeman, Linfield, et al.: Terahertz frequency electronics and photonics: materials and devices (Phil. Trans. R. Soc. A 主题刊「Science into the next millennium: 25 years on」，2025；PMC12059585)",
+      "year": 2025,
+      "quote": "Clearly, the operating temperature of terahertz QCLs is a barrier to widespread application, and while the low photon energy makes operation close to room temperature challenging, operation is not restricted to a fundamental limit",
+      "supports": "2025 年综述：工作温度是 THz QCL 推广应用的障碍，但没有原理上的上限。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059585/",
+      "title": "Freeman, Linfield, et al.: Terahertz frequency electronics and photonics: materials and devices (Phil. Trans. R. Soc. A 主题刊「Science into the next millennium: 25 years on」，2025；PMC12059585)",
+      "year": 2025,
+      "quote": "Some of the most advanced FET detectors are those based on silicon CMOS, typically fabricated in commercial semiconductor foundries. Here, the research is accelerated by the existing technology platform, benefiting from a sophisticated process technology, integrated read-out circuitry and the potential to fabricate detector arrays for imaging [72,73].",
+      "supports": "硅 CMOS 场效应管探测器：商业工艺、集成读出、可做成成像阵列。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059585/",
+      "title": "Freeman, Linfield, et al.: Terahertz frequency electronics and photonics: materials and devices (Phil. Trans. R. Soc. A 主题刊「Science into the next millennium: 25 years on」，2025；PMC12059585)",
+      "year": 2025,
+      "quote": "State-of-the-art detectors show noise-equivalent powers (a measure of detector sensitivity) of 20 pW Hz–1/2 below 1 THz [74] and can detect frequencies up to 30 THz [75].",
+      "supports": "CMOS 场效应管探测器的水平：1 THz 以下噪声等效功率 20 pW/√Hz，可探测到 30 THz。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-9292/15/15/3338",
+      "title": "Li, Che, Ye, Ssali, Kato: Photonic THz Wireless Communications: Beyond Faster and Farther Link Demonstrations (Electronics 15, 3338)",
+      "year": 2026,
+      "quote": "This direction has now reached the terabit-per-second regime, exemplified by a 300 GHz photonic wireless link achieving an aggregated net data rate of 1.034 Tbit/s over 100 m [41]",
+      "supports": "THz 通信速率：300 GHz 光子学无线链路 100 米、合计净速率 1.034 Tbit/s。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-9292/15/15/3338",
+      "title": "Li, Che, Ye, Ssali, Kato: Photonic THz Wireless Communications: Beyond Faster and Farther Link Demonstrations (Electronics 15, 3338)",
+      "year": 2026,
+      "quote": "Recent demonstrations have extended transmission distances from several hundred meters to the kilometer scale, including a field trial of 50 Gbit/s real-time transmission over a 1 km wireless link at 220 GHz [42]",
+      "supports": "THz 通信距离：从几百米到千米量级，220 GHz、1 千米、50 Gbit/s 实时外场试验。该文表 1 还列有 125 GHz、4.6 千米、200 Gbit/s（2024）。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2406.06105",
+      "title": "Jornet, Petrov, Wang, Popović, et al.: The evolution of applications, hardware design, and channel modeling for terahertz (THz) band communications and sensing: Ready for 6G? (Proc. IEEE, 2024；arXiv:2406.06105)",
+      "year": 2024,
+      "quote": "While it has been experimentally shown that wideband terahertz signals can be reliably received from a large distance of up to several kilometers [45], maintaining the 100 m+ coverage for mobile terahertz access links is a challenge",
+      "supports": "宽带 THz 信号可在几千米外可靠接收，但移动接入维持 100 米以上覆盖仍是难题。"
+    },
+    {
+      "url": "http://www.cityu.edu.hk/phy/appkchu/Publications/2023/23.136.pdf",
+      "title": "Xue, Sheng, Mu, Kong, Wang, Chu, Lou: Single-Mode Hollow-Core Anti-Resonant Waveguides for Low-Loss THz Wave Propagation (J. Infrared Millim. Terahertz Waves 44, 673)",
+      "year": 2023,
+      "quote": "The smallest transmission\nlosses determined by the ‘cut-back’ method are 0.03 ­cm−1 at 0.31 THz for sample\nA, 0.02 ­cm−1 at 0.4 THz for sample B, and 0.01 ­cm−1 at 0.23 THz for sample C.",
+      "supports": "2023 年实测的空芯反谐振 THz 波导最低损耗 0.01–0.03 cm⁻¹，即每米几分贝到十几分贝。"
+    },
+    {
+      "url": "http://www.cityu.edu.hk/phy/appkchu/Publications/2023/23.136.pdf",
+      "title": "Xue, Sheng, Mu, Kong, Wang, Chu, Lou: Single-Mode Hollow-Core Anti-Resonant Waveguides for Low-Loss THz Wave Propagation (J. Infrared Millim. Terahertz Waves 44, 673)",
+      "year": 2023,
+      "quote": "However, the development of HC-PBG THz waveguides has been\nrestricted by their narrow bandwidth, complex structure, low design flexibility, and\nmanufacturing difficulty.",
+      "supports": "光子带隙型空芯 THz 波导（原文说的光子晶体思路）受带宽窄、结构复杂、制造困难所限。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Terahertz gap（落到 Terahertz radiation 条目）",
+    "lit.py search: terahertz quantum cascade laser maximum operating temperature (2019+)（OpenAlex 429，退到 Crossref，结果未采用）",
+    "tinyfish (research_paper, 2020+): terahertz quantum cascade laser maximum operating temperature record 250 K 261 K thermoelectric cooler",
+    "tinyfish (research_paper, 2023+): terahertz science and technology roadmap \"terahertz gap\" remaining challenges sources detectors communications 6G review",
+    "tinyfish (research_paper, 2024+，2024–2026 专项): terahertz wireless communication 300 GHz record data rate distance kilometer link IEEE 802.15.3d review 2024 2025 state of the art",
+    "tinyfish (research_paper, 2022+): terahertz waveguide low loss fiber review propagation loss dB/m hollow-core photonic crystal long distance challenge",
+    "lit.py arxiv: terahertz fiber（--sort date）；terahertz waveguide low-loss review",
+    "lit.py fetch: arXiv 2602.17042（2026 年 QCL 路线图 PDF）、PMC12059585（2025 年 Phil. Trans. A 综述）、ar5iv 2406.06105（2024 年 Proc. IEEE 综述）、MDPI Electronics 15/15/3338（2026 年光子学 THz 通信综述）、Xue 等 2023 波导论文 PDF"
+  ],
+  "notes": "1) 记 direction 的理由：全文是领域概览，逐段看过，没有可判真假的命题，也没有「要达到多少」的指标；186 K、250 mW、10 Gbit/s 是当时的现状，不是目标。四个 subproblems 是按原文的四块内容分的，各自也没有完成判据，所以都记 open_direction。2) 「远距离传输靠自由空间链路而不是波导」「原文对波导的预期没有实现」是本记录的推断，依据是检索到的波导论文损耗都在 dB/m 量级、千米级演示全是无线链路，不是某篇综述的原话。波导这一块只引了一篇 2023 年的实验论文；APL Photonics 2025 年的综述《Terahertz fiber devices》被出版商拦截（HTTP 403），没读到；另一篇 2024 年的波导综述 PDF 是双栏交错文本、期刊档次低，没有引用。3) 探测与成像只引了一篇 2025 年综述，原文点名的 THz 量子阱探测器和时域谱阵列成像没有专门查，所以 confidence 记 medium。4) 2024–2026 年的专项检索：2026 年 QCL 路线图确认 261 K（2023 年）仍是纪录；2026 年通信综述的表 1 收到 2026 年的演示。6) 4.3 dB/m ≈ 0.01 cm⁻¹ 的换算按功率衰减系数算（dB/m = 434 × α[cm⁻¹]），与该文引言里「0.012 cm⁻¹（5 dB/m）」一致。7) 按规程「子问题必须是原文自己说还没做到的事」一条复核过：全文没有一句话说某件具体的事还没做到，只有「THz 源和探测器的研制依然是本学科的核心研究内容」「基于探测器阵列的 THz 时域谱成像技术是未来一个重要的发展方向」这类方向性的话，和「预计在未来几年能够取得突破性进展」（波导）这句预言。所以维持 direction / open_direction。四个子问题对应原文自己列的「主要研究内容」（THz 源、探测器、THz 无源器件、通信和成像等应用），都是 open_direction，不写 posed；波导那句预言的下文记在 frontier 第（3）条。"
+}

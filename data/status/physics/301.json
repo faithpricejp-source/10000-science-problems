@@ -1,0 +1,84 @@
+{
+  "id": "physics-301",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "云里没有冰晶时，云滴长到半径二三十微米就很难再长大，雨却在一刻钟到半小时里就下来了。原文说湍流是重要因素已经公认，但它究竟怎样起作用没有一个公认的理论。「湍流让云滴碰撞并合得更快」这条路得到的支持最多：成书前后已有这类计算，2013 年的综述总结说它能把碰并率提高到最多五倍；成书后的新东西是观测对照，2024 年美国国家大气研究中心等用飞机观测对照高分辨率模拟，发现不算进湍流碰并就重现不出实测的滴谱。但机制仍有争论：2024 年另一组的计算认为湍流这条路在实际云里很不可能起主导作用；2026 年的机载全息观测则指向云与干空气的夹卷混合。问题仍然开放。",
+  "posed": "于是，又出现了许多新的作者提出了一些新的理论，到现在还莫衷一是没有一个理论得到大家的公认，问题就仍然是一个悬案。",
+  "frontier": "（1）湍流促进碰并：这类计算成书前后（2008–2009 年）就有，2013 年《流体力学年评》的综述说，积云里的小尺度湍流能把碰并率提高到最多 5 倍，对暖雨启动有显著影响，它总结的是此前约 15 年的研究，不全是成书后的进展。成书后的进展是观测对照：2024 年 Chandrakar 等在 PNAS 上把浓积云的飞机观测与大涡模拟（云滴逐个追踪）对照，结论是模型必须计入湍流碰并，才能准确重现实测的滴谱；同组 2025 年的论文又说它明显减弱了污染对降水的抑制。（2）湍流影响凝结增长：同一篇 2013 年综述说，小尺度湍流单独作用时几乎不展宽滴谱，但云滴随大涡经历不同的过饱和历史（「大涡跳跃」）可以明显展宽。（3）夹卷混合：2026 年 D'Alessandro 等用机载全息仪看到，处在瓶颈尺度的大滴多半孤立出现在未饱和处，认为夹卷混合展宽滴谱是一种相关的降水启动机制。（4）少数「幸运云滴」：2026 年 Bätge 等用直接数值模拟研究湍流的间歇性和相继碰撞的相关性怎样帮助极少数云滴越过瓶颈，并说云滴如何长过 15–50 微米仍是研究课题。（5）反对意见：Poydenot 和 Andreotti 2024 年认为实际云里湍流较弱，湍流主导的成雨路径「很不可能」，并说暖云 15–30 分钟内成雨在很大程度上仍未得到解释。还缺的是：能分辨各机制各占多少的云内观测，以及把低雷诺数模拟结果外推到真实云的依据。",
+  "evidence": [
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-fluid-011212-140750",
+      "title": "Grabowski, Wang: Growth of Cloud Droplets in a Turbulent Environment（Annu. Rev. Fluid Mech. 45, 293，摘要）",
+      "year": 2013,
+      "quote": "In contrast, small-scale turbulence in cumulus clouds makes a significant contribution to the collision-coalescence of droplets, enhancing the collection kernel up to a factor of 5, especially for droplet pairs with a low gravitational collision rate. This moderate level of enhancement has a significant impact on warm rain initiation.",
+      "supports": "综述：小尺度湍流可把碰并率提高到最多 5 倍，对暖雨启动有显著影响。"
+    },
+    {
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-fluid-011212-140750",
+      "title": "Grabowski, Wang: Growth of Cloud Droplets in a Turbulent Environment（Annu. Rev. Fluid Mech. 45, 293，摘要）",
+      "year": 2013,
+      "quote": "small-scale turbulence alone does not produce a significant broadening of the cloud-droplet spectrum because of the smearing of droplet-scale fluctuations by rapid turbulent and gravitational mixing. However, different diffusional-growth histories associated with large-eddy hopping could lead to a significant spectral broadening.",
+      "supports": "综述：凝结增长方面，小尺度湍流单独作用不明显，大涡跳跃可以展宽滴谱。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228503/",
+      "title": "Chandrakar, Morrison, Grabowski, Lawson: Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?（PNAS 121, e2319664121）",
+      "year": 2024,
+      "quote": "Turbulent coalescence must be included in the model to accurately represent the observed drop size distributions, especially for drizzle drop sizes at lower heights in the cloud.",
+      "supports": "观测与大涡模拟对照：必须计入湍流碰并才能重现实测滴谱。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11228503/",
+      "title": "Chandrakar, Morrison, Grabowski, Lawson: Are turbulence effects on droplet collision–coalescence a key to understanding observed rain formation in clouds?（PNAS 121, e2319664121）",
+      "year": 2024,
+      "quote": "even after numerous studies using observations and process models, understanding of precipitation development in warm (liquid-only) clouds remains limited.",
+      "supports": "同一篇论文承认：对暖云降水发展的理解仍然有限。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.11072",
+      "title": "Poydenot, Andreotti: Pathways from nucleation to raindrops（arXiv:2410.11072；Phys. Rev. Fluids 9, 123602）",
+      "year": 2024,
+      "quote": "the rapid appearance of rain within just 15 to 30 minutes in warm clouds remains largely unexplained and poses a significant challenge to understanding the underlying mechanisms",
+      "supports": "暖云中雨在 15–30 分钟内出现，在很大程度上仍未得到解释。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.11072",
+      "title": "Poydenot, Andreotti: Pathways from nucleation to raindrops（arXiv:2410.11072；Phys. Rev. Fluids 9, 123602）",
+      "year": 2024,
+      "quote": "due to the relatively weak turbulence in clouds, this turbulence pathway is at this point very unlikely.",
+      "supports": "反对意见：湍流主导的成雨路径很不可能。"
+    },
+    {
+      "url": "https://osti.gov/pages/biblio/3027631-drop-clustering-drop-size-correlations-from-holographic-imagery-suggest-cloud-droplet-spectral-broadening-via-entrainment-mixing",
+      "title": "D'Alessandro, Wood, Blossey: Drop clustering and drop size correlations from holographic imagery suggest cloud droplet spectral broadening via entrainment-mixing（Atmos. Chem. Phys. 26, 4067，摘要）",
+      "year": 2026,
+      "quote": "suggesting entrainment-mixing drop size distribution broadening is a relevant precipitation-initiation mechanism.",
+      "supports": "机载全息观测指向另一种机制：夹卷混合展宽滴谱。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.09545",
+      "title": "Bätge, Zierenberg, Wilczek: Effects of correlated collisions and intermittency on the growth of lucky droplets（arXiv:2601.09545；PNAS 123, e2502553123）",
+      "year": 2026,
+      "quote": "Theoretical estimates based on condensation and gravitational collisions alone fail to explain the observed timescales for the onset of precipitation for a range of droplet sizes. This suggests the involvement of collisional growth mediated by turbulence to resolve the so-called ``size-gap problem''.",
+      "supports": "2026 年仍把云滴「尺度瓶颈」当作待解决的问题，湍流碰并是被提议的解释。"
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2025GL118693",
+      "title": "Chandrakar, Morrison: Dampening of the Precipitation Response to Aerosol Pollution From Turbulence in Cumulus Clouds（Geophys. Res. Lett. 52, e2025GL118693）",
+      "year": 2025,
+      "quote": "there remain uncertainties related to the scalability of results based on direct numerical simulation at lower Reynolds numbers to the orders of magnitude larger Reynolds numbers of atmospheric cloud turbulence.",
+      "supports": "把低雷诺数模拟结果外推到真实云仍有不确定性。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: warm rain initiation turbulence；turbulence cloud droplets entrainment broadening",
+    "tinyfish（research_paper，2022 年起，查 2024–2026 进展）: warm rain initiation turbulence droplet size gap review entrainment turbulent collision coalescence still not understood",
+    "tinyfish（research_paper）: Grabowski Wang Growth of cloud droplets in a turbulent environment…",
+    "tinyfish（限 ncbi/osti/nsf/ucar）: Chandrakar Morrison Grabowski Lawson turbulence effects on droplet collision–coalescence",
+    "lit.py search: Are turbulence effects on droplet collision-coalescence a key to understanding observed rain formation in clouds?",
+    "lit.py fetch: acp.copernicus.org/articles/25/5313/2025（云雨胚胎与湍流碰并的竞争）"
+  ],
+  "notes": "判法：这是解释性问题，综述写明已有公认解释才记 solved。湍流碰并的证据明显加强，但 2024 年 PNAS 作者自己说理解仍然有限，另有论文认为湍流路径很不可能、有观测指向夹卷混合，各家说法不一，所以记 unsolved。没有记 open_direction：原文点了具体对象（对流暖云、20–30 微米的生长沟、大云滴）和具体的欠缺（没有一个理论得到公认）。最容易被反对的一点：主张湍流碰并的几篇重要论文（2013 综述、2024、2025）作者高度重叠（Grabowski、Morrison、Chandrakar），不算多个独立小组。基线：成书前（2002 年 Falkovich 等在《自然》、2008–2009 年 Ayala、Wang、Grabowski 等的碰并核计算）已提出湍流加速碰并，但那时也没有公认，这几篇是从所读论文的引用里看到的，没有逐篇读。湍流「是重要因素」原文自己说已得到公认，不是未决问题，没有单列；2024 年有人质疑这一点，已写进 frontier。原文提到的 Bergeron 冷云学说、Manton 1979 年的理论是背景。没读到的：Sun、Guo 2026 年用全国云雷达和风廓线雷达看暖雨前湍流特征的论文（GRL，出版商页面拦截）；PNAS 官网页面也被拦，改读 PMC 版。另见到 2026 年 7 月 Chishtie 的统一碰并核预印本（EGUsphere），审稿人意见较负面，没有采用。"
+}

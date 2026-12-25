@@ -1,0 +1,107 @@
+{
+  "id": "physics-294",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "随机共振指加入适量噪声反而让非线性系统输出的弱信号变强。原文问：它能不能得到比线性滤波更高的信噪比；如果能，条件是什么，并用实验证实。这个问题今天已有主要答案，但要点在成书前就有了，本库只算成书后的进展，所以按现行记法仍标「未解决」。答案分情形：高斯噪声里的微弱周期信号，加噪声不能带来改善，这在 1990 年代已有证明；信号较强或是脉冲信号时，输出信噪比可以高于输入，2000–2001 年已有计算和混合信号仿真。成书后，2011–2012 年同一批作者把条件推广到一般白噪声：弱信号下，最好的非线性处理对线性系统的增益由噪声的费希尔信息决定，只有非高斯噪声才能超过 1，而再加噪声不会更好。没有查到 2019 年以后专门评判这个问题的综述原文。",
+  "posed": "多年来，学术界对这一问题进行了一定的研究，但并没有得到一致的看法。",
+  "frontier": "今天已有主要答案，但主要工作在成书前。（1）成书前：1995 年和 1998 年已有证明，高斯噪声中的弱周期信号不能靠随机共振得到改善（这是 2012 年论文的转述，原文没有读到）。2000 年 Hänggi 等算出，原文公式（1）那种双稳系统在信号超过阈值时增益可以大于 1，但那时随机共振已不再出现；2001 年 Gingl 等用脉冲信号在双阱系统上得到远大于 1 的增益；2003 年 Casado-Pascual 等对阈下的矩形信号、2006 年 Duan 等对并联双稳阵列也得到大于 1 的增益；2008 年已有静态非线性器件增益的实验研究。（2）成书后：2011–2012 年 Duan、Chapeau-Blondeau、Abbott 证明，白噪声中的弱信号，最优非线性处理的信噪比增益以噪声分布的费希尔信息为上限；高斯噪声的费希尔信息最小，所以没有好处，非高斯噪声则可以胜过线性系统；而对这种已经最优的处理再加噪声不会更好。信号不弱、样本有限或处理器不是最优时，加噪声仍可能有帮助。（3）应用：近年大量论文把随机共振用于轴承故障诊断等弱信号检测，报告信噪比提高，但比较对象多是别的随机共振方法，不能当作胜过最优线性滤波的证据（这是核查者读摘要后的印象）。还缺：把「条件」和「实验证实」合在一起、由不同小组确认的胜过最优线性滤波的演示，以及近年综述的明确结论。",
+  "evidence": [
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034282",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Fisher Information as a Metric of Locally Optimal Processing and Stochastic Resonance (PLoS ONE 7, e34282)",
+      "year": 2012,
+      "quote": "This result generalizes a proof that existed previously only for a weak periodic signal in additive Gaussian noise [12], [33].",
+      "supports": "基线：高斯噪声中弱周期信号不能靠随机共振改善，此前已有证明（文献 [12] 是 1998 年，[33] 是 1995 年）。"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034282",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Fisher Information as a Metric of Locally Optimal Processing and Stochastic Resonance (PLoS ONE 7, e34282)",
+      "year": 2012,
+      "quote": "clearly represents the expected performance improvement of the nonlinearity over the linear system",
+      "supports": "论文把信噪比增益明确解释为非线性处理相对线性系统的改进。"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034282",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Fisher Information as a Metric of Locally Optimal Processing and Stochastic Resonance (PLoS ONE 7, e34282)",
+      "year": 2012,
+      "quote": "It is known that a standardized Gaussian PDF has the minimal Fisher information",
+      "supports": "高斯噪声的费希尔信息最小，非高斯噪声更大，因此增益上限更高。"
+    },
+    {
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034282",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Fisher Information as a Metric of Locally Optimal Processing and Stochastic Resonance (PLoS ONE 7, e34282)",
+      "year": 2012,
+      "quote": "it is demonstrated that SR cannot improve locally optimal processing under the usual conditions. However, outside these restrictive conditions of weak signal and large sample size, improvement by addition of noise through SR can be achieved",
+      "supports": "成书后给出的条件：弱信号、大样本下不能，条件之外可以。"
+    },
+    {
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.84.051107",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Fisher-information condition for enhanced signal detection via stochastic resonance (Phys. Rev. E 84, 051107，摘要)",
+      "year": 2011,
+      "quote": "Under the assumptions of a weak signal and a sufficiently large sample size, it is proved, with an inequality based on the Fisher information, that improvement by adding noise is never possible, generically, in these conditions.",
+      "supports": "2011 年：白噪声中已知弱信号的检测，加噪声一般不可能改善。"
+    },
+    {
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.62.6155",
+      "title": "Hänggi, Inchiosa, Fogliatti, Bulsara: Nonlinear stochastic resonance: The saga of anomalous output-input gain (Phys. Rev. E 62, 6155，摘要)",
+      "year": 2000,
+      "quote": "we find that the nonlinear gain in this conventional SR system exceeds unity only for suprathreshold signals, where SR for the spectral amplification and/or the SNR no longer occurs.",
+      "supports": "基线：原文所说的双稳系统在阈上信号时增益可大于 1，但那时随机共振不再出现。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s0219477501000408",
+      "title": "Gingl, Makra, Vajtai: High signal-to-noise ratio gain by stochastic resonance in a double well (Fluct. Noise Lett. 2001，摘要)",
+      "year": 2001,
+      "quote": "Operating the system in the non-linear response range, we obtained SNR gains much greater than unity.",
+      "supports": "基线：双阱系统在脉冲信号下增益远大于 1（混合信号仿真）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0307589",
+      "title": "Casado-Pascual, Gómez-Ordóñez, Morillo, Hänggi: Subthreshold Stochastic Resonance: Rectangular signals can cause anomalous large gains (arXiv:cond-mat/0307589)",
+      "year": 2003,
+      "quote": "Subthreshold Stochastic Resonance: Rectangular signals can cause anomalous large gains",
+      "supports": "基线：阈下矩形信号可得到反常大的增益（引文为论文题名）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/cond-mat/0609150",
+      "title": "Duan, Chapeau-Blondeau, Abbott: Noise improvement of SNR gain in parallel array of bistable dynamic systems by array stochastic resonance (arXiv:cond-mat/0609150)",
+      "year": 2006,
+      "quote": "We report the regions where a signal-to-noise ratio (SNR) gain exceeding unity exists in a parallel uncoupled array of identical bistable systems, for both subthreshold and suprathreshold sinusoids buried in broadband Gaussian white input noise.",
+      "supports": "基线：并联双稳阵列对正弦信号的增益可大于 1。"
+    },
+    {
+      "url": "https://doi.org/10.1109/icspcs.2008.4813763",
+      "title": "Davidovic, Huntington, Frater: Experimental investigation of Signal-to-Noise Ratio gain and stochastic resonance for filtered signals in static nonlinearities (2008，摘要)",
+      "year": 2008,
+      "quote": "by using a linear filter as a pre-processor for the nonlinearity, the resonant character of the curves is preserved, but with significant improvements of SNR gain.",
+      "supports": "基线：成书前已有把线性滤波与非线性器件串接、提高增益的实验研究。"
+    },
+    {
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000348",
+      "title": "McDonnell, Abbott: What Is Stochastic Resonance? Definitions, Misconceptions, Debates, and Its Relevance to Biology (PLoS Comput. Biol.，2009-05-29)",
+      "year": 2009,
+      "quote": "The problem is that reaching a consensus on the answers to questions (ii)–(vi) really depends on an agreed-upon answer to question (i).",
+      "supports": "与成书同时的综述：能否带来信噪比增益（问题 iv）有没有共识，取决于随机共振怎样定义。"
+    },
+    {
+      "url": "https://doi.org/10.3390/s23115062",
+      "title": "Liu, Guo, Hu 等: Controlled Symmetry with Woods-Saxon Stochastic Resonance Enabled Weak Fault Detection (Sensors 2023，摘要)",
+      "year": 2023,
+      "quote": "Weak fault detection with stochastic resonance (SR) is distinct from conventional approaches in that it is a nonlinear optimal signal processing to transfer noise into the signal, resulting in a higher output SNR.",
+      "supports": "近年应用论文的说法：随机共振可提高输出信噪比；没有直接回答是否胜过最优线性滤波。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2009 年以前，查基线）: stochastic resonance signal-to-noise ratio gain exceeding unity compared with optimal linear filter matched filter",
+    "tinyfish（research_paper，2019 年起）: can stochastic resonance outperform linear filter weak signal detection white Gaussian noise SNR gain limit review 2024 2025",
+    "tinyfish（research_paper，2009 年起）: Duan Chapeau-Blondeau Abbott Fisher information condition enhanced signal detection stochastic resonance",
+    "tinyfish（research_paper）: experimental demonstration stochastic resonance output SNR exceeds input gain greater than unity",
+    "tinyfish: Fisher information as a metric of locally optimal processing and stochastic resonance",
+    "tinyfish（research_paper，2018 年起）: stochastic resonance versus matched filter optimal linear filter comparison critical assessment",
+    "lit.py arxiv: stochastic resonance signal-to-noise ratio gain exceeding unity；stochastic resonance matched filter；stochastic resonance signal detection（按日期）",
+    "lit.py search: stochastic resonance nonlinear detector outperform matched filter（2019 年起）；lit.py wiki: Stochastic resonance"
+  ],
+  "notes": "「成书前已有答案」的一类，待拍板。若按今天有没有公认答案判：理论和条件两问大体已有答案（高斯噪声中的弱信号不能；非高斯噪声或强信号可以），我会把它记为 solved；若把「实验证实胜过线性滤波」也算进去，则是 partially_solved，整篇随之改变。成书前后各发生了什么：弱周期信号在高斯噪声中的否定结论在 1995、1998 年，增益大于 1 的计算和仿真在 2000–2006 年，静态非线性器件的实验在 2008 年；成书后是 2011–2012 年推广到一般白噪声的条件。没有据成书后的推广记 solved：它只出自同一批作者，没有查到别的小组或综述把它当既成结论使用，而且处理的是无记忆非线性器件，不是原文公式（1）的动力学系统。原文说对公式（1）「所有理论和数值研究都显示」输出信噪比不超过输入，成书时已不成立（Hänggi 等 2000 年、Gingl 等 2001 年），但前者的增益出现在随机共振消失之后。要分清两件事：「输出信噪比高于输入」不等于「胜过最优线性滤波」，后者才是原文问的；已知信号在高斯白噪声中以匹配滤波为最优，这是教科书结论，此处凭记忆，未引出处。「如果能，则需明确条件，并用实验证实」是同一问题的后续步骤，不拆成子问题。McDonnell 与 Abbott 的综述发表于 2009 年 5 月 29 日，与成书同时，算基线；它按宽定义答「能」、按原始窄定义答「不能」。置信度记低：2019 年以后只有应用论文的摘要；两篇更对题的没有读到：Nonlinear Dynamics 2026 年的随机共振综述（link.springer.com 返回 503）、Physics Letters A 上 Duan 等的 Hopfield 网络论文（sciencedirect 被拦，检索摘录称低信噪比下可胜过匹配滤波，没有上下文，不当证据）。Hänggi 2000 年论文的全文（奥格斯堡大学库）连接超时，只读到摘要。"
+}

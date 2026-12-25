@@ -1,0 +1,169 @@
+{
+  "id": "physics-028",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "high",
+  "summary": "原文设想用光晶格里的超冷费米原子模拟二维 Fermi-Hubbard 模型，借此弄清高温超导的机制，要过两关：先做出反铁磁态，再继续冷却做出 d 波超流。第一关已过：2017 年在二维约 80 个格点上看到反铁磁长程序，2024 年在三维约 80 万个格点上看到反铁磁相变。第二关没有过：掺杂体系已冷到 T/t≈0.1，看到了赝能隙和条纹的迹象，但没有查到观测到 d 波超流的报告，2026 年 12 月的论文仍称到达超导所需的温度是难题。模型本身的基态是否超导、临界温度是多少，以及高温超导的机制，也都没有定论。",
+  "subproblems": [
+    {
+      "name": "实现光晶格中两组分费米原子的反铁磁态",
+      "statement": "每个格点一个原子、相邻格点自旋相反，温度须低于超交换能 J/k_B。成书时实验工作刚刚开始，还没有做到。",
+      "posed": "在 Fermi-Hubbard 模型的量子仿真道路上人们的实验工作才刚刚开始。首先，实验上要实现光晶格中两组分费米原子气体的“反铁磁态”，即每个格子中只有一个原子，邻近格子间原子的自旋不一样。",
+      "status": "solved",
+      "progress": "哈佛 Greiner 组 2017 年（Nature 545, 462）用锂-6 原子在约 80 个格点的二维方格子上做出反铁磁体，关联长度达到体系大小，最低温度 T/t=0.25(2)。中国科大的实验 2024 年在约 80 万个格点的均匀三维光晶格里观测到反铁磁相变，临界行为与海森伯普适类相符。2025 年哈佛组把半填充时的温度降到 T/t≈0.05，反铁磁序接近饱和。"
+    },
+    {
+      "name": "进一步冷却，实现并观测 d 波超流",
+      "statement": "在反铁磁态的基础上掺杂并继续冷却到临界温度以下，得到 d 波超流；还要有办法在实验里认出超流。",
+      "posed": "实现光晶格中两组分费米原子气体的“反铁磁态”后，还需要进一步的冷却使得温度在临界温度以下实现d波超流。",
+      "status": "unsolved",
+      "progress": "没有查到观测到 d 波超流的实验。掺杂体系的温度降了几倍，2026 年 Nature 论文在这样的模拟器里看到了赝能隙；2026 年 12 月的预印本用等熵掺杂在 1/8 掺杂附近冷到 T/t≈0.1，同时说到达条纹和超导所需的温度仍是难题。旁支上的进展：2026 年 12 月另一篇预印本报告在三维、原子相互吸引的 Hubbard 体系里看到了晶格超流的有力证据，但吸引模型的配对是 s 波，不是原文要的排斥模型 d 波。"
+    },
+    {
+      "name": "d 波超流的临界温度",
+      "statement": "理论能不能给出 Fermi-Hubbard 模型 d 波超流临界温度的确切值？原文只能类比高温超导，估为 0.1 J/k_B 的若干倍。",
+      "posed": "遗憾的是，目前的理论还不能给出此临界温度的确切值。",
+      "status": "unsolved",
+      "progress": "没有查到公认的数值。连方格子 Hubbard 模型的基态是否超导，2025 年的论文仍称是重大未解问题。有限温度的精确蒙特卡罗计算在电子掺杂一侧看到了 d 波超导的迹象，在空穴掺杂一侧没有看到明确迹象，也就谈不上确切的临界温度。"
+    },
+    {
+      "name": "可信地求解二维 Fermi-Hubbard 模型",
+      "statement": "这个模型没有解析解，当时最强的计算机也难以给出完全可信的结果。掺杂后的相图到底是什么样？",
+      "posed": "人们无法得到其解析解，甚至用目前最强大的计算机都难以得到完全可信的结果。",
+      "status": "unsolved",
+      "progress": "数值方法进步很大：2023 年预印本把两种方法结合，在带次近邻跃迁的模型里找到了超导，空穴掺杂一侧与部分填充的条纹共存。但相图仍有争议：2025 年的神经网络量子态计算在强耦合、低空穴掺杂处得到不超导的条纹相，超导要靠次近邻跃迁来稳定；2026 年有单作者预印本宣称不带次近邻跃迁的模型基态就是 d 波超导，与前者不一致。"
+    },
+    {
+      "name": "高温超导的物理机制",
+      "statement": "铜氧化物高温超导的机制是什么？原文希望冷原子模拟能给出线索。",
+      "posed": "但是高温超导的物理机制仍然是一个没有得到解决的重大物理问题。",
+      "status": "unsolved",
+      "progress": "仍没有公认的机制。冷原子模拟在 2025–2026 年给出了赝能隙与掺杂、相互作用关系的直接测量，还没有回答配对从哪里来。"
+    }
+  ],
+  "frontier": "（1）温度：半填充 T/t 从 0.25（2017）降到约 0.05（2025），1/8 掺杂附近约 0.1（2026 年 12 月预印本）。（2）规模：二维约 80 个格点（2017），三维约 80 万个格点（2024）。（3）掺杂后的现象：反铁磁长程序保持到约 15% 空穴掺杂（2017），混合维度体系里的条纹迹象（2023 年预印本），赝能隙（Nature 2026）。（4）吸引相互作用一侧：直接看到非局域配对（2022 年预印本），三维晶格超流的有力证据（2026 年 12 月预印本）。（5）还差的：掺杂的排斥模型继续降温到超导区，并直接测出 d 波相位相干；理论上基态是否超导、临界温度是多少也未定。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/1612.08436",
+      "title": "Mazurenko et al.: Experimental realization of a long-range antiferromagnet in the Hubbard model with ultracold atoms（正式发表题为 A cold-atom Fermi–Hubbard antiferromagnet, Nature 545, 462）",
+      "year": 2016,
+      "quote": "Here we report the realization of an antiferromagnet in a repulsively interacting Fermi gas on a 2D square lattice of approximately 80 sites. Using site-resolved imaging, we detect (finite-size) antiferromagnetic long-range order (LRO) through the development of a peak in the spin structure factor and the divergence of the correlation length that reaches the size of the system. At our lowest temperature of T/t = 0.25(2) we find strong order across the entire sample.",
+      "supports": "二维光晶格中费米原子反铁磁态的实现。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.08436",
+      "title": "Mazurenko et al.: Experimental realization of a long-range antiferromagnet in the Hubbard model with ultracold atoms",
+      "year": 2016,
+      "quote": "In this regime we find that the antiferromagnetic LRO persists to hole dopings of about 15%, providing a guideline for computational methods.",
+      "supports": "反铁磁序在掺杂后保持到约 15%。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.14605",
+      "title": "Shao et al.: Observation of the antiferromagnetic phase transition in the fermionic Hubbard model（正式发表题为 Antiferromagnetic phase transition in a 3D fermionic Hubbard model, Nature 2024）",
+      "year": 2024,
+      "quote": "Here, we report the observation of the antiferromagnetic phase transition in a three-dimensional fermionic Hubbard system comprising lithium-6 atoms in a uniform optical lattice with approximately 800,000 sites.",
+      "supports": "三维体系中的反铁磁相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.00095",
+      "title": "Xu et al.: A neutral-atom Hubbard quantum simulator in the cryogenic regime (Nature 642, 909)",
+      "year": 2025,
+      "quote": "At half filling, the long-range antiferromagnetic order is close to saturated, leading to a temperature of $T/t=0.05_{-0.05}^{0.06}$ based on comparisons to numerically exact simulations.",
+      "supports": "半填充温度降到 T/t≈0.05。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.18075",
+      "title": "Kendrick et al.: Pseudogap in a Fermi-Hubbard quantum simulator (Nature 2026)",
+      "year": 2025,
+      "quote": "Our results experimentally demonstrate the existence of a pseudogapped metal in the Hubbard model, partially characterize the pseudogap regime, and suggest a link between the pseudogap and charge order which can be probed in future work.",
+      "supports": "掺杂体系中看到赝能隙，还没到超导。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37652",
+      "title": "Qu et al.: Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators (arXiv:2612.37652)",
+      "year": 2026,
+      "quote": "Ultracold fermions in optical lattices realise the Hubbard model with microscopic control, yet accessing temperatures relevant to stripes and superconductivity remains a challenge.",
+      "supports": "2026 年 12 月：到达超导相关温度仍是难题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37652",
+      "title": "Qu et al.: Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators (arXiv:2612.37652)",
+      "year": 2026,
+      "quote": "which cools the system to $T/t\\approx0.1$ around $1/8$ doping, advancing access to the regime where stripe order and superconductivity may compete.",
+      "supports": "掺杂体系目前的温度水平。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.13419",
+      "title": "Zhu et al.: Observation of lattice superfluidity in the 3D attractive fermionic Hubbard model (arXiv:2612.13419)",
+      "year": 2026,
+      "quote": "Here we meet these requirements and present compelling evidence for lattice superfluidity in a three-dimensional (3D) attractive Hubbard system, across a broad range of interaction strengths and in both hole- and particle-doped regimes.",
+      "supports": "吸引 Hubbard 模型的晶格超流证据（不是 d 波）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.02039",
+      "title": "Mitra et al.: Quantum gas microscopy of an attractive Fermi-Hubbard system (Nature Physics 14, 173)",
+      "year": 2017,
+      "quote": "Although its s-wave pairing symmetry excludes it as a microscopic model for high-temperature superconductivity",
+      "supports": "吸引模型是 s 波配对，不能当作高温超导的微观模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.05948",
+      "title": "Hartke et al.: Direct observation of non-local fermion pairing in an attractive Fermi-Hubbard gas (Science 381, 82)",
+      "year": 2022,
+      "quote": "We here directly observe the non-local nature of fermion pairing in a Hubbard lattice gas",
+      "supports": "吸引模型中直接看到配对。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.14156",
+      "title": "Bourgund et al.: Formation of stripes in a mixed-dimensional cold-atom Fermi-Hubbard system (Nature 637, 57)",
+      "year": 2023,
+      "quote": "Here we show first signatures of stripes in a cold-atom Fermi-Hubbard quantum simulator.",
+      "supports": "冷原子体系中的条纹迹象。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.07566",
+      "title": "Roth, Chen, Sengupta, Georges: Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states (arXiv:2511.07566)",
+      "year": 2025,
+      "quote": "Whether the ground state of the square lattice Hubbard model exhibits superconductivity remains a major open question, central to understanding high temperature cuprate superconductors and ultra-cold fermions in optical lattices. Numerical studies have found evidence for stripe-ordered states and superconductivity at strong coupling but the phase diagram remains controversial.",
+      "supports": "模型基态是否超导、相图如何，2025 年底仍未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.16616",
+      "title": "Wang, Devereaux: Finite-temperature signatures of underlying superconductivity in the electron-doped Hubbard model (arXiv:2510.16616)",
+      "year": 2025,
+      "quote": "we identify clear finite-temperature signatures of underlying $d$-wave superconductivity for electron doping, while finding no clear indication upon cooling for hole doping.",
+      "supports": "有限温度计算还给不出确切的临界温度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08376",
+      "title": "Xu et al.: Coexistence of superconductivity with partially filled stripes in the Hubbard model",
+      "year": 2023,
+      "quote": "we find superconductivity in both the electron- and hole-doped regimes of the two-dimensional Hubbard model (with next nearest neighbor hopping).",
+      "supports": "带次近邻跃迁的模型中数值上找到超导。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.07634",
+      "title": "Cho: Topological Melting of Magnetic Stripes and the Emergence of Macroscopic d-wave Superconductivity in the 2D Hubbard Model (arXiv:2606.07634)",
+      "year": 2026,
+      "quote": "These results prove that robust d-wave superconductivity is the intrinsic ground state of the pure Hubbard Hamiltonian.",
+      "supports": "单作者预印本的声称，与 2025 年的计算不一致，只作为争议的一方列出。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity",
+      "title": "Wikipedia: High-temperature superconductivity",
+      "year": 2026,
+      "quote": "The mechanism that causes the electrons in these crystals to form pairs is not known. Despite intensive research and many promising leads, an explanation has so far eluded scientists.",
+      "supports": "高温超导机制仍未解决。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期，看 2024–2026）: antiferromagnet ultracold fermions optical lattice Hubbard；cold-atom Fermi-Hubbard antiferromagnet；Fermi-Hubbard quantum simulation d-wave superfluid optical lattice；d-wave pairing ultracold atoms observation",
+    "lit.py arxiv（按日期）: Hubbard model superconductivity numerical ground state doped；attractive Hubbard superfluid quantum gas microscope",
+    "lit.py arxiv --id: 1612.08436、2303.08376、2509.18075、2612.13419；lit.py wiki: High-temperature superconductivity",
+    "lit.py fetch: PMC13291674（2026 年，吸引 Hubbard 模型的计算与量子气体显微镜）、arXiv 2502.00095",
+    "tinyfish（research_paper，2024 年起）: Fermi-Hubbard quantum simulator d-wave superconductivity not yet observed temperature required cold atoms optical lattice 2025 2026",
+    "tinyfish（2025 年 6 月以后）: observation of d-wave superfluidity ultracold fermionic atoms repulsive Hubbard optical lattice experiment 2026"
+  ],
+  "notes": "判法：原文自己列出两步，第一步（反铁磁态）做成并正式发表，记 solved；第二步没有。2017 年的二维体系是有限大小，严格说二维在有限温度没有真正的长程序，2024 年论文因此说此前「反铁磁相尚未实现」；三维相变补上了这一点，两者合起来记 solved。两篇 2026 年 12 月的预印本都未经同行评审，只写进进展。2606.07634 是对「模型基态是否超导」的声称，只有摘要读过，单作者数值计算，结论与其他组不一致，也没有给出完整证明，按规程不够 claimed，写进进展。原文「另外一个挑战是如何在实验中观测超流行为」并入第二条；用干涉条纹、高阶关联、Bragg 谱是对方法的展望，没有单列。原文「需要皮开量级的温度」是当时的估计，没有核对现在实验的绝对温度。「没有查到 d 波超流的观测」只是检索结果，但有 2026 年 12 月论文仍称温度够不到作旁证。"
+}

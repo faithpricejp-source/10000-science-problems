@@ -1,0 +1,90 @@
+{
+  "id": "physics-217",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "posed": "光子静止质量在更高精度下是否仍然为零，需要更为精密的实验来检验。",
+  "summary": "原文问光子有没有静止质量。今天仍然没有肯定答案：没有哪个实验测到公认的非零质量，所有结果都是上限；上限再低也不能证明质量恰好为零。粒子数据组 2025 年采用的上限是 1×10⁻¹⁸ eV（来自太阳风磁场分析，2007 年发表，成书前就有），成书后的新实验用快速射电暴、多卫星编队、木星磁场等办法重做了检验，都没有把这个公认上限再往下推。",
+  "frontier": "（1）公认上限没有变：粒子数据组 2025 年更新版采用的仍是 Ryutov 2007 年的 1×10⁻¹⁸ eV；原文引的是 2004、2006 年推荐的 6×10⁻¹⁷ eV。（2）成书后的新检验都是上限：粒子数据组列出木星磁场（用朱诺号数据，2024 年）2.5×10⁻¹⁸ eV，太阳风里直接检验安培定律（2016 年）1.9×10⁻¹⁵ eV，快速射电暴（2023 年）2.1×10⁻¹⁵ eV；2026 年发表的快速射电暴分析给出约 4.8×10⁻⁵¹ kg，作者称是这条路线上最严的。（3）磁层多尺度卫星（MMS）六年数据里少数情形看到与安培—麦克斯韦定律不符，作者自己认为多半是未计入的实验误差，仍只给出上限 2.1×10⁻⁵¹ kg。（4）更严的数字依赖模型：用星系磁场可以得到 10⁻²⁶ eV 量级的上限，但若光子质量来自希格斯式机制，这一类上限就不成立。",
+  "evidence": [
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "<1 × 10−18 1 RYUTOV 07 MHD of solar wind",
+      "supports": "粒子数据组 2025 年采用的光子质量上限仍是 Ryutov 2007 年的 1×10⁻¹⁸ eV。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "3 YAN 24A put constraints on the photon mass modelling non-zero-mass effects on the Jupiter magnetic field and using data of the JUNO Mission.",
+      "supports": "2024 年有人用朱诺号的木星磁场数据给出限制（表中数值 2.5×10⁻¹⁸ eV）。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "no limit feasible 11 ADELBERGER 07A γ as Higgs particle",
+      "supports": "若光子质量来自希格斯式机制，星系磁场类的上限不成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.14163",
+      "title": "Zhang, Liu, Yu, Wu: Photon rest mass from localized fast radio bursts (arXiv v2; accepted by Phys. Rev. D)",
+      "year": 2026,
+      "quote": "The assumption that photons are massless is a foundational postulate of modern physics, yet it remains subject to experimental verification.",
+      "supports": "2026 年的论文：光子无质量仍是有待实验检验的假设。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.14163",
+      "title": "Zhang, Liu, Yu, Wu: Photon rest mass from localized fast radio bursts (arXiv v2; accepted by Phys. Rev. D)",
+      "year": 2026,
+      "quote": "which are the most stringent constraints derived from FRBs to date.",
+      "supports": "快速射电暴路线目前最严的上限，约 4.8×10⁻⁵¹ kg（1σ）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.02487",
+      "title": "Spallicci et al.: Testing the Ampère-Maxwell law on the photon mass ... with MMS multi-spacecraft data (arXiv v6; Eur. Phys. J. Plus)",
+      "year": 2024,
+      "quote": "The deviations might be due to unaccounted experimental errors or, less likely, to non-Maxwellian contributions",
+      "supports": "MMS 卫星数据里的偏离，作者认为更可能是实验误差，不是光子有质量的证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0809.1003",
+      "title": "Goldhaber, Nieto: Photon and Graviton Mass Limits (Rev. Mod. Phys. 82, 939; arXiv v5)",
+      "year": 2010,
+      "quote": "Since our previous review the lower limit on the photon Compton wavelength has improved by four orders of magnitude, to about one astronomical unit, and rapid current progress in astronomy makes further advance likely.",
+      "supports": "与成书同时期的权威综述：只有限制，康普顿波长下限约一个天文单位。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "<2.5 × 10  −18                   3 YAN           24A Jovian magnetic field\n<2.1 × 10−15           68        4 WANG          23B Fast Radio Bursts",
+      "supports": "木星磁场 2.5×10⁻¹⁸ eV、快速射电暴 2.1×10⁻¹⁵ eV 两个上限。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "<1.9 × 10  −15                   8 RETINO        16 Ampere’s Law in solar wind",
+      "supports": "太阳风中检验安培定律给出 1.9×10⁻¹⁵ eV。"
+    },
+    {
+      "url": "https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf",
+      "title": "Particle Data Group: γ (photon) listing, 2025 update",
+      "year": 2025,
+      "quote": "<1 × 10    −26                  11 ADELBERGER 07A Proca galactic field",
+      "supports": "星系磁场类上限 10⁻²⁶ eV，粒子数据组只列出、不采用。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起）: photon mass upper limit new constraint review 2024 2025 fast radio bursts Juno Jupiter magnetic field solar wind（没有命中相关论文）",
+    "tinyfish（research_paper，2024 年起）: photon rest mass upper limit fast radio bursts dispersion 2025 constraint",
+    "tinyfish（research_paper，2010 年起）: photon mass limit planetary magnetic field Juno Jupiter Proca Goldhaber Nieto review",
+    "lit.py search: photon rest mass upper limit（2019 年起）；lit.py arxiv: photon mass / photon mass solar wind / photon mass Juno / photon mass Jupiter magnetic field",
+    "lit.py fetch: 粒子数据组 2025 年光子条目；arXiv 2511.14163、2205.02487、0809.1003；lit.py wiki: Photon"
+  ],
+  "notes": "判法：零结果只能把上限压低，不能证明质量为零，原文自己也这么说，所以记 unsolved；按现行主流理论（标准模型）光子无质量，这一点成书前后没有变。成书时的基线：公认上限的来源 Ryutov 2007 发表在成书前，原文没有引到；因此「6×10⁻¹⁷ 降到 1×10⁻¹⁸」不算成书后的进展。原文作者小组 2006 年的扭秤结果（表 1 末行，约 1×10⁻¹⁹ eV）数值更小，但粒子数据组只列出、没有采用。没有单列子问题的句子：①「目前关于光子如何获得静止质量的理论机制尚未形成」，原文拿它解释为什么难找检验途径，是背景（Goldhaber、Nieto 的综述讨论了 Stueckelberg、希格斯式的几种写法，都早于成书，没有一种得到证实）；②「纵光子」的效应没有观测到，是同一问题的表现；③宇宙有限还是无限、奥伯斯佯谬，是引子。木星磁场那篇（Yan 2024）没有找到原文，数值取自粒子数据组的表；2016 年、2023 年两个数值同样取自该表。2025–2026 年检索里有几份自称从宇宙学推出光子质量的个人稿件（Zenodo、Research Square），没有同行认可，不采。"
+}

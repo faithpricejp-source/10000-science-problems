@@ -1,0 +1,129 @@
+{
+  "id": "physics-091",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "这篇问两件事：噪声为什么会让人烦恼，能不能建一个准确描述烦恼程度的模型。到 2026 年两件都没有完成。综述反复得到的数字是：声音本身的指标大约只能解释人与人之间烦恼差别的三分之一；对噪声的敏感程度、对噪声制造方的信任、能不能躲开等「非声学因素」，作用往往不亚于声级。针对某一地区或某一类噪声的预测模型可以做得很准，但能不能推广到别的人群还是问题。",
+  "subproblems": [
+    {
+      "name": "噪声使人烦恼的机理",
+      "statement": "原文：噪声使人感到烦恼的机理还不完全清楚；要从生理和心理声学两方面弄清噪声怎样让人烦恼。",
+      "posed": "噪声使人感到烦恼的机理还不完全清楚。",
+      "status": "unsolved",
+      "progress": "影响因素清楚多了：声音的响度、尖锐度、粗糙度，个人的噪声敏感度，以及对公平、信任和可控性的感受都起作用。医学综述把烦恼放在「噪声—压力」链条里：较低声级的噪声干扰活动、睡眠和交谈，引起交感和内分泌激活以及情绪反应。但这些说的是哪些因素相关、烦恼之后会怎样，不是烦恼怎样产生的公认解释。2026 年的综述仍把机理写成「可能起作用的机理」正在细化之中，并说与烦恼相关的生理变化证据的确定性很低。"
+    },
+    {
+      "name": "准确描述噪声烦恼程度的模型",
+      "statement": "原文：A 计权等效声级与人的主观感受常常相差较大，要建立一个能准确描述噪声烦恼程度的模型。",
+      "posed": "能否建立一个准确的模型来描述它。",
+      "status": "unsolved",
+      "progress": "2022 年的综述写道：平均声级约解释长期烦恼差别的三分之一，非声学因素再解释三分之一，剩下三分之一至今没有得到解释。2026 年的综述引用欧洲 FAMOS 项目的结果，仍是纯声学指标约解释三分之一。机器学习模型在单个地区可以很准，例如印度丹巴德 484 人的深度学习模型准确率 93.8%；综述同时指出，这类模型的实用价值取决于能否推广到不同人群。2026 年国内用 3371 份调查数据训练的概率模型，预测个人是否高度烦恼的 AUC 为 0.7653（1 为完全准确，0.5 为瞎猜），换地区还要再做迁移学习。美国航天局 2025 年版城市空中交通噪声白皮书仍把「能用于真实飞越情形的烦恼模型」列为待办建议。"
+    }
+  ],
+  "frontier": "（1）测量与分解：声学指标约解释烦恼差别的三分之一，这一数字从 2022 年到 2026 年的综述没有变。（2）非声学因素：噪声敏感度被反复证明是最强的调节因素之一，国际标准化组织 2025 年为非声学因素出了技术规范 ISO/TS 16755-1。（3）心理声学模型：在声级之外加入响度、尖锐度、粗糙度后有改进，已针对无人机、风机等声源分别建模。（4）机器学习：对局部数据拟合好，推广性没有得到证实。还缺：公认的机理解释，以及跨人群、跨声源都准确的模型。",
+  "evidence": [
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "Across noise sources, annoyance is multidimensional and only partly explained by sound level. Non-acoustic factors often match or exceed acoustic variables in explanatory power",
+      "supports": "2026 年综述：烦恼只有一部分能由声级解释。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "purely acoustic indicators explain only about one- third of the variance in annoyance",
+      "supports": "纯声学指标约解释烦恼差别的三分之一。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "the practical value of such models depends on their ability to generalize across diverse populations",
+      "supports": "高准确率的局部模型能否推广仍是问题。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "The model achieved an accuracy of 93.8% and identified noise sensitivity, honking noise, education level, and sleep disorders as the most influential determinants",
+      "supports": "局部地区的深度学习模型准确率。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "Noise sensitivity consistently appears as one of the strongest moderators of annoyance across all source types",
+      "supports": "噪声敏感度是最强的调节因素之一。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "the overall certainty of evidence for such biological effects remains very low",
+      "supports": "烦恼与生理变化的关系证据很弱。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "Psychoacoustic modeling emphasized the roles of sharpness, loudness, and roughness beyond level-based noise indicators",
+      "supports": "心理声学模型在声级之外的改进。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260002693/downloads/ICBENTeam6ReviewManuscript_Final.pdf",
+      "title": "Nguyen, Rathsam: Team 6 Review of Community Response Research Published From 2023 to 2025 (第 15 届 ICBEN 大会综述，NASA NTRS 20260002693)",
+      "year": 2026,
+      "quote": "are refining both how annoyance should be measured and what mechanisms may contribute to it.",
+      "supports": "连怎样测量、哪些机理可能起作用都还在细化。"
+    },
+    {
+      "url": "https://library.oapen.org/bitstream/handle/20.500.12657/52847/978-3-030-91194-2.pdf",
+      "title": "Bartels 等: Coping with Aviation Noise: Non-Acoustic Factors Influencing Annoyance and Sleep Disturbance from Noise（Aviation Noise Impact Management, Springer）",
+      "year": 2022,
+      "quote": "whilst the last third of variance has remained unexplained so far.",
+      "supports": "长期烦恼的差别约有三分之一至今没有解释。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41370-024-00642-5",
+      "title": "Hahad 等: Noise and mental health: evidence, mechanisms, and consequences (J. Expo. Sci. Environ. Epidemiol. 35, 16–23)",
+      "year": 2025,
+      "quote": "This lower decibel noise leads to sympathetic and endocrine activation and several cognitive and emotional stress reactions, including annoyance",
+      "supports": "「噪声—压力」链条中烦恼的位置。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250011527/downloads/NASA-TP-20250011527_v1.pdf",
+      "title": "Rizzi 等: Urban Air Mobility Noise: 2025 Update on Current Practice, Gaps, and Recommendations (NASA/TP-20250011527)",
+      "year": 2026,
+      "quote": "Extensible annoyance models that account for the complicated time structures of multiple flyover events need to be generated.",
+      "supports": "真实情形下的烦恼模型仍是待办。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/acoustics/articles/10.3389/facou.2025.1621355/full",
+      "title": "Lavia, Clark, Torija: Developing a Sound, Noise and Health Conceptual Framework for fair and equitable dispersion of aircraft (Frontiers in Acoustics)",
+      "year": 2025,
+      "quote": "as noted in the International Standard on non-acoustic factors ISO/TS 16755-1:2025 (ISO, 2025).",
+      "supports": "2025 年有了非声学因素的国际技术规范。"
+    },
+    {
+      "url": "http://www.sxjs.ac.cn/article/cstr/32055.14.sxjs.1000-3630.25092901",
+      "title": "杨光睿 等: 城市噪声烦恼影响因素分析及预测方法研究（声学技术）",
+      "year": 2026,
+      "quote": "本文模型可以较好预测个体的高烦恼概率(AUC=0.7653)，且可借助迁移学习适应不同区域。",
+      "supports": "中国 3371 份调查数据上的个体预测水平：有区分力，但离准确还远（后半句是核查者的评价）。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2019 年起）: noise annoyance mechanism review neural psychological mechanisms not fully understood",
+    "tinyfish（research_paper，2023 年起，专查 2024–2026 进展）: noise annoyance prediction model explained variance non-acoustic factors psychoacoustic annoyance",
+    "tinyfish（research_paper，2021 年起）: brain mechanisms noise annoyance fMRI EEG amygdala unpleasant sounds",
+    "tinyfish（research_paper，2019 年起）: noise annoyance theoretical framework one third variance explained non-acoustic",
+    "tinyfish（research_paper，2020 年起）: noise annoyance mechanism remains unclear neurophysiological basis",
+    "lit.py arxiv: noise annoyance model；noise annoyance prediction psychoacoustic；sound annoyance neural network",
+    "tinyfish（research_paper，2015 年起，中文）: 噪声烦恼 机理 模型 心理声学 非声学因素 研究进展 综述",
+    "lit.py wiki: Noise annoyance（得到 Health effects from noise）、噪声污染（中文）、Sound annoyance"
+  ],
+  "notes": "1) 机理一条没有找到近年综述明说「机理仍不清楚」的原话；判未解决的依据是：没有查到公认解释，且综述只列相关因素和「可能的」机理。这是推断，把握因此记中。模型一条证据充分。2)「人们还不完全清楚为什么人对频谱特性相近的噪声和音乐的感受完全不同」是引出问题的实例，不单列；2019 年 Reybrouck 等人有专题综述讨论噪声与音乐的异同，没有据此下判断。3)「A 计权等效声级和人们主观感受差别较大」是模型问题的表现，并进第二条。5) Li 等 2026 年（Acoustics Australia，Springer 503）、Colas 与 Marquis-Favre 2026 年（JASA，被拦）的论文没有读到。6) NASA 白皮书的编号年份是 2025 年，检索结果标为 2026 年，文内引有 2026 年的文献，年份记 2026。7) 两份 NASA 文献和 OAPEN 一书的引文在全文 PDF 里，所以用了全文地址；NASA 的落地页是 https://ntrs.nasa.gov/citations/20260002693 和 https://ntrs.nasa.gov/citations/20250011527。8)「能否建立一个准确的模型来描述它」是原文提出问题的问句，不是「尚未」句，但它就是原文自己列的问题。"
+}

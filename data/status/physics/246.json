@@ -1,0 +1,121 @@
+{
+  "id": "physics-246",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "两个质子合成氘并放出正电子和中微子（p+p 反应）是恒星氢燃烧的起点。原文提出两件事：这个反应的截面从来没有人测过；理论上对它是不是主要的点火反应有分歧。第一件到今天仍没有做到，2025 年发表的权威评估仍说截面太小、实验室测不了，只能靠理论算，不过理论误差已在 1.5% 左右。第二件已有答案：主要是 p+p，有电子参与的 PEP 反应只是一个小支路；这在成书前就是通行看法，但原文仍称有分歧，成书后 Borexino 实验（2012、2014 年）直接测到了这两个反应放出的太阳中微子，把它定了下来，所以整篇记部分解决。",
+  "subproblems": [
+    {
+      "name": "实验测量 p+p→d+e⁺+ν 的反应截面",
+      "statement": "原文：由于反应率极低，迄今还没有人测量过这个反应，用的反应率都是按弱相互作用理论算的；作者设想用几百 MeV 质子束加冷却储存环和氢气喷流靶，在较高能区测量。",
+      "posed": "由于反应率极低，迄今还没有人测量过，目前用的反应率是根据弱相互作用理论计算的。",
+      "status": "unsolved",
+      "progress": "仍没有人测过。2025 年发表的第三次「太阳聚变」评估写明这个截面太小、实验室测不了，只能取自理论；氢燃烧的其他反应除了很小的 hep 支路都已在实验室研究过。没有查到有人按原文设想的储存环加喷流靶方案去做。间接的路子有两条：测 μ 子被氘俘获的 MuSun 实验（到该评估定稿时结果还没有公布），以及 2017 年的格点量子色动力学演示计算（系统误差还没有定量）。"
+    },
+    {
+      "name": "p+p 是不是主要的点火反应，还是有电子参与的 PEP 反应更重要",
+      "statement": "原文：Bahcall 和 May 算出 PEP 反应比 p+p 低好几个量级，而 Kurucz 主张电子参与会使库仑势垒穿透概率提高几个量级，太阳中心只要约 1000 万度，PEP 就能产生同样的光度；作者据此说理论分歧明显、不确定性相当大。",
+      "posed": "上述分歧表明，理论计算仍存在明显的分歧和相当大的不确定性。",
+      "status": "solved",
+      "progress": "答案是 p+p。理论上的通行看法成书前就有，原文因 Kurucz 的相反说法仍称有明显分歧；决定性的直接测量在成书后：p+p 是主要的点火反应，PEP 只是小支路，太阳里两者的发生次数约为 400 比 1。1998 年的第一次「太阳聚变」评估已直接采用 Bahcall 和 May 的 PEP 公式，称在 1000 万到 1600 万度之间准到约 1%；Bahcall 等 2002 年用五种推导论证电子屏蔽只带来几个百分点以内的修正。成书后的直接证据：Borexino 实验 2012 年首次测到 PEP 中微子，流量与标准太阳模型相符；2014 年首次测到 p+p 中微子，说明太阳约 99% 的功率由 p+p 聚变产生；2018 年又在同一实验里测全了整条链。2025 年发表的评估仍把上述电子屏蔽的论证看作定论。"
+    }
+  ],
+  "frontier": "（1）截面仍无直接测量，全靠理论。零能天体物理因子的推荐值：原文引用的是 3.94×10⁻²⁵ MeV·b，2025 年发表的第三次评估对三类独立计算取平均并把误差保守地加大，得到 4.09×10⁻²⁵ MeV·b、相对误差 1.5%。（2）太阳中微子把 p+p 和 PEP 两个反应都直接看到了：Borexino 2012 年测到 PEP 中微子，流量约每平方厘米每秒 1.6×10⁸ 个；2014 年测到 p+p 中微子，2018 年发表整条 pp 链的测量。这些测的是太阳里的反应产物，不是实验室截面。（3）还缺的是：任何能区的实验室截面数据、MuSun 的 μ 子俘获结果、误差受控的格点计算。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2405.06470",
+      "title": "Acharya et al.: Solar fusion III: New data and theory for hydrogen-burning stars (Rev. Mod. Phys. 97, 035002)",
+      "year": 2025,
+      "quote": "is too small to be measured and thus must be taken from theory.",
+      "supports": "主语是 pp 链的驱动反应 p+p：截面太小无法测量，只能取自理论。"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.06470",
+      "title": "Acharya et al.: Solar fusion III: New data and theory for hydrogen-burning stars (Rev. Mod. Phys. 97, 035002)",
+      "year": 2025,
+      "quote": "With the exception of the minor hep branch, all other reactions and decays have been studied in laboratories, with measurements then combined with theory to predict rates under solar conditions.",
+      "supports": "其他反应（hep 支路除外）都已有实验室数据，唯独 p+p 没有。"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.06470",
+      "title": "Acharya et al.: Solar fusion III: New data and theory for hydrogen-burning stars (Rev. Mod. Phys. 97, 035002)",
+      "year": 2025,
+      "quote": "where we have added the correlated and uncorrelated errors linearly to be conservative.",
+      "supports": "紧接在最终推荐值 S11(0)=4.09(1±0.015)×10⁻²⁵ MeV·b 之后的说明（公式在缓存里重复渲染，引文取公式后的句子）。"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.06470",
+      "title": "Acharya et al.: Solar fusion III: New data and theory for hydrogen-burning stars (Rev. Mod. Phys. 97, 035002)",
+      "year": 2025,
+      "quote": "However, the MuSun result is yet to be released.",
+      "supports": "可用来间接约束 p+p 截面的 μ 子俘获实验结果尚未公布。"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.06470",
+      "title": "Acharya et al.: Solar fusion III: New data and theory for hydrogen-burning stars (Rev. Mod. Phys. 97, 035002)",
+      "year": 2025,
+      "quote": "we continue to regard the arguments in Bahcall et al. [74] as definitive. That reference presented five distinct derivations demonstrating that the Salpeter formula for screening corrections is valid for pp-chain reactions and solar conditions, up to corrections on the order of a few percent.",
+      "supports": "综述认为 Salpeter 屏蔽公式对太阳里的 pp 链反应成立，误差不超过几个百分点。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/astro-ph/9805121",
+      "title": "Adelberger et al.: Solar Fusion Cross Sections (Rev. Mod. Phys. 70, 1265)",
+      "year": 1998,
+      "quote": "This approximation is accurate to approximately 1% for the temperature range",
+      "supports": "成书前的基线：1998 年评估已采用 Bahcall–May 的 PEP 反应率公式（10–16 百万度内准到约 1%）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/astro-ph/9805121",
+      "title": "Adelberger et al.: Solar Fusion Cross Sections (Rev. Mod. Phys. 70, 1265)",
+      "year": 1998,
+      "quote": "Therefore, the largest uncertainty in the pep rate comes from the uncertainty in the pp rate.",
+      "supports": "成书前的基线：PEP 反应率与 p+p 反应率的关系被视为已知。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain",
+      "title": "Wikipedia: Proton–proton chain",
+      "year": 2026,
+      "quote": "In the Sun, the frequency ratio of the pep reaction versus the p–p reaction is 1:400.",
+      "supports": "PEP 与 p+p 在太阳里的发生次数之比约为 1:400。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1110.3230",
+      "title": "Borexino Collaboration: First evidence of pep solar neutrinos by direct detection in Borexino (Phys. Rev. Lett. 108, 051302, 2012)",
+      "year": 2011,
+      "quote": "These results represent the first measurement of the pep neutrino flux and the strongest constraint of the CNO solar neutrino flux to date.",
+      "supports": "首次测到 PEP 太阳中微子；同一摘要说流量为 1.6×10⁸ /cm²/s，与标准太阳模型相符。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25164748/",
+      "title": "Borexino Collaboration: Neutrinos from the primary proton-proton fusion process in the Sun (Nature 512, 383)",
+      "year": 2014,
+      "quote": "Here we report spectral observations of pp neutrinos, demonstrating that about 99 per cent of the power of the Sun, 3.84 × 10(33) ergs per second, is generated by the proton-proton fusion process.",
+      "supports": "首次直接测到 p+p 中微子。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30356186/",
+      "title": "Borexino Collaboration: Comprehensive measurement of pp-chain solar neutrinos (Nature 562, 505)",
+      "year": 2018,
+      "quote": "We measure the neutrino-electron elastic-scattering rates for neutrinos produced by four reactions of the chain: the initial proton-proton fusion, the electron-capture decay of beryllium-7, the three-body proton-electron-proton (pep) fusion, here measured with the highest precision so far achieved, and the boron-8 beta decay",
+      "supports": "整条 pp 链的中微子（包括 p+p 和 PEP）在同一实验中测到。"
+    },
+    {
+      "url": "https://arxiv.org/abs/astro-ph/0003029",
+      "title": "Kurucz: A correction to the pp reaction（两页的评论稿）",
+      "year": 2000,
+      "quote": "These descriptive comments are made to encourage detailed three-body, relativistic, quantum collision calculations for the pp reaction.",
+      "supports": "原文引用的相反观点，自称是为了鼓励别人去做详细计算的描述性评论。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --id 2405.06470（第三次太阳聚变评估，PDF 与 HTML）、1004.2318（第二次）、astro-ph/9805121（第一次，成书前基线）；lit.py fetch astro-ph/0003029（Kurucz）",
+    "lit.py arxiv: Borexino pep solar neutrinos first evidence；lit.py fetch PubMed 25164748、30356186；lit.py wiki: Proton–proton chain",
+    "lit.py search: A correction to the pp reaction Kurucz（OpenAlex 限流，退到 Crossref，无相关结果）",
+    "tinyfish（research_paper，2015 年起，含 2024–2026）: proton-proton fusion p+p→d+e+ν cross section direct laboratory measurement attempt proposal storage ring never measured 2024 2025 2026（全是对撞机论文，无相关结果）",
+    "tinyfish: Kurucz \"A correction to the pp reaction\" electron-assisted three-body tunneling solar core refuted OR criticism OR cited（只找到原稿）",
+    "tinyfish（research_paper，2024 年起）: proton-proton fusion S11(0) astrophysical S-factor uncertainty new calculation muon capture MuSun result lattice QCD（0 条）",
+    "tinyfish: 质子-质子反应 p+p→d+e+ν 截面 实验测量 太阳氢燃烧 pep 中微子 最新进展 2024 2025（没有截面测量的报道）"
+  ],
+  "notes": "二审后改判（2026-12-25）：第二条（p+p 还是 PEP 是主要点火反应）由未解决改为已解决，整篇由未解决改为部分解决，只靠这一条。Gemini 盲审判这条已解决；主会话回收时也把它列为可能适用「成书前只是几种说法之一、成书后才有决定性实验」这一例外的篇目（176 的先例）。理由：原文自己把 Kurucz 的说法当作仍在的分歧（「理论计算仍存在明显的分歧和相当大的不确定性」），而 Borexino 2012 年测到 PEP 中微子、2014 年测到 p+p 中微子都在成书后，直接给出两者的比例，2025 年的评估把屏蔽论证当定论。这条算原文自己提的未决问题：原文专门用一段讲 Kurucz 的异议并说分歧明显。第一条（实验室测截面）仍未做到。下面是改判前的备注，其中「我没有走例外」一句已不适用。\n第二条子问题的特殊记法：p+p 与 PEP 谁是主要点火反应，答案成书前就是通行看法（关键工作 1969 年 Bahcall–May、1998 年第一次太阳聚变评估、2002 年 Bahcall 等关于电子屏蔽的论文），按现行做法记 unsolved；若按今天有没有公认答案判，这条是 solved，整篇会变成 partially_solved（截面测量那条仍未做到）。也有理由走「成书后才有决定性实验」的例外：p+p 和 PEP 中微子的直接探测（2014、2012 年）都在成书后，2014 年论文的摘要还写着「被认为是」首要反应、此前一直没有直接探测到。我没有走例外，因为 Kurucz 的说法只是一篇两页的预印本，自称描述性评论，没有查到别的文献把它当作认真的竞争解释，谈不上「几种候选之一」。没有查到专门点名反驳 Kurucz 的论文，「电子参与不会增强几个量级」这一步是我由太阳聚变评估的屏蔽结论推出来的。第一条记 unsolved 而不因 Borexino 改判：原文说「没有人测量过」指反应率（截面），后文又专门讨论用加速器和储存环测截面；太阳中微子测的是反应产物的流量。截面测量与题目直接有关，且有「哪一天算做完」的判据，所以单列。原文开头「反应率」一段里的各个数值和「最新的数据库给出的 S(E)」只是背景。第三次评估的误差：三类计算平均得 4.09(1±0.005)，再线性加上 1% 的关联误差，最终推荐 4.09(1±0.015)。Bahcall 2002 年那篇只从评估的转述里读到，没有读原文。Borexino 两篇 Nature 论文读的是 PubMed 摘要；PEP 与 p+p 的 1:400 取自维基百科，没有追到原始出处。"
+}

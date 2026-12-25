@@ -1,0 +1,121 @@
+{
+  "id": "physics-174",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "高温超导单晶内部天然是一摞约瑟夫森结，理论预言它能发出较强的太赫兹波。原文说，2007 年美日联合小组测到了辐射，但功率远低于预期，又不需要磁场，旧的等离子体振荡理论解释不了，也没有别的小组重复。成书后「能不能发射」已无疑问：德国、日本、瑞典等多个小组都做出了发射器，最大功率从 0.5 微瓦提高到约 0.6 毫瓦，效率最高 12%。但功率仍低于理论给出的数毫瓦，发热是主要障碍；上千个结为什么会同步，大方向上归因于谐振腔，细节仍有几种说法，多个器件之间的同步机理被综述称为「了解甚少」。",
+  "subproblems": [
+    {
+      "name": "不加磁场的太赫兹辐射怎样解释（结与结为何同步）",
+      "statement": "2007 年的辐射功率远小于预期且不需要直流磁场，原来的等离子体振荡理论不能合理解释；这种辐射究竟靠什么机制让成百上千个本征结同步发射？",
+      "posed": "但其功率远小于理论预期的结果，且无需直流磁场等，使得其结果无法用上述等离子体振荡理论来合理解释",
+      "status": "unsolved",
+      "progress": "大方向已经比较一致：交流约瑟夫森效应激发的电磁波与晶体小台的谐振腔共振。同步的具体办法说法不一：胡晓、林士增提出相位差中出现正负 π 扭结的状态，立木昌等人提出没有扭结的状态，双方 2009 年有过公开争论；Wang、Kleiner 等人发现高偏流时台内会形成热点并参与同步；掛谷（Kakeya）与 Wang 2016 年的综述把温度不均匀列为同步机理的关键特征之一。掛谷 2023 年的综述说，多个台之间耦合同步的微观机理了解甚少。"
+    },
+    {
+      "name": "能否得到理论预期的较大功率",
+      "statement": "能否在实验上实现理论要求的边界条件和良好的电磁波耦合，得到理论预期的大功率太赫兹输出？",
+      "posed": "解决这一难题,关键是能从实验上实现理论所要求的电磁场边界条件及电磁波的较好耦合,从而得到理论预期的太赫兹波的较大功率辐射输出",
+      "status": "unsolved",
+      "progress": "功率提高了约三个量级，但仍未到理论预期。2007 年最大 0.5 微瓦；2013 年阿贡国家实验室等让三个台同步，在 0.51 THz 得到 610 微瓦，此后的综述仍以它为最高值。理论一侧，胡晓、林士增估计同样大小的一个台在基模上就可发出约 6 毫瓦。单个台受焦耳热限制，似乎超不过 100 微瓦，发热也使三个以上的台难以同步。改善阻抗匹配后，效率已到 12%，理论上限是 50%。"
+    }
+  ],
+  "frontier": "（1）重复性：原文说没有别的小组重复，这一点成书后很快改观，德国图宾根、日本京都、瑞典斯德哥尔摩等小组都做出了发射器。（2）功率：最大连续相干功率 0.61 毫瓦（2013 年，三台同步，0.51 THz）；2023 年综述称太赫兹波段还没有实用强度超过 1 毫瓦的固态源。（3）效率：阻抗匹配较好的晶须器件达到 12%（4 THz），理论上限 50%。（4）频率：小台器件的发射覆盖 1–11 THz。（5）2024 年图宾根等小组证明，只靠共用金电极、不共用超导基底，两个独立的台也能互相同步，作者认为这为把功率推到 1 毫瓦以上提供了新途径。（6）2024 年还演示了宽带调频。发热、阻抗失配和同步机理仍是主要障碍。",
+  "evidence": [
+    {
+      "url": "https://search.ieice.org/bin/pdf_advpub.php?category=C&lang=E&fname=2022SEI0004&abst=",
+      "title": "I. Kakeya: Terahertz Radiations and Switching Phenomena of Intrinsic Josephson Junctions in High-Temperature Superconductors（IEICE Trans. Electron. E106-C，综述）",
+      "year": 2023,
+      "quote": "microscopic mechanism of coupling between mesas that leads to synchronized oscillation is little understood",
+      "supports": "多个台之间耦合同步的微观机理了解甚少。"
+    },
+    {
+      "url": "https://search.ieice.org/bin/pdf_advpub.php?category=C&lang=E&fname=2022SEI0004&abst=",
+      "title": "I. Kakeya: Terahertz Radiations and Switching Phenomena of Intrinsic Josephson Junctions in High-Temperature Superconductors（IEICE Trans. Electron. E106-C，综述）",
+      "year": 2023,
+      "quote": "mum intensity of the radiation achieved so far is 0.61 mW in a device biased three mesas in parallel",
+      "supports": "到 2023 年最大辐射功率仍是 0.61 毫瓦。"
+    },
+    {
+      "url": "https://search.ieice.org/bin/pdf_advpub.php?category=C&lang=E&fname=2022SEI0004&abst=",
+      "title": "I. Kakeya: Terahertz Radiations and Switching Phenomena of Intrinsic Josephson Junctions in High-Temperature Superconductors（IEICE Trans. Electron. E106-C，综述）",
+      "year": 2023,
+      "quote": "Josephson effect match the resonance conditions of a cavity",
+      "supports": "发射机理的大方向：交流约瑟夫森效应激发的电磁波与谐振腔共振（原句双栏交错，只能引连续的半句）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0911.5371",
+      "title": "Hu, Lin: Phase dynamics of inductively coupled intrinsic Josephson junctions and terahertz electromagnetic radiation（综述，Supercond. Sci. Technol. 23, 053001）",
+      "year": 2010,
+      "quote": "The theory predicts an optimal radiation power larger than the one available to date by orders of magnitude, and thus suggests the technological relevance of the phenomena.",
+      "supports": "理论预期功率比当时实验高几个量级；π 扭结态是对零磁场辐射的一种解释。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0911.5371",
+      "title": "Hu, Lin: Phase dynamics of inductively coupled intrinsic Josephson junctions and terahertz electromagnetic radiation（综述全文）",
+      "year": 2010,
+      "quote": "This corresponds to the total energy of 6mW presuming the same mesa size in the experiment",
+      "supports": "同样大小的台在第一腔模上的理论功率约 6 毫瓦。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0903.5110",
+      "title": "Lin, Hu: Comment on \"Mechanism of Terahertz Electromagnetic Wave Emission from Intrinsic Josephson Junctions\"",
+      "year": 2009,
+      "quote": "the results derived for their \"state without kink\" cannot explain the radiations observed in",
+      "supports": "成书前后两派理论对辐射机理的公开争论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1305.3964",
+      "title": "Benseman, Gray, Koshelev, Kwok, Welp et al.: Powerful terahertz emission from Bi2Sr2CaCu2O8+delta mesa arrays",
+      "year": 2013,
+      "quote": "For three synchronized stacks we achieved 610 microwatts of continuous-wave coherent radiation power at 0.51 THz.",
+      "supports": "三台同步得到 610 微瓦。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2405.20742",
+      "title": "Wieland, Kizilaslan, Kinev, Dorsch, Guénon et al.: Terahertz emission from mutually synchronized standalone intrinsic-Josephson-junction stacks（Phys. Rev. Applied 22, 044022）",
+      "year": 2024,
+      "quote": "but the approach still suffers from Joule heating, preventing the synchronization of more than three stacks.",
+      "supports": "发热妨碍三个以上的台同步；这也是原联合小组以外的独立发射实验。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/0953-2048/29/7/073001/meta",
+      "title": "Kakeya, Wang: Terahertz-wave emission from Bi2212 intrinsic Josephson junctions: a review on recent progress（Supercond. Sci. Technol. 29, 073001）",
+      "year": 2016,
+      "quote": "One of the key features of the synchronisation mechanism is the temperature inhomogeneity of the emitting device.",
+      "supports": "综述把温度不均匀列为同步机理的关键特征之一。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.10076",
+      "title": "Krasnov, Hampel: THz applications of superconducting Josephson junctions（《Roadmap on Nanoscale Superconductivity》第 21 节，arXiv:2611.10076）",
+      "year": 2026,
+      "quote": "have demonstrated up to 12% RPE at 4 THz",
+      "supports": "本征结太赫兹源的辐射功率效率最高 12%。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.10076",
+      "title": "Krasnov, Hampel: THz applications of superconducting Josephson junctions（《Roadmap on Nanoscale Superconductivity》第 21 节，arXiv:2611.10076）",
+      "year": 2026,
+      "quote": "The theoretical maximum RPE of 50% is achieved at a condition of impedance matching between the internal load resistance and the external (free-space) radiative resistance.",
+      "supports": "理论效率上限 50%，要靠阻抗匹配。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/adeea1/pdf",
+      "title": "Du, Gao, Zhang, Zhu: High-Tc superconducting quantum devices for cutting-edge terahertz technology（J. Phys. D 58, 313001，综述）",
+      "year": 2025,
+      "quote": "the maximum emission frequency to 11 THz by using very",
+      "supports": "2025 年综述：小尺寸台把最高发射频率推到 11 THz（原句接着说用的是尺寸很小的台；引文因双栏交错截断）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: intrinsic Josephson junction terahertz emission review；Bi2Sr2CaCu2O8 terahertz emission intrinsic Josephson；Tachiki terahertz Josephson；hot spots waves Bi2Sr2CaCu2O8 等",
+    "lit.py search: terahertz emission intrinsic Josephson junctions Bi2Sr2CaCu2O8（2024 年起）；高温超导 本征约瑟夫森结 太赫兹辐射（2010 年起）。OpenAlex 限流，退到 Crossref，没有可用结果",
+    "tinyfish（research_paper，2013 年起）: review intrinsic Josephson junction terahertz emitters Bi2Sr2CaCu2O8 emission power mechanism synchronization",
+    "tinyfish（research_paper，2024 年起）: superconducting terahertz source Bi-2212 mesa high-power emission recent progress 2025 2026",
+    "tinyfish（research_paper，2018 年起）: intrinsic Josephson junction terahertz emission synchronization mechanism still not fully understood（无相关结果）",
+    "tinyfish（research_paper，2020 年起）: Cattaneo Krasnov Superconducting terahertz sources with 12% power efficiency",
+    "lit.py fetch: Nature Photonics 2013 综述（503）、J. Appl. Phys. 2019 综述（被拦），都没读到"
+  ],
+  "notes": "判法一：原文说「至今没有其他研究小组的重复性实验结果报道等,使得这一问题成了至今没有解决的难题」。重复性后来已有，但它是原文用来说明难题没有解决的一条证据，不是问题本身，按规程「同一问题没解决的表现或证据」不单列，写进进展；如果单列并记 solved，整篇会变成部分解决。判法二：功率按「理论预期」判，不按实用门槛判；1 毫瓦这类工程指标只写进进展。成书时的基线：原联合小组的 Kadowaki 等 2008 年报告同样结构的功率最高到 50 微瓦（见胡晓、林士增的综述），属同一合作，不算独立重复；Wang、Kleiner 等 2008 年 7 月贴出、2009 年初发表的激光扫描显微实验看到了台内驻波和热点，单位是日本物质材料研究机构和图宾根大学，它测的是台内电场，不是对外辐射。同步机理记 unsolved，把握中等：两篇专门综述（Nature Photonics 2013、J. Appl. Phys. 2019）没能读到正文，不排除其中已把谐振腔机制写成定论。「11 THz」依据 2025 年综述的转述，原论文没抓到（503）；「宽带调频」读的是 arXiv:2312.08112 摘要；「2007 年 0.5 微瓦」依据同一篇 2025 年综述。0.63 毫瓦（Wieland 等引同一篇 2013 年论文的说法）与 0.61 毫瓦是同一项实验。"
+}

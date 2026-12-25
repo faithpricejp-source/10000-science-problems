@@ -1,0 +1,98 @@
+{
+  "id": "physics-141",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问：两种拓扑序之间（或拓扑序与普通态之间）的量子相变没有局域序参量，它们有没有自己的普适规律，有效理论是什么；并说「Z₂ 拓扑序到非阿贝尔拓扑序」这一类当时还是空白。成书后，凡是能归结为「某种任意子发生玻色凝聚」的相变，已有相当成熟的描述，许多可以对应到熟悉的伊辛、XY 等普适类；近年又提出用「广义对称性破缺」统一看待各种相变。但专家自己写明：不靠任意子凝聚的相变仍然理解得很差，一般情形下相变是否连续、由什么场论描述、临界性质是什么都还没有答案。第三类相变有了具体模型和场论例子，不再是空白，但没有一般规律。",
+  "subproblems": [
+    {
+      "name": "拓扑量子相变的普适规律和有效理论",
+      "statement": "两个拓扑序之间、拓扑序与非拓扑序之间的连续量子相变，临界行为服从什么普适规律，用什么有效场论描述。",
+      "posed": "所以，人们自然会问:拓扑量子相变的有效理论是什么？",
+      "status": "unsolved",
+      "progress": "没有普遍成立的答案。由任意子凝聚驱动的相变，一部分可以用对偶变换映到通常的对称性破缺相变，2017 年的综述说「有些可以，但不是全部」。2025 年 Xie Chen 的展望文章把广义朗道范式列为有希望的统一框架，同时明确说相变是否必然连续、由哪种场论描述、临界性质是什么都还是开放的。个别长期没有场论描述的相变近年有了方案：2026 年 Ji 等人为保持电磁自对偶的 toric code 相变提出 SO(4) 陈–西蒙斯–希格斯理论；2025 年 Zhang 和 Xu 给出 toric code 到双半子（double semion）相的直接连续相变，属 XY* 类。"
+    },
+    {
+      "name": "第三类：Z₂ 拓扑序和非阿贝尔拓扑序之间的相变",
+      "statement": "原文列出的三类拓扑量子相变中的第三类，当时认为研究还是空白，可能需要新的物理机制。",
+      "posed": "尤其是第三类拓扑量子相变的研究，在国际学术界的研究还是空白，可能需要引入新的物理机制。",
+      "status": "unsolved",
+      "progress": "已不是空白，但只有一批例子，没有一般规律。Barkeshli 和 Wen 在 2010 年 12 月构造出一系列与 Z_N 规范理论的退禁闭相以连续相变相接的非阿贝尔相；2021–2022 年的张量网络工作研究了 Z₂ 拓扑序到非阿贝尔手征自旋液体、双伊辛弦网和 D(S₃) 量子双模型到 toric code 等相变，看到任意子部分凝聚、分裂等阿贝尔情形没有的现象。"
+    }
+  ],
+  "frontier": "（1）任意子凝聚成为拓扑相变的主要语言：2017 年综述系统整理了凝聚前后两相的关系，以及哪些临界点能映到普通相变。（2）Z₂ 序（或更一般的 Z_N 序）到非阿贝尔序：Barkeshli 和 Wen 给出连续相变的场论构造（2010 年 12 月预印本，2012 年发表于 Phys. Rev. B），张量网络方法随后能直接刻画非阿贝尔任意子在相变处的部分凝聚和分裂（2021、2022 年）。（3）不同 Z₂ 序之间：2025 年在受扰的 Z₄ 量子双模型中确认 toric code 与双半子相之间存在直接连续相变，普适类为 XY*。（4）2026 年为 toric code 的自对偶相变提出连续场论，并推广到双 Fibonacci、S₃ 量子双等非阿贝尔序的同类相变。（5）2025 年提出的「广义朗道范式」尝试用广义对称性的破缺统一各种相变，场论描述和临界性质仍被列为开放问题。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/html/2511.19793",
+      "title": "Xie Chen: Essay: Generalized Landau Paradigm for Quantum Phases and Phase Transitions (Phys. Rev. Lett. 135, 250001)",
+      "year": 2025,
+      "quote": "Of course, many practical questions remain open. Is the transition inherently continuous, or does it require extra symmetry to ensure its continuousness? What type of field theory describes the transition? What are the universal critical properties across the transition?",
+      "supports": "2025 年专家展望：这类相变是否连续、由什么场论描述、普适临界性质是什么，仍未解决。正是原文所问。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.08376",
+      "title": "Zhang, Xu: Continuous topological phase transition between Z2 topologically ordered phases (Phys. Rev. B 112, L241107)",
+      "year": 2025,
+      "quote": "Topological phase transitions beyond anyon condensation remain poorly understood.",
+      "supports": "任意子凝聚以外的拓扑相变仍然理解得很差。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.08376",
+      "title": "Zhang, Xu: Continuous topological phase transition between Z2 topologically ordered phases (Phys. Rev. B 112, L241107)",
+      "year": 2025,
+      "quote": "We confirm the existence of a continuous (2 + 1)D XY* transition between the TC and DS phases by mapping it to a two-coupled quantum Ising model.",
+      "supports": "不同 Z₂ 拓扑序之间的一个具体相变：连续，XY* 类。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.20945",
+      "title": "Ji, Lanzetta, Zhou, Wang: Self-dual Higgs transitions: Toric code and beyond (Phys. Rev. Lett. 137, 086505)",
+      "year": 2026,
+      "quote": "Numerically, this transition was found to be continuous, which makes it particularly enigmatic given the longstanding absence of a continuum field-theoretic description.",
+      "supports": "连 toric code 的一个简单相变也长期缺少场论描述，2026 年才提出一个方案。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.04940",
+      "title": "Burnell: Anyon condensation and its applications（综述，预印本）",
+      "year": 2017,
+      "quote": "Finally we discuss the nature of the critical point, which can be mapped to a conventional phase transition in some -- but not all -- cases.",
+      "supports": "任意子凝聚的临界点只有一部分能映到通常的相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1012.2417",
+      "title": "Barkeshli, Wen: Phase transitions in Z_N gauge theory and twisted Z_N topological phases (Phys. Rev. B 86, 085114)",
+      "year": 2010,
+      "quote": "We find a series of non-Abelian topological phases that are separated from the deconfined phase of Z_N gauge theory by a continuous quantum phase transition.",
+      "supports": "第三类相变（Z_N 序到非阿贝尔序）的具体连续相变构造。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.10980",
+      "title": "Chen, Huang, Kao: Detecting transition between Abelian and non-Abelian topological orders through symmetric tensor networks (Phys. Rev. B 104, 045131)",
+      "year": 2021,
+      "quote": "We propose a unified scheme to identify phase transitions out of the $\\mathbb{Z}_2$ Abelian topological order, including the transition to a non-Abelian chiral spin liquid.",
+      "supports": "用张量网络研究 Z₂ 序到非阿贝尔手征自旋液体的相变。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.13200",
+      "title": "Xu, Garre-Rubio, Schuch: Complete characterization of non-Abelian topological phase transitions and detection of anyon splitting with projected entangled pair states (Phys. Rev. B 106, 205139)",
+      "year": 2022,
+      "quote": "However, for non-Abelian topological phases, more intricate phenomena can occur at their phase transitions, because the multiple degenerate degrees of freedom of a non-Abelian anyon can change in different ways after phase transitions.",
+      "supports": "非阿贝尔序的相变有阿贝尔情形没有的现象；文中例子包括 D(S₃) 量子双、双伊辛弦网到 toric code。"
+    },
+    {
+      "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.80.125101",
+      "title": "Kou, Yu, Wen: Mutual Chern-Simons Landau-Ginzburg theory for continuous quantum phase transition of Z2 topological order (Phys. Rev. B 80, 125101)",
+      "year": 2009,
+      "quote": "we show that the TQPT belongs to the universal class of three-dimensional Ising phase transition.",
+      "supports": "成书时的基线：原文作者自己的小组已为「Z₂ 拓扑序到无拓扑序」这一类相变给出有效理论，属三维伊辛类。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期排序，看到 2024–2026 年）: anyon condensation transitions topological order review；topological quantum phase transitions non-Abelian toric code；continuous transitions between topological orders field theory；Ising topological order toric code phase transition；topological holography phase transitions topological order 2+1D",
+    "lit.py arxiv: Barkeshli Wen non-abelian continuous transitions；generalized Landau paradigm quantum phases；lit.py wiki: Topological order",
+    "tinyfish（research_paper，2022 年起）: quantum phase transitions between topologically ordered phases, general theory remains open, anyon condensation universality class review",
+    "tinyfish（research_paper，2010 年起）: phase transition between Z2 toric code and non-Abelian topological order critical theory numerics string-net tensor network",
+    "tinyfish（research_paper）: Barkeshli Wen continuous transition Abelian to non-Abelian ... Essay generalized Landau paradigm"
+  ],
+  "notes": "判法：原文开头的「是否有新的规律」和「有效理论是什么」问的是同一件事，合成一条。第三类相变原文说「还是空白」，成书后有了具体例子，但原文要的是规律和机制，例子不等于规律，文献里也没有一个有名字的命题因此闭合，所以记 unsolved，不记部分解决；若把「填补空白」本身当作目标，可以改判，这是我的取舍。成书时的基线：toric code 在外场下通过 e 或 m 凝聚进入平庸相、属三维伊辛类，成书前（2007–2009 年）已有数值和微扰结果；原文作者自己的小组 2009 年 9 月就发表了这一类（Z₂ 拓扑序到无拓扑序）的互陈–西蒙斯–金兹堡–朗道有效理论，结论是三维伊辛类（Kou、Yu、Wen，Phys. Rev. B 80, 125101，读了摘要），所以这一类不算成书后的进展；Barkeshli–Wen 的第三类相变工作在 2010 年 7–12 月，与成书大致同时。原文列的第一、二类相变是范围说明，不是单独说成未解决的句子，不单列。Burnell 的综述读的是 2017 年预印本。"
+}

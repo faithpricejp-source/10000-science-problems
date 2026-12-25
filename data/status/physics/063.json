@@ -1,0 +1,128 @@
+{
+  "id": "physics-063",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问长伽马暴（持续两秒以上的伽马射线暴）能不能像 Ia 型超新星那样当「标准烛光」，即已知真实亮度、可以拿来测宇宙距离的天体，用来研究暗能量。到 2026 年还不能独立胜任：2025 年的综述明说，由于物理起源不确定，伽马暴不能直接当标准烛光。原文指出的核心障碍「循环性问题」（要定标先得假设一个宇宙学模型）现在通常借 Ia 型超新星等别的距离数据绕开，但低红移伽马暴仍太少，靠伽马暴自己定标没有做到，借超新星定标的结果又主要由超新星决定。",
+  "subproblems": [
+    {
+      "name": "长伽马暴能否确立为标准烛光",
+      "statement": "原文：讨论长暴是否可以作为标准烛光；目前伽马暴宇宙学还处在婴儿期，它的发展依赖于标准烛光的确定和观测样本的积累。",
+      "posed": "目前伽马暴宇宙学的研究还处在婴儿期，它的发展将依赖于标准烛光的确定和观测样本的积累。",
+      "status": "unsolved",
+      "progress": "没有确立。2025 年的综述称，伽马暴的物理起源有很大不确定，不能像 Ia 型超新星那样直接当标准烛光，只能靠光度与能谱、余辉特征之间的经验关系加以「标准化」；这些关系缺少确定的物理解释。样本已从原文时代的几十个增加到上百个，综述所引的一项工作用了 221 个长暴，但与超新星联合分析时结果由超新星主导，单用高质量伽马暴样本得到的限制又比较弱。另有研究检验五套 Combo 关系的数据，认为用来限制宇宙学参数并不可靠。"
+    },
+    {
+      "name": "光度关系的定标怎样摆脱循环性问题",
+      "statement": "原文：光度关系与宇宙学模型相关，用来限制宇宙学参量存在循环性问题；低红移伽马暴太少，不能很好地校准。原文列出三条出路：低红移样本定标、窄红移区间内的足够样本、找到光度关系的物理解释。",
+      "posed": "这些关系和宇宙学模型相关，用它们来限制宇宙学参量存在循环性问题。",
+      "status": "unsolved",
+      "progress": "有了绕开的办法，没有根除。用 Ia 型超新星的距离给同红移伽马暴定标，2008 年就已提出，早于成书；成书后推广到用哈勃参数观测数据、类星体等定标，并改用神经网络重建距离。但综述称这只是部分缓解：低红移伽马暴样本仍是主要障碍，而且借超新星定标后结果由超新星主导，伽马暴失去独立性。把低红移定出的关系外推到高红移还要假定关系不随红移变化，2021 年用类星体做的检验看到 Amati 关系的演化为零或很小，但不同红移处的系数在 1σ 内并不重合。另外两条路是在窄红移区间内自定标（原文的第二条出路），以及把光度关系的参数和宇宙学参数放在一起同时拟合，综述称它们「有希望」。"
+    }
+  ],
+  "frontier": "（1）定标：由 Ia 型超新星扩展到哈勃参数观测数据和类星体，2025–2026 年的工作普遍用神经网络重建距离，再给 Amati、Combo、Dainotti 等关系定标。（2）样本：综述所引的一项工作把 221 个长暴与超新星合起来限制宇宙学参数。（3）仍缺：足够的低红移伽马暴样本；光度关系的公认物理解释；对选择效应、内禀弥散和随红移演化的完整处理；不依赖超新星就有竞争力的宇宙学限制。2026 年 8 月的论文仍以「伽马暴当标准烛光受循环性问题所限」作为出发点。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "GRBs cannot directly act as standard candles for tracing cosmic evolution at high redshifts due to significant uncertainties in their underlying physical origins.",
+      "supports": "2025 年综述：伽马暴不能直接当标准烛光。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "The scarcity of low-redshift GRBs poses a major obstacle to the application of GRB empirical correlations in cosmology, referred to as the circularity problem.",
+      "supports": "低红移伽马暴稀少、循环性问题仍是主要障碍。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "partially mitigating the circularity problem. However, the joint analysis of SNe Ia and GRBs assigns significant statistical weights to SNe Ia, leading to results dominated by SNe Ia and compromising the independence of GRBs as a cosmological probe.",
+      "supports": "用超新星定标只部分缓解循环性，伽马暴失去独立性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "leading to the conclusion that the five Combo relation datasets analyzed in the study are unreliable for constraining cosmological parameters.",
+      "supports": "有研究认为所检验的五套 Combo 关系数据不能可靠地限制宇宙学参数。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "enhanced by combining 221 LGRBs with the Pantheon SNe Ia sample",
+      "supports": "样本规模：一项工作用 221 个长暴与超新星联合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.07044",
+      "title": "Aurpa, Habib, Rani: Revisiting 2D and 3D Dainotti Correlations for GRBs Using Bayesian Neural Networks (arXiv:2608.07044)",
+      "year": 2026,
+      "quote": "their use as standard candles is limited by the circularity problem, necessitating model-independent calibration of GRB luminosity correlations.",
+      "supports": "2026 年 8 月：伽马暴当标准烛光仍受循环性问题所限。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2110.14408",
+      "title": "Luongo, Muccino: A roadmap to gamma-ray bursts: new developments and applications to cosmology（综述，Galaxies 9, 77）",
+      "year": 2021,
+      "quote": "In this respect, we underline how the shortage of low-z gamma-ray bursts prevents anchor gamma-ray bursts with primary distance indicators.",
+      "supports": "低红移伽马暴短缺，无法用基本距离指标锚定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.05544",
+      "title": "Dai, Zheng, Li, Gao, Zhu: Redshift evolution of the Amati relation: calibrated results from the Hubble diagram of quasars at high redshifts (A&A 651, L8)",
+      "year": 2021,
+      "quote": "Although they lack definite physical explanations, many empirical correlations between GRB isotropic energy/luminosity and some directly detectable spectral/temporal properties have been proposed to make GRBs standard candles.",
+      "supports": "光度关系缺少确定的物理解释。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.05544",
+      "title": "Dai, Zheng, Li, Gao, Zhu: Redshift evolution of the Amati relation (A&A 651, L8)",
+      "year": 2021,
+      "quote": "the coefficients in the Amati relation could have a maximum variation of 0.93\\% at different redshifts, and there could be no coincidence in the range of 1$σ$.",
+      "supports": "Amati 关系随红移的演化很小，但各红移处系数在 1σ 内不重合。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0802.4262",
+      "title": "Liang, Xiao, Liu, Zhang: A Cosmology-Independent Calibration of Gamma-Ray Burst Luminosity Relations and the Hubble Diagram (ApJ 685, 354)",
+      "year": 2008,
+      "quote": "In this paper, we present a new method to calibrate GRB relations in a cosmology-independent way.",
+      "supports": "用超新星绕开循环性的方法 2008 年已提出，不算成书后的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.35503",
+      "title": "Caterino, Demianski, Piedipalumbo, Amati, De Cicco: Model-independent calibration of gamma-ray bursts with Bayesian neural networks (arXiv:2610.35503)",
+      "year": 2026,
+      "quote": "Larger homogeneous samples are promising, but realistic selection functions and calibration systematics remain essential.",
+      "supports": "2026 年 10 月：更大的均匀样本、选择效应和定标系统误差仍是关键。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "Other promising approaches to address the circularity problem involve performing self-calibration within a narrow redshift bin, or simultaneously fitting",
+      "supports": "窄红移区间自定标和同时拟合是另外两条有希望的路。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.16058",
+      "title": "Deng, Huang, Xu, Kurban: The Observed Luminosity Correlations of Gamma-Ray Bursts and Their Applications（综述，arXiv:2501.16058）",
+      "year": 2025,
+      "quote": "yield relatively weak cosmological constraints.",
+      "supports": "即使高质量伽马暴样本，给出的宇宙学限制也比较弱。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --sort date: gamma-ray bursts cosmology standard candles circularity",
+    "lit.py arxiv --sort date（专查 2024–2026 进展）: gamma-ray burst Amati relation dark energy constraints",
+    "tinyfish（research_paper，2020 年起）: gamma-ray burst cosmology review standardizable candles circularity problem Amati Ghirlanda relation physical origin selection effects redshift evolution",
+    "tinyfish（research_paper，2025 年起）: can gamma-ray bursts be used as standard candles 2025 2026 Hubble diagram correlation evolution calibration（多为学位论文，不切题）",
+    "tinyfish（中文，2015 年起）: 伽马暴宇宙学 标准烛光 循环性问题 光度关系 定标 进展 综述",
+    "lit.py wiki: Gamma-ray burst cosmology（没有专门条目；Gamma-ray burst 条目不谈标准烛光）",
+    "lit.py fetch: 2501.16058、2110.14408、2603.17500（2026 年用超新星定标的论文）"
+  ],
+  "notes": "判法的关键是循环性一条要不要记 solved。许多论文自称用超新星定标「避免」了循环性，但（1）这个办法 2008 年已发表，早于成书，不是成书后的进展；（2）2025 年综述只说它「部分缓解」；（3）原文要的是低红移伽马暴样本、窄红移区间样本或物理解释，在读到的综述里都没有写成已经做成（这是我的归纳）。所以记 unsolved。原文列的三种方法都是带「如果」的途径，没有单列。「某些模型能够解释 Ghirlanda 关系」是原文自己的说明，不是未决句。长暴来自大质量恒星坍缩、短暴来自致密星并合，原文当作一般看法，不单列。总样本从「几十个」增加到「上百个」是据原文「每年能观测到红移的伽马暴有几十个」的时代和综述所引 221 个长暴作的概括，属于我的推断。综述 2501.16058 中也有一句说 Amati、Dainotti 等关系被认为不依赖宇宙学、可作可靠的标准化工具，紧接着又说即使高质量样本给出的宇宙学限制也比较弱；同篇摘要仍把循环性列为主要障碍。因为有这句相反的话，confidence 只记 medium。"
+}

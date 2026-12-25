@@ -1,0 +1,92 @@
+{
+  "id": "math-084",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文讲的霍普夫猜想说：一个封闭的偶数维（2n 维）弯曲空间，如果处处不向外鼓（截面曲率非正），那么它的欧拉示性数（一个数「洞」的拓扑整数）的符号就被维数定死：(−1)^n χ ≥ 0；曲率处处为负时严格大于 0。二维、四维成立是早就知道的，六维及以上的一般情形到 2026-12-25 仍未解决，只在附加条件下（例如空间带 Kähler 结构）有证明。2026 年有几篇预印本给出「霍普夫猜想」的反例，那是正曲率的另一个猜想，与本文这一条无关。",
+  "posed": "迄今，Hopf 猜想仅在一些附加条件下得到验证",
+  "frontier": "（1）黎曼流形的一般情形：没有查到证明或反例的声称；Arapura 2026 年在 Oberwolfach 的报告说，除了一些已知情形，一般仍然开放。Kähler 情形由 Gromov、Eyssideux、Cao–Xavier、Jost–Zuo 证明，都在成书前。（2）推广到非球面（万有覆叠可缩）流形的 Chern–Hopf–Thurston 猜想：Deng 与 Wang 2024 年的预印本对基本群有几乎忠实线性表示的复射影流形给出证明。（3）L² 上同调的途径（Singer 猜想）：Huang 与 Yu 2026 年 7 月的预印本给出一个判据，把 L² 调和形式的消失化为它是否 L¹ 可积；OpenAI 2026 年 9 月的预印本声称证明了四维非球面流形的 Singer 猜想，而四维的霍普夫猜想本来就已知。（4）2026 年 12 月的几份新预印本：Peng 声称造出七维闭非球面 PL 流形，推翻一般的 Singer 猜想，并由此得到 14 维及以上偶数维的反例；定理只说流形是非球面的 PL 流形，没有说它带非正曲率的黎曼度量，也没有给出霍普夫猜想的反例。Choi 声称证明了 Gal 猜想，由此得到旗状 F_2 同调球面的 Charney–Davis 猜想（霍普夫猜想在一类非正曲率分片欧氏空间上的组合版本）。两份都才贴出不到两周。",
+  "evidence": [
+    {
+      "url": "https://publications.mfo.de/bitstream/handle/mfo/4471/OWR_2026_15.pdf?isAllowed=y&sequence=1",
+      "title": "Arapura: Euler characteristics of nonpositively curved varieties，载 Oberwolfach Report 15/2026",
+      "year": 2026,
+      "quote": "Various other cases are known, but it is still open in general.",
+      "supports": "上一句正是对 2d 维紧黎曼流形、负（非正）截面曲率下 (−1)^d χ(X) > 0（≥ 0）的陈述；2026 年仍称一般情形开放。"
+    },
+    {
+      "url": "https://publications.mfo.de/bitstream/handle/mfo/4471/OWR_2026_15.pdf?isAllowed=y&sequence=1",
+      "title": "Arapura（同上）",
+      "year": 2026,
+      "quote": "it does hold when X is compact Kähler by work of Gromov [4] and extensions of his results by Eyssideux, Cao-Xavier, and Jost-Zuo.",
+      "supports": "紧 Kähler 情形已证（成书前的结果，原文已述）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.13917",
+      "title": "Huang, Yu: L^1-Integrability of L^2-Harmonic Forms and the Hopf Conjecture (arXiv:2607.13917，2026-07)",
+      "year": 2026,
+      "quote": "This conjecture has since become a central problem in global differential geome",
+      "supports": "2026 年仍把包含负曲率与非正曲率两条的 Hopf 猜想当作未决猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.13917",
+      "title": "Huang, Yu（同上，摘要）",
+      "year": 2026,
+      "quote": "We then prove that any $L^{2}$-harmonic form which is also $L^{1}$-integrable must vanish identically.",
+      "supports": "L² 途径上的判据性进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.12012",
+      "title": "Deng, Wang: Linear Chern-Hopf-Thurston conjecture (arXiv:2405.12012)",
+      "year": 2024,
+      "quote": "We prove this conjecture when $X$ is a complex projective manifold whose fundamental group admits an almost faithful linear representation over any field.",
+      "supports": "非球面推广在复射影、线性基本群情形的证明（预印本）。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "title": "OpenAI: math 仓库稿件目录（第 315 条）",
+      "year": 2026,
+      "quote": "**315. The four-dimensional Singer conjecture.**",
+      "supports": "公司仓库公布的稿件，声称证明四维 Singer 猜想；不涉及六维以上的霍普夫猜想。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.02336v1",
+      "title": "Peng: A seven-dimensional counterexample to the Singer conjecture (hexagon:2612.02336v1，2026-12-15)",
+      "year": 2026,
+      "quote": "In particular there are counterexamples in\nevery odd dimension at least seven and every even dimension at least fourteen.",
+      "supports": "声称推翻一般非球面流形的 Singer 猜想（预印本，刚贴出）；对象是 PL 流形，不是非正曲率黎曼流形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.19833",
+      "title": "Choi: Singer vanishing and Gal's conjecture (arXiv:2612.19833，2026-12-12)",
+      "year": 2026,
+      "quote": "we prove Gal's conjecture by showing that every flag $\\F_2$-homology sphere has nonnegative $γ$-numbers.",
+      "supports": "声称证明 Gal 猜想（预印本，刚贴出）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.19833",
+      "title": "Choi（同上，全文）",
+      "year": 2026,
+      "quote": "It also implies the Charney–Davis conjecture",
+      "supports": "由 Gal 猜想推出旗状 F_2 同调球面的 Charney–Davis 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.11980",
+      "title": "Guo, Fang, Lu: A Metric with Positive Sectional Curvature on S^3×S^3 (arXiv:2609.11980)",
+      "year": 2026,
+      "quote": "our result disproves the positive-curvature case of Hopf's sign conjecture.",
+      "supports": "2026 年的反例针对正曲率一支，不是原文讲的非正曲率一支。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Hopf conjecture（条目「Hopf conjectures」）；List of mathematical discoveries made with artificial intelligence",
+    "lit.py arxiv: Hopf conjecture Euler characteristic；Singer conjecture；Singer conjecture L2 Betti；Chern-Hopf conjecture；Euler characteristic nonpositive curvature；Dodziuk-Singer conjecture；negatively curved manifolds Euler characteristic sign；Charney-Davis conjecture（均按日期排序）",
+    "tinyfish（2024-01-01 之后）: Hopf conjecture Euler characteristic nonpositive sectional curvature sign proof dimension 6 OR aspherical 2026",
+    "tinyfish（research_paper，2023 年起）: Hopf–Chern conjecture sign of Euler characteristic nonpositively curved manifold Singer conjecture counterexample OR proof",
+    "tinyfish（2026-06-01 之后）: Singer conjecture L^2-Betti closed aspherical manifold 2026 proof OR counterexample Hopf negative curvature",
+    "tinyfish（限定 hexagonmath.org）: Hopf sign conjecture nonpositive curvature Euler characteristic Singer conjecture",
+    "lit.py fetch: Oberwolfach Report 15/2026；arXiv 2607.13917、2612.19833、2609.11980 全文；hexagonmath.org 2612.02336v1；New York J. Math. 32-58；openai/math 的 CONTENTS.md（按 Hopf、Singer、Euler、aspherical 查）"
+  ],
+  "notes": "原文只有一个未决命题：不等式 (1) 及负曲率时的严格不等式，所以不拆子问题。「如果我们能在截面曲率的条件下证明除了中间的 L² 同调群其余都为零……也就得到了 Hopf 猜想的证明」是条件句，讲的是 Dodziuk–Singer 建议的途径，属于同一问题的一步，不另立。名字相近的问题要分清：正截面曲率蕴含正欧拉示性数的那一支，2026 年 9 月起有多份预印本给出反例（S^3×S^3 等），原文没有提这一支；Singer 猜想和 Chern–Hopf–Thurston 猜想讲的是更广的非球面流形。12 月的 Peng 和 Choi 两份稿件都才贴出不到两周，没有核对证明，只写进进展；Peng 的定理只说流形是 PL、非球面的，没有提非正曲率度量；它是否带这种度量我没有查到，不能断定没有。Arapura 的报告末句用的是 Oberwolfach 报告（非逐篇评审），但出自该方向的学者。维基百科条目写「六维及以上仍开放」，但该条目对正曲率一支还没有写入 2026 年的反例，时效存疑，未作证据。OpenAI 的四维 Singer 稿件来源是公司自己的仓库，不是评审论文，仓库目录只读了摘要；它不改变本条判定。"
+}

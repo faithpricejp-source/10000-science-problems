@@ -1,0 +1,125 @@
+{
+  "id": "math-187",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "把一块四周绝热的物体加热后放着，热量慢慢摊匀，过很久以后，最热的那个点会不会总是跑到边界上？「最热点猜测」说会。成书前已知带洞的平面区域可以不成立，原文留下两个公开问题：凸的区域（没有凹陷）是否都成立，平面上没有洞的区域是否都成立。第一个问题已有否定答案：de Dios Pont 2024 年构造出维数足够高的凸区域，最热点留在内部，后来的评审论文把它当作已知事实引用。第二个问题 2026 年下半年有了肯定的声称：边界光滑的情形由 OpenAI 9 月的稿件给出证明，并通过计算机检查；原文所说的边界可以有角的一般情形，证明是 11 月下旬才贴出的几份预印本，还没有评审，这里暂不算解决。所以整篇记为「部分解决」。",
+  "subproblems": [
+    {
+      "name": "问题 (i)：Kawohl 猜测（凸区域）",
+      "statement": "对每个 d≥2 和 R^d 中每一个有界凸区域，(HS1) 成立：相应于第二 Neumann 特征值（首个正特征值）的任何非平凡特征函数，在区域内部的值严格介于它在边界上的下确界和上确界之间。",
+      "posed": "(i) Kawohl 猜测:对  $d \\geqslant 2$  的  $R^{d}$  中每一个有界凸区域 (HS1) 成立.",
+      "status": "solved",
+      "progress": "否定解决。de Dios Pont（2024 年 12 月，arXiv:2412.06344）构造一列光滑、中心对称、特征值单重的凸区域，维数足够大时最大值只在内部取到，所以三种版本 (HS1)–(HS3) 都不成立。Rohleder 的评审论文（Complex Anal. Oper. Theory，2026 年）和 Kennedy–Rohleder（Trans. AMS Ser. B，2026 年）都把它当作已知结果引用。反例只在维数足够高时有；平面凸区域的情形归入问题 (ii)，三维等低维凸区域没有查到定论。"
+    },
+    {
+      "name": "问题 (ii)：单连通平面区域",
+      "statement": "对每一个单连通的有界平面区域（原文开头假定边界为 Lipschitz 型），最热点猜测是否都成立。",
+      "posed": "(ii) 对每一个单连通的有界平面区域最热点猜测是否都成立？",
+      "status": "unsolved",
+      "progress": "按严格口径仍未闭合，但已有肯定的声称，而且是最强的 (HS1)，不要求特征值单重。光滑边界：OpenAI 的预印本（2026 年 9 月 24 日）证明特征函数在内部没有临界点，附 Lean 形式化，第三方重查记录为通过；Bañuelos 11 月写出这个证明的详细讲解。Lipschitz 边界（原文的设定）：Li（11 月 22 日）、邓海云、蒋旭勇、杨孝平、邹俊（11 月 28 日，不依赖 OpenAI 的定理）、Bañuelos（11 月 30 日，用到光滑情形）三份预印本各自声称证明，贴出不到五周，没有评审，也没有形式化。形式化的定理比原文多了「边界光滑」这个条件，所以不计作解决了原文的命题。"
+    }
+  ],
+  "frontier": "（1）凸区域：高维已有反例（2024 年），已被评审论文当既成事实引用；反例从哪一维开始出现没有查到，三维凸区域没有查到定论。2026 年 10 月 Atar 和 Burdzy 给出三维星形区域的反例（预印本，不是凸的）。（2）平面单连通区域：OpenAI 2026 年 9 月 24 日的预印本处理光滑边界，形式化的主定理就是这一命题，第三方 mathvet 10 月 8 日的重查记录为通过；Bañuelos 11 月写出详细讲解并推广到 Lipschitz 边界；邓海云等 11 月给出独立于 OpenAI 定理的证明，作者声明核对过全文并负责；Li 11 月推广到 Hölder 区域。还缺：Lipschitz 情形的形式化、期刊评审或专家综述的确认。若 Lipschitz 情形的证明经评审发表并被别人当定理引用，(ii) 和整篇都应改成 solved；若只是经过一段时间无人提出异议、或补上了形式化，(ii) 和整篇可改成 claimed。（3）更早的进展：Judge 和 Mondal 证明了三角形情形（Ann. of Math. 2020 年，2022 年更正）。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2412.06344",
+      "title": "de Dios Pont: Convex sets can have interior hot spots (arXiv:2412.06344v1)",
+      "year": 2024,
+      "quote": "This disproves the Hot spots conjecture for convex sets in sufficiently large dimensions, including the natural variations [BB99, Conjectures (HS1)-(HS3)]",
+      "supports": "问题 (i) 的否定解决，写明三种版本都不成立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.22184",
+      "title": "Rohleder: A note on hot-spots free subregions of convex domains (Complex Anal. Oper. Theory, 2026；引自 arXiv:2506.22184v2)",
+      "year": 2026,
+      "quote": "This conjecture is by now known to fail for certain multiply connected domains in R2 [3, 4] as well as for convex domains in high dimensions [5].",
+      "supports": "作者以外的评审论文把反例当作已知事实引用（文献 [5] 即 de Dios Pont）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.00816",
+      "title": "Kennedy, Rohleder: On the hot spots conjecture in higher dimensions (Trans. AMS Ser. B, 2026；引自 arXiv:2410.00816v2)",
+      "year": 2025,
+      "quote": "even on convex domains the conjecture can be false in high dimen-",
+      "supports": "另一篇评审论文引用同一反例（文献 [11] 即 de Dios Pont）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.38451",
+      "title": "Deng, Jiang, Yang, Zou: Strict hot spots of second Neumann eigenfunctions on simply connected Lipschitz domains in two-dimensional space forms (arXiv:2611.38451)",
+      "year": 2026,
+      "quote": "Our proof works directly on Ω, independently of OpenAI’s smooth-domain theorem, and does not use any approximation by smooth domains.",
+      "supports": "问题 (ii) 的独立证明，覆盖有界单连通 Lipschitz 平面区域。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.38451",
+      "title": "Deng 等（同上，AI 使用声明）",
+      "year": 2026,
+      "quote": "The authors have reviewed all AI-assisted content and take full responsibility for the mathematical results and the final manuscript.",
+      "supports": "具名作者声明核对过全文并负责。"
+    },
+    {
+      "url": "https://math.purdue.edu/~banuelos/Papers/HotSotExpo-2Nov23",
+      "title": "Bañuelos: An Exposition of OpenAI's Planar Hot Spots Theorem（作者主页稿，2026 年 11 月；即 arXiv:2611.41068）",
+      "year": 2026,
+      "quote": "No simplicity assumption is imposed on",
+      "supports": "领域专家写出光滑情形的完整证明；定理 1.1 给出 (HS1)，不要求特征值单重。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41035",
+      "title": "Bañuelos: Hot Spots on Simply Connected Lipschitz Domains (arXiv:2611.41035)",
+      "year": 2026,
+      "quote": "we prove strict boundary attainment of the extrema of every first positive Neumann eigenfunction on a bounded simply connected planar Lipschitz domain.",
+      "supports": "由光滑情形推广到 Lipschitz 边界。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/docs/369.md",
+      "title": "openai/math：lean/docs/369.md（形式化范围说明，抓取时无日期）",
+      "year": 2026,
+      "quote": "every nonzero eigenfunction in the first positive Neumann eigenspace has nonvanishing gradient throughout the interior.",
+      "supports": "形式化覆盖有界光滑单连通平面区域，允许重特征值。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/ComparatorChallenges/HotSpots.lean",
+      "title": "openai/math：ComparatorChallenges/HotSpots.lean（主定理陈述）",
+      "year": 2026,
+      "quote": "theorem main_theorem (Ω : Set Plane) (hΩ : AdmissibleDomain Ω)",
+      "supports": "主定理陈述：区域、弱导数、Rayleigh 商和特征空间都从 Mathlib 的基本对象写出，没有额外假设。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mathvet/mathvet/main/reviews/openai-math/challenge-status.csv",
+      "title": "mathvet：对 openai/math 形式化的重查记录（2026 年 10 月 8 日）",
+      "year": 2026,
+      "quote": "HotSpots,369,full,Strict hot spots and absence of interior critical points,OAI.StrictHotSpots.main_theorem,OAI.Analysis.HotSpots.Main,29338,,comparator-sandboxed-pass",
+      "supports": "第三方重跑比对程序，记录为通过。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.19908",
+      "title": "Atar, Burdzy: A starlike 3-dimensional counterexample to the hot spots conjecture (arXiv:2610.19908)",
+      "year": 2026,
+      "quote": "We construct a bounded Lipschitz domain in $\\mathbb{R}^3$ that is starlike about the origin and whose first positive Neumann eigenvalue is simple.",
+      "supports": "三维星形区域反例（里程碑）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.29324",
+      "title": "Li: Strict hot spots and absence of interior critical points on simply connected planar Hölder domains (arXiv:2611.29324)",
+      "year": 2026,
+      "quote": "This includes Lipschitz domains and polygons with reentrant corners.",
+      "supports": "推广到 Hölder 区域的另一份预印本。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.22184",
+      "title": "Rohleder（同上）",
+      "year": 2026,
+      "quote": "the conjecture has been proven for certain classes of planar domains such that domains with symmetries [7], longish domains [1, 2, 10, 15] and triangles [8, 9].",
+      "supports": "更早的平面进展；三角形情形即 Judge–Mondal（Ann. of Math. 2020 年，2022 年更正）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期，30 条）：hot spots conjecture；--id 2610.32920,2611.29324,2611.38451,2612.20931,2610.18546",
+    "lit.py wiki：Hot spots conjecture（没有对应条目，返回了无关条目）",
+    "tinyfish 5 次：凸区域反例与发表情况（2024 年起）；单连通平面区域 2025–2026 年进展；Bañuelos 的 Lipschitz 推广；反例被评审论文引用情况（0 条）；2010 年以前的凸区域反例或证明（查基线，只见猜测与部分结果）",
+    "lit.py fetch：arXiv 2412.06344、2410.00816、2506.22184、2405.19508、2611.38451、2610.32920、2610.12622、2607.17882、2611.41035、2611.41068；Bañuelos 主页讲解稿；openai/math 的说明页与 HotSpots.lean；缓存中的 mathvet 记录"
+  ],
+  "notes": "原文说「还没做到」的有两处，就是问题 (i) 和 (ii)，各立一条。「对三维及更高维情形所知甚少」是研究动机，不单列。(HS3) 对一般区域不成立是成书前（1999、2005 年）的结果。\n问题 (i) 记 solved 走的是「评审论文当既成结果引用」这条路：反例本身没有查到期刊版，引用它的两篇论文读的都是 arXiv 版，期刊信息来自检索结果；AMS 的期刊版 PDF 被拦，阅读接口额度用完，没读到。成书前没有查到反例或证明。最容易被反对的一点：反例只在维数很高时有，若把 Kawohl 猜测拆成每个维数各一个问题，低维仍未定；原文的陈述是「对 d≥2 每一个有界凸区域」，有一个反例就被否定。\n整篇的部分解决只靠问题 (i) 一条撑着：它是原文明列的「两个公开问题」中的第一个，不是里程碑或背景。\n问题 (ii) 取严的一档，记 unsolved。理由：门槛 (b) 的形式化只覆盖光滑边界，而原文开头假定的是 Lipschitz 边界，属于定理比原文多加了条件；覆盖 Lipschitz 边界的三份都是最近几周的纯文字预印本，按规程不记 claimed。另一种读法：若认为邓海云等四人声明核对过全文、又与光滑情形的形式化互相印证，已够门槛 (a)，或把原文的「有界平面区域」读成光滑区域，则 (ii) 是 claimed，整篇也是 claimed。\n形式化的主定理陈述已读：没有自造谓词或额外前提，区域为非空有界开集、单连通、边界光滑，结论同时给出无内部临界点和严格边界极值。陈述文件里的 sorry 是比对程序的占位，证明在另一文件里，核查者没有自己编译，也没有读证明文件，依据的是 mathvet 的记录（约 2.9 万行、comparator-sandboxed-pass）。Li 的稿件只读了摘要。Bañuelos 10 月的第一篇和 Burdzy 的短文都写明只把光滑情形当作外部输入、没有评估它；Bañuelos 11 月的稿件才逐步写出证明，并声明用了 ChatGPT 协助。\n利益关系：核查者是 Claude；OpenAI 一方的来源是公司公布的预印本和代码仓库，不是评审论文；Bañuelos 致谢中提到曾用 Claude 审阅讲解稿。\n原文把首个正特征值记作 μ2（μ1=0），文献里有的记作 μ1 或 λ1，指同一个。"
+}

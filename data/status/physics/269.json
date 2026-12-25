@@ -1,0 +1,133 @@
+{
+  "id": "physics-269",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文讲量子场论的几件基本的事：怎样深刻理解计算里冒出的无穷大，怎样建立自洽的量子引力理论，超弦理论能不能成功。末段把它们列为「重要方向」；其中量子引力理论原文明说「还完全没有建立」。到 2026 年仍没有完整、自洽、被公认的量子引力理论；几条路线（弦论、渐近安全、圈量子引力等）各有推进，2024 年各路线学者的联合综述说，大家不但对底层理论意见不一，连这个理论应当回答哪些问题也没有共识。",
+  "subproblems": [
+    {
+      "name": "发展自洽的量子引力理论（含超弦理论能否成功）",
+      "statement": "原文：到目前为止，引力的量子理论还完全没有建立；超弦理论被认为是最有希望的候选者，但要取得成功还有许多重大的困难和细节；发展自洽的量子引力理论将是重要方向。",
+      "posed": "到目前为止,引力的量子理论还完全没有建立。",
+      "status": "unsolved",
+      "progress": "仍没有建立。弦论：微扰论的基础更扎实，但仍缺少公认的非微扰定义。渐近安全：领域内 2026 年的综述称，四维欧氏纯引力的不动点已稳固确立，加入物质场和洛伦兹号差的工作在推进，但系统误差仍大，这是该路线一方的评价。微扰超引力：N=8 超引力五圈计算（2018 年）给出首次出现紫外发散的临界维数是 24/5。"
+    },
+    {
+      "name": "深刻理解量子场论中出现的无穷大，探讨物质的基本组元",
+      "statement": "原文末段并列的另外两个方向：深刻理解量子场论中出现的无穷大，深入探讨物质的基本组元。原文没有说做到什么算理解了。",
+      "posed": "深刻理解量子场论中出现的无穷大，深入探讨物质的基本组元，发展自洽的量子引力理论，将是量子场论研究的重要方向",
+      "status": "open_direction",
+      "progress": "原文自己已写明紫外发散在实用上由正规化、重正化和有效场论处理。成书后作者把自己成书前提出的「圈正规化」方法做了系统总结（2013 年），称它不改动原来的理论、保持规范对称性；这是作者一方的方法论文，没有查到领域综述把它当作对无穷大问题的最终回答。"
+    }
+  ],
+  "frontier": "（1）总体：2024 年底汇集各路线学者讨论的综述《Visions in Quantum Gravity》（2025 年发表）记录：对底层理论、对理论应当回答的问题都没有共识，度规是不是基本量也没有共识。（2）弦论：同一综述里有学者写明，仍缺少确立的非微扰定义。（3）渐近安全：2026 年综述称四维欧氏纯引力的不动点已稳固确立，洛伦兹号差的缺口正在补上；同一综述承认截断带来的系统误差仍然很大。（4）微扰有限性：2018 年算出 N=8 超引力五圈的临界维数为 24/5，没有看到额外的紫外抵消。（5）有限性与正规化：原文作者 2013 年总结了自己的圈正规化方法。（6）数学基础：2026 年 10 月 OpenAI 公布一份 AI 生成的证明，声称构造出四维纯杨-米尔斯理论；受托的审查组确认了它的 Lean 形式化，尚未见期刊评审。它不含引力，质量间隙也没有证明。",
+  "evidence": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2412.08696",
+      "title": "Buoninfante, Knorr, Kumar, Platania, Anselmi et al.: Visions in Quantum Gravity (SciPost Phys. Comm. Rep. 11, 2025；读的是 arXiv:2412.08696 的 ar5iv 版)",
+      "year": 2024,
+      "quote": "not only disagree on the underlying theory, but also on the questions that such a theory is supposed to answer",
+      "supports": "各路线研究者对底层理论和理论应回答的问题都没有共识。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2412.08696",
+      "title": "Buoninfante, Knorr, Kumar, Platania, Anselmi et al.: Visions in Quantum Gravity (SciPost Phys. Comm. Rep. 11, 2025；读的是 arXiv:2412.08696 的 ar5iv 版)",
+      "year": 2024,
+      "quote": "no consensus emerged from the panel discussion on whether the spacetime metric should be fundamental or not",
+      "supports": "连时空度规是不是基本量也没有共识。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2412.08696",
+      "title": "Buoninfante, Knorr, Kumar, Platania, Anselmi et al.: Visions in Quantum Gravity (SciPost Phys. Comm. Rep. 11, 2025；读的是 arXiv:2412.08696 的 ar5iv 版)",
+      "year": 2024,
+      "quote": "we are still missing a well-established non-perturbative definition of",
+      "supports": "综述中一位学者的个人评述：弦论仍缺少确立的非微扰定义（引文截在 ar5iv 的缩写提示「ST」之前，下文宾语是弦论）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.19421",
+      "title": "Sen, Zwiebach: String Field Theory: A Review (arXiv:2405.19421v2)",
+      "year": 2024,
+      "quote": "Finally, string field theory puts the claim of perturbative ultraviolet finiteness of string theory in a solid footing.",
+      "supports": "弦论微扰论的紫外有限性有了更扎实的基础（该领域作者自己的评价）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantum_gravity",
+      "title": "Wikipedia: Quantum gravity",
+      "year": 2026,
+      "quote": "Currently, there is still no complete and consistent quantum theory of gravity, and the candidate models still need to overcome major formal and conceptual problems.",
+      "supports": "至今没有完整、自洽的量子引力理论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.21522",
+      "title": "Eichhorn: Asymptotically safe quantum gravity and its phenomenology -- a review (arXiv:2606.21522)",
+      "year": 2026,
+      "quote": "compelling evidence for quantum scale symmetry exists in four-dimensional, Euclidean, pure gravity, establishing the Reuter fixed point robustly",
+      "supports": "渐近安全路线的进展（该路线一方的评价）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.21522",
+      "title": "Eichhorn: Asymptotically safe quantum gravity and its phenomenology -- a review (arXiv:2606.21522)",
+      "year": 2026,
+      "quote": "the final gap to a realistic description of quantum gravity is being closed, because Lorentzian spacetime signature can now be accounted for",
+      "supports": "洛伦兹号差的问题正在处理，用的是进行时，不是已完成。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2606.21522",
+      "title": "Eichhorn: Asymptotically safe quantum gravity and its phenomenology -- a review（ar5iv 版）",
+      "year": 2026,
+      "quote": "The results indicate that systematic uncertainties are still large",
+      "supports": "截断带来的系统误差仍大。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.09311",
+      "title": "Bern, Carrasco, Chen, Edison, Johansson et al.: Ultraviolet Properties of N = 8 Supergravity at Five Loops (Phys. Rev. D 98, 086021)",
+      "year": 2018,
+      "quote": "We find that the five-loop critical dimension where ultraviolet divergences first occur is $D_c=24/5$",
+      "supports": "N=8 超引力五圈的紫外行为。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.09311",
+      "title": "Bern, Carrasco, Chen, Edison, Johansson et al.: Ultraviolet Properties of N = 8 Supergravity at Five Loops (Phys. Rev. D 98, 086021)",
+      "year": 2018,
+      "quote": "excluding any additional ultraviolet cancellations at this loop-order",
+      "supports": "五圈没有额外的紫外抵消。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.1403",
+      "title": "Wu Yue-Liang: Quantum Structure of Field Theory and Standard Model Based on Infinity-free Loop Regularization/Renormalization",
+      "year": 2013,
+      "quote": "The LORE method is achieved without modifying original theory and leads the divergent Feynman loop integrals well-defined to maintain the divergence structure and meanwhile preserve basic symmetries of original theory.",
+      "supports": "原文作者对自己方法的总结（一方之言）。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Yang-MillsExistenceandMassGapProblem.html",
+      "title": "MathWorld: Yang-Mills Existence and Mass Gap Problem",
+      "year": 2026,
+      "quote": "It reported that the construction gives a quantum field theory satisfying the Wightman axioms as a scaling limit of four-dimensional Wilson lattice gauge theory for any compact simple gauge group",
+      "supports": "审查组对 OpenAI 构造（四维纯杨-米尔斯理论的存在性）的评估结论（MathWorld 转述）。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Yang-MillsExistenceandMassGapProblem.html",
+      "title": "MathWorld: Yang-Mills Existence and Mass Gap Problem",
+      "year": 2026,
+      "quote": "It leaves open whether the resulting theory has a positive mass gap and whether the infinite-volume limit is unique.",
+      "supports": "质量间隙和无穷体积极限的唯一性仍没有解决。"
+    },
+    {
+      "url": "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+      "title": "Douglas, Gross, Jaffe, Klebanov, Nekrasov: Proof by OpenAI of the existence of Quantum Yang-Mills Theory, 4th Statement by the Shepherding Committee (2026-11-25)",
+      "year": 2026,
+      "quote": "we had to formulate stronger tests of our own, which the submission passed",
+      "supports": "审查组自己的话：原形式化命题偏弱，他们另立更强的检验，提交的证明通过了。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Quantum gravity；wiki --lang zh: 量子引力；wiki: Superstring theory",
+    "lit.py arxiv --sort date: quantum gravity review ultraviolet；asymptotic safety quantum gravity status；loop regularization quantum field theory infinity free；perturbative quantum gravity supergravity ultraviolet five loops（查 2024–2026 年的进展）",
+    "tinyfish（research_paper，2024 年起）: quantum gravity remains open problem review 2025 status of approaches string theory loop quantum gravity asymptotic safety no complete theory",
+    "lit.py fetch: ar5iv 2412.08696、2606.21522；arxiv --id 1804.09311",
+    "tinyfish 与 lit.py fetch: 杨-米尔斯存在性证明（2026 年）的审查组声明与 MathWorld 条目（与 physics-270 同一次检索）"
+  ],
+  "notes": "主会话回收时的改动（2026-12-25，看二审之前）：量子引力一条由开放方向改未解决，整篇由 direction / open_direction 改 question / unsolved。理由是同卷一致：physics-010、069、215 里同一句式（引力的量子理论没有建立）都记未解决，对象具体；起草的子代理在 notes 里也写了这另一种读法。两种读法都是没有解决，只差归类。拿不准的一处：「引力的量子理论还完全没有建立」是原文明说没做到的事，另一种读法是把它单列为 unsolved、整篇记 question/unsolved。这里记 open_direction，因为原文没有给对象、范围或判据，末段把它和「理解无穷大」「探讨基本组元」一起称作「重要方向」，按规程「定不出哪一天算做完」处理（先例 physics-085、103、107）。两种读法都是没有解决，只差归类。弦论微扰各阶有限性是 physics-069 的专题，这里不重复判，「微扰论的基础更扎实」引自弦场论综述（arXiv:2405.19421）。「维数正规化仍然有其局限性」是背景，没有说要解决什么，不单列；「极早期宇宙量子效应与引力效应都显著」是动机，不单列。作者参考文献 [5] 的圈正规化是 2003–2004 年的成书前工作，2013 年的总结是作者一方的论文，不算独立确认。杨-米尔斯存在性证明与「理解无穷大」的关系（去掉截断后理论仍存在）是核查者的推断，来源没有这样说。杨-米尔斯存在性证明的确认情况照实记：证明由 OpenAI 的模型生成，2026 年 10 月 26 日公布；审查组由格罗斯应 OpenAI 之请组建（维基写作「independent team」，《科学美国人》写作由该公司指定的专家），评估只针对 Lean 提交，没有用文字稿（MathWorld 转述）；审查组第四次声明说，原来的形式化命题偏弱，他们另立更强的检验后通过，并说前人工作没有得到恰当署名，其余材料未经评估就放出；没有查到期刊评审发表。归类的反例也记下：physics-010、069、215 都有「还没有某某理论（表叙）」的句式，记的是 unsolved；照那几篇，本篇第一条会是 unsolved，整篇 question/unsolved。"
+}

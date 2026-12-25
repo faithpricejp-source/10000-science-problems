@@ -1,0 +1,139 @@
+{
+  "id": "physics-113",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "原文问的是：流感病毒（以 H3N2 为代表）抗原变化很快，为什么每个季节里共存的毒株却很少分化，亲缘树总是一条主干加短命分支。成书后至少又提出了几种能在模拟里重现这种树形的机制：抗原演化被人群免疫「引导」成近似一条直线、有害突变的负担、抗原表位有限加上较强的竞争、长程交叉免疫下的行波理论。它们各自都能给出相似的树形，却没有哪一种被公认为就是答案；原文特别提到的「感染任一毒株后短暂的、超越毒株种类的免疫力」，也还没有在人群里得到清楚一致的独立证实。",
+  "subproblems": [
+    {
+      "name": "为什么流感病毒趋异很快、分化却很小",
+      "statement": "简单模型只会给出「病毒灭绝」或「不断分化成许多免疫上独立的种类」两种结局，而真实的 H3N2 长期保持单一主干。是什么机制让它既不灭绝也不分化？",
+      "posed": "因此我们面临的困惑是:为什么流感病毒趋异很快,但却分化很小?",
+      "status": "unsolved",
+      "progress": "解释变多了，没有收敛成一个公认答案。2012 年 Bedford 等人的二维抗原空间模型不用短暂免疫也能得到单一主干，说法是病毒身后留下的人群免疫把演化「引导」到一条线上；2013 年 Zinder 等人把「新变异供应不足」和「毒株间竞争」放进同一框架，结论是突变受限加强免疫选择最容易重现 H3N2；2015 年 Koelle 与 Rasmussen 认为有害突变负担也起作用；2019 年 Yan、Neher、Shraiman 用行波理论画出灭绝、单一谱系、分裂三种结局的相图，指出单一谱系本来就只是暂时状态，并说只有一次分裂（乙型流感）可看，不宜指望直接解释谁分裂谁不分裂。这些都是模型层面的解释，彼此的假设不同。"
+    },
+    {
+      "name": "短暂的、超越毒株种类的免疫力是否真的存在",
+      "statement": "Ferguson 等人（2003）和 Tria 等人（2005）的解释依赖一种假设：感染任何一种流感毒株后，短期内对所有毒株都有抵抗力。这个现象能否被独立证实？",
+      "posed": "然而,这个对于疫苗接种策略能带来重大影响的超越病毒种类的免疫力现象目前还没有被独立地证实。",
+      "status": "unsolved",
+      "progress": "体外和动物实验里，先感染一个亚型能部分保护不受另一亚型感染。人群方面，2022 年 Gatti 等人用 2009–2013 年的全球序列推断 H1N1 与 H3N2 的传播强度此起彼伏，认为与短暂交叉免疫相符，但那是由系统发育间接推断的，题目用的是「可能」；同一篇文章也说，此前的观察性研究没有给出清楚的规律。没有查到把它当既成事实的综述。"
+    },
+    {
+      "name": "表位可变位点少、共感染引起的基因横向交换对进化动力学有什么影响",
+      "statement": "抗原决定基上可供逃逸的位点很少，季节流行中共感染和基因重配又很频繁。这两件事对流感进化动力学意味着什么？",
+      "posed": "这些发现对于流感病毒的进化动力学问题研究的可能影响目前还不清楚。",
+      "status": "open_direction",
+      "progress": "可变位点少这一条被放进了模型：2013 年 Zinder 等人的结论是，H3N2 的形态最容易在「突变受限、又在若干多样性有限的表位区受强免疫选择」时出现。亚型内的基因重配是否给病毒带来适合度好处、好处多大，2023 年的综述仍说不清楚。原文没有给出完成判据，所以记为方向。"
+    }
+  ],
+  "frontier": "（1）能重现「一条主干、短命分支」的机制现在至少有四类：免疫引导的线性抗原演化（2012）、突变受限加表位有限（2013）、有害突变负担（2015）、长程交叉免疫下的行波态（2019）。（2）理论上的认识有变化：单一谱系是有限寿命的状态，能维持多久取决于抗原多样性与交叉免疫范围之比，灭绝和分裂都会发生。（3）2024 年 Barrat-Charlaix 与 Neher 指出，标准行波图像与 H3N2 高频变异近乎中性的涨落不符，提出人群免疫不均一、变异优势会「过期」的模型，说明基本图像仍在修改。（4）宿主体内的研究表明，抗原新变异很少在个体内被选出来，2020 年 Morris 等人用抗体反应晚于病毒增殖来解释。（5）缺的是能区分这些机制的数据，以及对短暂广谱免疫在人群中的直接测量。",
+  "evidence": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373370/",
+      "title": "Bedford, Rambaut, Pascual: Canalization of the evolutionary trajectory of the human influenza virus (BMC Biology 10, 38)",
+      "year": 2012,
+      "quote": "H3N2 influenza shows rapid evolution, but low standing genetic diversity. This observation has remained puzzling from an epidemiological standpoint.",
+      "supports": "2012 年仍把原文所说的困惑列为未解之谜。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373370/",
+      "title": "Bedford, Rambaut, Pascual: Canalization of the evolutionary trajectory of the human influenza virus (BMC Biology 10, 38)",
+      "year": 2012,
+      "quote": "It remains a central question as to the extent that short-lived strain-transcending immunity is responsible for influenza's limited diversity and spindly genealogical tree",
+      "supports": "短暂的超毒株免疫起多大作用，2012 年仍是中心问题。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3373370/",
+      "title": "Bedford, Rambaut, Pascual: Canalization of the evolutionary trajectory of the human influenza virus (BMC Biology 10, 38)",
+      "year": 2012,
+      "quote": "The result is a canalized evolutionary trajectory lacking antigenic diversification.",
+      "supports": "Bedford 等人的解释：免疫选择把演化引导到一条线上，因而不分化。"
+    },
+    {
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1003104",
+      "title": "Zinder, Bedford, Gupta, Pascual: The Roles of Competition and Mutation in Shaping Antigenic and Genetic Diversity in Influenza (PLoS Pathogens 9, e1003104)",
+      "year": 2013,
+      "quote": "We find that the evolutionary dynamics of the subtype H3N2 influenza is most easily generated within this framework when it is mutation limited as well as being under strong immune selection at a number of epitope regions of limited diversity.",
+      "supports": "Zinder 等人的解释：突变受限，加上在多样性有限的表位区受强免疫选择。"
+    },
+    {
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1003104",
+      "title": "Zinder, Bedford, Gupta, Pascual: The Roles of Competition and Mutation in Shaping Antigenic and Genetic Diversity in Influenza (PLoS Pathogens 9, e1003104)",
+      "year": 2013,
+      "quote": "Multiple epidemiological hypotheses have been advanced to reconcile the these observations with a process of continual antigenic divergence including short-lived strain-transcending immunity [15], [16], [19], epochal or punctuated evolution [13], [17], trait-space reduction [20] and canalized evolution [21].",
+      "supports": "多种假说并存。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26371556/",
+      "title": "Koelle, Rasmussen: The effects of a deleterious mutation load on patterns of influenza A/H3N2's antigenic evolution in humans (eLife 4, e07361)",
+      "year": 2015,
+      "quote": "Simulations of a more complex phylodynamic model further indicate that antigenic mutations act in concert with deleterious mutations to reproduce influenza's spindly hemagglutinin phylogeny, co-circulation of antigenic variants, and high annual attack rates.",
+      "supports": "有害突变负担也能重现细长的亲缘树。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1810.11918",
+      "title": "Yan, Neher, Shraiman: Phylodynamics of rapidly adapting pathogens: extinction and speciation of a Red Queen (arXiv:1810.11918)",
+      "year": 2019,
+      "quote": "Others have shown that competition between lineages and long range cross-immunity between strains can prevent diversification, effectively canalizing the population into a single lineage",
+      "supports": "2018–2019 年的理论文章仍把几种解释并列。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/1810.11918",
+      "title": "Yan, Neher, Shraiman: Phylodynamics of rapidly adapting pathogens: extinction and speciation of a Red Queen (arXiv:1810.11918)",
+      "year": 2019,
+      "quote": "evolution can not be used as a straight forward rationalization of the speciation event of Influenza B and the lack of speciation of influenza A lineages. Nor should such an explanation be expected as there is only a single observation of speciation.",
+      "supports": "作者承认不能直接解释乙型分裂而甲型不分裂。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-022-08233-w",
+      "title": "Gatti, Koenen, Zhang et al.: Cross-reactive immunity potentially drives global oscillation and opposed alternation patterns of seasonal influenza A viruses (Scientific Reports 12, 8883)",
+      "year": 2022,
+      "quote": "a shorter-lived, non-specific component has been proposed in particular to explain the limited virus genealogical diversity (single trunk) and lifespan (short-lived branches) of the vast majority of circulating dead-end virus lineages",
+      "supports": "短暂的非特异免疫至今仍是为解释树形而「提出」的成分。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-022-08233-w",
+      "title": "Gatti, Koenen, Zhang et al.: Cross-reactive immunity potentially drives global oscillation and opposed alternation patterns of seasonal influenza A viruses (Scientific Reports 12, 8883)",
+      "year": 2022,
+      "quote": "Observational studies addressing the potential role of cross-reactive immunity in global influenza seasonality has so far failed to show a clear pattern",
+      "supports": "观察性研究此前没有给出清楚的规律，即没有清楚的独立证实。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2402.07252",
+      "title": "Barrat-Charlaix, Neher: Eco-evolutionary dynamics of adapting pathogens and host immunity (arXiv:2402.07252)",
+      "year": 2024,
+      "quote": "In this setting, the natural question is that of the ultimate fate of the pathogen: will it go extinct, diversify to the point of speciation, or reach the so-called Red Queen State where new strains continuously replace old ones",
+      "supports": "2024 年仍以「灭绝、分化还是单一谱系轮替」为自然问题。"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2402.07252",
+      "title": "Barrat-Charlaix, Neher: Eco-evolutionary dynamics of adapting pathogens and host immunity (arXiv:2402.07252)",
+      "year": 2024,
+      "quote": "This model can explain the apparent contradiction between the clearly adaptive nature of antigenic evolution and the quasi-neutral dynamics of high frequency variants observed for influenza viruses.",
+      "supports": "2024 年的新模型修改了标准的行波图像。"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33174838/",
+      "title": "Morris, Petrova, Rossine et al.: Asynchrony between virus diversity and antibody selection limits influenza virus evolution (eLife 9, e62105)",
+      "year": 2020,
+      "quote": "we show that the temporal asynchrony between within-host virus exponential growth and antibody-mediated selection could limit within-host antigenic evolution.",
+      "supports": "宿主体内抗原新变异少的一种解释。"
+    },
+    {
+      "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/139845702/Co-evolution-of-immunity-and-seasonal-influenza-viruses.pdf",
+      "title": "Han, de Jong, Russell: Co-evolution of immunity and seasonal influenza viruses (Nature Reviews Microbiology 21, 805)",
+      "year": 2023,
+      "quote": "Although it is unclear whether and to what extent intra-subtypic reassortment confers fitness benefit",
+      "supports": "综述在讲亚型内重配时说是否、多大程度带来适合度好处并不清楚。"
+    }
+  ],
+  "searches": [
+    "lit.py search: influenza phylodynamics limited genetic diversity cross-immunity（OpenAlex 限流，退到 Crossref）",
+    "tinyfish 6 次（research_paper 与网页，含 2019 年起、2023–2025 年）：H3N2 有限多样性综述；超毒株短暂免疫（其中一次 0 条）；Koelle–Rasmussen 有害突变；Asynchrony between virus diversity…；异亚型短期保护队列",
+    "lit.py arxiv: influenza antigenic evolution speciation；influenza generalized immunity diversity；antigenically escaping viruses（按日期排，看 2024–2025 年）",
+    "lit.py fetch: PMC3373370、PLoS Pathog 1003104、Sci Rep 2022 8883、Nat Rev Microbiol 2023 综述、ar5iv 1810.11918 / 2402.07252 / 1906.07444 / 2411.02097"
+  ],
+  "notes": "判法：这是「为什么会这样」的解释性问题，规程要求近年专家综述写明已有公认解释才记 solved；读到的是多种模型并存、没有这样的话，所以记 unsolved。没有找到一篇近年综述直接写「这个问题仍未解决」，「没有公认解释」是我从各家并列、2024 年仍在换图像这两点推断的，因此置信度记 medium。Morris 2020 解释的是宿主体内，不等于人群尺度上的答案。没有单列的句子：「流感病毒受到强烈季节性影响的机制本身也缺少满意的解释」，是讨论瓶颈假说时顺带提到的另一个大问题；「仍没有解释这个机制是怎样能避免…两难问题」说的是中性网络假说的缺陷，属于第一条的一步。eLife 站点只返回校验页，两篇 eLife 改读 PubMed 摘要。"
+}

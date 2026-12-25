@@ -1,0 +1,94 @@
+{
+  "id": "math-110",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "「幂零元」可以想成自乘若干次就变成零的矩阵；把可以互相变换的归为一类，就得到「幂零轨道」。复数域上的分类早已完成。原文提出两件想做的事：一是给李代数的对偶空间也找一套直接适用的分类方法，好自然地描述群表示对应的几何图形；二是找一个不必逐个情形讨论的总的分类。原文没有限定对象和完成标准，所以记为研究方向。成书后进展不小：2011 年 Clarke 与 Premet 用一套不分情形的方法，同时处理了群、李代数和对偶空间在任意特征下的「幂零片」划分；Xue 补完了对偶空间幂零轨道在各种特征下的分类，但仍是逐型讨论；2021 年 Adams 与 Vogan 给出了计算表示的相伴簇的算法。",
+  "subproblems": [
+    {
+      "name": "对偶空间幂零轨道的直接分类，并自然刻画表示的相伴簇",
+      "statement": "找到一种直接适用于 g*（而不是经 g 转换）的幂零轨道分类方法，使它能自然地描述不可约表示在 g* 中对应的代数簇。",
+      "posed": "因此, 这一分类不能给出表示的代数簇的自然的刻画. 如何克服这一困难, 目前尚无很好的办法.",
+      "status": "open_direction",
+      "progress": "成书后，Clarke 与 Premet 直接在 g* 上用 Hesselink 分层定义并研究幂零片，任意特征都适用；Xue 证明了剩下几种例外情形的轨道数有限，完成了 g* 幂零轨道在各种特征下的分类。对实约化群，Adams 与 Vogan 给出算法并做成软件，能算出每个表示的相伴簇。算法不等于原文想要的「自然的刻画」，没有查到公认已经给出这种刻画的说法。"
+    },
+    {
+      "name": "不逐个情形讨论的一般性分类",
+      "statement": "是否存在一个统一的幂零轨道分类结果，不必对各型李代数分别讨论？（原文没有限定基域、特征，也没有说明是指 g、g* 还是实形式。）",
+      "posed": "其次, 目前所有的分类结果都是分情形逐个讨论的. 是否存在一个一般性的分类结果? 这也是一个极具挑战性的问题.",
+      "status": "open_direction",
+      "progress": "复数域和「好特征」的情形，成书前已有不分情形的证明（Premet 2003 年，Tsujii 2008 年又作简化）。成书后，Clarke 与 Premet 用统一的方法证明了 Lusztig 关于幂幺片的猜想，对任意特征以及 g、g* 都成立；但在坏特征下，一个幂零片可以含好几条轨道，所以它还不是轨道本身的统一分类。Premet 2024 年的预印本（2025 年发表）证明 Lusztig 定义的幂零片就是 Hesselink 层。实李代数方面有 Dietrich、Faccin、de Graaf 的算法，仍要逐个计算。"
+    }
+  ],
+  "frontier": "（1）对偶空间的划分：Lusztig 2009 年 9 月的预印本（成书后四个月）对任意代数封闭域上约化群的 g* 提出幂零簇的划分，并对 A、C、D 型得到明确结果。（2）统一处理：Clarke 与 Premet（2011 年预印本，Invent. Math. 2013）不分情形地证明了 Lusztig 关于幂幺片的猜想，并对 g 和 g* 得到同样的结果，不限特征。（3）对偶空间的轨道：Xue（J. Algebra 2014）处理 F4（特征 2）和 G2（特征 3），完成了 g* 幂零轨道在所有特征下的分类和闭包关系。（4）Premet（2024 年预印本）证明 Lusztig 定义的幂零片与 Hesselink 层一致，因而构成幂零锥的划分。（5）表示的相伴簇：Adams 与 Vogan（2021）给出实约化群 Harish-Chandra 模相伴簇的算法，已在 atlas 软件中实现。（6）实李代数：Dietrich、Faccin、de Graaf（2014 年预印本）给出分次实李代数幂零轨道的计算方法。没有查到坏特征下单条轨道的不分情形的分类，也没有查到公认的对相伴簇的「自然刻画」。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1108.5889",
+      "title": "Clarke, Premet: The Hesselink stratification of nullcones and base change（arXiv v2，2011-09-19；Invent. Math. 191, 2013）",
+      "year": 2011,
+      "quote": "We also obtain analogous results for the adjoint action of G on its Lie algebra g and the coadjoint action of G on g∗",
+      "supports": "不分情形的统一结果同时覆盖李代数和对偶空间；上文写明对特征没有限制。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1108.5889",
+      "title": "Clarke, Premet（同上）",
+      "year": 2011,
+      "quote": "More recently, a case-free proof of Pommerening’s theorem was found in [Pre03] and simplified further in [Tsu08].",
+      "supports": "成书前的基线：好特征下的 Bala-Carter 分类已有不分情形的证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1112.2399",
+      "title": "Xue: Nilpotent coadjoint orbits in small characteristic (arXiv:1112.2399; J. Algebra 397, 2014)",
+      "year": 2011,
+      "quote": "This completes the classification of nilpotent coadjoint orbits in the dual of Lie algebras of reductive algebraic groups",
+      "supports": "对偶空间幂零轨道的分类在各种特征下完成。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1112.2399",
+      "title": "Xue（同上）",
+      "year": 2011,
+      "quote": "which are in general unions of nilpotent coadjoint orbits",
+      "supports": "幂零片一般是若干条轨道的并，所以幂零片的统一划分不等于轨道的统一分类。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.21469",
+      "title": "Premet: Hesselink strata in small characteristic and Lusztig-Xue pieces (arXiv:2407.21469)",
+      "year": 2024,
+      "quote": "introduced by Lusztig coincide with the corresponding Hesselink strata",
+      "supports": "近年进展：两种划分一致，任意特征。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.11836",
+      "title": "Adams, Vogan: Associated varieties for real reductive groups (arXiv:2103.11836; Pure Appl. Math. Q. 17, 2021)",
+      "year": 2021,
+      "quote": "The algorithm is implemented in the atlas software package.",
+      "supports": "上一句：给出计算实约化群 Harish-Chandra 模相伴簇的算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1407.7850",
+      "title": "Dietrich, Faccin, de Graaf: Regular subalgebras and nilpotent orbits of real graded Lie algebras (arXiv:1407.7850)",
+      "year": 2014,
+      "quote": "We then discuss what needs to be done to obtain a classification of the nilpotent orbits from that",
+      "supports": "实李代数的情形靠算法逐个计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0909.2441",
+      "title": "Lusztig: Unipotent elements in small characteristic, IV (arXiv:0909.2441, 2009-09-13)",
+      "year": 2009,
+      "quote": "We consider the variety of nilpotent elements in the dual of the Lie algebra of a reductive algebraic group over an algebraically closed field.",
+      "supports": "成书后第一项直接针对 g* 的进展。"
+    }
+  ],
+  "searches": [
+    "tinyfish（中文）: 李代数 幂零轨道 分类 对偶空间 余伴随 幂零元（没有相关进展）",
+    "lit.py wiki 中文: 幂零轨道（没有对应条目）",
+    "lit.py arxiv: nilpotent coadjoint orbits；nilpotent orbits dual Lie algebra；nilpotent orbits classification uniform（均按日期排序）；nilpotent coadjoint orbits small characteristic；nilpotent pieces unipotent small characteristic；Hesselink stratification nullcones；Bala-Carter theorem；nilpotent orbits real semisimple classification；nilpotent orbits bad characteristic；associated varieties real reductive；Lusztig unipotent elements small characteristic IV",
+    "lit.py wiki: Nilpotent orbit",
+    "tinyfish（research_paper）: Bala-Carter classification nilpotent orbits in the dual of the Lie algebra g*",
+    "tinyfish: nilpotent coadjoint orbits classification g* Bala-Carter dual associated variety bad characteristic Lusztig Xue",
+    "tinyfish（2024-01-01 之后）: classification of nilpotent orbits reductive Lie algebra real or bad characteristic uniform case-free 2025 2026",
+    "tinyfish: Adams Vogan Associated varieties for real reductive groups"
+  ],
+  "notes": "为什么记研究方向：原文两句未决的话都定不出哪一天算做完。第一句要的是「很好的办法」和「自然的刻画」；第二句问「是否存在一个一般性的分类结果」，没有说基域、特征，也没有说是 g、g* 还是实形式。\n另一种读法：把第二句当是非问，拿 Clarke-Premet 的定理当答案，它可记部分解决，整篇随之记部分解决。这里没有取这种读法，理由有三：好特征下的不分情形证明成书前就有（Premet 2003），按字面「所有的分类结果都是分情形逐个讨论的」在成书时已不准确；Clarke-Premet 统一处理的是幂零片，坏特征下幂零片不是单条轨道；原文没有点名 Lusztig 的猜想。\n原文自己写明复数域（以及 Killing 型非退化时）g 与 g* 的幂零轨道一一对应，所以 g* 的分类在那里没有新内容，两者的差别只在坏特征才出现；原文没有提坏特征，「坏特征下才有差别」取自 Clarke-Premet 的引言。\n成书前后：Lusztig 的系列论文 II、III 在 2006、2008 年，在成书前；IV（讨论 g*）是 2009 年 9 月的预印本，在成书后。\nPremet 稿件的发表信息（Pacific J. Math. 336, 2025）取自检索结果中的期刊网址，没有打开期刊页。"
+}

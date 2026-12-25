@@ -1,0 +1,115 @@
+{
+  "id": "physics-017",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "high",
+  "summary": "原文问的是：能不能用量子计量标准取代铂铱合金千克原器。它给了判据：实验的相对不确定度至少要到 2×10⁻⁸；当时硅球法只到 10⁻⁷ 量级，瓦特天平法只有美国（4×10⁻⁸）和英国（7×10⁻⁸）发表了结果，两者还相差 3×10⁻⁷。成书后这件事做成了：2017 年加拿大 NRC 的瓦特天平（现称基布尔天平）给出小于 10⁻⁸ 的不确定度，美国 NIST-4 给出 1.3×10⁻⁸，国际阿伏伽德罗合作组的同位素富集硅球给出 1.2×10⁻⁸；2018 年 11 月第 26 届国际计量大会通过决议，自 2019 年 5 月 20 日起废止以千克原器为准的定义，改用固定普朗克常数 h 的数值来定义千克。遗留的问题是各国独立复现的千克值彼此还没有一致到各自不确定度以内，所以到 2026 年国际上仍通过一个「共识值」（不确定度 20 微克，即 2×10⁻⁸）统一量值，而不是各国直接用自己的装置。",
+  "solution": {
+    "result": "千克自 2019 年 5 月 20 日起由普朗克常数的固定数值 h = 6.626 070 15×10⁻³⁴ J·s 定义，以国际千克原器质量为准的定义被废止。支撑这一改变的实验达到了原文给的指标：基布尔（瓦特）天平测 h 的相对标准不确定度做到 NRC 小于 1×10⁻⁸、NIST-4 为 1.3×10⁻⁸；²⁸Si 富集硅球的 X 射线晶体密度法测阿伏伽德罗常数做到 1.2×10⁻⁸。",
+    "authors": "第 26 届国际计量大会（CGPM）决议 1；实验结果来自加拿大 NRC（Wood、Sanchez、Green、Liard）、美国 NIST（Haddad、Seifert、Chao、Possolo、Newell 等）和国际阿伏伽德罗合作组（Bartl、Becker、Bettin 等，PTB、NMIJ、INRIM 等）",
+    "year": 2018,
+    "method": "两条路线正是原文介绍的两种方案。（1）瓦特天平：称重和测速两步消去线圈几何与磁场积分，电压、电阻用约瑟夫森效应和量子化霍尔效应的量子标准表示，把质量和普朗克常数 h 直接联系起来。NRC 用的是从英国 NPL 买来、在加拿大重建的 Mark II 装置，七次测定合并后不确定度小于 10⁻⁸；NIST 新建的 NIST-4 用一万多次称重得到 1.3×10⁻⁸。（2）硅球法：用同位素富集到几乎只含 ²⁸Si 的单晶磨成 1 千克球，测球的体积、晶格常数、摩尔质量和表面层，数出球里的原子数，得到阿伏伽德罗常数（等价于 h），2017 年新晶体的结果为 1.2×10⁻⁸。质量与相关量咨询委员会事先定的条件是：至少三个独立实验不确定度不超过 5×10⁻⁸、至少一个优于 2×10⁻⁸，且两种方法都要有。2017 年数据满足后，CODATA 做专项平差定出 h 的数值，2018 年 CGPM 表决通过，2019 年 5 月 20 日生效。"
+  },
+  "subproblems": [
+    {
+      "name": "瓦特天平法达到 2×10⁻⁸",
+      "statement": "原文：瓦特天平法只有美国（不确定度 4×10⁻⁸）和英国（7×10⁻⁸）发表了结果，两者相差 3×10⁻⁷，互不一致；要取代千克原器，不确定度至少要到 2×10⁻⁸。",
+      "posed": "但目前只有美国和英国发表了明确的实验结果。美国实验结果的不确定度为 $4 \\times 10^{-8}$，英国实验结果的不确定度为 $7 \\times 10^{-8}$。可惜两者结果的差别竟然达到 $3 \\times 10^{-7}$，也就是说两个结果在各自宣称的不确定度范围内是不一致的。前面已经提到过，要用量子质量标准替代铂铱合金千克砝码原器，实验的不确定度至少要达到 $2 \\times 10^{-8}$。",
+      "status": "solved",
+      "progress": "英国 NPL 的 Robinson 在装置运往加拿大前（2009 年 6 月）发现称重环节可能有一项未查清的系统误差，把不确定度放大到 2×10⁻⁷（2011 年发表）；这台装置在加拿大 NRC 重建后，2017 年的汇总结果不确定度小于 10⁻⁸，是当时发表过的最小值。美国 NIST 的新装置 NIST-4 在 2017 年给出 1.3×10⁻⁸。两家都过了 2×10⁻⁸ 的门槛。"
+    },
+    {
+      "name": "硅球法达到 2×10⁻⁸",
+      "statement": "原文：硅球法因晶体缺陷、表面氧化层、同位素丰度测量等困难，不确定度只到 10⁻⁷ 量级，而要取代千克原器至少需要 2×10⁻⁸；近年的进展是用同位素提纯得到基本只含 ²⁸Si 的硅球。",
+      "posed": "由于这些问题，这一方案虽经多年探索，不确定度还只达到  $10^{-7}$  量级。而要取代铂铱合金砝码，不确定度至少需达到  $2 \\times 10^{-8}$ 。",
+      "status": "solved",
+      "progress": "国际阿伏伽德罗合作组沿同位素富集这条路做下去。2017 年用富集度更高的新晶体 Si28-23Pr11 磨出两个 1 千克球，在日本 NMIJ 和德国 PTB 测量，得到阿伏伽德罗常数的相对标准不确定度 1.2×10⁻⁸，过了门槛。2019 年以后这种方法（XRCD）是复现千克的两种主要手段之一，NMIJ、PTB 用它参加了历次千克复现关键比对。"
+    },
+    {
+      "name": "用量子标准取代千克原器",
+      "statement": "原文的总目标：用某种量子计量标准代替铂铱合金千克砝码实物基准；作者当时判断「要得到具有实用意义的成果尚需时日」。",
+      "posed": "由于量子质量标准意义重大，国际计量委员会已明确号召各国的计量科学家用各种各样的方案来攻克量子质量基准这一难关。但看起来要得到具有实用意义的成果尚需时日。",
+      "status": "solved",
+      "progress": "第 26 届国际计量大会 2018 年 11 月通过决议 1，自 2019 年 5 月 20 日起千克由普朗克常数的固定数值定义，以国际千克原器为准的旧定义废止；千克原器的质量此后要靠实验测定。"
+    }
+  ],
+  "frontier": "定义已经换了，但「各国各自用量子装置复现千克、彼此一致」还没有完全做到。国际计量局 2026 年的报告回顾：2017 年用来定 h 数值的八个实验结果在统计上并不自洽，相互间最大差到四个标准不确定度；因此质量咨询委员会要求各国不直接用自己的复现值，而是统一采用由关键比对算出的「千克共识值」，直到各家复现值的离散与各自声称的不确定度相容为止。第三次关键比对（CCM.M-K8.2024，2024 年 9 月至 2025 年 12 月）有十家参加：国际计量局、法国、瑞士、美国、加拿大、土耳其用基布尔天平，中国计量院用焦耳天平，日本、德国和中国台北用 ²⁸Si 硅球。由前后三次比对得出的第三个共识值为 1 kg − 12 μg（相对千克原器所代表的量值），标准不确定度仍是 20 μg，自 2026 年 3 月 1 日起采用。也就是说，到 2026 年千克的国际量值仍靠共识值协调，共识值的不确定度（20 μg，即 2×10⁻⁸）比 2019–2021 年过渡期沿用千克原器量值传递时的 10 μg 大一倍；何时结束共识值阶段、改由各国独立复现，取决于各装置之间的一致性。",
+  "evidence": [
+    {
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1",
+      "title": "第 26 届国际计量大会（2018）决议 1：关于国际单位制（SI）的修订",
+      "year": 2018,
+      "quote": "The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.626 070 15 × 10–34 when expressed in the unit J s",
+      "supports": "千克改由普朗克常数的固定数值定义（一手：决议原文）。"
+    },
+    {
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1",
+      "title": "第 26 届国际计量大会（2018）决议 1：关于国际单位制（SI）的修订",
+      "year": 2018,
+      "quote": "the definition of the kilogram in force since 1889 (1st meeting of the CGPM, 1889, 3rd meeting of the CGPM, 1901) based upon the mass of the international prototype of the kilogram is abrogated",
+      "supports": "自 2019 年 5 月 20 日起，以国际千克原器为准的定义废止。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1681-7575/aa70bf",
+      "title": "Wood, Sanchez, Green, Liard: A summary of the Planck constant determinations using the NRC Kibble balance (Metrologia 54, 399)",
+      "year": 2017,
+      "quote": "The result is a Planck constant of 6.626 070 133(60) × 10 −34 Js and an inferred value of the Avogadro constant of 6.022 140 772(55) × 10 23 mol −1 . These fractional uncertainties of less than 10 −8 are the smallest published to date.",
+      "supports": "NRC 基布尔（瓦特）天平的不确定度小于 10⁻⁸，过了原文的 2×10⁻⁸ 门槛（引自 OpenAlex 收录的摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.02473",
+      "title": "Haddad, Seifert, Chao, Possolo, Newell 等: Measurement of the Planck constant at the National Institute of Standards and Technology from 2015 to 2017 (Metrologia 54, 633)",
+      "year": 2017,
+      "quote": "The result is based on over 10$\\,$000 weighings of masses with nominal values ranging from 0.5$\\,$kg to 2$\\,$kg with the Kibble balance NIST-4. The uncertainty has been reduced by more than twofold relative to a previous determination",
+      "supports": "NIST-4 基布尔天平的结果（同一摘要前一句给出相对标准不确定度 13×10⁻⁹，即 1.3×10⁻⁸）。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1681-7575/aa7820",
+      "title": "Bartl, Becker, Beckhoff, Bettin 等: A new 28Si single crystal: counting the atoms for the new kilogram definition (Metrologia 54, 693)",
+      "year": 2017,
+      "quote": "The mean result for both 1 kg spheres is N A = 6.022 140 526(70) × 10 23 mol −1 with a relative standard uncertainty of 1.2 × 10 −8 .",
+      "supports": "硅球法（X 射线晶体密度法）的不确定度达到 1.2×10⁻⁸，过了原文的 2×10⁻⁸ 门槛（引自 OpenAlex 收录的摘要）。"
+    },
+    {
+      "url": "https://doi.org/10.1088/0026-1394/49/1/016",
+      "title": "Robinson: Towards the redefinition of the kilogram: a measurement of the Planck constant using the NPL Mark II watt balance (Metrologia 49, 113)",
+      "year": 2011,
+      "quote": "In June 2009, just prior to the shipment, a possible source of significant type-B uncertainty in the mass/force exchange was discovered. There was insufficient time to fully investigate and correct the effect so a component has been added to the uncertainty budget to account for its estimated magnitude.",
+      "supports": "原文提到的英国结果：NPL 在装置运往加拿大 NRC 前发现称重环节可能有系统误差，把不确定度放大到 200 nW/W（2×10⁻⁷）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2019_revision_of_the_SI",
+      "title": "Wikipedia: 2019 revision of the SI",
+      "year": 2026,
+      "quote": "For the redefinition of the kilogram, at least three separate experiments yielding values for the Planck constant having a relative expanded (95%) uncertainty of no more than 5×10−8 must be carried out and at least one of these values should be better than 2×10−8. Both the Kibble balance and the Avogadro project should be included in the experiments and any differences between these must be reconciled.",
+      "supports": "重新定义千克的先决条件与原文给的 2×10⁻⁸ 指标一致，且要求瓦特天平和硅球两种方法都有结果。"
+    },
+    {
+      "url": "https://bipm.org/documents/20126/286252520/Report+on+the+Calculation+of+the+Consensus+Value+2026/d842a06e-2fbb-0175-c004-84a9968f41b1",
+      "title": "BIPM: Report on the Calculation of the CCM Consensus Value for the Kilogram 2026",
+      "year": 2026,
+      "quote": "The set of eight results for the Planck constant was not statistically consistent with differences between determinations as large as four standard uncertainties. The CCM therefore requested in its meeting in 2017 that NMIs with a realization of the kilogram should adopt an agreed consensus value",
+      "supports": "遗留问题：定 h 数值所用的八个实验结果并不自洽，所以重新定义后各国统一采用共识值。"
+    },
+    {
+      "url": "https://bipm.org/en/-/2025-02-24-third-consensus-value-of-the-kilogram-to-be-implemented-1",
+      "title": "BIPM: Third Consensus Value of the Kilogram to be Implemented from 1 March 2026",
+      "year": 2026,
+      "quote": "Until agreement between independent realizations is considered satisfactory for ensuring internationally consistent measurements of mass, the Consultative Committee for Mass and Related Quantities (CCM) coordinates dissemination of the kilogram through a Consensus Value.",
+      "supports": "2026 年现状：各国独立复现值之间的一致性尚未被认为令人满意，千克量值仍通过共识值传递。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Kibble balance",
+    "lit.py wiki: 2019 revision of the SI",
+    "lit.py search: Kibble balance Planck constant kilogram redefinition (2017+)",
+    "lit.py search: Measurement of the Planck constant at the National Institute of Standards and Technology from 2015 to 2017（OpenAlex 429，退到 Crossref，无摘要；改用 lit.py arxiv --id 1708.02473）",
+    "lit.py search: A new 28Si single crystal: counting the atoms for the new kilogram definition (2017+)",
+    "lit.py arxiv: summary Planck constant watt balance superconducting solenoid NIST",
+    "lit.py search: Towards the redefinition of the kilogram: a measurement of the Planck constant using the NPL Mark II watt balance (2011+)",
+    "tinyfish（2024-01-01 之后，2024–2026 专项）: \"consensus value\" kilogram CCM.M-K8 key comparison realizations Kibble balance XRCD 2025",
+    "tinyfish（research_paper, 2024+）: kilogram realization Kibble balance consensus value key comparison third CCM.M-K8.2023（0 条）"
+  ],
+  "notes": "1) 判的是原文说还没做到的那件事：实验不确定度到 2×10⁻⁸、从而取代千克原器。三个子问题都是原文点名的（两种方案各自的指标、总目标）。2) 原文说美、英两个结果相差 3×10⁻⁷。来源直接说到的是：NPL 一方后来把不确定度放大到 2×10⁻⁷，NIST 一方后来说明旧装置 NIST-3 的两次发表值彼此相差超过一个标准不确定度，并为此加了一项系统不确定度（arXiv:1501.06796 摘要，最终值 6.626 069 36(37)×10⁻³⁴ J·s）。以下是我的推算，不是来源原话：用 NPL 最终值 6.626 071 23(133) 和 NIST-3 最终值相减，差约 2.8×10⁻⁷，合成不确定度约 2.1×10⁻⁷，即在放大后的不确定度内不再显著矛盾；后继装置 NRC（6.626 070 133(60)）与 NIST-4（6.626 069 934(89)）相差约 3.0×10⁻⁸，约为合成不确定度的 1.9 倍，这与 BIPM 报告说的「八个结果统计上不自洽」是一回事。3) 重新定义的先决条件引的是 Wikipedia 的转述（CCM 2013 年建议 G1 的原文页面没有去抓）；条件中的 5×10⁻⁸ 是扩展不确定度还是标准不确定度，各处转述不一，没有核对一手文本，不影响结论。4) 「共识值的不确定度比 2019–2021 年过渡期大一倍」来自 BIPM 2026 年报告表 5（2019 年 5 月 20 日起 m(IPK)=1 kg、10 μg；2021 年起共识值、20 μg），表格文字抽取后不连续，没有作为引文。 6) 2026-12-25 按新增的子问题判据补了 posed：两种方案各取原文「目前只到……至少要到 2×10⁻⁸」的那句，总目标取文末「要得到具有实用意义的成果尚需时日」一句；三条的判定没有变。"
+}

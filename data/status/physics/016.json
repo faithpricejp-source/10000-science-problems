@@ -1,0 +1,147 @@
+{
+  "id": "physics-016",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "high",
+  "summary": "这是一篇综述：介绍相对运动和加速度怎样改变自旋的冯·诺依曼熵、量子纠缠、隐形传态保真度和消相干。全文没有哪句话说某件事还没做到或还不知道；结尾的展望提了两个方向：把量子信息的方法用到相对论效应的研究中、加深对因果律等基础概念的理解；用实验室里可以实现和调节的体系（尤其是光晶格中的冷原子）模拟相对论中的重要效应。所以整篇记研究方向。成书后的里程碑：模拟这条路做成了，并成为持续的实验方向——离子阱模拟狄拉克方程（2010），光晶格中的冷原子模拟克莱因隧穿（2011），玻色–爱因斯坦凝聚体模拟安鲁辐射、测到类比黑洞的霍金辐射热谱（2019），可配置的凝聚体模拟弯曲时空里的量子场（2022），离子阱实现类时安鲁效应（2026）。这些都是类比模拟；真实的安鲁效应到 2026 年仍没有被直接观测到。理论方面长出了量子参考系、不定因果序等课题。",
+  "frontier": "（1）模拟相对论效应（原文展望里设想的路）：成书后做成，并被后续工作沿用。离子阱模拟狄拉克方程并测到颤动（2009 年预印本、2010 年发表）→ 光晶格冷原子的克莱因隧穿类比（2011，正是原文点名的体系）→ 凝聚体模拟安鲁辐射，提取的温度和熵与安鲁的预言一致；类比黑洞的霍金热谱（2019）→ 可配置凝聚体里的弯曲时空量子场模拟器（2022）→ 冷原子类比宇宙学预加热中的纠缠（2025）→ 离子阱中的类时安鲁效应（2026）。2025 年 Reviews of Modern Physics 的综述把弯曲空间的量子模拟器列为研究引力和宇宙学量子模型的实验工具。这些是类比模拟，检验的是理论的数学结构在另一个体系里的表现，不等于观测到效应本身。（2）没有做到的：真实安鲁效应的直接观测。2026 年的 PRL 论文称其直接观测所需的加速度超出现有实验能力；维基百科条目称已有的观测声称存在争议，CERN 的 NA63 实验 2019 年的结果只被写成「可能」首次观测到。（3）理论方向（把量子信息方法用于相对论效应和因果律）：2010 年 Bruschi 等指出，分析非惯性系纠缠时普遍采用的单模近似对任意态并不成立，并给出了对此前研究的修正；相对论情形下自旋量子比特的操作定义到 2019 年仍然缺失，同年 Giacomini 等用「洛伦兹推动的叠加」这种量子参考系变换给出了相对论性施特恩–格拉赫测量的定义；关于因果律，过去十多年量子信息的工具箱扩展到了没有确定因果次序的过程（不定因果序），它最初是在统一量子力学和广义相对论的背景下提出的，已有一批实验，2024 年有综述；用粒子探测器模型研究真空纠缠、加速和弯曲时空对量子关联的影响仍是活跃的理论课题，2025–2026 年不断有新预印本。（4）原文正文算出的几项具体预言（自旋熵不是洛伦兹不变量、加速观测者看到的纠缠减少、隐形传态保真度下降）有没有被实验直接检验，一次针对性检索没有检索到。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/0909.0674",
+      "title": "Gerritsma, Kirchmair, Zähringer, Solano, Blatt, Roos: Quantum simulation of the Dirac equation (Nature 463, 68 (2010); arXiv:0909.0674)",
+      "year": 2009,
+      "quote": "Here, we perform a proof-of-principle quantum simulation of the one-dimensional Dirac equation using a single trapped ion, which is set to behave as a free relativistic quantum particle.",
+      "supports": "成书后数月（预印本 2009 年 9 月，Nature 2010 年）：用单个囚禁离子模拟一维狄拉克方程。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1108.4447",
+      "title": "Salger, Kling, Grossert, Weitz: Klein-Tunneling of a Quasirelativistic Bose-Einstein Condensate in an Optical Lattice (Phys. Rev. Lett. 107, 240401 (2011); arXiv:1108.4447v2)",
+      "year": 2013,
+      "quote": "Here we report a proof-of-principle experiment simulating effects predicted by relativistic wave equations with ultracold atoms in a bichromatic optical lattice that allows for a tailoring of the dispersion relation. We observe the analog of Klein-tunneling",
+      "supports": "原文点名的体系（光晶格中的冷原子）模拟相对论性波动方程预言的效应，观察到克莱因隧穿的类比（期刊版 2011 年）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.07504",
+      "title": "Hu, Feng, Zhang, Chin: Quantum Simulation of Coherent Hawking-Unruh Radiation (Nature Physics (2019); arXiv:1807.07504)",
+      "year": 2018,
+      "quote": "We observe a matterwave field which follows a Boltzmann distribution for a local observer. The extracted temperature and entropy from the atomic distribution are in agreement with Unruh's predictions.",
+      "supports": "用玻色–爱因斯坦凝聚体模拟安鲁辐射（原文通篇讨论的效应），温度和熵与安鲁的预言一致（期刊版 2019 年）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.00913",
+      "title": "Muñoz de Nova, Golubkov, Kolobov, Steinhauer: Observation of thermal Hawking radiation at the Hawking temperature in an analogue black hole (Nature 569, 688–691 (2019); arXiv:1809.00913v2)",
+      "year": 2018,
+      "quote": "We measure the correlation spectrum of the Hawking radiation emitted by an analogue black hole and find it to be thermal at the Hawking temperature implied by the analogue surface gravity.",
+      "supports": "在类比黑洞中测到霍金辐射的热谱，温度等于类比表面引力给出的霍金温度（期刊版 2019 年）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.10399",
+      "title": "Viermann, Sparn, Liebster, Hans, Kath, Parra-López, et al.: Quantum field simulator for dynamics in curved spacetime (arXiv:2202.10399v2)",
+      "year": 2022,
+      "quote": "We explicitly show the realisation of spacetimes with positive and negative spatial curvature by wave packet propagation and confirm particle pair production in controlled power-law expansion of space.",
+      "supports": "2022 年：在可配置的二维凝聚体中实现正、负空间曲率的时空，确认膨胀空间中的粒子对产生。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.22024",
+      "title": "Gondret, Lamirault, Dias, Camier, Micheli, et al.: Observation of entanglement in a cold atom analog of cosmological preheating (Phys. Rev. Lett. 135, 240603 (2025); arXiv:2506.22024v2)",
+      "year": 2025,
+      "quote": "We observe entanglement between collective excitations of a Bose-Einstein condensate in a configuration analogous to particle production during the preheating phase of the early universe.",
+      "supports": "2025 年：冷原子类比的宇宙学预加热中观察到纠缠——这类模拟仍在被沿用和推进。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/fckc-3kbv",
+      "title": "Luo, Li, Zhao, Xie, Tian, Lin: Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion System (Phys. Rev. Lett. 137, 230201)",
+      "year": 2026,
+      "quote": "Here, we report a demonstration of the timelike Unruh effect in a quantum system of trapped ion, where a two-level spin serves as the detector and is temporally coupled to the ambient field encoded in the ion’s vibrational motion.",
+      "supports": "2026 年：离子阱中演示类时安鲁效应（自旋作探测器，离子的振动模式作场）。"
+    },
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/fckc-3kbv",
+      "title": "Luo, Li, Zhao, Xie, Tian, Lin: Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion System (Phys. Rev. Lett. 137, 230201)",
+      "year": 2026,
+      "quote": "The Unruh effect predicts that an accelerated observer perceives the Minkowski (M) vacuum as a thermal bath, but its direct observation requires extreme accelerations beyond current experimental reach.",
+      "supports": "到 2026 年，安鲁效应的直接观测所需的加速度仍超出实验能力。"
+    },
+    {
+      "url": "https://physics.aps.org/articles/v19/160",
+      "title": "Mengjie Wang: The Unruh Effect, Without the Acceleration (Physics 19, 160, Viewpoint)",
+      "year": 2026,
+      "quote": "To bypass the extreme experimental demands of such measurements, some groups have sought to simulate the underlying physics instead. Recent experiments have replicated how a quantum field behaves in an accelerating reference frame [8, 9], while other approaches have modeled the interaction between an accelerating two-level detector and a quantum field [10].",
+      "supports": "第三方评论（2026）：已有多个实验模拟了加速参考系中量子场的行为以及加速探测器与场的相互作用——模拟这条路已经做成并有多组工作。"
+    },
+    {
+      "url": "https://physics.aps.org/articles/v19/160",
+      "title": "Mengjie Wang: The Unruh Effect, Without the Acceleration (Physics 19, 160, Viewpoint)",
+      "year": 2026,
+      "quote": "Although the experiment does not constitute a direct observation of the standard Unruh effect, it demonstrates a thermal signature predicted by the time-like proposal and provides a controlled platform for investigating the relationship between vacuum correlations, detector dynamics, and thermality.",
+      "supports": "模拟不等于对标准安鲁效应的直接观测；它提供的是一个可控的研究平台。"
+    },
+    {
+      "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.97.011001",
+      "title": "Grass, Bercioux, Bhattacharya, Lewenstein, Nguyen, Weitenberg: Colloquium: Synthetic quantum matter in nonstandard geometries (Rev. Mod. Phys. 97, 011001)",
+      "year": 2025,
+      "quote": "But also in the search for quantum models for gravity and cosmology, quantum simulators of curved spaces can provide a useful experimental tool.",
+      "supports": "2025 年综述：弯曲空间的量子模拟器是研究引力和宇宙学量子模型的实验工具。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.24836",
+      "title": "Dahal, Ralph, Munro, Fedorov, Quach: Can a quantum circuit detect the Unruh effect? (arXiv:2607.24836)",
+      "year": 2026,
+      "quote": "The Unruh effect predicts that an accelerating observer perceives the Minkowski vacuum as a thermal bath, yet direct detection remains experimentally inaccessible.",
+      "supports": "2026 年预印本：安鲁效应的直接探测在实验上仍做不到。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Unruh_effect",
+      "title": "Wikipedia: Unruh effect",
+      "year": 2026,
+      "quote": "It is currently not clear whether the Unruh effect has actually been observed, since the claimed observations are disputed.",
+      "supports": "安鲁效应是否已被观测到并不清楚，已有的观测声称存在争议（二手来源）。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Unruh_effect",
+      "title": "Wikipedia: Unruh effect",
+      "year": 2026,
+      "quote": "The Unruh effect may have been observed for the first time in 2019 in the high energy channeling radiation explored by the NA63 experiment at CERN.",
+      "supports": "NA63 实验 2019 年的结果只被写成「可能」首次观测到（二手来源）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1007.4670",
+      "title": "Bruschi, Louko, Martín-Martínez, Dragan, Fuentes: The Unruh effect in quantum information beyond the single-mode approximation (Phys. Rev. A 82, 042332 (2010); arXiv:1007.4670v2)",
+      "year": 2010,
+      "quote": "We show that the single-mode approximation is not valid for arbitrary states, finding corrections to previous studies beyond such approximation in the bosonic and fermionic cases.",
+      "supports": "2010 年：分析非惯性系纠缠时常用的单模近似对任意态不成立，此前的研究需要修正。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.08228",
+      "title": "Giacomini, Castro-Ruiz, Brukner: Relativistic quantum reference frames: the operational meaning of spin (Phys. Rev. Lett. 123, 090404 (2019); arXiv:1811.08228v2)",
+      "year": 2019,
+      "quote": "However, an operational definition of the spin in the relativistic regime is missing.",
+      "supports": "到 2019 年，相对论情形下自旋（量子比特的典型载体）仍缺少操作定义。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.08228",
+      "title": "Giacomini, Castro-Ruiz, Brukner: Relativistic quantum reference frames: the operational meaning of spin (Phys. Rev. Lett. 123, 090404 (2019); arXiv:1811.08228v2)",
+      "year": 2019,
+      "quote": "This operational procedure offers a concrete way of testing the relativistic features of the spin, and opens up the possibility of devising quantum information protocols for spin in the special-relativistic regime.",
+      "supports": "量子参考系方法给出了检验自旋相对论性质的具体办法，为狭义相对论情形下的量子信息协议开了路。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.00767",
+      "title": "Rozema, Strömberg, Cao, Guo, Liu, Walther: Experimental Aspects of Indefinite Causal Order in Quantum Mechanics (Nature Reviews Physics (2024); arXiv:2405.00767v2)",
+      "year": 2024,
+      "quote": "In the past decade, the toolkit of quantum information has been expanded to include processes in which the basic operations do not have definite causal relations. Originally considered in the context of the unification of quantum mechanics and general relativity, these causally indefinite processes have been shown to offer advantages in a wide variety of quantum information processing tasks, ranging from quantum computation to quantum metrology.",
+      "supports": "因果律方向：量子信息的工具箱扩展到了没有确定因果次序的过程，起源于统一量子力学与广义相对论的考虑，已有实验（2024 年综述）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Relativistic quantum information（没有专门条目，返回 Relativistic quantum mechanics，未采用）；Unruh effect",
+    "lit.py fetch（arXiv 摘要页）: 0909.0674、1108.4447、1807.07504、1809.00913、2202.10399、1007.4670、1811.08228、2405.00767、2506.22024、2607.24836",
+    "lit.py fetch: PRL 137, 230201 摘要页；APS Physics 19, 160 评论；Rev. Mod. Phys. 97, 011001 摘要页；一个转载中国科大新闻稿的聚合站页面（读了，未引用）",
+    "tinyfish (research_paper, 2024+): \"relativistic quantum information\" review open questions Unruh effect entanglement degradation experiment status（2024–2026 专项）",
+    "tinyfish (research_paper, 2024+): quantum simulation Unruh effect OR \"curved spacetime\" OR \"Dirac equation\" ultracold atoms optical lattice experiment observation 2025（2024–2026 专项）",
+    "tinyfish (zh, 2022-01-01 之后): 相对论量子信息 研究进展 Unruh效应 量子纠缠 模拟 实验 综述",
+    "tinyfish (research_paper, 2019+): experimental test relativistic quantum information prediction: entanglement degradation accelerated observer OR \"Wigner rotation\" spin entanglement Lorentz boost experiment observed OR \"not yet been tested\"（没有检索到对原文具体预言的实验检验）"
+  ],
+  "notes": "1) 原文是综述，题名不是问句；全文没有一句话说某件事还没做到、还不知道或尚未证明。展望里的两句，一句是「如何……都是十分有意义的问题」（方向），一句是条件句「如果能够……模拟……将大大的促进」（展望）。按规程整篇记 direction / open_direction，不立子问题；模拟做成的实验写成 frontier 的里程碑，不因此记已解决或部分解决。「将大大促进对这些基本问题的研究」是否应验没有可核对的判据。本条记录 2026-12-25 按规程新增的子问题判据修订过：原先把条件句读成「方法能否做到某事」的子问题并判 solved、整篇记 partially_solved。2) 「做成模拟」不等于「观测到效应」：类比模拟检验的是同一套数学在另一个体系里的表现。真实的安鲁效应仍未被直接观测，这一点已写进摘要和前沿。3) 成书时间：物理学卷版权页是 2009 年 5 月第一版，前言落款 2008 年 12 月。Gerritsma 等的预印本是 2009 年 9 月，晚于出版；它的摘要说「近年来」对相对论量子效应模拟的兴趣在增加，即方案在成书前已有，实验实现在成书后，所以算成书后的里程碑。4) 原文正文的具体预言（自旋约化密度矩阵的熵随参考系变化、加速观测者看到的纠缠减少、隐形传态保真度下降、运动狄拉克电子的消相干）有没有被实验直接检验：做了一次针对性检索，没有检索到；这不等于确认没有这样的实验。5) 「原文自由玻色场一节（Alice 探测模式 s、Rob 探测模式 k）用的就是 Bruschi 等所批评的单模近似」是我的对应，属推断，原文没有用这个词。6) 年份：evidence 的 year 写读到的 arXiv 版本年份，期刊年份写在 title 里（Gerritsma 预印本 2009／Nature 2010；Salger 读到 2013 年的 v2／PRL 2011；Hu、Muñoz de Nova 预印本 2018／期刊 2019）。Viermann 等的 arXiv 页面只给了 DOI（10.1038/s41586-022-05313-9），期刊卷页没有核对。7) 2026 年离子阱实验最初是在一个转载中国科大新闻稿的聚合站上看到的，该页夹有机器生成的导读，没有引用，改引 PRL 摘要页和 APS Physics 的评论。9) 「粒子探测器模型仍是活跃的理论课题、2025–2026 年不断有新预印本」依据的是检索结果列表里的题目和摘要片段，除 arXiv:2607.24836 外没有逐篇读。"
+}

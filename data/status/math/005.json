@@ -1,0 +1,68 @@
+{
+  "id": "math-005",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "high",
+  "summary": "原文问的是：伪交数 𝔭 与塔数 𝔱 这两个连续统基数不变量，能否在 ZFC 中证明相等。这个问题已经解决，答案是肯定的：Malliaris 和 Shelah 在 ZFC 中证明了 𝔭 = 𝔱，预印本 2012 年 8 月贴出，2013 年在 PNAS 发表综述性说明，全文发表在 Journal of the American Mathematical Society。此前多数人预期的是独立性结果，结论出人意料。之后有人给出简化证明（Ulrich 2018）和另一条路线的证明（Hirschorn 2022），2025–2026 年的论文把 𝔭 = 𝔱 当作既有定理直接引用。",
+  "solution": {
+    "result": "在 ZFC 中证明了 𝔭 = 𝔱（Rothberger 1948 年工作中出现的问题，答案为「相等」）。",
+    "authors": "Maryanthe Malliaris、Saharon Shelah",
+    "year": 2016,
+    "method": "用模型论方法，而不是力迫构造独立性模型。作者定义了一个更一般的框架「共尾谱问题」（cofinality spectrum problem）：每个这样的对象 s 带有一组线序和线序上的函数树，t_s 是树中出现「无上界的严格递增序列」的最小正则基数，C(s, t_s) 是线序里两侧共尾数之和小于 t_s 的切割的类型集合。主定理是：对任何共尾谱问题都有 C(s, t_s) = ∅（先排除对称切割，再排除非对称切割），也就是「树有顶」的高度以下不会出现切割。然后用反证法回到 𝔭 和 𝔱：假设 𝔭 < 𝔱，Shelah 早先的定理给出 ω^ω 中的一个「奇特切割」（peculiar cut）；再取力迫 ([ω]^ℵ0, ⊇*) 的脱殊超滤 G，对 (H(ω1), ∈) 作脱殊超幂，得到一个满足 p_s ≤ 𝔭 < 𝔱 ≤ t_s 的共尾谱问题，于是 C(s, t_s) ≠ ∅，与主定理矛盾。同一个主定理还解决了模型论里一个表面上无关的问题：带 SOP2 的理论在 Keisler 序中是极大的。年份 2016 指期刊卷期（J. Amer. Math. Soc. 29 卷 1 期）；预印本是 2012 年。"
+  },
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/1208.5424",
+      "title": "Malliaris, Shelah: Cofinality spectrum theorems in model theory, set theory and general topology（arXiv:1208.5424，预印本全文）",
+      "year": 2012,
+      "quote": "We connect and solve two longstanding open problems in quite different areas: the model-theoretic question of whether SOP2 is maximal in Keisler’s order, and the question from general topology/set theory of whether p = t, the oldest problem on cardinal invariants of the continuum.",
+      "supports": "一手来源：作者声明解决了 𝔭 = 𝔱 问题；正文 Theorem 14.1 即 p = t。"
+    },
+    {
+      "url": "https://doi.org/10.1090/jams830",
+      "title": "Malliaris, Shelah: Cofinality spectrum theorems in model theory, set theory, and general topology（J. Amer. Math. Soc. 29 (2016)，正式发表版摘要）",
+      "year": 2016,
+      "quote": "We do so by showing these problems can be translated into instances of a more fundamental problem which we state and solve completely, using model-theoretic methods.",
+      "supports": "同一篇论文已在 JAMS 正式发表；摘要说明方法是把两个问题化为同一个更基本的问题并用模型论方法完全解决。"
+    },
+    {
+      "url": "https://doi.org/10.1073/pnas.1306114110",
+      "title": "Malliaris, Shelah: General topology meets model theory, on 𝔭 and 𝔱（PNAS）",
+      "year": 2013,
+      "quote": "In this paper we explain how our work on the structure of Keisler's order, a large-scale classification problem in model theory, led to the solution of this problem in ZFC as well as of an a priori unrelated open question in model theory.",
+      "supports": "一手来源：作者在 PNAS 说明该问题已在 ZFC 中解决，以及解决途径来自对 Keisler 序的研究。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1208.5424",
+      "title": "Malliaris, Shelah: Cofinality spectrum theorems（arXiv:1208.5424，引言中对证明结构的说明）",
+      "year": 2012,
+      "quote": "Thus, in order to prove p = t, it would suffice to prove, in ZFC, that C(s, ts ) = ∅ for all cofinality spectrum problems s.",
+      "supports": "方法：𝔭 = 𝔱 被归结为「任何共尾谱问题都有 C(s, t_s) = ∅」这一主定理。"
+    },
+    {
+      "url": "https://doi.org/10.48550/arxiv.2212.14171",
+      "title": "Hirschorn: A Measure Theoretic Proof of 𝔭 = 𝔱（arXiv:2212.14171）",
+      "year": 2022,
+      "quote": "Rothberger's question of whether the two cardinals $\\mathfrak p$ and $\\mathfrak t$ are equal, posed back in 1948, was only answered fairly recently in the affirmative.",
+      "supports": "第三方在 2022 年确认问题已有肯定答案，并给出另一条证明路线。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.04192v1",
+      "title": "McDonald: Cardinal Characteristics and Computability（arXiv:2503.04192）",
+      "year": 2025,
+      "quote": "It was shown by Malliaris and Shelah [22] that p = t is in fact provable in ZFC, a rare case of a new ZFC relation between characteristics.",
+      "supports": "2025 年的论文把 𝔭 = 𝔱 当作 ZFC 定理引用，说明结果被同行接受；其参考文献 [22] 给出期刊卷期 J. Amer. Math. Soc. 29.1 (2016)。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Cardinal characteristic of the continuum（条目摘录里没有提到 Malliaris–Shelah，未采用）",
+    "lit.py search: cofinality spectrum theorems p = t Malliaris Shelah (2012+)",
+    "lit.py arxiv: cofinality spectrum Malliaris Shelah",
+    "lit.py search: General topology meets model theory, on p and t (2012+)",
+    "lit.py search: pseudointersection number tower number (2024+，按日期排序；没有质疑或推翻该证明的文献)",
+    "lit.py search: 极小塔问题 伪交数 塔数（OpenAlex 中文检索只返回无关结果）；lit.py wiki --lang zh: 连续统的基数特征 塔数（命中「馬丁公理」，无关）",
+    "tinyfish: \"p = t\" Malliaris Shelah proof pseudointersection number tower number 2024 OR 2025 OR 2026（2024-01-01 之后；多篇 2024–2026 年论文把 p = t 作为已知定理引用）"
+  ],
+  "notes": "年份口径：OpenAlex 把 JAMS 这篇记为 2015 年（网络版先行发表），卷期年份是 2016（据 McDonald 2025 的参考文献 [22]）；预印本提交于 2012-08-27。Ulrich 2018 的预印本（arXiv:1810.09426，摘要称简化了 Malliaris–Shelah 的证明）和 Casey–Malliaris 2017 的讲义（arXiv:1709.02408）只读了摘要。这里对 𝔭、𝔱 的表述以检索到的来源为准。 跨家族二审（Gemini，2026-12-25，可联网）：同意本条状态。它核到 JAMS 29(1): 237–297 (2016) 与 PNAS 110(33) (2013) 两处正式发表，并指出 Ulrich 2018、Hirschorn 2022 只有 arXiv 预印本；这两篇是后续的简化证明，不影响判定。"
+}

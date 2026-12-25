@@ -1,0 +1,157 @@
+{
+  "id": "physics-123",
+  "checked_at": "2026-12-25",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "原文介绍特征尺度 200 微米以下通道里的沸腾和凝结传热，说这类研究还很初步，并列出五件要做的事：画流型图、建立传热和阻力关联式、确定临界热流密度、控制沸腾引起的温度和压力振荡、突破数值模拟。原文没有说做到什么程度算完成，所以按研究方向记。十几年来，汇集多家数据的通用关联式和能分辨单个气泡的数值模拟都已出现，进口节流抑制振荡在成书前就有人做到。但 2022 年的综述仍说各家实验结果互相矛盾，适用于各种工质和尺寸的预测方法还没有，流动不稳定仍是重点课题。",
+  "subproblems": [
+    {
+      "name": "沸腾和凝结两相流型图",
+      "statement": "原文把微纳尺度沸腾和凝结两相流型图的绘制列为尚待深入研究的难点。",
+      "posed": "许多难点问题尚待深入研究，包括微纳尺度沸腾和凝结两相流型图的绘制，沸腾和凝结传热及阻力准则关联式的建立，不同条件下沸腾临界热流密度的确定，以及微通道中沸腾非稳定所导致大幅度温度和压力振荡的控制等。",
+      "status": "open_direction",
+      "progress": "各家都给出了自己条件下的流型图，也有按流型建立的传热模型，但 2022 年的综述说通用的流型转变判据仍有待建立；连「多细才算微通道」的判据也没有普遍一致的意见。"
+    },
+    {
+      "name": "沸腾和凝结的传热、阻力关联式",
+      "statement": "原文把沸腾和凝结传热及阻力准则关联式的建立列为尚待深入研究的难点。",
+      "posed": "许多难点问题尚待深入研究，包括微纳尺度沸腾和凝结两相流型图的绘制，沸腾和凝结传热及阻力准则关联式的建立，不同条件下沸腾临界热流密度的确定，以及微通道中沸腾非稳定所导致大幅度温度和压力振荡的控制等。",
+      "status": "open_direction",
+      "progress": "美国普渡大学小组自 2012 年前后起汇集各国数据做「通用」关联式，其中 2013 年的蒸干起始关联式用了 26 个来源的 997 个数据点，但水力直径为 0.51–6.0 毫米，没有覆盖原文说的 200 微米以下。2025 年前后的凝结压降研究把数据扩到 0.07 毫米，用机器学习修正这类关联式，同时指出传统关联式一离开原来的数据范围就失准。"
+    },
+    {
+      "name": "沸腾临界热流密度",
+      "statement": "原文把不同条件下沸腾临界热流密度的确定列为尚待深入研究的难点。",
+      "posed": "许多难点问题尚待深入研究，包括微纳尺度沸腾和凝结两相流型图的绘制，沸腾和凝结传热及阻力准则关联式的建立，不同条件下沸腾临界热流密度的确定，以及微通道中沸腾非稳定所导致大幅度温度和压力振荡的控制等。",
+      "status": "open_direction",
+      "progress": "经验式、机理模型和神经网络都有人做，但 2022 年的综述说缺少准确的数据和机理，通用预测方法还没有；2025 年的论文仍说小通道内临界热流密度的机理不清楚，现有预测模型要改进。"
+    },
+    {
+      "name": "沸腾不稳定引起的温度、压力振荡的控制",
+      "statement": "原文把微通道中沸腾非稳定所导致大幅度温度和压力振荡的控制列为尚待深入研究的难点。",
+      "posed": "许多难点问题尚待深入研究，包括微纳尺度沸腾和凝结两相流型图的绘制，沸腾和凝结传热及阻力准则关联式的建立，不同条件下沸腾临界热流密度的确定，以及微通道中沸腾非稳定所导致大幅度温度和压力振荡的控制等。",
+      "status": "open_direction",
+      "progress": "成书前已有办法：2006 年的论文报告，在每条通道进口加节流孔，节流足够强时两类主要的不稳定完全消除，代价是压降增大，之后出现的限制是临界热流密度。所以这不算成书后的突破。2022 年的综述仍把流动不稳定和瞬态沸腾列为应着重研究的课题。"
+    },
+    {
+      "name": "相变传热的数值模拟",
+      "statement": "原文：为更好理解机制，微纳尺度沸腾和凝结相变传热数值模拟方面的研究也有待突破。",
+      "posed": "微纳尺度沸腾和凝结相变传热数值模拟方面的研究也有待突破。",
+      "status": "open_direction",
+      "progress": "已能用追踪气液界面的方法计算非圆微通道内的饱和沸腾，并把固体壁内的导热一起算进去（2022 年）；2025 年的论文从单个气泡推进到多个气泡的相互作用，并指出此前许多工作忽略了这一点。没有查到把上述各项一并预测准的模拟。"
+    }
+  ],
+  "frontier": "（1）关联式：从各家只拟合自己的数据，到汇集多家数据的通用关联式（2013 年的蒸干关联式：26 个来源、997 点、0.51–6.0 毫米）；凝结压降的数据库已含 6566 点、最细 0.07 毫米，并用机器学习修正。（2）临界热流密度：2025 年仍有论文称机理不清、模型待改进。（3）振荡控制：进口节流在成书前已证明有效，代价是压降。（4）数值模拟：能算多气泡相互作用和固壁导热。（5）总体：2022 年的综述认为微通道沸腾仍未被充分理解，各家结果互相矛盾，通用预测方法和流型转变判据仍缺。",
+  "evidence": [
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "Compared to those in macro-channels, flow boiling phenomena in micro-channels have not yet been well understood.",
+      "supports": "微通道沸腾总体上仍未被充分理解。"
+    },
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "The available research results of flow boiling in microchannels are quite different and contradictory at similar experimental conditions",
+      "supports": "相近条件下各家实验结果互相矛盾。"
+    },
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "Although a number of such criteria are available, no universal agreement has been reached according to the dimensionless numbers so far",
+      "supports": "划分微通道与常规通道的判据没有普遍一致的意见。"
+    },
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "In particular, generalized flow regime transition criteria are needed for developing/improving the heat transfer prediction using mechanistic methods.",
+      "supports": "通用的流型转变判据仍待建立。"
+    },
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "Apparently, generalized prediction methods are not yet available for micro-channel evaporators so far as of the lack of accurate CHF data and mechanisms.",
+      "supports": "临界热流密度的通用预测方法还没有。"
+    },
+    {
+      "url": "https://shura.shu.ac.uk/31091/1/ISTFD2021-HTE-SI%2001%20Revision%20Marked%20copy.pdf",
+      "title": "Cheng, Xia: High heat flux cooling technologies using microchannel evaporators: fundamentals and challenges（Heat Transfer Engineering 2023 年刊出，作者修订稿，无日期，文中最晚年份 2022）",
+      "year": 2022,
+      "quote": "Flow instabilities and transient flow boiling phenomena are particularly important in understanding all aspects of flow boiling in micro-evaporators and should be focused on.",
+      "supports": "流动不稳定仍是需要着重研究的课题。"
+    },
+    {
+      "url": "https://engineering.purdue.edu/mudawar/files/articles-all/2013/2013-07.pdf",
+      "title": "Kim, Mudawar: Universal approach to predicting saturated flow boiling heat transfer in mini/micro-channels – Part I. Dryout incipience quality (Int. J. Heat Mass Transfer 64, 1226)",
+      "year": 2013,
+      "quote": "consolidated database consisting of 997 dryout data points",
+      "supports": "关联式依据的汇总数据库含 997 个蒸干数据点（同一句接着写明来自 26 个来源，因双栏排版没有连引）。"
+    },
+    {
+      "url": "https://engineering.purdue.edu/mudawar/files/articles-all/2013/2013-07.pdf",
+      "title": "Kim, Mudawar: Universal approach to predicting saturated flow boiling heat transfer in mini/micro-channels – Part I. Dryout incipience quality (Int. J. Heat Mass Transfer 64, 1226)",
+      "year": 2013,
+      "quote": "diameters from 0.51 to 6.0 mm, mass velocities from 29 to 2303 kg/m2 s",
+      "supports": "「通用」蒸干关联式所用数据的水力直径范围是 0.51–6.0 mm，不含 200 μm 以下。"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5357614",
+      "title": "Kharangate, Mudawar 等: Enhanced Prediction of Condensation Pressure Drop in Mini and Microchannels Using Physics-Assisted Machine Learning (SSRN 预印本)",
+      "year": 2025,
+      "quote": "Conventional empirical correlations and black-box machine-learning models lose accuracy once channel size, working fluid, or operating conditions stray beyond their testing range.",
+      "supports": "传统关联式超出原数据范围就失准。"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5357614",
+      "title": "Kharangate, Mudawar 等 2025 (SSRN 5357614)",
+      "year": 2025,
+      "quote": "A curated database of 6,566 condensation data points",
+      "supports": "凝结压降数据库的规模；原文接着写明 40 项研究、水力直径 0.07–6.22 mm。"
+    },
+    {
+      "url": "https://www.mdpi.com/1996-1073/18/18/4866",
+      "title": "Deng et al.: Investigation on Critical Heat Flux of Flow Boiling in Rectangular Microchannels (Energies 18, 4866)",
+      "year": 2025,
+      "quote": "However, the underlying mechanisms of CHF in minichannels remain poorly understood, and existing CHF prediction models require further refinement.",
+      "supports": "2025 年：小通道临界热流密度机理仍不清楚，预测模型待改进。"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1115/1.2150837",
+      "title": "Koşar, Kuo, Peles: Suppression of Boiling Flow Oscillations in Parallel Microchannels by Inlet Restrictors (J. Heat Transfer 128, 251)",
+      "year": 2006,
+      "quote": "instabilities are completely eradicated although it gives way to another instability to develop, namely, the critical heat flux conditions",
+      "supports": "成书前的基线：进口节流足够强时两类主要不稳定被完全消除，之后的限制是临界热流密度。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.09305",
+      "title": "Municchi, El Mellas, Matar, Magnini: Conjugate heat transfer effects on flow boiling in microchannels (arXiv:2203.09305)",
+      "year": 2022,
+      "quote": "This article presents a computational study of saturated flow boiling in non-circular microchannels.",
+      "supports": "非圆微通道饱和沸腾的数值模拟，连同固壁导热一起求解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.01654",
+      "title": "Odumosu, Ye, Wang, Che: Interaction between vapor bubbles during flow boiling heat transfer in microchannels (Int. J. Heat Mass Transfer 238, 126443, 2025；arXiv:2606.01654)",
+      "year": 2026,
+      "quote": "Many studies on microchannel flow boiling focused on the dynamics of single vapor bubbles, while neglecting the interaction between bubbles, which is important in relevant applications.",
+      "supports": "数值模拟从单气泡推进到多气泡相互作用，此前许多工作忽略了这一点。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2023 年起，查 2024–2026 进展）: flow boiling and condensation in microchannels review universal correlation flow pattern map critical heat flux instability suppression remaining challenges",
+    "tinyfish（research_paper，2012 年起）: universal correlation saturated flow boiling heat transfer mini/micro-channels Kim Mudawar flow condensation review",
+    "tinyfish（research_paper，2004–2010，查成书前基线）: flow boiling instability microchannels inlet restrictor fabricated nucleation sites stabilization",
+    "tinyfish（research_paper，2021、2022 年起各一次，前一次返回 0 条）: numerical simulation flow boiling microchannels review",
+    "tinyfish（research_paper，2020 年起）: microchannel two-phase flow pattern map no universal flow regime map condensation boiling",
+    "lit.py arxiv（按日期）: flow boiling microchannel",
+    "lit.py wiki: Flow boiling microchannel（命中 Critical heat flux 条目，讲常规沸腾，未引用）；中文「微通道 沸腾」（只命中无关条目）",
+    "Crossref 接口: 10.1115/1.2150837（2006 年进口节流论文的摘要）、10.1016/j.ijheatmasstransfer.2007.08.027（只有题录）"
+  ],
+  "notes": "判法：原文末段用「许多难点问题尚待深入研究，包括……」列了四项，又说数值模拟「有待突破」，都没有给出做到什么算完成，所以子问题全记方向，整篇是 direction。最容易被抬档的是「振荡的控制」：进口节流 2006 年已发表，扩张截面、人工汽化核心等办法在 2007–2009 年也已有论文（只见检索题录，没有读），2008 年还有 Wang、Cheng、Bergles 关于进出口结构影响不稳定性的论文（只见题录；其中 P. Cheng 应即原文作者郑平，是按姓名和方向推断的，没有核单位），所以成书前已有答案，不算成书后解决。「压降增大是代价」依据的是 2006 年论文摘要里用节流造成的压降增量作无量纲参数。来源访问：ASME 文章页（10.1115/1.2150837）被站点拦截，摘要取自 Crossref 登记的元数据，网址写的是 Crossref 接口地址。2025 年专讲微通道沸腾不稳定的综述（Physics of Fluids 37, 101303）、2026 年 Applied Thermal Engineering 的展望文章都被站点拦截，没有读到，没有引用。凝结方面查到的综述少于沸腾，通用流型图的判断主要依据沸腾综述。「2022 年的综述」指 Cheng 与 Xia 的作者修订稿，稿上无日期，按文中最晚年份 2022 记，期刊 2023 年刊出。中文论文没有另查。"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "physics-084",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "「双复纤维」是在碳纤维预氧丝表面镀一层磁性金属得到的吸波纤维。原文问三件事：它怎样吸收电磁波；测量时磁导率虚部为什么反复出现较大的负值（按通常理解，这意味着材料在放出能量）；反射率怎样从理论上算出来。成书后争论最多的是第二件：一种有力的解释说负值是测量反演时样品内部共振造成的假象，但 2026 年发表的论文仍在用「磁能辐射」或「复合结构真有的性质」来解释，没有公认结论。吸波机理和反射率理论也仍有争议。没有查到专门针对双复纤维、把这三件事一起解决的工作。",
+  "subproblems": [
+    {
+      "name": "磁导率虚部为什么会出现负值（以及怎样可靠地测量和表征）",
+      "statement": "原文：双复纤维的测量中出现 μ″<0，数值较大，重复又有规律；别人测碳化硅短切纤维也出现负值。原因是什么，怎样有效表征和测量？",
+      "posed": "然而对它具体的吸波机理，电磁参数为何出现负值的原因和反射率的计算这些问题迄今为止依然缺少完善的理论指导和理论计算预估。",
+      "status": "unsolved",
+      "progress": "几种解释并存。（一）假象说：Hou 等 2013 年指出，从透射反射数据反推电磁参数时，高损耗样品内部的法布里-珀罗共振会造出负的磁导率虚部，应当算外来的假象，不是材料本性。（二）测量相位说：2026 年一篇镍钴尖晶石吸波材料的论文把负值归于矢量测量中的相位耦合，称不代表能量输入磁场。（三）磁能辐射说：2026 年另一篇碳纳米纤维复合吸波材料的论文把负的磁导率虚部归于感应磁场的能量向外辐射，同一篇文章却把负的介电虚部归于反演算法的假象。（四）复合结构本性说：Brosseau 2026 年的综述把它称为某些异质结构中显著而复杂的现象，认为来自复合体系的几何和物理。说法不一，没有公认解释。"
+    },
+    {
+      "name": "双复纤维的吸波机理",
+      "statement": "原文：对这种既有磁损耗又有电损耗的纤维，具体的吸波机理缺少完善的理论。",
+      "posed": "然而对它具体的吸波机理，电磁参数为何出现负值的原因和反射率的计算这些问题迄今为止依然缺少完善的理论指导和理论计算预估。",
+      "status": "unsolved",
+      "progress": "没有查到专门讲清双复纤维（镀磁性金属的预氧丝）吸波机理的公认工作；镀镍碳纤维等相近材料有不少实验，论文一般用介电损耗、磁损耗、界面极化、多重反射的组合来定性解释。更基本的理论也有争论：Liu、Drew 等 2025 年的评论文章说，流行的阻抗匹配理论和吸收机理是错的，错误多年没有改正；2024 年的吸波涂层综述则仍把阻抗匹配列为广泛接受的原理，只承认四分之一波长理论等仍有争议。"
+    },
+    {
+      "name": "反射率的理论计算与优化设计",
+      "statement": "原文：反射率的计算缺少完善的理论指导和理论计算预估。",
+      "posed": "然而对它具体的吸波机理，电磁参数为何出现负值的原因和反射率的计算这些问题迄今为止依然缺少完善的理论指导和理论计算预估。",
+      "status": "unsolved",
+      "progress": "「先测电磁参数、再算反射率」这一步是能做的：2024 年的综述把传输线模型列为通用做法；2026 年国防科技大学学报的一篇论文以实测电磁参数为输入做仿真，与弓形架法实测的反射率趋势相符，同时列出了仿真与实测仍有差距的几条原因。但这依赖先测准电磁参数，而参数本身会出现前面说的负值。没有查到从双复纤维的成分、镀层、排布直接预估反射率的成熟理论。"
+    }
+  ],
+  "frontier": "（1）负值问题：2013 年 Hou 等提出它多半是反演过程中法布里-珀罗共振造成的外来假象，这是对原文疑问最直接的回答；但到 2026 年，仍有论文用磁能辐射解释同样的现象，也有综述把它当作异质结构的真实性质。（2）反射率：以实测电磁参数为输入的仿真与实测趋势相符，并已用来做铺层优化，2026 年一例的有效吸收带宽到 9.65 GHz（材料是含钴铁合金粉的树脂层合板，不是双复纤维）。（3）机理：阻抗匹配、四分之一波长等通行理论是否成立仍有公开争论。（4）「双复纤维」这个名称在检索到的外部文献里没有出现，相近的研究都以镀镍（或钴、铁）碳纤维、磁性金属/碳复合材料的名义进行。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.1063/1.4825378",
+      "title": "Hou, Zhang, Kong, Fang, Li et al.: Microwave permittivity and permeability experiments in high-loss dielectrics: Caution with implicit Fabry-Pérot resonance for negative imaginary permeability (Appl. Phys. Lett.)",
+      "year": 2013,
+      "quote": "In the retrieval procedure, the Fabry-Pérot resonance (FPR) can produce a negative imaginary permeability, which should be classified as an extrinsic rather than an intrinsic physical attribute. In particular, for high-loss materials, the implicit FPR would bring a plausible negative imaginary permeability.",
+      "supports": "负的磁导率虚部可由反演过程中的法布里-珀罗共振造成，是外来假象。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-4991/16/13/806",
+      "title": "Lv, Liu, Bai, Li, Liu: Study on Broadband and High-Performance Microwave-Absorbing Spinel NiCo2O4 Regulated by Fe Doping (Nanomaterials 16, 806)",
+      "year": 2026,
+      "quote": "negative μ″ arises from phase lag coupling effects during vector permeability measurement and does not signify energy input to the magnetic field.",
+      "supports": "2026 年的另一种说法：负值来自矢量测量中的相位耦合。"
+    },
+    {
+      "url": "http://ijmmm.ustb.edu.cn/en/article/pdf/preview/10.1007/s12613-026-3585-4.pdf",
+      "title": "Zhang et al.: Reconciling impedance matching and attenuation capability in CNF@MoS2@NiFe2O4 absorbers (Int. J. Miner. Metall. Mater.)",
+      "year": 2026,
+      "quote": "negative values in certain frequency ranges, which can be attributed to magnetic energy",
+      "supports": "2026 年的论文仍把负的磁性参数归于磁能辐射（原文下一词为 radiation，被页面水印隔断）。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0375960126004639",
+      "title": "Brosseau: Negative imaginary parts of the electromagnetic parameters of heterostructures: Where things stand (Phys. Lett. A 589, 131787)",
+      "year": 2026,
+      "quote": "The detection of a negative imaginary part in certain heterostructures is a remarkable and complex phenomenon: it suggests that the medium can amplify rather than absorb magnetic field energy-a form of active electromagnetic behavior that results from the geometry and physics of the composite system, rather than from an active gain medium itself.",
+      "supports": "2026 年的综述把负的磁导率虚部当作复合体系的真实而复杂的现象。"
+    },
+    {
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.iecr.4c04544",
+      "title": "Liu, Liu, Drew: Recognizing Problems in Publications Concerned with Microwave Absorption Film and Providing Corrections: A Focused Review (Ind. Eng. Chem. Res. 64, 3635)",
+      "year": 2025,
+      "quote": "These include the development of the wrong impedance matching theory and wrong absorption mechanism, which have led to serious consequences, since these errors have not been corrected over many years.",
+      "supports": "有学者认为通行的阻抗匹配理论和吸收机理是错的，且多年未改正。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/14/5/607",
+      "title": "Jin, Yu, Wang, Wang, Nan: Recent Progress in Electromagnetic Wave Absorption Coatings: From Design Principles to Applications (Coatings 14, 607)",
+      "year": 2024,
+      "quote": "However, some principles are still in dispute, such as quarter wavelength theory [36]. We present only the widely accepted principles in this section, including impedance matching, magnetic dissipation, dielectric dissipation and multiple reflections.",
+      "supports": "2024 年综述：部分吸波原理仍有争议；阻抗匹配等被列为广泛接受。"
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/14/5/607",
+      "title": "Jin, Yu, Wang, Wang, Nan: Recent Progress in Electromagnetic Wave Absorption Coatings: From Design Principles to Applications (Coatings 14, 607)",
+      "year": 2024,
+      "quote": "The widely used transmission line model represents single-layer homogeneous absorption coatings on a metal backing",
+      "supports": "由电磁参数算反射率的通用做法是传输线模型。"
+    },
+    {
+      "url": "http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260610",
+      "title": "层合结构复合材料电磁结构铺层优化设计（国防科技大学学报）",
+      "year": 2026,
+      "quote": "实测结果证实了以电磁参数为输入进行复合材料吸波性能仿真计算的可行性。",
+      "supports": "以实测电磁参数为输入计算反射性能是可行的。"
+    },
+    {
+      "url": "http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260610",
+      "title": "层合结构复合材料电磁结构铺层优化设计（国防科技大学学报）",
+      "year": 2026,
+      "quote": "根据电磁参数与仿真计算所得的复合材料吸波性能属于仿真结果，其与复合材料真实的反射率数据仍有一定差异",
+      "supports": "仿真与实测反射率之间仍有差距。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2010 年起）: negative imaginary permeability absorbing composites origin artifact transmission line measurement carbon fiber coated magnetic nickel cobalt microwave absorption",
+    "tinyfish（research_paper，2023 年起，查近年进展）: review magnetic metal coated carbon fibers microwave absorption mechanism reflection loss calculation challenge 2024 2025 2026",
+    "tinyfish（research_paper，2015 年起）: origin of negative imaginary part of permeability in microwave absorbing materials controversy eddy current magnetic energy radiated measurement error（找到 Brosseau 2026）",
+    "tinyfish（research_paper，2019 年起）: microwave absorption theory wrong reflection loss metal-backed film material quarter-wavelength impedance matching theory criticism",
+    "tinyfish（research_paper，2010 年起）: calculation of effective permittivity permeability and reflectivity of composites with magnetic metal coated short carbon fibers theoretical model",
+    "tinyfish: 镀镍碳纤维 双复 吸波 磁导率虚部为负 原因 反射率 计算 顾兆旃（没有找到双复纤维的后续论文）",
+    "lit.py arxiv: negative imaginary permeability；negative imaginary part magnetic permeability composites；carbon fiber composite microwave absorption；microwave absorption mechanism reflection loss theory 等（多为 0 条或不相关）",
+    "lit.py search（OpenAlex 不可用，退到 Crossref）: negative imaginary permeability microwave absorber composites（找到 Hou 2013）；磁性金属 镀层 碳纤维 吸波 磁导率虚部 负值",
+    "lit.py wiki: Permeability (electromagnetism)（没有相关内容）"
+  ],
+  "notes": "三条子问题的 posed 是同一句：原文把吸波机理、负值原因、反射率计算三件事并列写在一句里说「依然缺少完善的理论」，所以按三件事分判。原文首段和末段的「电磁参数有效的表征和测量方法」并进负值一条，因为负值本身就是测量中冒出来的。判法：负值原因是解释性问题，规程要求近年综述写明已有公认解释才记 solved；现有综述和论文说法互相冲突，记 unsolved。我个人认为假象说对无源材料最站得住（无源材料的磁导率虚部单独为负本身并不必然违反能量守恒，但大而有规律的负值常随样品厚度和共振出现），这是推断，没有据此改判。反射率一条：由已知电磁参数算反射率的传输线公式成书前就有，不算成书后的进展，所以没有记部分解决。后两条的「没有查到」只代表这次检索，中文工程期刊和军工内部报告覆盖不足，因此 confidence 记 medium。Hou 2013 的摘要取自 Crossref；Brosseau 2026 只读到摘要和小节摘录，没有读全文；Zhang 等 2026 读的是录用稿预览 PDF。没读到的来源：Polymer Composites 2026 年 Wang、Gu、Sun 关于镀镍碳纤维复合材料磁导率张量等效模型的论文（页面被拦，只见检索摘录，内容是静态还是微波磁导率没有核实），RSC 2021 年镍碳复合吸波材料综述（被拦）。"
+}

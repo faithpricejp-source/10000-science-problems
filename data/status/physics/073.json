@@ -1,0 +1,143 @@
+{
+  "id": "physics-073",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "原文问两件事：宇宙里的反物质是怎样丢失的，暗能量到底是什么；并猜测两者可能有内在联系。到 2026 年都没有答案。正反物质不对称仍没有公认的产生机制，标准模型已确定解释不了，原文寄予希望的超对称没有在对撞机上出现。暗能量的物理起源仍不清楚；2025 年 DESI 巡天给出暗能量随时间变化的迹象（2.8–4.2σ，看用哪组超新星数据），但专家综述认为远未定论。理论真空能比观测值大得离谱的宇宙学常数问题也没有解决。",
+  "subproblems": [
+    {
+      "name": "宇宙中的反物质是怎样丢失的（正反物质不对称的起源）",
+      "statement": "原文：可观测宇宙里没有找到反物质，标准模型给出的不对称远小于观测要求的约 10⁻¹⁰，反物质到哪里去了？原文介绍的候选机制有弱电标度的超对称模型和轻子数不对称机制（Leptogenesis），都有待实验检验。",
+      "posed": "这一问题说明虽然粒子物理的标准模型完美地解释了实验室中的物理现象，但它不能解答宇宙中正反物质不对称疑难。",
+      "status": "unsolved",
+      "progress": "仍无公认机制。标准模型这条路关得更死：希格斯粒子质量测定为 125 GeV，格点计算表明标准模型里没有弱电相变，只有平滑过渡；CP 破坏给出的不对称也小约十个量级。原文关注的超对称，LHC 运行十五年多没有确凿证据；2023 年的电子电偶极矩测量仍是零结果。轻子数不对称机制所需的中微子 CP 破坏，2025 年 T2K 与 NOvA 联合分析只在假定质量次序为倒序时有证据，而次序本身还没定。"
+    },
+    {
+      "name": "暗能量的物理本质是什么（宇宙学常数还是动力学场）",
+      "statement": "原文：暗能量可能是宇宙学常数（状态方程 w 恒为 −1），也可能是 Quintessence、Phantom、Quintom 一类随时间变化的场；当时的数据既与宇宙学常数相容，也没有排除动力学模型。",
+      "posed": "目前基于最新的天文观测数据 CMB+LSS+SN，数据拟合整体分析告诉我们，很多动力学暗能量模型已经被排除，但并没有被完全排除掉，宇宙学常数在  $2 \\sigma$  内与数据是符合的",
+      "status": "unsolved",
+      "progress": "DESI 2025 年用 1400 多万个星系和类星体的重子声学振荡数据，与微波背景合用时以 3.1σ 偏好 w 随时间变化的模型，再加超新星为 2.8–4.2σ，走向是 w 穿越 −1，也就是原文说的 Quintom 行为。2026 年的综述认为这是「有意思但还不能定论」的迹象，结果依赖参数化方式和所选数据；即使偏离属实，也不能唯一确定背后的物理（暗能量与暗物质相互作用、修改引力等也能给出同样信号）。"
+    },
+    {
+      "name": "宇宙学常数问题（理论真空能为什么比观测值大约 10¹²⁰ 倍）",
+      "statement": "原文：按量子场论估计的真空能比观测值大约 10¹²⁰ 倍，引入 Quintessence 等动力学场也没有解决这个老问题。",
+      "posed": "在 Quintessence 等模型中, 老的宇宙学常数问题并没有得到解决。",
+      "status": "unsolved",
+      "progress": "没有公认解法。已有的方案包括人择论证、整体或长距离上修改引力、超对称、全息等，都停留在提案阶段；2026 年的文献仍把宇宙学常数的精细调节问题称为最持久、未解决的难题之一。"
+    },
+    {
+      "name": "正反物质不对称与暗能量之间有没有内在联系",
+      "statement": "原文：人们猜测两个疑难有联系。作者的模型让 Quintessence 场与标准模型粒子耦合，场的滚动破坏 CPT，从而产生正反物质不对称，并可由微波背景的偏振检验。",
+      "posed": "描述微观世界的成功与在宇观世界中的疑惑，使得人们猜测正反物质不对称疑难和暗能量之谜可能存在着一些内在的联系。",
+      "status": "unsolved",
+      "progress": "仍是猜测。可作检验的微波背景偏振面整体旋转（宇宙双折射）有了更多迹象：2020 年对普朗克数据的分析得 0.35°±0.14°（2.4σ），此后普朗克、ACT 等分析给出约 0.2°–0.3°，单独约 2σ，ACT 与普朗克合并约 4.8σ；但测量受仪器偏振角定标限制，文献仍称之为迹象。旋转也可能来自轴子类场、早期暗能量或暗物质，即使证实也不等于证明它与重子不对称有关。"
+    }
+  ],
+  "frontier": "（1）反物质丢失：标准模型弱电相变的可能性已被排除（希格斯 125 GeV 时只有平滑过渡），超对称和电子电偶极矩都没有正信号；轻子 CP 破坏的证据取决于尚未确定的中微子质量次序。（2）暗能量：DESI 第二批数据把「w 随时间变化」的偏好推到 2.8–4.2σ，综述认为远未定论。（3）宇宙学常数问题：没有公认解法。（4）两者联系：宇宙双折射的迹象在 ACT 与普朗克合并数据中约 4.8σ，还受定标系统误差限制。里程碑：原文说「实验上至今还没有找到」的希格斯粒子 2012 年在 LHC 发现，是目前已知唯一的基本标量粒子；暴涨子和 Quintessence 粒子仍没有实验证据。",
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baryon_asymmetry",
+      "title": "Wikipedia: Baryon asymmetry",
+      "year": 2026,
+      "quote": "However, there is, so far, no consensus theory to explain the phenomenon, which has been described as \"one of the great mysteries in physics\".",
+      "supports": "正反物质不对称仍没有公认解释。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.14370",
+      "title": "Shaposhnikov: The Higgs boson, naturalness, and the Universe (Rep. Prog. Phys. 89, 106201)",
+      "year": 2026,
+      "quote": "So, unless an enhancement of CP violation is found, the baryon asymmetry of the Universe cannot be explained in the SM.",
+      "supports": "2026 年综述：标准模型的 CP 破坏不足以解释重子不对称（同段说结果小约十个量级）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.14370",
+      "title": "Shaposhnikov: The Higgs boson, naturalness, and the Universe (Rep. Prog. Phys. 89, 106201)",
+      "year": 2026,
+      "quote": "As the mass of the experimentally observed Higgs boson (125 GeV) is greater than that corresponding to the critical point, there is no phase transition in the SM.",
+      "supports": "标准模型里没有弱电相变，第三个萨哈洛夫条件不能靠它实现。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.14370",
+      "title": "Shaposhnikov: The Higgs boson, naturalness, and the Universe (Rep. Prog. Phys. 89, 106201)",
+      "year": 2026,
+      "quote": "The discovery of the Higgs boson at the Large Hadron Collider in 2012 completed the field content of the SM and established the existence of an elementary (no signs of compositeness are seen in experiments) scalar field in Nature. It is the only fundamental scalar known to exist.",
+      "supports": "里程碑：希格斯粒子 2012 年发现，是目前已知唯一的基本标量。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.06358",
+      "title": "Jeanty, Lee: Rare and Experimentally Challenging Supersymmetry Signatures",
+      "year": 2026,
+      "quote": "Despite this unprecedented reach, no conclusive evidence for supersymmetry has emerged.",
+      "supports": "LHC 上没有超对称的确凿证据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.11841",
+      "title": "Roussy 等: A new bound on the electron's electric dipole moment (Science 381, 46)",
+      "year": 2022,
+      "quote": "To date, no eEDM has been detected, but increasingly precise measurements probe new physics with higher masses and weaker couplings.",
+      "supports": "能产生不对称的新 CP 破坏源，电子电偶极矩测量没有看到。"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-025-09599-3",
+      "title": "T2K 与 NOvA 合作组: Joint neutrino oscillation analysis from the T2K and NOvA experiments (Nature)",
+      "year": 2025,
+      "quote": "This analysis, therefore, provides evidence for CP violation in the lepton sector if the inverted ordering is assumed to be true. However, we do not see a significant preference at present for either mass ordering.",
+      "supports": "中微子 CP 破坏的证据以质量次序为倒序作前提，而次序未定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.14738",
+      "title": "DESI Collaboration: DESI DR2 Results II (Phys. Rev. D 112, 083515)",
+      "year": 2025,
+      "quote": "When also including SNe, the preference for a dynamical dark energy model over $Λ$CDM ranges from $2.8-4.2σ$ depending on which SNe sample is used.",
+      "supports": "DESI：对随时间变化的暗能量的偏好为 2.8–4.2σ。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.21826",
+      "title": "Tian-Nuo Li 等: Dark Energy in the DESI Era: A Brief Review of Evidence, Beyond-ΛCDM Interpretations, and Tensions (Res. Astron. Astrophys. 26, 084002)",
+      "year": 2026,
+      "quote": "However, its physical origin remains unclear. It may correspond to vacuum energy, a new dynamical field, or an indication that gravity itself is modified on cosmological scales.",
+      "supports": "2026 年综述：暗能量的物理起源仍不清楚。"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.21826",
+      "title": "Tian-Nuo Li 等: Dark Energy in the DESI Era: A Brief Review of Evidence, Beyond-ΛCDM Interpretations, and Tensions (Res. Astron. Astrophys. 26, 084002)",
+      "year": 2026,
+      "quote": "it is important to emphasize that the current evidence for DDE remains far from conclusive.",
+      "supports": "动力学暗能量的证据远未定论。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.19145",
+      "title": "Fazlollahi: A New Perspective on the Cosmological Constant and Its Core Problems",
+      "year": 2026,
+      "quote": "One of the most enduring and unresolved challenges in modern theoretical and observational cosmology is the fine-tuning and coincidence problems associated with the cosmological constant.",
+      "supports": "2026 年的论文仍把宇宙学常数的精细调节问题称作未解决（只引它对现状的陈述，不引它自己的新方案）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.11254",
+      "title": "Minami, Komatsu: New Extraction of the Cosmic Birefringence from the Planck 2018 Polarization Data (Phys. Rev. Lett. 125, 221301)",
+      "year": 2020,
+      "quote": "This corresponds to the statistical significance of $2.4σ$.",
+      "supports": "2020 年普朗克数据的双折射角 0.35°±0.14°，2.4σ。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.31235",
+      "title": "Lonappan 等: The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments",
+      "year": 2026,
+      "quote": "have reported consistent signals of around β ≈ 0.2◦ to 0.3◦ at a statistical significance ranging from ∼2σ in individual analyses to ∼4.8σ in the combined ACT and Planck data",
+      "supports": "该文转述各家结果（4.8σ 出自它引用的另一篇论文），同句开头称这些为「迹象」。"
+    }
+  ],
+  "searches": [
+    "tinyfish（research_paper，2025 年起）: DESI DR2 dynamical dark energy review 2026 cosmological constant evidence status nature of dark energy unknown",
+    "tinyfish（research_paper，2024 年起）: baryogenesis review 2025 2026 origin of matter-antimatter asymmetry remains unknown leptogenesis electroweak baryogenesis status",
+    "tinyfish（research_paper，2025 年起）: cosmic birefringence isotropic rotation angle ACT DR6 Planck SPT-3G 2026 significance miscalibration",
+    "tinyfish（research_paper，2025 年起）: T2K NOvA joint analysis Nature CP violation neutrino baryon asymmetry supersymmetry electroweak baryogenesis constraints electron EDM",
+    "tinyfish（research_paper，2023 年起）: cosmological constant problem remains unsolved review vacuum energy 2024 2025",
+    "lit.py wiki: Baryon asymmetry、Cosmological constant problem、Dark energy",
+    "lit.py wiki --lang zh: 重子不对称性、暗能量（条目未提供比英文来源更新的内容）",
+    "lit.py arxiv: cosmological constant problem review（按日期）、supersymmetry searches LHC review no evidence，另按编号取 7 篇"
+  ],
+  "notes": "取舍：（1）「希格斯场也是一个标量场，实验上至今还没有找到」和「实验上需要证实希格斯粒子、暴涨子和Quintessence等的存在」没有单列：那一段讲标量场在粒子物理和宇宙学里的普遍处境，希格斯是背景里的类比，不是题目问的两件事；2012 年的发现记为里程碑。若单列会把整篇抬成部分解决。同一句里 Quintessence 是否存在并进暗能量一条。（2）「是否超对称模型破解了反物质丢失之谜有待于实验上的验证」是反物质一条的一步，并入。（3）中微子 CP 破坏「一旦找到，将是一个重大的发现」是预言加条件句，只作进展。（4）引言里的暗物质组成、暴涨机制是背景，未单列。（5）观测类的套法：DESI、T2K+NOvA、宇宙双折射的作者或综述都只称偏好、有条件的证据或迹象，按规程记 unsolved，不记 claimed。（6）「证实双折射也不等于证明它与重子不对称有关」是我的推断。原文说 WMAP5、BOOMERanG 数据显示 CPT 破坏迹象，它与现在约 0.3° 的信号是不是同一回事，查到的来源没有说，不作联系。2606.21826 与 2611.31235 的引文分别取自网页版和 PDF，摘要页没有这几句。宇宙学常数问题「未解决」没有找到近年权威综述的直接原句，用的是 2026 年一篇预印本摘要的现状陈述。"
+}
