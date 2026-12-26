@@ -18,10 +18,10 @@
       "statement": "设 K 为特征 0 的域。若 f_1,f_2 ∈ K[x_1,x_2] 的雅可比行列式是非零常数，是否必有 K[f_1,f_2]=K[x_1,x_2]？",
       "posed": "对 $n \\geqslant 2$ 的情形, 雅可比猜想迄今仍未解决",
       "status": "unsolved",
-      "progress": "仍然开放，没有查到完整证明或反例的声称。成书时已知两个多项式次数都不超过 100 时成立（莫宗坚 1983）。成书后：Nguyen 2025 年发表的论文把界提高到 104；Guccione、Guccione、Horruitiner、Valqui 2022 年的预印本称，次数最大值小于 125 的可能反例只剩次数对 (72,108)，即界可提高到 108。2026 年 12 月 13 日有一份预印本称排除了一般点有 6、7、8 个原像的平面反例，刚贴出不久。"
+      "progress": "仍然开放，但有一份未获承认的完整证明声称：Yucai Su 的预印本 arXiv:1603.01867 自称证明了二维情形（2016 年 3 月 6 日首贴，第 43 版 2024 年 5 月 11 日，没有期刊信息，第 4、11 版曾撤回）；作者 2005 年的同一声称 math/0512268 已在 2007 年撤回。晚于它的专家说法仍写二维情形开放。没有查到二维反例的声称。成书时已知两个多项式次数都不超过 100 时成立（莫宗坚 1983）。成书后：Nguyen 2025 年发表的论文把界提高到 104；Guccione、Guccione、Horruitiner、Valqui 2022 年的预印本称，次数最大值小于 125 的可能反例只剩次数对 (72,108)，即界可提高到 108。2026 年 12 月 13 日有一份预印本称排除了一般点有 6、7、8 个原像的平面反例，刚贴出不久。"
     }
   ],
-  "frontier": "（1）三维及以上：2026 年 7 月被显式反例否定，任何人都能直接验算。之后 Gao 的预印本说明了反例背后的几何机制，并在每个大于 2 的维数造出原像个数任意大的反例；Wang 与 Yan 2026 年 10 月的预印本从反方向证明，三个变量、总次数不超过 4 时猜想仍成立（反例的总次数是 7）。（2）二维：仍开放。已发表的次数界从 100 提高到 104；预印本称可到 108，并且次数小于 125 时只剩一对可能的次数。（3）还缺什么：反例本身没有经评审的专门论文，它的地位靠形式化验证、专家核对和别人期刊论文的引用支撑；怎样找到反例的过程没有论文说明。",
+  "frontier": "（1）三维及以上：2026 年 7 月被显式反例否定，任何人都能直接验算。之后 Gao 的预印本说明了反例背后的几何机制，并在每个大于 2 的维数造出原像个数任意大的反例；Wang 与 Yan 2026 年 10 月的预印本从反方向证明，三个变量、总次数不超过 4 时猜想仍成立（反例的总次数是 7）。（2）二维：仍开放。Yucai Su 的预印本（2016 年首贴，2024 年第 43 版）自称已证明，至今没有发表，近年专家文献仍称开放。已发表的次数界从 100 提高到 104；预印本称可到 108，并且次数小于 125 时只剩一对可能的次数。（3）还缺什么：反例本身没有经评审的专门论文，它的地位靠形式化验证、专家核对和别人期刊论文的引用支撑；怎样找到反例的过程没有论文说明。",
   "evidence": [
     {
       "url": "https://link.springer.com/article/10.1007/s13163-026-00611-6",
@@ -113,6 +113,27 @@
       "year": 2026,
       "quote": "We prove that no plane Keller map has geometric degree six, seven or eight.",
       "supports": "二维情形的最新部分进展（预印本，刚贴出）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.01867",
+      "title": "Yucai Su: Generalizations of local bijectivity of Keller maps and a proof of 2-dimensional Jacobian conjecture (arXiv:1603.01867v43, 2024-05-11；2016-03-06 首贴)",
+      "year": 2024,
+      "quote": "Using the local bijectivity of Keller maps, we give a proof of two-dimensional Jacobian conjecture.",
+      "supports": "二维情形有具名作者的完整证明声称；预印本，摘要页没有期刊信息，版本记录里第 4、11 版标为撤回。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0512268",
+      "title": "Yucai Su: Proof of Two Dimensional Jacobian Conjecture (arXiv:math/0512268v31, 2007-11-11)",
+      "year": 2007,
+      "quote": "This paper has been withdrawn by Yucai Su",
+      "supports": "同一作者 2005 年的同一声称已撤回。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/",
+      "title": "Terence Tao（同前，2026-07-21）",
+      "year": 2026,
+      "quote": "The conjecture remains open in two dimensions",
+      "supports": "晚于 Su 第 43 版的专家说法：二维仍开放。"
     }
   ],
   "searches": [
@@ -122,7 +143,8 @@
     "tinyfish（research_paper，2026 年起）: Jacobian conjecture disproved dimension three Alpöge counterexample journal published survey plane case remains open",
     "tinyfish（2026-09-01 之后）: two-dimensional Jacobian conjecture proof claim November December 2026",
     "tinyfish（限定 hexagonmath.org）: planar Jacobian conjecture two variables proof（只有部分结果，没有完整证明）",
-    "lit.py fetch: Rev. Mat. Complut. 论文、Tao 博客、AFP 条目、CMS Notes 2026 年 9 月号、hexagonmath.org 2612.01596v1、openai/math 的 CONTENTS.md（按 Jacobian、Dixmier 查，没有相关稿件）"
+    "lit.py fetch: Rev. Mat. Complut. 论文、Tao 博客、AFP 条目、CMS Notes 2026 年 9 月号、hexagonmath.org 2612.01596v1、openai/math 的 CONTENTS.md（按 Jacobian、Dixmier 查，没有相关稿件）",
+    "lit.py fetch（二审后补）: arXiv 1603.01867、math/0512268 摘要页"
   ],
-  "notes": "主会话回收时补记（2026-12-25）：主会话另用 sympy 独立验算了本记录 progress 里写的那个映射，行列式恒等于 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)；所以「这个映射是三维反例」是确定性核算的结果，不依赖任何一方的说法。它与 Alpöge 公布的是不是同一个公式，依据的是维基百科条目和 AFP 摘要，没有对原帖。\n利益关系：Alpöge 是 Anthropic 员工，反例归于 Anthropic 的模型 Claude Fable 5，核查者自己也是 Claude。这条的判定应以别家模型的二审和一手来源为准，所以 confidence 只记 medium。\n整篇的「部分解决」只靠 n≥3 一条撑着。它算原文自己提出的未决问题：原文写「对 n≥2 的情形，雅可比猜想迄今仍未解决」，并单独说「多数人相信雅可比猜想在 n≥3 时应该是不成立的」，n≥3 是点名的情形，后来被反例证实为不成立。两种读法：把猜想看成对所有 n 的一个全称命题，它已被否定，整篇可记已解决；按维数看，n=2 的情形仍开放，整篇记部分解决。这里取后一种，因为原文自己按 n 分情形叙述，近年文献也把平面情形当作仍存的猜想。\n记 solved 的依据：反例本身没有经评审的论文，走的是规程里「作者以外的人在同行评审刊物上当作已成立的结果引用」这一条（Adamus–Hajto，2026-10-29 接受，11-12 出版），另有 Isabelle 形式化、陶哲轩和加拿大数学会刊物的说法。最容易被反对的一点就是没有原始论文；但反例是显式多项式，我用 sympy 按维基百科条目给出的公式验算过：行列式恒为 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)。Alpöge 在 X 上的原帖没有去抓，公式取自维基百科条目；AFP 摘要确认了行列式 −2 和三点同像。\n推断：反例的系数是整数，所以对特征 0 的任何域都有效，这一句是我的推断，不是引自来源。\n署名争议：维基百科条目记载，Borisov、Gabber、Vasiu 称他们 2025 年 1 月的草稿已有相近的框架，Alpöge 后来表示三人的基础工作应得到承认；这不影响反例成立与否。\n原文给出的解法按次数、有理情形、伽罗瓦情形和约化都是成书前的结果；特征 p 的「可分雅可比猜想」是另一个问题，没有列入。原文把问题约化到三次齐次情形，那是约化，不是未决问题的单列情形。"
+  "notes": "主会话回收时补记（2026-12-25）：主会话另用 sympy 独立验算了本记录 progress 里写的那个映射，行列式恒等于 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)；所以「这个映射是三维反例」是确定性核算的结果，不依赖任何一方的说法。它与 Alpöge 公布的是不是同一个公式，依据的是维基百科条目和 AFP 摘要，没有对原帖。\n利益关系：Alpöge 是 Anthropic 员工，反例归于 Anthropic 的模型 Claude Fable 5，核查者自己也是 Claude。这条的判定应以别家模型的二审和一手来源为准，所以 confidence 只记 medium。\n整篇的「部分解决」只靠 n≥3 一条撑着。它算原文自己提出的未决问题：原文写「对 n≥2 的情形，雅可比猜想迄今仍未解决」，并单独说「多数人相信雅可比猜想在 n≥3 时应该是不成立的」，n≥3 是点名的情形，后来被反例证实为不成立。两种读法：把猜想看成对所有 n 的一个全称命题，它已被否定，整篇可记已解决；按维数看，n=2 的情形仍开放，整篇记部分解决。这里取后一种，因为原文自己按 n 分情形叙述，近年文献也把平面情形当作仍存的猜想。\n记 solved 的依据：反例本身没有经评审的论文，走的是规程里「作者以外的人在同行评审刊物上当作已成立的结果引用」这一条（Adamus–Hajto，2026-10-29 接受，11-12 出版），另有 Isabelle 形式化、陶哲轩和加拿大数学会刊物的说法。最容易被反对的一点就是没有原始论文；但反例是显式多项式，我用 sympy 按维基百科条目给出的公式验算过：行列式恒为 −2，点 (0,0,−1/4)、(1,−3/2,13/2)、(−1,3/2,13/2) 都映到 (−1/4,0,0)。Alpöge 在 X 上的原帖没有去抓，公式取自维基百科条目；AFP 摘要确认了行列式 −2 和三点同像。\n推断：反例的系数是整数，所以对特征 0 的任何域都有效，这一句是我的推断，不是引自来源。\n署名争议：维基百科条目记载，Borisov、Gabber、Vasiu 称他们 2025 年 1 月的草稿已有相近的框架，Alpöge 后来表示三人的基础工作应得到承认；这不影响反例成立与否。\n原文给出的解法按次数、有理情形、伽罗瓦情形和约化都是成书前的结果；特征 p 的「可分雅可比猜想」是另一个问题，没有列入。原文把问题约化到三次齐次情形，那是约化，不是未决问题的单列情形。\n二审后补记（2026-12-26）：GPT 二审据 Yucai Su 的 arXiv:1603.01867 把 n=2 判为有解决声称，整篇因此判有解决声称；Gemini 二审判部分解决。这里不据此记有解决声称，n=2 维持未解决：稿件 2016 年贴出，改到第 43 版（2024 年 5 月），多年没有发表，其间第 4、11 版撤回过，作者 2005 年的同一声称也已在 2007 年撤回；晚于它的专家说法仍写二维情形开放（陶哲轩 2026-07-21 的博客写 \"The conjecture remains open in two dimensions\"，Adamus–Hajto 2026 年的期刊论文写 \"The Jacobian Conjecture in dimension 2 remains open.\"）。这两处的正文都没有提到 Su 的稿件，不能当作对它的反驳（陶哲轩博客下有一条匿名评论把 Yucai Su 列在错误证明之列，没有给理由，只当线索）；核查者也没有核对它的证明。"
 }

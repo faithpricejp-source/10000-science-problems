@@ -1,0 +1,91 @@
+{
+  "id": "math-249",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "电路仿真、流体计算这类问题要解成千上万个互相耦合的非线性方程，很慢；模型降阶就是找一个只有几十个变量的小模型，让它的输出和原来的大模型差不多。这篇讲非线性系统的降阶为什么难（非线性函数不好逼近、小模型换一种输入就不准），最后说还需要深入研究，没有给出算做完的标准，所以记为研究方向。成书后进展很大：2010 年发表的离散经验插值法等「超降阶」方法大幅降低了计算非线性项的代价，先把方程改写成二次形式再降阶的路线也发展起来。但 2026 年的综述仍说，强非线性模型通常没有严格的误差保证，有些系统用低维空间很难逼近。",
+  "frontier": "对照原文指出的几处困难：（1）计算降阶后的非线性项仍要付出与原系统规模成正比的代价。Chaturantabut 与 Sorensen 的离散经验插值法（DEIM，2010 年发表）只在少数几个分量上取值，并给出误差界；在一维 FitzHugh–Nagumo 方程的例子里，变量从 1024 个降到 5 个左右，误差可以忽略。2025 年的综述说，这类「超降阶」方法比轨迹分段线性等方法用得更广。（2）泰勒展开的项数随阶数暴涨。Gu 在 2009 年 11 月提出 QLMOR：引入辅助变量，把原方程不作近似地改写成二次–线性方程，再做降阶。其后 Benner、Goyal、Gugercin 给出这类系统的准最优降阶（2016 年预印本），Kramer 与 Willcox 把平衡截断用到这样改写后的系统（2019 年预印本），在后者的数值例子里，当基于样本的本征正交分解对训练数据敏感时，新方法更准确。（3）降阶模型只在输入与「训练」输入相似时才准。上面 Kramer 与 Willcox 的例子针对的就是对训练数据敏感的情形；Corbin 与 Kramer 2026 年 4 月的预印本给出非线性平衡截断的可扩展算法，并讨论了它的好处和局限。（4）模拟电路：Hanson 等人（2024 年预印本，2025 年发表）用直流和瞬态仿真数据，为 CMOS 差分放大器和运算放大器建立小模型，称在很宽的工作点和输入频率范围内准确，但只示范了这两种电路。还没有做到的：Kramer 与 Qian 2026 年的综述写明，强非线性模型通常没有严格的误差界；固有维数高的系统（例如以输运为主的流动）仍难以有效降阶。针对后一类，Hesthaven、Peherstorfer、Unger 2026 年 2 月的综述整理了改用非线性参数化代替线性子空间的各种方法。",
+  "evidence": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s00158-026-04310-0",
+      "title": "Kramer, Qian: Reduced-order modeling for engineering systems: survey and opportunities for digital twins (Structural and Multidisciplinary Optimization)",
+      "year": 2026,
+      "quote": "such theoretical guarantees are usually not available for strongly nonlinear models which appear in many compelling use cases for digital twins",
+      "supports": "2026 年的综述：强非线性模型通常没有严格的误差界。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00158-026-04310-0",
+      "title": "Kramer, Qian: Reduced-order modeling for engineering systems: survey and opportunities for digital twins (Structural and Multidisciplinary Optimization)",
+      "year": 2026,
+      "quote": "First, many complex physical systems with high inherent dimensionality continue to pose barriers to efficient dimension reduction.",
+      "supports": "固有维数高的系统仍难以有效降阶，列为公开的挑战。"
+    },
+    {
+      "url": "https://doi.org/10.1137/090766498",
+      "title": "Chaturantabut, Sorensen: Nonlinear Model Reduction via Discrete Empirical Interpolation (SIAM J. Sci. Comput.)",
+      "year": 2010,
+      "quote": "An application of DEIM to a finite difference discretization of the one-dimensional FitzHugh–Nagumo equations is shown to reduce the dimension from 1024 to order 5 variables with negligible error over a long-time integration that fully captures nonlinear limit cycle behavior.",
+      "supports": "离散经验插值法及其数值例子。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11831-025-10299-4",
+      "title": "Bhattacharyya, Tao, Gildin, Ragusa: Hyper-Reduction Techniques for Efficient Simulation of Large-Scale Engineering Systems (Arch. Comput. Methods Eng.)",
+      "year": 2025,
+      "quote": "While these approaches demonstrate efficacy, hyper-reduction remains more broadly adopted across applications.",
+      "supports": "「超降阶」方法比二次化、流形、轨迹分段线性等方法用得更广。"
+    },
+    {
+      "url": "https://jaijeet.github.io/research/PDFs/2009-11-ICCAD-Gu-QLMOR.pdf",
+      "title": "Gu: QLMOR: A New Projection-Based Approach for Nonlinear Model Order Reduction (ICCAD 2009，2009 年 11 月)",
+      "year": 2009,
+      "quote": "exact equivalent QLDAE representation, i.e., without any",
+      "supports": "把原方程不作近似地改写为二次–线性微分代数方程，再做降阶。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.03279",
+      "title": "Benner, Goyal, Gugercin: H2-Quasi-Optimal Model Order Reduction for Quadratic-Bilinear Control Systems (arXiv:1610.03279)",
+      "year": 2016,
+      "quote": "We then propose an iterative model reduction algorithm, which upon convergence yields a reduced-order system that approximately satisfies the newly derived optimality conditions.",
+      "supports": "二次–双线性系统的准最优降阶算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.12084",
+      "title": "Kramer, Willcox: Balanced Truncation Model Reduction for Lifted Nonlinear Systems (arXiv:1907.12084)",
+      "year": 2019,
+      "quote": "our proposed approach can obtain reduced-order models that are more accurate than proper orthogonal decomposition reduced-order models in situations where the latter are sensitive to the choice of training data",
+      "supports": "改写加平衡截断，在对训练数据敏感的情形下比本征正交分解更准确。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.23044",
+      "title": "Corbin, Kramer: Nonlinear balanced truncation model reduction through scalable Taylor series (arXiv:2604.23044)",
+      "year": 2026,
+      "quote": "We present a scalable algorithm for computing reduced-order models based on the nonlinear balancing theory.",
+      "supports": "非线性平衡截断的可扩展算法（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.20178",
+      "title": "Hanson, Kuberry, Paskaleva, Bochev: Non-intrusive data-driven model order reduction for circuits based on Hammerstein architectures (arXiv:2405.20178; IEEE TCAD 44(6), 2025)",
+      "year": 2024,
+      "quote": "accurately and efficiently reproduces their behavior over a wide range of operating points and input frequencies",
+      "supports": "模拟电路：CMOS 差分放大器和运算放大器的数据驱动小模型。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.01397",
+      "title": "Hesthaven, Peherstorfer, Unger: Nonlinear model reduction for transport-dominated problems (arXiv:2602.01397)",
+      "year": 2026,
+      "quote": "This article surveys nonlinear model reduction methods that remain effective in regimes where linear reduced-space approximations are intrinsically inefficient",
+      "supports": "线性子空间天生低效的情形，2026 年的方法综述。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: nonlinear model reduction survey；nonlinear model order reduction（按日期，看 2026 年）；nonlinear model reduction circuits；quadratic-bilinear model reduction nonlinear；nonlinear balanced truncation",
+    "lit.py search: Nonlinear model reduction via discrete empirical interpolation（2009 年起；OpenAlex 限流，退到 Crossref）",
+    "tinyfish（research_paper，2021 年起）: survey nonlinear model order reduction DEIM hyper-reduction lifting … open challenges",
+    "tinyfish（research_paper，2010 年起）: nonlinear circuit model order reduction analog integrated circuits trajectory piecewise linear QLMOR … review",
+    "tinyfish（research_paper，2024 年起）: nonlinear analog circuit reduced-order model generalize beyond training inputs remains challenging … 2025",
+    "tinyfish（中文）: 非线性系统 模型降阶 综述 模拟电路 轨迹分段线性 离散经验插值 研究进展",
+    "tinyfish: QLMOR quadratic-linear model order reduction nonlinear circuits Gu ICCAD 2009 …"
+  ],
+  "notes": "记 direction 的理由：原文说没做到的几句是「目前的非线性系统降阶方法无法得到原始非线性系统的精确维数低的降阶模型」「如何选择展开点……还存在很大困难」「尚需要进一步的深入研究」，都没有限定系统类别、降到多少阶、误差多大，定不出哪一天算做完。另一种读法是把「计算降阶后的 f 仍要 O(N) 代价」和「展开点怎么选」各立一条子问题；前者在常见情形下可以说已被离散经验插值法解决，但原文把它当作说明「为什么要逼近 f」的理由，不是当作尚未解决的问题提出的，所以只写进进展。按那种读法整篇可能变成 partially_solved，因此 confidence 记 medium。基线：离散经验插值法的前身，即 Barrault 等人的经验插值法，2004 年就有了（见 2026 年 Hesthaven 等人的综述），原文没有提到；DEIM 本身的会议论文是 2009 年（Crossref 题录只有年份，月份没有核到），期刊论文是 2010 年，会议论文与 2009 年 5 月成书时间很近，是否在成书前已有技术报告没有查到。QLMOR 是 2009 年 11 月的会议论文，同样紧接成书。原文开头「电路设计者希望一天内完成分析验证」是愿望，不当作指标。DEIM、Benner 等、Kramer 与 Willcox、Corbin 与 Kramer、Hanson 等人的论文只读了摘要；三篇综述读的是正文的相关段落。核查者自己的推断：二次化加系统论的方法不靠训练轨迹，应能减轻原文说的「换输入就不准」，但没有读到综述这样总结。没读到的网址：onlinelibrary.wiley.com 的 10.1002/cta.2165，doi.org/10.1145/1687399.1687474（改读作者主页的 PDF），ieeexplore.ieee.org 的 5991229（只有页面框架）。"
+}

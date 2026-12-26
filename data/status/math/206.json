@@ -1,0 +1,125 @@
+{
+  "id": "math-206",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "能不能把一张图的所有连线拆成少数几条路、几个圈，或用几组“两两配对”（完美匹配）刚好盖两遍？原文介绍三个著名猜想：加莱（Gallai）说 n 个点的连通图可拆成至多 (n+1)/2 条路；哈约什（Hajós）说每点连线数都是偶数的图可拆成至多 n/2 个圈；富尔克森（Fulkerson）说每点恰连三条线（且没有割边）的图有六组完美匹配，把每条线恰好盖两次。到 2026 年底三个都没有解决。最大的进展是 2026 年 10 月的一篇预印本，声称证明圈的个数至多是 n 的常数倍，但常数比哈约什要求的大。",
+  "subproblems": [
+    {
+      "name": "Gallai 路覆盖（路分解）猜想",
+      "statement": "含 n 个点的连通图的边集可以分拆成至多 (n+1)/2 条两两没有公共边的路。",
+      "posed": "Lovasz  $^{[2]}$  在 Gallai 路覆盖猜想上取得了部分结果.",
+      "status": "unsolved",
+      "progress": "只对若干图类证明。2026 年 11 月的预印本证明了不含 K5 子式的图（包括平面图），两个例外图也满足原界。每点度数都是偶数的图，2025 年的预印本仍只做到约 3n/5 条，而且要求三角形彼此离得较远。"
+    },
+    {
+      "name": "Hajós 圈覆盖（圈分解）猜想",
+      "statement": "含 n 个点的偶度图的边集可以分拆成至多 n/2 个两两没有公共边的圈。",
+      "posed": "在该文中, Pyber 认为 Hajos 圈覆盖猜想的解决在现阶段是不可及的.",
+      "status": "unsolved",
+      "progress": "没有一般证明。Kim（2026 年 10 月，arXiv:2610.07840）声称证明 O(n) 个圈就够，即相差一个常数倍的 Hajós 猜想，也就是 Erdős–Gallai 圈分解猜想；还只是预印本。Girão 等 2021 年证明最小度略大于 n/2 且最大度离 n 有一段距离的大图满足 Hajós 猜想。"
+    },
+    {
+      "name": "Fulkerson 完美匹配覆盖猜想（Berge–Fulkerson 猜想）",
+      "statement": "每个无割边的 3-正则图有六个完美匹配，使每条边恰好在其中两个里。（原文漏写「无割边」。）",
+      "posed": "若能解决上述 Fulkerson 猜想, 自然最有希望问鼎这项国际大奖.",
+      "status": "unsolved",
+      "progress": "仍未解决，只对一些图类成立，例如 2026 年 7 月的期刊论文证明了一类置换图。较弱的 S4 猜想（有两个完美匹配，去掉后剩下的图是二分图）2023 年已被 Kardoš、Máčajová、Zerafa 证明，但离原猜想还远；中间的 Fan–Raspaud 猜想也仍开放。"
+    }
+  ],
+  "frontier": "（1）圈分解：任意偶度图所需圈数的上界，从长期的 O(n log n) 经 O(n log log n) 和 O(n log* n) 降到 O(n)（Kim，2026 年 10 月预印本，作者声明核对过全文，尚未评审）；Hajós 要的常数 1/2 仍未得到。（2）路分解：2026 年 11 月预印本做到不含 K5 子式的图。（3）完美匹配：S4 猜想已证（2023 年）；广义 Berge–Fulkerson 猜想在度数很大的大正则多重图上成立（2026 年 11 月预印本），这不涉及 3-正则图。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2610.07840",
+      "title": "Kim: A proof of the Erdős–Gallai cycle decomposition conjecture (arXiv:2610.07840v2)",
+      "year": 2026,
+      "quote": "conjectured that every Eulerian graph on n vertices can be decomposed into at most",
+      "supports": "把 Hajós 猜想仍作猜想陈述；本文只证到常数倍。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07840",
+      "title": "Kim（同上，摘要）",
+      "year": 2026,
+      "quote": "Equivalently, every Eulerian graph on $n$ vertices can be decomposed into $O(n)$ cycles, which confirms Hajós' conjecture up to a constant factor.",
+      "supports": "声称的结果是相差常数倍的 Hajós 猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.07840",
+      "title": "Kim（同上，AI 使用声明）",
+      "year": 2026,
+      "quote": "The author made extensive use of ChatGPT (OpenAI) and Claude (Anthropic) in developing the arguments and preparing the text and figures of this paper. The author has verified all results and takes full responsibility for the content of the paper.",
+      "supports": "作者使用了 AI 并声明自己核对过全部结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.21673",
+      "title": "Zhang, Liu, Hong: Gallai's path decomposition conjecture for K5-minor-free graphs (arXiv:2611.21673)",
+      "year": 2026,
+      "quote": "We prove that every connected $K_5$-minor-free graph other than $K_3$ and $K_5-e$ admits such a partition into at most $\\floor{n/2}$ paths.",
+      "supports": "Gallai 猜想 2026 年仍在按图类推进。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.12806",
+      "title": "Chu, Wang: Path decompositions of Eulerian graphs (arXiv:2510.12806)",
+      "year": 2025,
+      "quote": "However, Gallai's conjecture is difficult for graphs with many vertices of even degrees.",
+      "supports": "说明 Gallai 猜想的难处和 2025 年的界。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1911.05501",
+      "title": "Girão, Granet, Kühn, Osthus: Path and cycle decompositions of dense graphs（J. London Math. Soc. 104, 2021；引自 arXiv 版）",
+      "year": 2019,
+      "quote": "Although the conjecture of Gallai remains open, it has been verified for several classes of graphs.",
+      "supports": "专家论文写明 Gallai 猜想开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.29511",
+      "title": "Magalhães Júnior, Silva: On some perfect matching conjectures in infinite, cubic, bridgeless graphs (arXiv:2607.29511)",
+      "year": 2026,
+      "quote": "This conjecture has remained open since 1971, and several of its weakenings have been proposed over the years.",
+      "supports": "2026 年 7 月 Berge–Fulkerson 猜想仍开放；同一摘要给出带「无割边」条件的陈述。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jgt.70097",
+      "title": "Luo, Hao, Luo, Zhang 等: Berge–Fulkerson Conjecture, Perfect Matching Partial Coverings and Odd Dividers (J. Graph Theory)",
+      "year": 2026,
+      "quote": "It is conjectured by Berge and Fulkerson that every bridgeless cubic graph has six perfect matchings such that each edge is contained in exactly two of them.",
+      "supports": "2026 年 7 月的期刊论文仍把它当猜想，只证明一类置换图。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.06944",
+      "title": "Kardoš, Máčajová, Zerafa: Three-cuts are a charm (Combinatorica 45, 2025；引自 arXiv 摘要)",
+      "year": 2023,
+      "quote": "In 2023, the three authors solved a conjecture (also known as the $S_4$-Conjecture) made by Mazzuoccolo in 2013",
+      "supports": "较弱的 S4 猜想已证（里程碑）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.07840",
+      "title": "Kim（同上，引言）",
+      "year": 2026,
+      "quote": "This was the best known bound for almost fifty years. Conlon, Fox and Sudakov [3] improved it to O(n log log n)",
+      "supports": "圈分解上界的历史；下一句是 Bucić 和 Montgomery 改进到 O(n log* n)。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.32763",
+      "title": "Chen, Folz, Shan: Sharp bounds for the Overfull Conjecture in graphs and multigraphs (arXiv:2611.32763)",
+      "year": 2026,
+      "quote": "This proves the generalized Berge--Fulkerson Conjecture in that range.",
+      "supports": "广义猜想在度数很大的正则多重图上成立。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1911.05501",
+      "title": "Girão 等（同上，推论 1.15）",
+      "year": 2019,
+      "quote": "is true for all Eulerian graphs G on n",
+      "supports": "最小度较大、最大度有界离的大偶度图满足 Hajós 猜想。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：Gallai path decomposition conjecture；Hajós cycle decomposition conjecture Eulerian；Berge-Fulkerson conjecture；cubic graph two perfect matchings complement bipartite S4 conjecture",
+    "tinyfish 3 次：2025 年 9 月以来三个猜想的证明或反例；2024 年起 Berge–Fulkerson 猜想的论文；中文检索一次（三个猜想）",
+    "lit.py fetch：arXiv 2610.07840、2611.21673、1911.05501、2609.28118；J. Graph Theory 2026 年论文摘要；ProofAtlas 的 Gallai 猜想条目",
+    "lit.py wiki：Berge-Fulkerson conjecture、Hajós cycle decomposition conjecture（都没有对应条目，分别返回 Petersen graph 和未解决问题列表）"
+  ],
+  "notes": "原文的三个猜想各立一条。「二百多年来人们一直试图解决欧拉定理中所需子图的个数」就是 Hajós 猜想要给的上界，不另立。\nKim 的 O(n) 结果没有单列成子问题：原文没有点名 Erdős–Gallai 猜想，而且它只有预印本，按规程至多是 claimed，不能把 Hajós 一条抬成 partially_solved。若它经评审发表并被沿用，可以把 Hajós 一条改记 partially_solved（文献里有自己名字的弱形式）。成书前 Fan 已证明允许公共边的覆盖版本（Eulerian 图 2003 年，路 2002 年），不算成书后的进展。\n照字面读，有割边的 3-正则图可以没有完美匹配，或每个完美匹配都含那条割边，命题不成立（核查者自己的推断，未经人核对）；文献通行的陈述带「无割边」，这里按通行陈述判。\nHajós 的上界，原文写 n/2，近年文献写 (n-1)/2；Girão 等的论文引 Dean 说两者等价。\nS4 猜想的期刊原文没有读，依据是同几位作者后一篇论文的摘要。相邻的圈双重覆盖猜想 2026 年 7 月由 OpenAI 宣布证明，不是原文三个猜想中的任何一个，没有核对。\n利益关系：Kim 的论文写明大量使用了 ChatGPT 和 Claude，核查者也是 Claude；这一结果没有影响判档。\n原文对三个猜想都没有明写「尚未解决」：Hajós 一条有「现阶段是不可及的」，Gallai 一条取「取得了部分结果」，Fulkerson 一条取「若能解决……」，posed 抄的就是这三句。"
+}

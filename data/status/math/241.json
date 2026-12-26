@@ -1,0 +1,96 @@
+{
+  "id": "math-241",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "底面是给定的圆盘、高度有上限的凸形物体，什么形状在稀薄的粒子流里前进时阻力最小？牛顿 1686 年在「绕轴旋转对称」的前提下给出了答案，1990 年代发现去掉对称性还能更小，可是这时的最优形状是什么，至今没有人写得出来。原文说最优解未知、猜测它像带许多小平面的钻石、数值方法也难办。成书以后，数值近似已经做得相当精确，最优解的若干几何性质也得到证明，但 2024 年、2026 年的文献仍写明问题没有解决。",
+  "subproblems": [
+    {
+      "name": "一般凸体的最优形状",
+      "statement": "对给定的 R>0、L>0，在圆盘 B(0,R) 上满足 0≤u≤L 的凹函数 u 中，求使 ∫ dx/(1+|∇u|²) 最小的 u（不要求径向对称）。",
+      "posed": "变分问题 $(\\mathrm{P}^{\\prime})$ 确实存在解 (除了一些非常特殊的情形, 其最优解是未知的).",
+      "status": "unsolved",
+      "progress": "没有查到任何有限高度下最优解的确定。Lokutsievskiy 和 Zelikin 在「有一个竖直对称面、侧面可展」的较小类别里给出显式的局部最优体；2022 年 Lokutsievskiy、Wachsmuth、Zelikin 证明若干文献中猜测的最优体其实不是最优。Plakhov 与 Protasov 2024 年写明去掉旋转对称后问题仍未解决。"
+    },
+    {
+      "name": "钻石状猜测",
+      "statement": "问题 (P') 的最优解是带有许多扁平面的钻石状几何体。",
+      "posed": "人们猜测, 问题 (P') 的最优解是带有许多扁平面的钻石状的几何体.",
+      "status": "unsolved",
+      "progress": "没有证明也没有否定。数值结果显示顶面为正多边形、侧面由线段和平面三角形铺成；Plakhov 证明最优体的极端点都在奇异点集的闭包里，即最优体由它的棱、尖决定。奇异点怎样分布仍不清楚。"
+    },
+    {
+      "name": "解的理论性质和有效逼近",
+      "statement": "弄清问题 (P') 解的理论性质，并给出处理凹性约束的有效数值逼近。",
+      "posed": "问题 (P') 解的理论性质以及它们的有效逼近至今仍是一个没有解决的富有挑战性的问题.",
+      "status": "open_direction",
+      "progress": "没有给定完成标准。数值上进展明显：Wachsmuth 2014 年等的结果被后来的论文称为对最优体「很好的近似」；理论上得到了极端点、棱点的必要条件。"
+    }
+  ],
+  "frontier": "（1）数值：Lachand-Robert 与 Oudet（2005 年，成书前）和 Wachsmuth（2014 年）的计算被 2022 年的论文评为很好的近似，后者按对称数和高度给出系统的数值表。（2）结构：Plakhov 证明存在一个最优解，它在光滑（C¹）的开集上不含极端点（2021 年），又证明任何极端点都在奇异点的闭包中（2022 年），并给出棱点的必要条件（2023 年）；他说此前对解的奇异点结构几乎一无所知。（3）否定性结果：Lokutsievskiy、Wachsmuth、Zelikin（2022 年）证明某些锥面部分不可能出现在最优体上，由此推翻了 Lachand-Robert–Peletier 提出的候选体，以及 Wachsmuth 的结构猜想在高度 1.0 处的情形；同时研究了高度趋于无穷的极限问题，证明解存在且不径向对称。（4）Buttazzo 2025 年的综述说，除顶面边缘外是否还有别的奇异点，仍是公开问题。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2405.05415",
+      "title": "Plakhov, Protasov: Local minima in Newton's aerodynamical problem and inequalities between norms of partial derivatives (arXiv:2405.05415)",
+      "year": 2024,
+      "quote": "Without this assumption the problem is still unsolved, although many important results have been obtained in the last decades.",
+      "supports": "去掉旋转对称假设后问题仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.01041",
+      "title": "Buttazzo: The problem of minimal resistance, old and new (arXiv:2511.01041；J. Convex Anal. 34, 2027)",
+      "year": 2025,
+      "quote": "it remains an open question whether additional singularities exist elsewhere in the domain and, if so, what their precise structure and location might be.",
+      "supports": "该问题的提出者之一 2025 年的综述：最优解的奇异结构仍未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.14235",
+      "title": "Plakhov: On the structure of singular points of a solution to Newton's least resistance problem (J. Dyn. Control Syst. 2023)",
+      "year": 2022,
+      "quote": "The problem is not solved until now; there is even nothing known about the structure of",
+      "supports": "问题未解决；该文给出棱点的必要条件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.14207",
+      "title": "Plakhov: A solution to Newton's least resistance problem is uniquely defined by its singular set (Calc. Var. PDE 2022)",
+      "year": 2021,
+      "quote": "is contained in the closure of the set of singular points of epi",
+      "supports": "最优解的极端点都在奇异点集的闭包里。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.12128",
+      "title": "Lokutsievskiy, Wachsmuth, Zelikin: Non-optimality of conical parts for Newton's problem (Calc. Var. PDE 2022)",
+      "year": 2020,
+      "quote": "There are several numerical results [8, 16], which give very good approxi- mations of optimal bodies",
+      "supports": "数值逼近的现状。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.12128",
+      "title": "同上",
+      "year": 2020,
+      "quote": "This result is applied to certain bodies considered in the literature, which are conjectured to be optimal for the classical Newton’s problem, and we show that they are not.",
+      "supports": "若干猜测的最优体被否定。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.06682",
+      "title": "Plakhov: Method of nose stretching in Newton's problem of minimal resistance (Nonlinearity 2021)",
+      "year": 2020,
+      "quote": "In this paper we prove a somewhat stronger result. Namely, there exists a solution",
+      "supports": "在 C¹ 的开集上不含极端点的最优解存在。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.12128",
+      "title": "Lokutsievskiy, Wachsmuth, Zelikin（arXiv:2009.12128）",
+      "year": 2020,
+      "quote": "We establish existence of solutions and lack radial symmetry of solutions.",
+      "supports": "高度趋于无穷的极限问题：解存在且不径向对称。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv：Newton minimal resistance convex（按日期，8 条）；wiki：Newton's minimal resistance problem",
+    "tinyfish 5 次：2022 年起的论文（最优解结构）；2024 年 6 月起的网页（是否已解决）；2013 年起的数值工作（0 条）；中文检索（无相关结果）；2009 年以前的非对称情形（查基线）",
+    "lit.py fetch：arXiv 2511.01041、2405.05415、2203.14235、2109.14207、2009.12128、2003.06682；munimtech.com 2026 年 12 月的页面"
+  ],
+  "notes": "原文的未决句子：最优解未知、钻石状猜测、理论性质与有效逼近，各立一条。「（通常的）数值方法不能解问题 (P')」是「有效逼近」没解决的表现，并进第三条；数值上虽已有很好的近似，但原文没有给出精度要求，第三条记 open_direction，不因此记部分解决。有一种更宽的读法：把「有效逼近」当作一条已做成的事，则整篇是部分解决；没有取它，因为没有文献宣布这件事已经了结。\n「钻石状」不是精确的数学陈述；若把「带许多扁平面」理解成侧面由平面片和线段铺成，数值结果支持，但没有证明。\n基线：成书前 Lachand-Robert–Oudet（2005 年）已有数值解，原文文献 [7] 就是它；Brock–Ferone–Kawohl（1996 年）已证光滑处高斯曲率为零。\n2026 年 12 月 Munim Technologies 网页（作者署名为机构内代号 MV2）给出无穷高极限情形更低的上界，并自己写明一般凸体的问题仍然开放；没有具名的人负责，只记在这里，不作证据。\nLokutsievskiy–Zelikin 的显式局部最优体依据 2009.12128 的转述，没有读原文；Wachsmuth 2014 年论文也没有直接读。"
+}

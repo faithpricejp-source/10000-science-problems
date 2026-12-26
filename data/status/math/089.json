@@ -3,7 +3,7 @@
   "checked_at": "2026-12-25",
   "kind": "question",
   "status": "claimed",
-  "confidence": "high",
+  "confidence": "medium",
   "summary": "原文问：六维球面能不能当成一个复流形，也就是能不能用一套互相全纯衔接的三维复坐标把它盖住（等价于它有没有可积的近复结构）。这个问题又叫霍普夫问题，成书时没有答案，发表过的几份解答都站不住。2026 年 8 月 Alpöge 公布了由 Claude 写出的构造，答案是「能」：做一个以复二维环面为纤维、底是黎曼球面的紧复三维流形，再证明它微分同胚于六维球面。随后 Engel 给出另写的完整证明，Viaclovsky 等人造出更多例子，还有一份 Lean 形式化证明。到核查时查到的都是预印本，没有查到经同行评审的发表，所以记「有解决声称」而不是「已解决」。",
   "posed": "六维球面上是否存在可积的近复结构这个世纪著名难题依然没有解决",
   "solution": {
@@ -12,7 +12,7 @@
     "year": 2026,
     "method": "（按 Engel 的写法）从一个奇异纤维为 IV*、III、I₁ 的有理椭圆曲面出发，取其上线丛对应的主 C* 丛，再用沿截面平移的提升作商，得到黎曼球面去掉三点上的复二维环面族；在无穷远处用 Mumford 构造补上纤维，在另外两点作重数 3 和 4 的对数变换。最后用 van Kampen 定理算出它单连通，用 Leray 谱序列算出它的整系数同调与球面相同，于是它微分同胚于六维球面。"
   },
-  "frontier": "已有的确认：（1）Engel 2026 年 9 月 29 日的预印本给出自足的证明，声明数学内容由作者独立核对并负责；（2）Viaclovsky、Liu–Rollenske 用别的椭圆曲面造出不同的例子，Viaclovsky 说明对数变换的重数有无穷多种取法，得到互不双全纯等价的结构；（3）Bryan 与 Thimm 12 月的预印本开头直接写霍普夫问题在 2026 年夏天已解决，并在这个流形上计算 Gromov–Witten 不变量；（4）Lean 形式化的命题就是「单位六维球面上存在复三维坐标的全纯图册」，改编自公开的 Formal Conjectures 项目。还缺：经同行评审的正式发表，或评审刊物上的论文、领域综述把它当既成定理引用。到那时应改记已解决。Campana、Demailly、Peternell 1998 年发表的结果曾断言六维球面上的复结构代数维数必为零，与这个构造矛盾；他们 2020 年的勘误已承认原证明的一条引理有误，Alpöge 与 Claude 的稿件第 10 节讨论余下的矛盾出在哪里。新的研究已转向这些结构有多少、有什么不变量。",
+  "frontier": "已有的确认：（1）Engel 2026 年 9 月 29 日的预印本给出自足的证明，声明数学内容由作者独立核对并负责；（2）Viaclovsky、Liu–Rollenske 用别的椭圆曲面造出不同的例子，Viaclovsky 说明对数变换的重数有无穷多种取法，得到互不双全纯等价的结构；（3）Bryan 与 Thimm 12 月的预印本开头直接写霍普夫问题在 2026 年夏天已解决，并在这个流形上计算 Gromov–Witten 不变量；（4）Lean 形式化的命题就是「单位六维球面上存在复三维坐标的全纯图册」，改编自公开的 Formal Conjectures 项目。还缺：经同行评审的正式发表，或评审刊物上的论文、领域综述把它当既成定理引用。到那时应改记已解决。Campana、Demailly、Peternell 1998 年发表的结果曾断言六维球面上的复结构代数维数必为零，与这个构造矛盾；他们 2020 年的勘误已承认原证明的一条引理有误，Alpöge 与 Claude 的稿件第 10 节讨论余下的矛盾出在哪里。Peternell 2026 年 12 月 23 日贴出的论文（arXiv:2612.39073，摘要页注明已被 Bulletin of the Institute of Mathematics, Academia Sinica 接收）又承认 1998 年论文的引理 3.2 不对，漏了单值性非平凡的情形，因此代数维数为 1、以环面为纤维的复结构并未被排除；文中提到 Alpöge 贴出了这样的构造（用了 AI），请读者参看 Engel 的稿件，但没有说自己核对过。新的研究已转向这些结构有多少、有什么不变量。",
   "evidence": [
     {
       "url": "https://arxiv.org/abs/2609.38442",
@@ -76,6 +76,34 @@
       "year": 2026,
       "quote": "although it will take some time for a consensus to solidify about the correctness of Alpöge’s proof, early signs point to it being true.",
       "supports": "9 月上旬专家的看法：尚未形成定论，但倾向于正确。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39073",
+      "title": "Peternell: Remarks on the 6-sphere (arXiv:2612.39073v1, 2026-12-23)",
+      "year": 2026,
+      "quote": "The paper is accepted for publication in the Bulletin of the Institute of Mathematics, Academia Sinica.",
+      "supports": "Peternell 这篇论文自己已被接收；它不是存在性证明的评审发表。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.39073",
+      "title": "Peternell（同上，引言）",
+      "year": 2026,
+      "quote": "Lemma 3.2 in [CDP98] is not correct, since it misses the case of non-trivial monodromy.",
+      "supports": "1998 年论文的作者之一承认引理 3.2 有误；与新构造矛盾的旧结果因此失去依据的一部分。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.39073",
+      "title": "Peternell（同上，引言）",
+      "year": 2026,
+      "quote": "constructing such a fibration, using AI; see also Philipp Engel [Eng26]",
+      "supports": "只提到 Alpöge 的构造并指向 Engel，没有说自己核对过。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/plby/HopfProblem/master/Solution.lean",
+      "title": "HopfProblem 仓库的证明文件 Solution.lean（文件头说明）",
+      "year": 2026,
+      "quote": "The majority of the Lean code in this formalization is written by Codex.",
+      "supports": "形式化代码多由 OpenAI 的 Codex 写。"
     }
   ],
   "searches": [
@@ -85,7 +113,8 @@
     "tinyfish（2026-01-01 之后）: Hopf problem complex structure on S^6 solved AI proof 2026",
     "tinyfish（2026-10-01 之后）: six-sphere Alpöge Claude Engel accepted published journal referee（没有查到已发表的）",
     "tinyfish（research_paper，2026 年起）: Campana Demailly Peternell algebraic dimension S^6 error corrigendum（0 条）",
-    "五份后续预印本的 arXiv 摘要页，看有没有期刊信息（都没有）"
+    "五份后续预印本的 arXiv 摘要页，看有没有期刊信息（都没有）",
+    "lit.py show（二审后补）: arXiv 2612.39073 摘要页与 PDF、HopfProblem 仓库的 Solution.lean"
   ],
-  "notes": "利益关系：构造由 Anthropic 的模型 Claude 在 Alpöge（Quanta 报道称他是 Anthropic 研究人员）指导下写出，核查者自己也是 Claude；判定以一手来源和 Engel、Viaclovsky、Bryan–Thimm 等第三方为准，宜由别家模型复核。形式化由 OpenAI 的 Boris Alexeev 发布，来源是公开代码仓库，不是公司公告；我只读了命题文件（证明在另一个文件）和仓库说明，没有自己编译，也没有查到第三方重放；维基百科条目说只形式化了部分证明，Quanta 报道说形式化了命题的一个版本。判 claimed 的依据：主要是门槛 (a)（Engel 具名并声明核对全文，9 月 29 日贴出，已近三个月）；(c) 靠 Viaclovsky 9 月底至 10 月的几篇论文，他沿用 Engel 的方法另造例子；(b) 只有仓库自己的说明为据。Bryan–Thimm 只贴出两周，按规则不能当独立确认，只作旁证。不记 solved：查到的复述和沿用都在预印本里，规程要求评审刊物的论文引用或领域综述写明；没有查到这样的文章，但检索时 OpenAlex 限流，不能排除漏掉。若把 Bryan–Thimm 等多位专家的直接采用看成「同行公认」，整篇就是 solved，这是最容易被反对的一点。形式化命题说的是与标准拓扑相容的全纯图册；它诱导的光滑结构是否就是标准的，要用到六维没有怪球面这一经典事实（核查者自己的推断，未经人核对），Engel 的定理则直接写微分同胚。维基百科两个条目说法偏保守（一处仍写不知道，一处写社区仍在审查），条目日期是 2026 年 9 至 10 月。原文只有这一个未决问题；LeBrun 的结果和文献 [4] 的推广是成书前的背景，与新构造不冲突（它们只排除与标准度量及其推广相容的结构）。aiproofwatch.com、hexagonmath.org 等只当线索。"
+  "notes": "利益关系：构造由 Anthropic 的模型 Claude 在 Alpöge（Quanta 报道称他是 Anthropic 研究人员）指导下写出，核查者自己也是 Claude；判定以一手来源和 Engel、Viaclovsky、Bryan–Thimm 等第三方为准，别家模型的复核结果见文末补记。形式化由 OpenAI 的 Boris Alexeev 发布（所属机构据 Quanta 报道），代码多由 Codex 写（据 Solution.lean 文件头），来源是公开代码仓库，不是公司公告；我只读了命题文件（证明在另一个文件）和仓库说明，没有自己编译，也没有查到第三方重放；维基百科条目说只形式化了部分证明，Quanta 报道说形式化了命题的一个版本。判 claimed 的依据：主要是门槛 (a)（Engel 具名并声明核对全文，9 月 29 日贴出，已近三个月）；(c) 靠 Viaclovsky 9 月底至 10 月的几篇论文，他沿用 Engel 的方法另造例子；(b) 只有仓库自己的说明为据。Bryan–Thimm 只贴出两周，按规则不能当独立确认，只作旁证。不记 solved：查到的复述和沿用都在预印本里，规程要求评审刊物的论文引用或领域综述写明；没有查到这样的文章，但检索时 OpenAlex 限流，不能排除漏掉。若把 Bryan–Thimm 等多位专家的直接采用看成「同行公认」，整篇就是 solved，这是最容易被反对的一点。形式化命题说的是与标准拓扑相容的全纯图册；它诱导的光滑结构是否就是标准的，要用到六维没有怪球面这一经典事实（核查者自己的推断，未经人核对），Engel 的定理则直接写微分同胚。维基百科两个条目说法偏保守（一处仍写不知道，一处写社区仍在审查），条目日期是 2026 年 9 至 10 月。原文只有这一个未决问题；LeBrun 的结果和文献 [4] 的推广是成书前的背景，与新构造不冲突（它们只排除与标准度量及其推广相容的结构）。aiproofwatch.com、hexagonmath.org 等只当线索。\n二审后补记（2026-12-26）：GPT 二审判已解决，理由是 Engel 核对并重写了证明、Viaclovsky 另造了例子、Bryan–Thimm 直接使用这个结果；Gemini 二审判有解决声称。因为构造出自 Claude，核查者也是 Claude，这条按别家意见和一手来源定：两家不一致，存在性证明至今没有查到评审发表，所以维持有解决声称。\nPeternell 的论文虽已被接收，但不能当作「评审论文把它当既成结果引用」：它只说 Alpöge 贴出了构造，正文研究的是代数维数为 0 的情形（Alpöge 构造的不属此类），引言仍称「六维球面没有复结构」是长期的猜想，PDF 版摘要还写希望由它造出的新流形能引出矛盾。旧论文有两处不同的错：2020 年勘误承认的是引理 1.5（据 Alpöge 稿件 1.2 节），这次承认的是引理 3.2。"
 }

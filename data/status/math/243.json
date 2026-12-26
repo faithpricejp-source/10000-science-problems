@@ -1,0 +1,60 @@
+{
+  "id": "math-243",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "通常的优化问题是给定各项费用求最好的方案；「反问题」倒过来：给定一个方案，问费用最少改动多少才能让它成为最好的。已知正问题好算时，反问题多半也好算，但有例外。原文问反方向：反问题能快速（多项式时间）求解，是否就能推出正问题也能快速求解？最标准的一类，即每个对象选或不选、总费用是各项之和、费用可以任意改动的问题，Schulz 在与成书差不多同时（2009 年）出版的一章里已证明答案是「能」。对不限于这一类的一般组合优化问题，没有查到公认的答案。",
+  "posed": "如果一个组合优化反问题是多项式时间可解的，那么是否有其正问题一定是多项式时间可解的？",
+  "frontier": "（1）成书时的基线：Schulz（2009 年）证明，对目标函数是线性和、可行解用 0/1 向量表示、费用可取任意整数的组合优化问题，优化、验证最优性、增广、反问题（1 范数或无穷范数）等 15 个问题在多项式时间意义下彼此等价，所以这一类里反问题好算就推出正问题好算。它没有覆盖费用受限、非线性目标（如中心选址那样的极小化最大值）和一般整数变量的问题。（2）成书后：Bulut 和 Ralphs（2021 年）研究混合整数线性规划的反问题，证明验证原始界的判定问题是 coNP 完全的，而相应的正问题是 NP 完全的，并说明反问题与分离问题的等价关系。（3）Huang Siming 2021 年的预印本声称回答了 Heuberger 的问题，说找到了反问题多项式可解的 NP 困难问题，并由此「证明」coNP=NP；它处理的是非凸二次规划的 KKT 点和线性互补问题，不是组合优化的最优解，没有查到评审发表或别人的认可，不算解决。还缺：一般组合优化问题上的证明或反例。",
+  "evidence": [
+    {
+      "url": "http://web.mit.edu/schulz/www/epapers/s-2009.pdf",
+      "title": "Schulz: On the Relative Complexity of 15 Problems Related to 0/1-Integer Programming (Research Trends in Combinatorial Optimization, Springer, 2009；作者主页稿)",
+      "year": 2009,
+      "quote": "can be solved in oracle-polynomial time, given an oracle for any one of the other problems.",
+      "supports": "定理 1：反问题与优化问题在线性 0/1 组合优化中等价。"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://link.springer.com/chapter/10.1007/978-3-540-76796-1_19",
+      "title": "同上，出版社页面（存档）",
+      "year": 2009,
+      "quote": "Copyright information © Springer-Verlag Berlin Heidelberg 2009",
+      "supports": "出版年份。"
+    },
+    {
+      "url": "http://web.mit.edu/schulz/www/epapers/s-2009.pdf",
+      "title": "同上，第 3 节",
+      "year": 2009,
+      "quote": "And the polynomial-time solvability of augmentation or inverse optimization obviously implies the same for verification.",
+      "supports": "由反问题可解推出能验证最优性，再由定理 1 推出能优化。"
+    },
+    {
+      "url": "http://web.mit.edu/schulz/www/epapers/s-2009.pdf",
+      "title": "同上，第 6 节",
+      "year": 2009,
+      "quote": "It is natural to wonder which of the results carry forward to general integer programs",
+      "supports": "一般整数规划不在定理 1 的范围内。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2104.09002",
+      "title": "Bulut, Ralphs: On the Complexity of Inverse Mixed Integer Linear Optimization (SIAM J. Optim. 2021；引自 arXiv:2104.09002)",
+      "year": 2021,
+      "quote": "whereas primal bound verification for the associated forward problem is NP–complete",
+      "supports": "成书后关于正、反问题复杂性关系的进展。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2103.15337",
+      "title": "Huang: The Inverse Problems of some Mathematical Programming Problems (arXiv:2103.15337)",
+      "year": 2021,
+      "quote": "is there a NP-hard problem such that its inverse problem is polynomial solvable? If so one proves CoNP=NP",
+      "supports": "转述 Heuberger 所提问题的内容；该文声称的解答对象不是组合优化问题。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：inverse combinatorial optimization complexity；inverse optimization coNP；inverse integer optimization complexity；inverse optimization polynomial forward problem NP-hard（0 条）；wiki：Inverse optimization（没有对应条目）",
+    "tinyfish 5 次：Heuberger 公开问题（2010 年起论文）；2024 年起的网页；NP 困难问题而反问题易解的例子；2009 年以前的结果（查基线，0 条）；中文检索（组合优化反问题 计算复杂性 Heuberger 公开问题）",
+    "lit.py fetch：Schulz 2009 年作者主页稿；arXiv 2104.09002、2103.15337、2612.35701、2511.04549；Ley–Merkert 2026 年的整数反问题稿；Springer 两章（没读到）"
+  ],
+  "notes": "原文只有 Heuberger 这一个未决问题。「一般情况下，正问题好算是否反问题也好算」原文自己已给出否定答案，不单列。\n「成书前已有答案」这一条：Schulz 的定理 1 已对最标准的线性 0/1 情形给出肯定答案（反问题的定义是权重可取任意有理数、1 范数或无穷范数）。该章收在 2009 年出版的文集里，具体月份没有核到（出版社页面只写 2009 年，手稿参考文献里最晚的是 2008 年），先按成书时的基线处理；不论在 5 月之前还是之后都不改档，因为原文没有把线性 0/1 情形单独列为问题，也没有查到文献说它解决了 Heuberger 的问题。若按今天有没有公认答案判，并把「组合优化问题」限定为这一情形，这篇是 solved。原文的问题没有限定目标函数形式，而且原文举的反例（中心选址）恰好不是线性和目标，所以取严的一档记 unsolved。\nGuan、Pardalos、Zhang 2025 年专著的导论，检索摘录显示它仍在问 NP 困难问题的反问题能否多项式可解；该页（https://link.springer.com/chapter/10.1007/978-3-031-91175-0_1）返回 503，没读到，没有当证据。Schulz 那一章的 Springer 页也是 503，只读到存档的摘要页，正文用的是作者主页稿。Heuberger 2004 年综述没有读原文，问题内容依据原文和Huang 的稿件的转述；Huang 的稿件转述说 Heuberger 指出，若有 NP 困难问题的反问题多项式可解就会推出 coNP=NP。\nconfidence 记 low：没有读到 2019 年以后明确写「仍未解决」的一手文献。\nHuang 的稿件不记 claimed 的理由：KKT 点和线性互补问题不是原文所说的组合优化问题，换了问题；它推出 coNP=NP 这样重大的结论而没有查到任何同行确认。"
+}

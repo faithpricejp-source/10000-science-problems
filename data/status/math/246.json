@@ -1,0 +1,114 @@
+{
+  "id": "math-246",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "把一堆大小不一的东西装进同样大的箱子，箱子要尽量少。算出最少箱数极难，原文退一步问：有没有快速算法，保证最多只比最少箱数多用固定的几个，最好只多用一个？2026 年 9 月，OpenAI 的一份预印本声称证明：这样的算法存在，当且仅当 P=NP（即「容易检查的题都容易求解」，多数人不相信）。所以按学界通常的假设，答案是「没有」；但 P 是否等于 NP 本身没有解决，这个否定答案带着前提，稿件也还没有评审，这里仍记「未解决」。成书后已做到的最好算法，多用的箱数大约是最少箱数的对数量级。",
+  "subproblems": [
+    {
+      "name": "是否存在绝对误差为常数的多项式时间算法",
+      "statement": "是否存在多项式时间算法 A 和常数 m，使对装箱问题的任意实例 I 都有 A(I)−OPT(I)≤m。",
+      "posed": "目前, 装箱问题研究中一个最重要的未解难题是: 是否存在求解装箱问题的绝对近似算法?",
+      "status": "unsolved",
+      "progress": "没有查到这样的算法，也没有无条件的否定。上界：Rothvoss 2013 年做到多用 O(log OPT·log log OPT) 个箱子，Hoberg 和 Rothvoss 2015 年改进到 O(log OPT)，都是随机算法。下界：OpenAI 2026 年 9 月的预印本声称，对每个固定的常数 c，区分「B 个箱子够」和「B+c 个箱子也不够」是 NP 难的，因此常数误差的确定性算法存在当且仅当 P=NP，附 Lean 形式化。它把原问题化成了 P 与 NP 的问题，是以未证猜想为前提的否定，按规程算进展。"
+    },
+    {
+      "name": "是否能做到 m=1",
+      "statement": "是否存在多项式时间算法，对任意实例至多比最优多用 1 个箱子。",
+      "posed": "更进一步地, 是否存在这样的多项式时间算法使得 $m=1$?",
+      "status": "unsolved",
+      "progress": "同上一条：若 OpenAI 的定理成立，c=1 时也是 NP 难，除非 P=NP 否则不存在这样的确定性算法。没有查到无条件的答案。"
+    }
+  ],
+  "frontier": "（1）算法：多用的箱数从成书时的 O(log²OPT)（Karmarkar–Karp，1982 年）降到 O(log OPT·log log OPT)（Rothvoss，2013 年），再到 O(log OPT)（Hoberg–Rothvoss，2015 年）。（2）困难性：OpenAI 2026 年 9 月 24 日的预印本声称任何固定常数的绝对误差都是 NP 难的，等价于说这样的算法存在当且仅当 P=NP；Lean 主定理就写着这个等价关系，第三方 mathvet 10 月 10 日的重查记录为通过。随后 Song（10 月 26 日）和 Doron-Arad（11 月 6 日）的预印本声称在 P≠NP 之下连 o(log*OPT) 的误差也做不到（log* 是增长极慢的迭代对数）。（3）结构问题（原文未点名）：「修正整数上取整猜想」说最优箱数至多比配置线性规划的值取整后多 1；OpenAI 的同一份预印本给出差距可任意大的反例，Ripatti 12 月 15 日的预印本把差距做到 √(log n/log log n) 的量级并附 Lean 形式化。这一条不直接回答算法存在与否。（4）还缺：各份稿件的期刊评审和专家综述确认；P≠NP 之下最优误差究竟多大仍未知，上下界相差很远。",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf",
+      "title": "OpenAI: Additive hardness and unbounded configuration gaps in bin packing（2026 年 9 月 24 日预印本）",
+      "year": 2026,
+      "quote": "A deterministic polynomial-time algorithm that always uses at most OPT(I) + C bins for some absolute constant C exists if and only if P = NP.",
+      "supports": "声称的核心结论（推论 1.4）：原文要的算法存在当且仅当 P=NP。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf",
+      "title": "OpenAI: Additive hardness and unbounded configuration gaps in bin packing（2026 年 9 月 24 日预印本）",
+      "year": 2026,
+      "quote": "gives the conditional negative answer to the algorithmic question through Corollary 1.4.",
+      "supports": "稿件自己把它称作对算法问题的有条件的否定回答。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf",
+      "title": "OpenAI: Additive hardness and unbounded configuration gaps in bin packing（2026 年 9 月 24 日预印本）",
+      "year": 2026,
+      "quote": "Williamson and Shmoys included this constant-additive question among the open problems in their 2011 book on approximation algorithms",
+      "supports": "成书后（2011 年）的专著仍把它列为公开问题，成书时没有答案。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf",
+      "title": "OpenAI: Additive hardness and unbounded configuration gaps in bin packing（2026 年 9 月 24 日预印本）",
+      "year": 2026,
+      "quote": "The algorithmic question and this structural question require separate arguments",
+      "supports": "修正整数上取整猜想与原文的算法问题是两件事。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/ComparatorChallenges/BinPackingGap.lean",
+      "title": "openai/math：ComparatorChallenges/BinPackingGap.lean（主定理陈述）",
+      "year": 2026,
+      "quote": "((∃ c : Nat, Nonempty (AbsoluteAdditiveAlgorithm c)) ↔ PEqualsNP)",
+      "supports": "形式化的主定理是与 P=NP 的等价，不是无条件的否定。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mathvet/mathvet/main/reviews/openai-math/challenge-status.csv",
+      "title": "mathvet：对 openai/math 形式化的重查记录（2026 年 10 月 10 日）",
+      "year": 2026,
+      "quote": "BinPackingGap,118,full,Unbounded configuration gaps and additive hardness,OAI.BinPackingGap.main_results,OAI.Computability.BinPacking.Main,158527,,comparator-pass",
+      "supports": "第三方重跑比对程序，记录为通过。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.09447",
+      "title": "Doron-Arad: Additive Ω(log* OPT) Gap for Bin Packing with Three Items per Bin (arXiv:2611.09447)",
+      "year": 2026,
+      "quote": "Recently, OpenAI [OAI26] proved NP-hardness for every constant additive factor and constructed instances with arbitrarily large constant additive gaps for the configuration LP.",
+      "supports": "作者以外的预印本复述并沿用 OpenAI 的构造。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.09447",
+      "title": "Doron-Arad（同上，讨论一节）",
+      "year": 2026,
+      "quote": "the optimal additive polynomial-time approximation guarantee remain open.",
+      "supports": "在 P≠NP 之下最优的绝对误差仍未知（原句的条件写在前面）。"
+    },
+    {
+      "url": "https://eprint.iacr.org/2026/2644",
+      "title": "Song: Iterated-Logarithmic Additive Hardness for Bin Packing (IACR ePrint 2026/2644)",
+      "year": 2026,
+      "quote": "In particular, no such algorithm has additive error $o(\\log^*\\mathrm{OPT})$.",
+      "supports": "另一份预印本，把困难性加强到 log*OPT 量级（前提是 P≠NP）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.08796",
+      "title": "Hoberg, Rothvoss: A Logarithmic Additive Integrality Gap for Bin Packing (arXiv:1503.08796)",
+      "year": 2015,
+      "quote": "we present an approximation algorithm that has an additive gap of only $O(\\log OPT)$ bins",
+      "supports": "目前最好的算法：至多多用 O(log OPT) 个箱子。同一摘要还写明此前 Rothvoss 的界是 O(log OPT·log log OPT)。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.24601",
+      "title": "Ripatti: Slot trees and the additive configuration gap in bin packing (arXiv:2612.24601)",
+      "year": 2026,
+      "quote": "both for bin packing and for cutting stock. A slot tree produces three lists with a perfect fractional matching.",
+      "supports": "配置线性规划差距的后续推进（同一句前半给出 √(log n/log log n) 的量级）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --cat cs.DS（按日期）: bin packing additive；lit.py arxiv: bin packing integrality gap Gilmore（0 条）；lit.py wiki: Bin packing problem",
+    "tinyfish（论文，2024 年起）: bin packing polynomial time OPT+O(1) additive constant approximation open problem OR proved, modified integer round-up conjecture",
+    "tinyfish: bin packing additive constant OPT + 1 algorithm 2026 breakthrough proof polynomial time bin packing conjecture solved",
+    "tinyfish（中文）: 装箱问题 绝对近似算法 OPT+1 加性常数 Rothvoss 公开问题 进展",
+    "tinyfish（论文，2009 年及以前，查基线）: bin packing constant additive approximation OPT+1 polynomial algorithm open question（没有见到常数误差的算法或困难性证明）",
+    "tinyfish: \"Additive hardness and unbounded configuration gaps in bin packing\" independent verification OR checked OR exposition OR explained",
+    "lit.py fetch/show: OpenAI 预印本 PDF、lean/docs/118.md、BinPackingGap.lean、CONTENTS.md、mathvet 记录；arXiv 2611.09447、1503.08796、2612.24601、2612.07749；IACR ePrint 2026/2644"
+  ],
+  "notes": "判档的关键：结果是「存在当且仅当 P=NP」，不是「不存在」。规程写明以未证猜想为前提的结果是进展、不是解决，同卷 226 也按这条处理 P≠NP，两种读法拿不准时取严，所以两条都记 unsolved。\n另一种读法：近似算法领域问「有没有多项式时间算法」时通常默认 P≠NP，证明 NP 难就算否定回答；照这个读法，两条都够门槛 (b)（完整形式化、机器检查通过、第三方重跑），应记 claimed，整篇也是 claimed，但到不了 solved（没有评审发表，也没有领域学者的综述或问题列表确认）。这是本篇最容易被反对的一点，留给人拍板。\n修正整数上取整猜想的否定是无条件的，也有形式化，但原文未点名，而且说的是线性规划的差距，不是算法，只写进 frontier，不据此记部分解决。\n形式化的情况：主定理陈述已读。装箱实例、P、NP 和「绝对误差为 c 的算法」都在该文件里用 Mathlib 的多带图灵机多项式时间可计算性定义，没有额外假设；陈述文件里的 sorry 是比对程序的占位，证明在另一文件，核查者没有读证明，也没有自己编译，依据是 mathvet 的记录（comparator-pass，约 15.9 万行；这一项没有沙箱通过的标记）。形式化针对确定性算法；目前最好的 O(log OPT) 算法是随机的，NP 难性本身不直接排除随机算法，除非再假设 NP 不含于 BPP 一类（后半句是核查者自己的推断，未经人核对）。\n预印本只署机构名 OpenAI，没有具名的人；来源是公司的公开仓库，不是评审论文。Doron-Arad 声明用 ChatGPT 协助得出结果和证明。Song 的稿件只读了摘要。Hoberg–Rothvoss 和 Rothvoss 2013 年的结果只读了摘要，会议发表信息来自引用它们的论文。\n「Karmarkar–Karp 为 O(log²OPT)」见 OpenAI 稿件的回顾和维基条目。\n利益关系：核查者是 Claude，OpenAI 是 Anthropic 的竞争方。"
+}

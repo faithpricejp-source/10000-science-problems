@@ -1,0 +1,71 @@
+{
+  "id": "math-194",
+  "checked_at": "2026-12-25",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "posed": "而对所有非素数幂的 $n > 1$ 尚未发现一个 $\\mathrm{PG}(2,n)$ 存在的例子.",
+  "summary": "射影平面是一种极规整的“点和线”的排布：任两点恰好决定一条线，任两条线恰好交于一点，每条线上点数相同（n+1 个，n 叫阶）。阶是素数的幂（2、3、4、5、7、8、9……）时都造得出来，猜想说别的阶一个也没有。成书前已知一批阶被 1949 年的 Bruck–Ryser 定理排除，10 阶由计算机排除。到 2026 年 12 月，猜想既没有证明也没有反例，连最小的未定情形 12 阶存不存在都不知道。",
+  "frontier": "（1）最小的未定阶仍是 12，其次是 15。2026 年的论文只能在附加对称性或子结构时得出限制：12 阶平面若存在，它的对称群（直射群）只能是 1、2 或 3 阶；15 阶平面带 14 阶直射群时，其 7 阶和 2 阶元都是同调；12 阶平面中 3 阶子平面的分布也有了限制（预印本）。（2）10 阶不存在的计算机证明在 2020 年用 SAT 方法重做，首次产生了可供独立核查的证书。（3）2026 年 12 月 Conant、Freitag、Mubayi、Terry 的预印本称每个有限的“部分平面”都能嵌入某个有限射影平面；所用平面来自特征 2 的半域，阶是 2 的幂，所以没有给出非素数幂阶的平面，也没有触动本猜想。（4）2025–2026 年的专门检索没有查到对猜想本身或 12 阶情形的完整解决声称。",
+  "evidence": [
+    {
+      "url": "https://combinatorialpress.com/article/um/volume-129/on-projective-planes-of-order-15-admitting-a-collineation-group-of-order-14-i.pdf",
+      "title": "Akiyama, Suetake: On projective planes of order 15 admitting a collineation group of order 14 I（Utilitas Mathematica 129 (2026) 333–384）",
+      "year": 2026,
+      "quote": "So far all the known examples of finite projective planes have\nprime power order.",
+      "supports": "2026 年 12 月上线的评审论文：仍没有非素数幂阶的例子；前文称存在与否是很有意思的问题。"
+    },
+    {
+      "url": "https://combinatorialpress.com/article/um/volume-129/on-projective-planes-of-order-15-admitting-a-collineation-group-of-order-14-i.pdf",
+      "title": "Akiyama, Suetake（同上）",
+      "year": 2026,
+      "quote": "At present, if G is a collineation group of a projective plane of order 12, it is known that\nthe order of G is 1, 2, or 3 [2].",
+      "supports": "12 阶情形的现状。"
+    },
+    {
+      "url": "https://combinatorialpress.com/article/um/volume-129/on-projective-planes-of-order-15-admitting-a-collineation-group-of-order-14-i.pdf",
+      "title": "Akiyama, Suetake（同上，摘要）",
+      "year": 2026,
+      "quote": "In this paper, we prove that if π is a projective plane of order 15 admitting a collineation\ngroup G = ⟨φ, τ ⟩ of order 14 where the order of φ and τ are 7 and 2 respectively, then φ\nand τ are homologies.",
+      "supports": "15 阶情形只有附加对称性的结果。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00389v1",
+      "title": "Tomar: Subplanes of order 3 and maximal arcs in projective planes of order 12 (hexagon:2611.00389v1)",
+      "year": 2026,
+      "quote": "search excluded order 10 [Lam91]. The smallest open order is 12.",
+      "supports": "2026 年 11 月的现状：最小未定阶是 12。"
+    },
+    {
+      "url": "https://cs.curtisbright.com/talks/mathfest2026.pdf",
+      "title": "Bright: Can We Trust the Machine? Auditing Computer-Assisted Proofs（MathFest 2026 讲稿）",
+      "year": 2026,
+      "quote": "It is still open and considered the",
+      "supports": "上一句即素数幂猜想的陈述；讲者是 10 阶情形 SAT 证明的作者之一。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.04715",
+      "title": "Bright, Cheung, Stevens, Kotsireas, Ganesh: A SAT-based Resolution of Lam's Problem (arXiv:2012.04715)",
+      "year": 2020,
+      "quote": "did not produce nonexistence certificates.",
+      "supports": "说的是此前两次 10 阶搜索没有产生可核查的证书；该文补上了。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.09330",
+      "title": "Conant, Freitag, Mubayi, Terry: A solution to the Erdős–Evans–Welsh problem (arXiv:2612.09330v1，2026-12-06)",
+      "year": 2026,
+      "quote": "Every finite partial plane embeds in an affine plane coordinatized by a finite\n semifield of characteristic 2.",
+      "supports": "名字相近的另一个问题的声称；所得平面的阶是 2 的幂，与本猜想不冲突。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Projective plane（条目写明非素数幂阶的存在性、12 阶都未解决）",
+    "lit.py arxiv（按日期）: projective plane order prime power conjecture；finite projective plane non-prime-power order nonexistence（0 条）；projective plane order 12；Lam's problem projective plane order ten",
+    "tinyfish（2025 年起）: finite projective plane prime power conjecture order 12 existence proof or counterexample 2026",
+    "tinyfish（research_paper，2023 年起）: projective planes of non-prime-power order existence open problem Bruck-Ryser order 12",
+    "tinyfish（2026-06-01 之后）: projective plane of order 12 does not exist OR constructed; prime power conjecture proof claimed December 2026",
+    "tinyfish（中文）: 射影平面 非素数幂阶 存在性 12阶射影平面 猜想 进展",
+    "lit.py fetch: erdosproblems.com/723（没有任何证明声称）、Cameron 2026-11-24 博客、上述论文"
+  ],
+  "notes": "原文的“问题”（非素数幂 n 是否存在 n 阶射影平面）和末尾的“射影平面猜想”是同一件事的两种说法，不拆子问题。Bruck–Ryser 命题和 10 阶不存在是原文自己写明的成书前结果，不算进展；2020 年用 SAT 方法重做 10 阶是验证，不是新情形。\n“只对带某种对称群的平面成立”的结果按规程不单列。\nConant 等人的预印本写明证明由 ChatGPT（OpenAI）找到、作者重写；从“特征 2 的有限半域”推出阶是 2 的幂，是核查者按半域元素个数读出的（该文推论也以 2 的幂给出阶的上界）。"
+}

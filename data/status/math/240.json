@@ -1,0 +1,95 @@
+{
+  "id": "math-240",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "claimed",
+  "confidence": "medium",
+  "summary": "求一个光滑的碗形（强凸）函数的最低点，DFP 是最早的「拟牛顿」算法：不用算二阶导数，边走边估计。原文问：每一步的步长只要求满足通行的 Wolfe 条件时，DFP 从任何起点、任何初始矩阵出发是否一定走到最低点。2026 年 8 月，北京大学文再文、中国科学院袁亚湘等五人公开了反例：在二维（以及任何更高维）上造出一个二次可微的强凸函数，DFP 每一步都合乎条件，却绕着一个圆打转，永远到不了最低点。答案是否定的。论文目前只有预印本，附有作者一方的 Lean 形式化，还没有查到期刊评审，所以记「已有解决声称」。",
+  "posed": "迄今为止, “对强凸光滑函数, 采取 Wolfe 搜索的 DFP 方法是否收敛”的问题至今悬而未决.",
+  "solution": {
+    "result": "否定。第一版（2026 年 8 月 22 日）：对 0<c1<2/3≤c2<1，在 R² 上造出 C² 强凸函数（黑塞矩阵介于 I/2 与 3I/2 之间）、正定初始矩阵和步长列，使经典 DFP 的每一步都满足强 Wolfe 条件（因而也满足原文的 Wolfe 条件），而梯度范数趋于正常数，聚点是一个圆，不收敛到极小点；用直和推广到一切维数 n≥2。第二版（12 月 23 日，贴出仅三天）换了构造，称对一切 0<η1<η2<1 都有这样的反例。",
+    "authors": "Benqi Liu, Zichen Wang, Zaiwen Wen, Yaxiang Yuan, Liwei Zhang",
+    "year": 2026,
+    "method": "先造一条绕圆旋转的 DFP 轨道，验证每一步的强 Wolfe 条件；再在二次函数上加互不重叠的局部小修正，使同一个强凸函数恰好取到规定的函数值和梯度。第一版用中心流形定理得到这条轨道，第二版改用极坐标递推。"
+  },
+  "frontier": "（1）已有的确认：清华大学的 Xu 和 Hu 2026 年 11 月的预印本把这个反例当作已有结果叙述；Stephen Wright 2026 年 11 月的报告幻灯片介绍了它；作者称反例已在 Lean 4 中形式化。（2）还缺：期刊评审；作者以外的人重跑形式化或逐行核对的记录。若论文经评审发表并被别人当定理引用，应改成 solved。（3）12 月 23 日贴出的第二版另称：反例覆盖一切 Wolfe 参数；二维时若黑塞矩阵在初始水平集附近局部 Lipschitz，DFP 在 Wolfe 条件下一定收敛，能否推广到三维及以上仍未知。这些新内容只有三天，还没有旁人的意见。（4）成书前的部分结果：袁亚湘 1995 年在梯度范数最终不增、或步长可和的附加条件下证明了收敛。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2608.21708",
+      "title": "Liu, Wang, Wen, Yuan, Zhang: On the nonconvergence of the DFP method (arXiv:2608.21708v2)",
+      "year": 2026,
+      "quote": "The classical Davidon-Fletcher-Powell (DFP) method can fail to converge globally on uniformly convex objectives even when every step satisfies the strong Wolfe conditions.",
+      "supports": "声称的否定解决（摘要）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21708v1",
+      "title": "同上第一版正文 (arXiv:2608.21708v1，2026 年 8 月 22 日)",
+      "year": 2026,
+      "quote": "This paper gives a negative answer.",
+      "supports": "完整反例四个月前已贴出，作者断言回答了 Nocedal、Fletcher 所列的问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21708v1",
+      "title": "同上第一版，致谢",
+      "year": 2026,
+      "quote": "The authors verified all results and assume responsibility for all content.",
+      "supports": "具名作者声明核对过全部结果并负责（claimed 门槛 (a)）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21708",
+      "title": "同上，第 6 节",
+      "year": 2026,
+      "quote": "Both the counterexample and the two-dimensional convergence theorem have been formalized in Lean 4",
+      "supports": "作者称已形式化。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.02719",
+      "title": "Xu, Hu: A counterexample to a three-step convergence bound for BFGS with exact line search (arXiv:2611.02719)",
+      "year": 2026,
+      "quote": "uniformly convex objective in R2 and a classical DFP run whose accepted steps satisfy the standard strong Wolfe conditions, while the gradient norms converge to a positive constant.",
+      "supports": "作者以外的预印本把反例当作已有结果复述。"
+    },
+    {
+      "url": "https://scholar.archive.org/work/u6hsxgxjsnas3bxknwlh2ibn3i/access/wayback/http://users.iems.northwestern.edu:80/~nocedal/PDFfiles/acta.pdf",
+      "title": "Nocedal: Theory of algorithms for unconstrained optimization (Acta Numerica, 1992)，公开问题 I",
+      "year": 1992,
+      "quote": "Consider the DFP method with a line search satisfying the Wolfe conditions (3.6)-(3.7). Assume that f is strongly convex",
+      "supports": "原文引用的公开问题的出处，问的正是任意起点、任意正定初始矩阵。"
+    },
+    {
+      "url": "https://scholar.archive.org/work/u6hsxgxjsnas3bxknwlh2ibn3i/access/wayback/http://users.iems.northwestern.edu:80/~nocedal/PDFfiles/acta.pdf",
+      "title": "Nocedal 1992（同上），第 5 节",
+      "year": 1992,
+      "quote": "assume that the function f is strongly convex, i.e. that there exist positive constants m and M such that",
+      "supports": "该综述里「强凸」的定义：黑塞矩阵一致有上下界，没有要求黑塞矩阵 Lipschitz 连续，反例正落在这个设定里。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21708v1",
+      "title": "同一论文第一版，引言",
+      "year": 2026,
+      "quote": "These include eventual monotonicity of the gradient norm and finite total step length",
+      "supports": "袁亚湘 1995 年部分结果所需的附加条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.21708",
+      "title": "同一论文第二版，摘要",
+      "year": 2026,
+      "quote": "Thus, in two dimensions, the Hölder exponent 1 is sharp for global convergence under the weak Wolfe conditions.",
+      "supports": "第二版的二维收敛定理。"
+    },
+    {
+      "url": "https://optimization-x-ai.github.io/talks/slides/stephen_wright.pdf",
+      "title": "Stephen Wright 报告幻灯片",
+      "year": 2026,
+      "quote": "DFP and BFGS are classic quasi-Newton methods",
+      "supports": "该节标题为 A DFP counterexample，介绍了这个反例。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv：DFP convergence Wolfe strongly convex；DFP quasi-Newton（按日期）；wiki：Davidon–Fletcher–Powell formula（没有写现状）",
+    "tinyfish 6 次：DFP 收敛性是否解决（2019 年起论文；2024 年 6 月起网页）；反例的引用与形式化；中文检索（DFP 拟牛顿法 Wolfe 反例 袁亚湘 文再文）；2009 年以前的收敛证明（查基线）；Lean 形式化页面",
+    "lit.py fetch：arXiv 2608.21708 的 v1、v2，2609.09686，2611.02719；Wright 与文再文 2026 年 11 月的幻灯片；作者的 GitHub 仓库；ReasBook 形式化页面；Nocedal 1992 年综述",
+    "lit.py search：2026 年的引用情况（OpenAlex 限流，退到 Crossref，没有相关结果）"
+  ],
+  "notes": "原文只有一个问题，没有拆子问题；「离彻底解决还十分遥远」说的是同一件事。\n记 claimed 而不记 solved：没有查到期刊版，也没有评审论文把它当既成结果引用；复述它的Xu–Hu 一文自己也是预印本。\n「光滑」的读法：原文把问题的出处归到 Nocedal 1992 年综述的公开问题 I，该综述的「强凸」指黑塞矩阵一致介于 mI 与 MI 之间，不要求黑塞矩阵 Lipschitz 连续；反例是 C² 的，黑塞矩阵一致有界，在这个设定之内。要求更高光滑性的变形是另一个问题，写在 frontier（3）。最容易被反对的就是这一点。\n参数范围：原文写 c1≤c2 是 (0,1) 中两个常数；第一版只覆盖 c1<2/3≤c2，含通行取值（如 c1=10⁻⁴、c2=0.9），已足以否定「一般地收敛」，判档只依据第一版；第二版（贴出三天）称覆盖一切 c1<c2。\n基线：2009 年 5 月以前没有查到完整的证明或反例，查到的是特殊搜索准则、二次函数或附加条件下的收敛结果。袁亚湘是原文所引部分结果的作者，也是解决者之一；撰稿人戴彧虹不在作者中。\nAI 使用：第一版的反例是在 OpenAI ChatGPT 协助下得到的，第二版的构造作者称由自己给出、AI 协助计算；均出自论文的声明。\n形式化：读了 ReasBook 网页上的主定理陈述（参数范围同第一版），结构 StrongWolfeCounterexample 的定义和证明没有读，没有自己编译，也没有查到第三方重跑，所以不拿它当主要依据。\n第一版只按关键词读了引言、定理 1、构造的部分段落和作者声明，没有逐步核对证明；第二版换了构造，所以判档时把两版分开看。\nSpringer 上 2026 年仍称问题开放的论文（Yuan、Zhou、Pham，Numerical Algorithms）抓取返回 503，没读到正文，只从第一版引言得知。"
+}

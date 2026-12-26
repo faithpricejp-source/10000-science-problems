@@ -1,0 +1,87 @@
+{
+  "id": "math-218",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "空间里的一张代数曲面可以写成一个方程 f(x,y,z)=0，也可以写成两个参数 u、v 的有理函数。原文问怎样在两种写法之间快速互换，并提了三个问题：参数曲面的方程能不能总写成一个不大的行列式；有没有把方程变成参数式的高效算法；一套会把曲面重复盖好几遍的参数，能不能算出一套一一对应的新参数。第一个问题对越来越多的曲面做成了，但还没有对所有曲面成立的单个行列式；第二个是没有终点的方向；第三个有西班牙三位学者 2024 年发表的通用算法，还没有查到别人的确认，记“有解决声称”。整篇记未解决。",
+  "subproblems": [
+    {
+      "name": "参数曲面的隐式方程能否都写成低阶行列式",
+      "statement": "是否任何有理参数曲面的隐式方程都可以表示成一个低阶的行列式（例如由动平面、动二次曲面的系数排成的方阵的行列式）？如果是，如何有效得到它？",
+      "posed": "是否任何参数曲面的隐式方程都可以表示成一个低阶的行列式？如果是, 如何有效得到该行列式?",
+      "status": "unsolved",
+      "progress": "没有基点（参数式的分子分母不同时为零）时可以做到。有基点时，Busé 与陈发来 2021 年对张量积曲面在基点为局部完全交等条件下给出行列式表示。陈发来与 Wang 2026 年 5 月的预印本去掉了对基点的限制，但一般只得到长方矩阵，隐式方程的幂是它各个最大阶子式的最大公因式；矩阵是方阵、从而得到单个行列式，还要另加条件。"
+    },
+    {
+      "name": "一般曲面的高效参数化算法",
+      "statement": "对由隐式方程给出的有理曲面（原文写“一般超曲面”），给出高效的参数化算法。",
+      "status": "open_direction",
+      "progress": "Schicho 1998 年的算法在原理上解决了曲面情形，原文嫌它太复杂；“高效”没有给出指标。此后的进展多是对特殊曲面，例如可展曲面（Shen 与 Pérez-Díaz）。"
+    },
+    {
+      "name": "正则参数化问题（构造性 Lüroth 定理）",
+      "statement": "给定复数域上曲面的有理参数表示 (R)，通过重新参数化把它变成同一曲面的正则（除低维集合外一一对应的）有理参数表示。等价地，给定 u,v 的复系数有理函数 r₁,…,r_m，求 p,q 使 C(r₁,…,r_m)=C(p,q)。",
+      "posed": "正则参数化问题一些初步的结果见文献 [3], 但离问题的完全解决还相差很远.",
+      "status": "claimed",
+      "progress": "Pérez-Díaz 2013 年给出部分解答。Caravantes、Pérez-Díaz、Sendra 在 2022 年 11 月贴出、2024 年 5 月发表的论文里给出通用算法，对特征零代数闭域上的任何有理参数曲面都能算出正则参数表示，作者说它覆盖了这个公开问题。没有查到作者以外的人确认或沿用。"
+    }
+  ],
+  "frontier": "行列式问题：可处理的曲面从没有基点，扩大到基点为局部完全交（Busé 与陈发来，2021 年），再到任意基点（陈发来与 Wang，2026 年预印本），但最后一步一般得到的是长方矩阵而不是单个行列式。正则参数化：Caravantes、Pérez-Díaz、Sendra 2024 年的论文已经评审发表，算法从低到高逐个尝试次数、解多项式方程组，每一步的计算量可能很大；作者另给了附加两个条件时更快的版本。要改记“已解决”，还缺作者以外的论文或综述把它当作已成立的结果来用。隐式曲面的高效参数化没有看到一般性的突破。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.1007/s13398-024-01609-9",
+      "title": "Birational reparameterizations of surfaces (Caravantes, Pérez-Díaz, Sendra), RACSAM",
+      "year": 2024,
+      "quote": "Given a unirational parameterization of a surface, we present a general algorithm to determine a birational parameterization without using parameterization algorithms.",
+      "supports": "正则参数化问题的通用算法，已在评审期刊发表"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2211.07450",
+      "title": "Birational Reparametrizations of Surfaces（同一论文的预印本）",
+      "year": 2022,
+      "quote": "However, if the starting point is parametric, the problem is open. Although there are some partial solutions",
+      "supports": "成书后到 2022 年，从参数式出发的问题一直未决，之前只有部分解答"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.01415",
+      "title": "Implicitization of rational hypersurfaces by syzygies with respect to coefficient ideals (Chen, Wang)",
+      "year": 2026,
+      "quote": "yields quadratic implicitiza- tion matrices for rational surfaces with arbitrary",
+      "supports": "任意基点的曲面都有隐式化矩阵"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.01415",
+      "title": "Implicitization of rational hypersurfaces by syzygies with respect to coefficient ideals (Chen, Wang)，定理 1.1 (iii)",
+      "year": 2026,
+      "quote": "then Mµ is a square matrix",
+      "supports": "矩阵是方阵（单个行列式）需要附加条件"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.16655",
+      "title": "Determinantal tensor product surfaces and the method of moving quadrics (Busé, Chen), v2",
+      "year": 2020,
+      "quote": "under the assumptions that $\\phi$ is generically injective and its base points are finitely many and locally complete intersections",
+      "supports": "有基点时的行列式表示，带条件（后刊于 Trans. AMS 2021）"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1305.2463",
+      "title": "Determination and (re)parametrization of rational developable surfaces (Pérez-Díaz, Shen)",
+      "year": 2013,
+      "quote": "for a general implicit curve and surface, to propose a parametriza- tion algorithm is still an open problem",
+      "supports": "一般隐式曲面的实用参数化算法仍被当作未解决"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: implicitization surfaces determinant moving；proper reparametrization rational surface；birational reparametrization surfaces（按日期）；implicitization syzygies base points（按日期）；parametrization rational surfaces algorithm Schicho（按日期）",
+    "lit.py search（退到 Crossref）: Birational reparameterizations of surfaces Caravantes Sendra",
+    "tinyfish research_paper 2009 起: proper reparametrization of rational surface algorithm, constructive Castelnuovo Lüroth theorem",
+    "tinyfish research_paper 2014 起: implicit equation of rational parametric surface as determinant, base points, mu-basis survey",
+    "tinyfish research_paper 2012 起: Pérez-Díaz proper reparametrization rational surfaces open problem",
+    "tinyfish research_paper 2018 起: rational parametrization of algebraic surfaces algorithm efficient（返回 0 条）",
+    "tinyfish research_paper 2024 起: implicitization rational surfaces moving planes moving quadrics base points（查 2024–2026 年进展）",
+    "tinyfish: Caravantes Pérez-Díaz Sendra Birational reparameterizations of surfaces（找第三方引用，没有找到）",
+    "lit.py search 中文（退到 Crossref）: 有理曲面 隐式化 动曲面 正则参数化（返回的都不相关；tinyfish 已用满 6 次，没有再用它搜中文）"
+  ],
+  "notes": "正则参数化一条的判法：论文已评审发表，要解的正是原文写的问题（特征零代数闭域、从参数式出发）。按规程记 solved 还要有作者以外的人把它当既成结果使用的原话，没有查到（Crossref 记被引 0 次），所以记 claimed。若认为评审发表就够，这条是 solved，整篇会变成“部分解决”。最容易被反对的一点是基线：同一论文的引言说，从隐式方程出发的问题已经解决（引文献 [13]），所以“先隐式化、再用 Schicho 1998 年的算法参数化”成书前在原理上就能得到正则参数表示；原文作者知道 Schicho 的算法，仍说离完全解决相差很远，论文作者也把从参数式直接出发的问题称为公开问题，这里从他们的说法。论文处理的是三维射影空间里的参数曲面；原文等价形式里 m 个有理函数的情形，论文没有单独写，没有核对。\n行列式一条：原文没有定义“低阶”。陈发来是本篇作者之一，2026 年的预印本摘要说“the determinant of the implicitization matrix is equal to a power of the implicit equation for arbitrary base points”，但文中把非方阵的“行列式”定义为最大阶子式的最大公因式，得到方阵要另加条件（定理 1.1 (iii)），所以不算对原文“一个行列式”的完整回答。又是只有预印本、作者一方的结果，取严的一档。\nSpringer 的文章页返回 503，正文读的是 arXiv 版，期刊版只读到题录和摘要。\n原文引言里说单有理曲面都是有理曲面、高维不再成立，是已知结果，不单列。"
+}

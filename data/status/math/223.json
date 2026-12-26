@@ -1,0 +1,99 @@
+{
+  "id": "math-223",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "一组偏微分方程的解有多大的自由度，可以用一个多项式来量，叫微分维数多项式；爱因斯坦所说的方程组「强度」就对应它。同一个对象换一组生成元，多项式会变，其中最小的那个才是对象本身的特征。原文问：有没有算法判断手上的多项式是不是最小的，有没有算法把最小的算出来，并说连线性方程的情形也没有解决。没有查到成书后有人给出这样的算法；2022 年的一篇论文仍称这个量很少有人研究，并说把生成元换成一个本原元这条路不能解决求最小多项式的问题。",
+  "subproblems": [
+    {
+      "name": "问题（1）：判定是否最小",
+      "statement": "给出算法：已知微分扩域 L/K 的一组微分生成元 η 和它的微分维数多项式 ω_{η|K}(t)，判定它是不是 L/K 的最小微分维数多项式。",
+      "posed": "下面的两个问题尚无解答:",
+      "status": "unsolved",
+      "progress": "没有查到判定算法。2022 年 Kondratieva 讨论了多项式的 Macaulay 常数在什么条件下相等，并在常系数、单个变量的线性方程组这一特殊情形证明：如果起始生成元的多项式不是 C(s+m,m) − C(s+m−d,m) 这种最简形状，最小多项式也不是。这只排除了一种可能，不是判定算法。"
+    },
+    {
+      "name": "问题（2）：计算最小多项式",
+      "statement": "给出算法：由 L/K 的一组微分生成元和它们满足的微分关系，算出 L/K 的最小微分维数多项式。",
+      "posed": "不过, 我们没有计算最小微分维数多项式的算法",
+      "status": "unsolved",
+      "progress": "没有查到算法。已知的一条路是把多个生成元换成一个本原元，多项式不会变大；Kondratieva 2022 年写明这并不能解决求最小多项式的问题。给定生成元之后的（非最小）维数多项式成书前就能算。"
+    },
+    {
+      "name": "线性微分方程的特殊情形",
+      "statement": "当生成集的定义理想由线性微分方程生成时，给出计算最小微分维数多项式的算法。",
+      "posed": "就是当生成集的决定理想是由线性微分方程生成的特殊情况下, 这一问题也没有解决.",
+      "status": "unsolved",
+      "progress": "没有查到算法。成书后查到的只有个别结果：2022 年 Kondratieva 给出一个线性例子，换生成元后多项式从 2s+k 降到 2s+1（k≥2），并在常系数、单个变量时证明了上述结论。"
+    }
+  ],
+  "frontier": "（1）最小多项式本身：查到的成书后专门工作只有 Kondratieva 2022 年的预印本，给出 Macaulay 常数相等的判别条件、一个降低多项式的例子和常系数线性情形的一个定理，没有算法。（2）相邻的进展：Levin 等人 2012 年给出计算方程组「强度」的算法，用的是给定生成元的维数多项式，并用到若干数学物理方程上；León Sánchez 2017 年回答了 Kolchin 的一个老问题，给出方程组各素分支的典型微分维数的可计算上界；Levin 2020 年和 2026 年继续研究多变量维数多项式和它们携带的不变量。这些都没有触及「在所有生成元里取最小」这一步。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2202.02542",
+      "title": "Kondratieva: Some Properties of Coefficients Kolchin Dimension Polynomial (arXiv:2202.02542)",
+      "year": 2022,
+      "quote": "so the problem of finding the minimal differential dimension polynomial is related to the search for a primitive element fields (although it doesn’t solve it",
+      "supports": "2022 年：找本原元这条路不能解决求最小多项式的问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2202.02542",
+      "title": "Kondratieva: Some Properties of Coefficients Kolchin Dimension Polynomial (arXiv:2202.02542)",
+      "year": 2022,
+      "quote": "we are considering another little studied invariant, introduced by W.Sit [5], namely a minimal dimension poly- nomial.",
+      "supports": "2022 年仍称最小维数多项式很少有人研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.02542",
+      "title": "Kondratieva: Some Properties of Coefficients Kolchin Dimension Polynomial (arXiv:2202.02542)",
+      "year": 2022,
+      "quote": "For the minimal differential dimension polynomial (this concept was introduced by W.Sitt in [5]) we will prove a criterion for Macaulay constants to be equal.",
+      "supports": "该文的主要结果是一个判别条件，不是算法。"
+    },
+    {
+      "url": "https://ksda.ccny.cuny.edu/PostedPapers/10-21-05KSDA.pdf",
+      "title": "Levin 在 Kolchin 微分代数讨论班的报告稿（2005-10-21，日期取自文件名）",
+      "year": 2005,
+      "quote": "There is no algorithm of computation of minimal dif- ferential dimension polynomials.",
+      "supports": "成书前的基线：2005 年没有算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.6762",
+      "title": "Dönch, Levin: Computation of the Strength of PDEs of Mathematical Physics and their Difference Approximations (arXiv:1205.6762)",
+      "year": 2012,
+      "quote": "We develop a method for evaluation of A. Einstein's strength of systems of partial differential and difference equations based on the computation of Hilbert-type dimension polynomials of the associated differential and difference field extensions.",
+      "supports": "计算给定方程组的强度，不是最小多项式。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.00509v1",
+      "title": "León Sánchez: Estimates for the coefficients of differential dimension polynomials (arXiv:1703.00509；Math. Comp. 2019)",
+      "year": 2017,
+      "quote": "is there a computable bound, that only depends on the order of the system (and on the fixed data m and n), for the typical differential dimension of any prime component of",
+      "supports": "该文回答的 Kolchin 老问题：典型微分维数的可计算上界，属相邻问题。"
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3373207.3404013",
+      "title": "Levin: Some properties of multivariate differential dimension polynomials and their invariants (ISSAC 2020)",
+      "year": 2020,
+      "quote": "We prove that the coefficient of the summand of the highest possible degree in the canonical representation of such a polynomial is equal to the differential transcendence degree of the extension.",
+      "supports": "本文撰稿人 2020 年的工作，研究多变量维数多项式及其不变量，没有给出最小多项式的算法（只读到摘要）。"
+    },
+    {
+      "url": "http://issac.hosting.acm.org/2026/assets/presentations/Presentation_Levin.pdf",
+      "title": "Levin: Bivariate Differential Dimension Polynomials（ISSAC 2026 报告幻灯片）",
+      "year": 2026,
+      "quote": "expresses the Einstein’s strength of system (1), an important characteristic of a system of PDEs governing a physical field.",
+      "supports": "本文撰稿人 2026 年仍在做给定生成元的维数多项式；幻灯片里没有提到求最小多项式的算法。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: minimal differential dimension polynomial；differential dimension polynomial Levin；Kolchin polynomial minimal generators；Einstein strength differential dimension polynomials；Kolchin polynomial birational invariant；Kondratieva dimension polynomial（最后一条 429，没有结果）",
+    "tinyfish（research_paper，2009 年起）: minimal differential dimension polynomial algorithm differential field extension Kolchin polynomial computing open problem",
+    "tinyfish（2024–2026 年进展，2024-01 起）: minimal Kolchin polynomial differential field extension algorithm decide solved 2024 2025 2026 Levin（没有相关算法）",
+    "tinyfish: Kondratieva Levin \"minimal differential dimension polynomial\" linear differential equations algorithm generators（含基线：Sit 1978、Kondrateva 1988/1989、Levin 2005）",
+    "tinyfish: 最小微分维数多项式 算法 微分扩域 微分维数多项式 计算 Levin（没有相关中文进展）",
+    "lit.py search（2005 年起）: minimal differential dimension polynomial（OpenAlex 限流，退到 Crossref，无相关结果）"
+  ],
+  "notes": "拆法：原文列出两个问题，又专门说线性情形也没有解决，所以分三条。原文说解决（2）就能解决（1）。第三条是第二条的特殊情形，由原文点名。三条都没有解决。\n证据的强弱：没有查到近年综述直接写「仍开放」，最贴近的是 Kondratieva 2022 年那句「不能解决它」，加上撰稿人 Levin 2020、2026 年的工作只涉及给定生成元的多项式，所以 confidence 记 medium。同一段里她说给定生成元的多项式和本原元的寻找「原则上」可由 Rosenfeld–Gröbner 算法解决，指的不是最小多项式，不要误读。她的例子和定理读自 PDF 抽出的文字，定理 5 的「不等于」在抽出的文字里写成「! =」，已按证明（反证法）和 ar5iv 版核对。\n基线：Levin 2005 年的报告稿写明没有算法，与原文一致；没有查到 2009 年 5 月以前给出算法的工作。原文提到的 Mikhalev–Pankratev 1980、Kondrateva 1988 和 1989 的结果都在成书前。\n没读到的：Kondratieva 2024 年关于一阶方程组典型维数的论文（https://link.springer.com/article/10.1007/s10958-024-07319-2），Springer 返回 503；从题名看是相邻问题，没有当证据。\n原文把问题与爱因斯坦的强度、理论物理的应用联系起来，是动机，没有单列。"
+}

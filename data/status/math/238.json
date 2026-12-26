@@ -1,0 +1,55 @@
+{
+  "id": "math-238",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "给几个对称矩阵，每个矩阵对应一个二次函数；怎样只看这些矩阵，就判断「任取一个非零向量，至少有一个二次函数取正值」？两个矩阵时答案很干净：当且仅当两者有一个加权平均是正定矩阵（Yuan 引理）。三个及以上时，加权平均正定只是充分条件，不是必要条件，原文问的就是该换成什么条件。成书后的论文做的是另一头：在矩阵满足附加条件时，把两个矩阵的结论搬过来。没有查到对任意多个矩阵都成立的等价刻画，记为未解决。",
+  "posed": "等价地用  $A_{1}, A_{2}, \\cdots, A_{m}$  表示出来?",
+  "searches": [
+    "lit.py arxiv：Yuan's lemma（按日期）；S-lemma quadratic forms（按日期，看 2026 年）；--id 2610.30706,2108.08517",
+    "lit.py search：Yuan's alternative theorem quadratic forms extension（2009 年起；OpenAlex 429，退到 Crossref，无相关结果）",
+    "lit.py wiki：S-procedure",
+    "tinyfish 6 次（其中 1 次参数写错，没有返回结果）：Yuan 引理推广到多个二次型、Hiriart-Urruty 公开问题；2019 年后的必要充分条件（0 条）；中文：Yuan 引理、多个二次型、S-引理；Roubi 的推广（2018 年起）；查基线：三个二次型最大值非负的刻画（2009 年以前）",
+    "lit.py fetch：arXiv 2610.30706、2304.04174、2108.08517、1704.01109；hal-00635746（验证码页，没读到）；Chen 与 Yuan 1999 年论文的作者主页 PDF"
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2304.04174",
+      "title": "Ai, Liang, Yuan: On the tightness of an SDP relaxation for homogeneous QCQP with three real or four complex homogeneous constraints (Math. Program. 211, 2025；引自 arXiv 版)",
+      "year": 2023,
+      "quote": "S-lemma and Yuan’s lemma are generalized to three real and four complex quadratic forms first under certain exact conditions",
+      "supports": "三个实二次型的推广，带附加条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2108.08517",
+      "title": "Song, Xia: Polyak's convexity theorem, Yuan's lemma and S-lemma: extensions and applications (arXiv:2108.08517)",
+      "year": 2021,
+      "quote": "Chen and Yuan [10] analyze the nonnegativity of the maximum of three quadratic forms and establish a necessary condition. Haeser [9] extends Yuan’s lemma to more than two quadratic forms, provided that the rank of the involved Hessian matrices is at most 2.",
+      "supports": "梳理已有推广：三个二次型只有必要条件，多个二次型要加秩条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1704.01109",
+      "title": "Haeser: An extension of Yuan's Lemma and its applications in optimization (J. Optim. Theory Appl. 2017；引自 arXiv v2)",
+      "year": 2017,
+      "quote": "We prove an extension of Yuan’s Lemma to more than two matrices, as long as the set of matrices has rank at most 2.",
+      "supports": "多个矩阵、秩不超过 2 的情形。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.30706",
+      "title": "Hoang, Nguyen: Hidden Convexity of the Joint Range of Three Quadratic Forms and Applications (arXiv:2610.30706)",
+      "year": 2026,
+      "quote": "the upper image is convex if and only if either a nonzero nonnegative linear combination of the three associated matrices is positive semidefinite, or the three quadratic forms admit a common strict negative direction",
+      "supports": "2026 年对三个二次型的最新结果，刻画的是凸性，不是原文的条件。"
+    },
+    {
+      "url": "http://publish.illinois.edu/xinchen/files/2012/12/qf_mp.pdf",
+      "title": "Chen, Yuan: A note on quadratic forms (Math. Program. 86 (1999) 187–197)",
+      "year": 1999,
+      "quote": "We extend an interesting theorem of Yuan [12] for two quadratic forms to three matrices.",
+      "supports": "成书前的基线：三个矩阵时只证明存在至多一个负特征值的凸组合，是必要条件。"
+    }
+  ],
+  "frontier": "对任意 m 个矩阵的等价刻画没有查到。已有结果都是在附加条件下，把「存在半正定的凸组合」恢复成充要条件：矩阵集合的秩不超过 2（Haeser 2017）；所有矩阵由三个矩阵生成，且这三个矩阵有正定的线性组合（Song 与 Xia 2021）；三个实矩阵加一条可检验的附加条件（Ai、Liang 与 Yuan，2025 年发表）。2026 年 10 月的预印本完整刻画了三个二次型的联合值域加上非负卦限后何时是凸集，但没有给出原文条件的等价表示。",
+  "notes": "posed 是原文提问句的后半，完整问句是「如何将条件 (Cm) 等价地用 A1,…,Am 表示出来」。原文列为 Hiriart-Urruty 十四个公开问题的最后一个。没有立子问题：严格大于和大于等于是同一问题的两种写法；末段「更一般形式就是考虑非光滑函数的二阶近似模型和广义黑塞算子」是研究方向，原文没有说它有哪一步未决，不单列。\n记 unsolved 而不是 open_direction，是因为原文点了具体对象，即条件 (Cm) 的等价刻画。反对的理由也有：什么样的表示才算答案，原文没有定标准。带附加条件的推广在文献里没有自己的名字，也没有回答一般情形，所以不记 partially_solved。\n基线：Chen 与 Yuan 1999 年已证明，三个二次型的最大值处处非负时，存在至多有一个负特征值的凸组合；这是必要条件，不是等价刻画。专门查了 2009 年以前的文献，没有看到完整答案。\nconfidence 记 medium：没有找到近年文献直接写明「这一公开问题仍未解决」，未解决是从各篇推广都带附加条件推出来的。Hiriart-Urruty 2007 年原文的 HAL 版被验证码拦住，没有读到；Roubi 2022 年的推广（Set-Valued Var. Anal.）只见到检索摘录，没有当证据。Haeser、Ai 等人论文的期刊信息来自检索结果和别的论文的文献表。"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "math-229",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "用声波、电磁波照射一个物体，再从散射回来的波反推物体内部的样子，叫反散射问题，医学成像和地震勘探都靠它。难处是测量误差会被放大，而且算法容易卡在错误的答案上。原文提的具体缺口有两个：同时用许多个频率的数据时，误差到底会放大多少（稳定性），当时「还没有任何结果」；作者推荐的「递归线性化」算法是否一定收敛，尚未证明。前一个成书后有了部分答案：由辐射场反推波源的那一类（多频反源问题），已有几个小组各自证明并发表了稳定性估计，一维介质也有；但二维、三维介质用多频数据的稳定性，没有查到经过评审的结果；后一个只有初步或附条件的收敛结果。另外两件（大规模与大波数计算、数据不全时怎么办）是持续推进的方向。所以整篇记「部分解决」。",
+  "subproblems": [
+    {
+      "name": "多频数据下反问题的稳定性",
+      "statement": "用多个频率（一个频段）的测量数据时，为反散射一类反问题建立严格的稳定性估计，说明测量误差怎样影响重建结果，以及频段加宽后不适定性怎样减弱。",
+      "posed": "反问题的稳定性也是非常重要的研究课题, 特别是在多频数据的情况下. 到目前为止该问题还没有任何结果.",
+      "status": "partially_solved",
+      "progress": "已证的是其中有名字的一类：多频反源问题（由辐射场反推波源，原文开头把「场源函数的估计」列为反问题的一种）。Bao、Lin、Triki 2010 年发表估计；Li 与 Yuan（2017 年发表）对二维、三维 Helmholtz 方程证明，只用多频的 Dirichlet 边界数据就能得到「频率越高越稳定」；Entekhabi 与 Isakov 2018 年对二维情形也有同类结果。反介质问题（由散射波反推介质）只闭合了一维：Bao 与 Triki 证明 Hölder 稳定性的指数随频段上限增大，2020 年发表。多维反介质问题：Bao 在 2022 年国际数学家大会报告中说还没有稳定性估计；2026 年 11 月 Lu 等人在 Inverse Problems 上的论文给出误差项随频率升高而消失的估计，但只用单一频率的数据，不是多频结果；2026 年 12 月 21 日有一份预印本声称对二维非捕获介质用多频数据得到估计，还没有评审。"
+    },
+    {
+      "name": "递归线性化方法的收敛性",
+      "statement": "证明（正则化的）递归线性化方法收敛：从低频的近似解出发、逐步提高频率做线性化修正，得到的解趋近真实的散射体。",
+      "posed": "数学上, 挑战来自于对上述递归线性化方法收敛性的证明.",
+      "status": "unsolved",
+      "progress": "只有初步的、附条件的结果。Bao 与 Triki 2010 年给出反介质问题递归线性化的误差估计，包刚本人 2022 年仍把这类结果称为「初步的收敛结果」。Sini 与 Nguyen 2014 年的报告对声软障碍物给出多频递归 Newton 法在若干条件下的误差估计。2026 年 12 月 23 日的一份预印本对一维介质证明了误差界，要求初始猜测足够准确、介质足够光滑，贴出才几天。高维介质和 Maxwell 方程的一般收敛定理没有查到。"
+    },
+    {
+      "name": "不完全数据（有限孔径、无相位）",
+      "statement": "只能在部分方向测量，或只能测到波的强度、测不到相位时，怎样处理反散射问题。",
+      "posed": "另外一个待解决问题是处理不完全的数据, 即限制孔径数据或者无相移数据",
+      "status": "open_direction",
+      "progress": "原文没有限定要证什么、算到什么精度，按方向记。成书后无相位问题有了一批唯一性定理（加参考球、叠加入射波，或用点源的近场数据），2021 年Zhang 与 Guo 有短综述；有限孔径多频远场数据下反源问题的稳定性估计见 2024 年的预印本。"
+    },
+    {
+      "name": "大规模数据与大波数计算",
+      "statement": "设计能处理大规模数据的反散射数值方法，并能求解大波数（波长远小于物体尺寸）的电磁场问题。",
+      "posed": "一个很有挑战性的公开问题是设计可以处理大规模数据的数值方法.",
+      "status": "open_direction",
+      "progress": "原文没有给规模或精度指标，按方向记。Borges、Gillman、Greengard 2017 年用递归线性化在二维重建出上千平方波长的声速分布；包刚 2022 年仍把大规模计算列为有待解决的突出难题；2026 年仍不断有大波数 Helmholtz 方程的并行求解器论文。"
+    }
+  ],
+  "frontier": "稳定性方面：成书时多频数据没有结果，现在多频反源问题在二维、三维和更高维都有「频段越宽越稳定」的估计，一维反介质问题也有；多维反介质问题在 2022 年仍没有估计，2026 年 11 月评审发表的一篇给出随频率升高而改善的估计，但只用单频数据；2026 年 12 月 21 日的预印本（Qiu、Xu、Zhao、Zhao）声称解决二维非捕获介质的情形，作者写明用过 ChatGPT 寻找反例并附 Lean 形式化，尚未评审。收敛性方面：递归线性化只有初步或附条件的结果，2026 年 12 月 23 日的预印本处理了一维情形。计算方面：二维已能做到上千平方波长的重建，三维和大波数电磁问题仍在推进。数据不全方面：无相位问题有了多种附加手段下的唯一性定理。",
+  "searches": [
+    "lit.py arxiv: multifrequency inverse medium stability; recursive linearization convergence inverse scattering; increasing stability inverse source multi-frequency Helmholtz; Helmholtz high-frequency large wavenumber solver（按日期）; lit.py wiki: Inverse scattering problem",
+    "lit.py search: high resolution inverse scattering in two dimensions using recursive linearization（2015 起，退到 Crossref）; Increasing stability and numerical methods for inverse acoustic and elastic medium problems（2024 起）; Increasing stability for the inverse source scattering problem with multi-frequencies（2016 起）",
+    "tinyfish 6 次：递归线性化收敛性证明; 2024–2026 年多频反介质稳定性; 包刚 2022 年国际数学家大会报告; 基线检索 2006–2011 年多频稳定性; 无相位与有限孔径综述（2019 起）; 中文「包刚 反散射 多频 稳定性 递归线性化」"
+  ],
+  "evidence": [
+    {
+      "url": "https://ems.press/content/book-chapter-files/33328",
+      "title": "Bao: Mathematical analysis and numerical methods for inverse scattering problems (Proc. ICM 2022, Vol. 7, 5034–5055)",
+      "year": 2022,
+      "quote": "However, no stability estimate is available for the IMP in several dimensions.",
+      "supports": "原文作者 2022 年的综述：多维反介质问题仍没有稳定性估计。"
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/33328",
+      "title": "Bao: Mathematical analysis and numerical methods for inverse scattering problems (Proc. ICM 2022, Vol. 7, 5034–5055)",
+      "year": 2022,
+      "quote": "Some preliminary convergence results of the RLM for solving the IMP with",
+      "supports": "原文作者把递归线性化已有的收敛结果称为初步结果。"
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/33328",
+      "title": "Bao: Mathematical analysis and numerical methods for inverse scattering problems (Proc. ICM 2022, Vol. 7, 5034–5055)",
+      "year": 2022,
+      "quote": "there are outstanding mathematical and computational challenges that remain to be resolved",
+      "supports": "后文所列难题包括非线性、不适定性和大规模计算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.09242",
+      "title": "Bao, Triki: Stability for the multifrequency inverse medium problem (J. Differential Equations 269 (2020) 7106–7128; arXiv:2002.09242)",
+      "year": 2020,
+      "quote": "the estimates indicate that the power in Hölder stability is an increasing function of the largest value in the frequency band.",
+      "supports": "一维多频反介质问题的稳定性估计。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1607.06953",
+      "title": "Li, Yuan: Increasing stability for the inverse source scattering problem with multi-frequencies (arXiv:1607.06953)",
+      "year": 2016,
+      "quote": "Our results show that increasing stability can be obtained for the inverse problem by using only the Dirichlet boundary data with multi-frequencies.",
+      "supports": "二维、三维多频反源问题的稳定性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.34623",
+      "title": "Qiu, Xu, Zhao, Zhao: Increasing stability for inverse medium scattering with multi-frequency data in two dimensions (arXiv:2612.34623)",
+      "year": 2026,
+      "quote": "In one dimension, increasing stability was established in [2] for the multi-frequency inverse medium problem, where a truncated trace formula for one dimension is utilized.",
+      "supports": "别的作者把一维结果当作已成立的结果引用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.34623",
+      "title": "Qiu, Xu, Zhao, Zhao: Increasing stability for inverse medium scattering with multi-frequency data in two dimensions (arXiv:2612.34623)",
+      "year": 2026,
+      "quote": "So far, the stability for the inverse medium scattering problem in two dimensions remains wide open.",
+      "supports": "该预印本之前，二维反介质问题的稳定性完全开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39221",
+      "title": "Wang, Liao: Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem (arXiv:2612.39221)",
+      "year": 2026,
+      "quote": "For a sufficiently accurate initial guess, these estimates allow the band edge to grow from",
+      "supports": "一维递归线性化的收敛结果，要求初始猜测足够准确。"
+    },
+    {
+      "url": "https://ricamwww.ricam.oeaw.ac.at/files/reports/14/rep14-34.pdf",
+      "title": "Sini, Nguyen: Regularized recursive Newton-type methods for inverse scattering problems using multifrequency measurements (RICAM-Report 2014-34)",
+      "year": 2014,
+      "quote": "We formulate conditions under which an error estimate in terms of the frequency step, the number of Newton iterations, and noise level can be proved.",
+      "supports": "声软障碍物情形下附条件的误差估计。"
+    },
+    {
+      "url": "https://www.aimspress.com/aimspress-data/era/2021/2/PDF/1935-9179_2021_2_2149.pdf",
+      "title": "Zhang, Guo: Some recent developments in the unique determinations in phaseless inverse acoustic scattering theory (Electronic Research Archive, 2021)",
+      "year": 2021,
+      "quote": "Using these techniques, the phaseless inverse scattering problems can be recast as",
+      "supports": "无相位反散射：叠加入射波、加参考物后可得唯一性。"
+    },
+    {
+      "url": "https://doi.org/10.1137/16m1093562",
+      "title": "Borges, Gillman, Greengard: High Resolution Inverse Scattering in Two Dimensions Using Recursive Linearization (SIAM J. Imaging Sci., 2017)",
+      "year": 2017,
+      "quote": "to reconstruct an unknown sound speed at resolutions of thousands of square wavelengths in a fully nonlinear regime",
+      "supports": "二维大规模重建的里程碑。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1361-6420/aab465",
+      "title": "Entekhabi, Isakov: On increasing stability in the two dimensional inverse source scattering problem with many frequencies (Inverse Problems, 2018)",
+      "year": 2018,
+      "quote": "In this paper, we will study the increasing stability in the inverse source problem for the Helmholtz equation in the plane",
+      "supports": "另一小组在评审刊物上对二维多频反源问题的稳定性结果。"
+    },
+    {
+      "url": "https://doi.org/10.1088/1361-6420/aec03f",
+      "title": "Lu, Wang, Xu, Zhao: Increasing stability and numerical methods for inverse acoustic and elastic medium problems (Inverse Problems, 2026)",
+      "year": 2026,
+      "quote": "Notably, the analysis requires measurement data at only a single frequency.",
+      "supports": "2026 年 11 月的反介质稳定性结果用的是单频数据，不是原文强调的多频数据。"
+    }
+  ],
+  "notes": "整篇的「部分解决」只靠稳定性一条撑着：原文明说「反问题的稳定性……特别是在多频数据的情况下，到目前为止该问题还没有任何结果」，是作者自己提出的缺口。判 partially_solved 的依据是规程的检验办法：能指出一个文献里有自己名字的情形（multi-frequency inverse source problem）在成书后成了定理，由 Bao 组以外的 Li–Yuan、Entekhabi–Isakov 等在评审刊物上各自证明；原文首段把「场源函数的估计」列为反问题之一，所以它落在「反问题的稳定性」之内。一维反介质定理的作者就是原文作者一方，外部引用只见到一份几天前的预印本，不拿它撑判档。最容易被反对的一点：若把这句话只读成反散射（反介质）问题，已评审的多频结果就只有原文作者的一维定理，这一条应记 unsolved，整篇也随之是 unsolved。基线：检索 2006–2011 年只见 Bao、Lin、Triki 的 A multi-frequency inverse source problem（J. Differential Equations 249, 2010），未见 2009 年 5 月前的多频稳定性结果；该文网页被拦，只见检索摘要，没有引为证据。Bao–Triki 2010 年的误差估计论文（J. Comput. Math. 28, 725–744）的 JSTOR 页是验证页，正文未读，内容据 2022 年综述和 2026 年预印本的转述。弹性波、电磁波推广（Bao、Li、Zhao，2020）据 2022 年综述的文献表。2612.34623 和 2612.39221 都附 Lean 形式化，未打开核对；不据此改档的理由是范围：前者只管二维非捕获介质，后者只管一维且要求初始猜测足够准确，都不是原文的一般命题。Lu 等人 2026 年一文只读了摘要，检索摘录说所用工具只适用于三维及以上，未核。前者写明用过 OpenAI 的 ChatGPT。hexagonmath.org 上另有一份一维截断迹公式稳定性的稿件（2612.06385），标明使用了 Anthropic 的 Claude 和 OpenAI 的 Codex，未采用（核查者是 Claude，有利益关系）。首段「一项挑战就是发展一套方法既利用高频正则性又不受局部极小点影响」是对递归线性化动机的说明，不单列；末句大波数电磁场并入大规模计算一条。除原文作者外，作者名照来源用拼音。"
+}

@@ -18,10 +18,10 @@
       "statement": "对 0 < a ≤ (n−1)/2，求使一切 f ∈ L^p(R^n) 都满足 lim_{R→∞} T_R^a f(x) = f(x)（几乎处处）的 (p, a)。p ≥ 2 的严格范围成书前已由 Carbery、Rubio de Francia、Vega 解决；p < 2 时 Tao 猜想极大算子 (T^a)* 在 a > max{0, (2n−1)/(2p) − n/2} 时于 L^p 上有界。",
       "posed": "而当 $a\\leqslant \\frac{n - 1}{2}$ 时目前只知道部分结果.",
       "status": "unsolved",
-      "progress": "仍然开放。平面上 Li 与 Wu 2024 年的预印本证明 5/3 ≤ p ≤ 2 时 Tao 的猜想成立；Kim 的论文（Forum Math. Sigma 2025）改进了二、三维的充分条件。2026 年 12 月 24 日 Guo 与 Wang 的预印本称平面上 1 < p ≤ 4/3 也成立，刚贴出一天；即使成立，平面上 4/3 < p < 5/3 仍缺。Li 与 Wu 2024 年写明，当时 n ≥ 4 没有任何非平凡的肯定结果。OpenAI 手稿的极大估计只覆盖 p ≥ 2。"
+      "progress": "仍然开放。平面上 Li 与 Wu 的论文（2024 年贴出，已被 Duke Math. J. 接收，尚无卷期）证明 5/3 ≤ p ≤ 2 时 Tao 的猜想成立；Kim 的论文（Forum Math. Sigma 2025）改进了二、三维的充分条件。2026 年 12 月 24 日 Guo 与 Wang 的预印本称平面上 1 < p ≤ 4/3 也成立，刚贴出两天；即使成立，这两份结果之间平面上 4/3 < p < 5/3 仍缺。Lai 与 Liu 12 月 19 日贴出的稿件声称平面上 1 < p < 2 全段成立，页面标注只有部分内容经人核对，不据此改档。Li 与 Wu 的论文（2026 年 4 月第 3 版）写明 n ≥ 4 没有任何非平凡的肯定结果。OpenAI 手稿的极大估计只覆盖 p ≥ 2。"
     }
   ],
-  "frontier": "（1）平均意义的猜想：OpenAI 手稿（2026-10-25）声称在一切维数的严格范围内成立。已有的确认：仓库说明称 Lean 形式化覆盖 Bochner–Riesz 乘子界；Wang 的说明性预印本从调和分析角度重写证明，并写明局部光滑化推出 Bochner–Riesz；Kulkarni 2026 年 11 月的预印本直接说该手稿「证明」了局部光滑化猜想；而 Beltran、Roos、Seeger 的稿件只说它「声称」给出机器生成的证明。还缺：期刊评审发表，或评审论文、领域学者的综述把它当作既成定理使用；维基百科条目（2026 年 11 月）写明尚未经过学术评审。做到后这一条应改记已解决。（2）此前的部分进展：Guo、Wang、Zhang 2022 年的论文扩大了高维的 p 范围；Gan、Jing、Wu 2021 年把三维 Stein 平方函数和极大 Bochner–Riesz 估计推进到 p ≥ 3.25。（3）极大算子 p ≥ 2：OpenAI 手稿定理 10.1 声称在整个猜想范围有界，形式化说明没有列出极大算子这一条。（4）点态收敛 p < 2：平面上已知 5/3 ≤ p ≤ 2（预印本），1 < p ≤ 4/3 有一天前贴出的预印本，中间一段和三维以上仍缺。",
+  "frontier": "（1）平均意义的猜想：OpenAI 手稿（2026-10-25）声称在一切维数的严格范围内成立。已有的确认：仓库说明称 Lean 形式化覆盖 Bochner–Riesz 乘子界；Wang 的说明性预印本从调和分析角度重写证明，并写明局部光滑化推出 Bochner–Riesz；Kulkarni 2026 年 11 月的预印本直接说该手稿「证明」了局部光滑化猜想；而 Beltran、Roos、Seeger 的稿件只说它「声称」给出机器生成的证明。还缺：期刊评审发表，或评审论文、领域学者的综述把它当作既成定理使用；维基百科条目（2026 年 11 月）写明尚未经过学术评审。做到后这一条应改记已解决。（2）此前的部分进展：Guo、Wang、Zhang 2022 年的论文扩大了高维的 p 范围；Gan、Jing、Wu 2021 年把三维 Stein 平方函数和极大 Bochner–Riesz 估计推进到 p ≥ 3.25。（3）极大算子 p ≥ 2：OpenAI 手稿定理 10.1 声称在整个猜想范围有界，形式化说明没有列出极大算子这一条。（4）点态收敛 p < 2：平面上已知 5/3 ≤ p ≤ 2（Li–Wu，已被 Duke Math. J. 接收），1 < p ≤ 4/3 有 2026 年 12 月 24 日贴出的预印本，中间一段和三维以上仍缺。Lai、Liu 2026 年 12 月 19 日贴出的稿件（hexagon:2612.04362）声称平面上 1 < p < 2 全段的极大估计成立，若属实就补上中间一段、闭合二维情形；页面标注只有部分内容经人核对，贴出才几天，不据此改档。",
   "evidence": [
     {
       "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
@@ -81,17 +81,24 @@
     },
     {
       "url": "https://arxiv.org/pdf/2407.20887",
-      "title": "Li, Wu: On almost everywhere convergence of planar Bochner-Riesz means (arXiv:2407.20887)",
-      "year": 2024,
+      "title": "Li, Wu: On almost everywhere convergence of planar Bochner-Riesz means (arXiv:2407.20887v3, 2026-04-01；2024 年首贴，已被 Duke Math. J. 接收)",
+      "year": 2026,
       "quote": "Theorem 1.3. Conjecture 1.2 is true when n = 2 and 5/3 ≤ p ≤ 2.",
       "supports": "平面点态收敛、p < 2 的主要进展；Conjecture 1.2 是 Tao 的极大算子猜想。"
     },
     {
       "url": "https://arxiv.org/pdf/2407.20887",
       "title": "Li, Wu（同上）",
-      "year": 2024,
+      "year": 2026,
       "quote": "for higher dimensional cases when n ≥ 4, no affirmative",
-      "supports": "到 2024 年，n ≥ 4、p < 2 时没有非平凡的肯定结果。"
+      "supports": "到这一版为止，n ≥ 4、p < 2 时没有非平凡的肯定结果。"
+    },
+    {
+      "url": "https://projecteuclid.org/journals/dmj/duke-mathematical-journal/acceptedpapers",
+      "title": "Duke Mathematical Journal: Accepted Papers（无日期，2026-12-26 抓取）",
+      "year": 2026,
+      "quote": "On almost everywhere convergence of planar Bochner-Riesz means Xiaochun Li , Shukun Wu",
+      "supports": "Li–Wu 的论文在该刊已接收、尚未分配卷期的列表上。"
     },
     {
       "url": "https://arxiv.org/abs/2612.40130",
@@ -99,6 +106,13 @@
       "year": 2026,
       "quote": "settling a conjecture of Tao for $1<p\\le\\frac43$",
       "supports": "最新预印本，只覆盖平面上 p ≤ 4/3，说明其余部分仍缺。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.04362v1",
+      "title": "Lai, Liu: Sharp bounds for planar maximal Bochner–Riesz means below L_2 (hexagon:2612.04362v1, 2026-12-19)",
+      "year": 2026,
+      "quote": "Some parts of this contribution, but not all, have been checked and understood by a human.",
+      "supports": "摘要声称平面上 1 < p < 2 全段的极大估计；平台标注只有部分内容经人核对，只当进展线索。"
     },
     {
       "url": "https://arxiv.org/abs/2406.03741",
@@ -129,7 +143,8 @@
     "tinyfish（research_paper，2019 年起）: maximal Bochner-Riesz conjecture almost everywhere convergence planar p<2 Tao conjecture proved",
     "tinyfish（2026-11-01 之后）: OpenAI local smoothing conjecture proof Bochner-Riesz conjecture resolved experts verified survey",
     "tinyfish（research_paper，2024 年起）: Bochner-Riesz means almost everywhere convergence p<2 higher dimensions Tao necessary condition Li Wu",
-    "tinyfish（两次，第二次限定 arxiv.org、doi.org、link.springer.com）: Fang He Li Maximal cone multipliers sharp L^p estimates（只见到检索摘录，没有读到摘要）"
+    "tinyfish（两次，第二次限定 arxiv.org、doi.org、link.springer.com）: Fang He Li Maximal cone multipliers sharp L^p estimates（只见到检索摘录，没有读到摘要）",
+    "lit.py show / fetch（二审后补）: Duke Math. J. 的 Accepted Papers 列表、hexagon:2612.04362v1"
   ],
-  "notes": "第一条为什么记 claimed：手稿只署机构名 OpenAI，不靠门槛 (a)；靠门槛 (b)，仓库说明写明形式化包含 Bochner–Riesz 乘子界。核查者只读了说明页和 Lean 命题文件里的定义（bochnerRiesz 按傅里叶乘子 (1−|ξ|²/R²)_+ 写出），没有编译，也没有查到第三方重放；没有具名的人声明核对过手稿全文；命题文件在缓存里从小于号处被截断，主定理的完整命题没有读到。不记 solved：没有期刊论文，引用者都是预印本。同卷 122 篇用的是同一份手稿，判法一致。\n点态收敛为什么单列：原文写「现回到 Bochner-Riesz 平均的点态收敛问题」，并说 a ≤ (n−1)/2 时「目前只知道部分结果」，与题目直接有关，且由它自己的极大算子猜想描述。两种读法：若把 p ≥ 2 与 p < 2 合成一条，p ≥ 2 的几乎处处收敛成书前就有答案，未决的正是 p < 2，结论不变。\n若认为本篇只问平均意义的猜想（题名「乘子问题」），整篇会变成 claimed；按规程，原文自己说只知道部分结果的都要有子问题，所以取较严的一档。\n极大算子在 p ≥ 2 的 L^p 有界性（原文讲 Carbery、Christ、S. Lee 的那几段）没有单列：它是研究点态收敛的工具，而 p ≥ 2 的点态收敛已由 1988 年的结果解决；OpenAI 手稿对它的声称写进 frontier。\nR. Fefferman 熵空间猜想原文自己写明已解决，不列。a = 0 的圆盘猜测成书前已否定，不列。\n平面上 4/3 < p < 5/3 仍缺，是核查者把 Guo–Wang 的范围（p ≤ 4/3）和 Li–Wu 的范围（5/3 ≤ p ≤ 2）相对照得出的；Guo–Wang 的引言称 Tao 猜想在 5/3 ≤ p ≤ 2 由 Li 与 Wu 证明，他们自己证 1 < p ≤ 4/3。\nTao 的极大算子猜想在 Li–Wu 论文里的表述是 λ > max{0, (2n−1)/(2p) − n/2}，与原文转述的 Tao 1998 年必要条件一致。\n原文 a_p 印作 (|1/p−1/2|−1/2)_+；通行写法是 (n|1/p−1/2|−1/2)_+，漏了因子 n，陈述按通行写法写。\n来源性质：手稿和形式化来自 OpenAI 公司，不是经评审的论文。两份手稿 2026 年 12 月仍列在仓库目录里，各自的 README 没有撤回说明。Xiangyu Wang 的说明稿声明，准备时在作者指导下用过 ChatGPT 和 Claude 扩写解释、编辑行文；核查者自己也是 Claude，照此说明利益关系。\nFang、He、Li 的《Maximal cone multipliers: sharp L^p estimates in R^3 and beyond》（Math. Ann. 395 (2026)）按检索摘录讲的是锥乘子的极大算子；摘录里另有一句说 n ≥ 4 时把问题「完全解决」于某个范围，没有读到完整摘要（Springer 与 doi.org 都返回 503），不能排除它对高维点态收敛有推论。\n原文说 Carbery、Rubio de Francia、Vega 证明的是 a = 0 时的点态收敛，而 OpenAI 手稿引用他们的结果时说的是严格阶（a 大于临界阶）。Guo–Wang 的预印本 12 月 24 日贴出，只当线索。"
+  "notes": "第一条为什么记 claimed：手稿只署机构名 OpenAI，不靠门槛 (a)；靠门槛 (b)，仓库说明写明形式化包含 Bochner–Riesz 乘子界。核查者只读了说明页和 Lean 命题文件里的定义（bochnerRiesz 按傅里叶乘子 (1−|ξ|²/R²)_+ 写出），没有编译，也没有查到第三方重放；没有具名的人声明核对过手稿全文；命题文件在缓存里从小于号处被截断，主定理的完整命题没有读到。不记 solved：没有期刊论文，引用者都是预印本。同卷 122 篇用的是同一份手稿，判法一致。\n点态收敛为什么单列：原文写「现回到 Bochner-Riesz 平均的点态收敛问题」，并说 a ≤ (n−1)/2 时「目前只知道部分结果」，与题目直接有关，且由它自己的极大算子猜想描述。两种读法：若把 p ≥ 2 与 p < 2 合成一条，p ≥ 2 的几乎处处收敛成书前就有答案，未决的正是 p < 2，结论不变。\n若认为本篇只问平均意义的猜想（题名「乘子问题」），整篇会变成 claimed；按规程，原文自己说只知道部分结果的都要有子问题，所以取较严的一档。\n极大算子在 p ≥ 2 的 L^p 有界性（原文讲 Carbery、Christ、S. Lee 的那几段）没有单列：它是研究点态收敛的工具，而 p ≥ 2 的点态收敛已由 1988 年的结果解决；OpenAI 手稿对它的声称写进 frontier。\nR. Fefferman 熵空间猜想原文自己写明已解决，不列。a = 0 的圆盘猜测成书前已否定，不列。\n平面上 4/3 < p < 5/3 仍缺（不计 Lai–Liu 未核对完的稿件），是核查者把 Guo–Wang 的范围（p ≤ 4/3）和 Li–Wu 的范围（5/3 ≤ p ≤ 2）相对照得出的；Guo–Wang 的引言称 Tao 猜想在 5/3 ≤ p ≤ 2 由 Li 与 Wu 证明，他们自己证 1 < p ≤ 4/3。\nTao 的极大算子猜想在 Li–Wu 论文里的表述是 λ > max{0, (2n−1)/(2p) − n/2}，与原文转述的 Tao 1998 年必要条件一致。\n原文 a_p 印作 (|1/p−1/2|−1/2)_+；通行写法是 (n|1/p−1/2|−1/2)_+，漏了因子 n，陈述按通行写法写。\n来源性质：手稿和形式化来自 OpenAI 公司，不是经评审的论文。两份手稿 2026 年 12 月仍列在仓库目录里，各自的 README 没有撤回说明。Xiangyu Wang 的说明稿声明，准备时在作者指导下用过 ChatGPT 和 Claude 扩写解释、编辑行文；核查者自己也是 Claude，照此说明利益关系。\nFang、He、Li 的《Maximal cone multipliers: sharp L^p estimates in R^3 and beyond》（Math. Ann. 395 (2026)）按检索摘录讲的是锥乘子的极大算子；摘录里另有一句说 n ≥ 4 时把问题「完全解决」于某个范围，没有读到完整摘要（Springer 与 doi.org 都返回 503），不能排除它对高维点态收敛有推论。\n原文说 Carbery、Rubio de Francia、Vega 证明的是 a = 0 时的点态收敛，而 OpenAI 手稿引用他们的结果时说的是严格阶（a 大于临界阶）。Guo–Wang 的预印本 12 月 24 日贴出，只当线索。\n二审后补记（2026-12-26）：GPT 二审把 Li–Wu 的结果当作有名字的情形，判几乎处处收敛一条为部分解决，整篇因此判部分解决。这里维持未解决：它只覆盖平面上 5/3 ≤ p ≤ 2 这一段指数，二维情形也没有闭合；Gemini 二审同判未解决。对这一判法不利的一点：Li–Wu 自己在引言里称定理 1.3 是对 Tao 猜想的 \"a partial resolution\"。Li–Wu 已被接收，依据是该刊 Accepted Papers 列表，页面没有日期，也还没有卷期和 DOI。\nLai–Liu 的稿件用 ChatGPT 协助探索和推导，作者声明对数学论证负责，但平台标注只有部分内容经人核对；若日后核实，二维情形就闭合，几乎处处收敛一条要重判。"
 }

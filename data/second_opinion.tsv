@@ -361,3 +361,117 @@ physics-267	2026-12-25	glm-5.4	partially_solved	partially_solved	agree: 整篇�
 math-114	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
 math-091	2026-12-25	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
 physics-238	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	agree: 整篇同判；子问题拆法或个别子问题档位略有不同，不影响整篇。
+physics-296	2026-12-25	glm-5.4	partially_solved	partially_solved	agree
+math-080	2026-12-25	kimi-code/k3.1-pro	claimed	claimed	agree
+physics-276	2026-12-25	glm-5.4	partially_solved	partially_solved	
+math-097	2026-12-25	gemini-4-neon-high	solved	solved	agree
+math-075	2026-12-25	kimi-code/k3.1-pro	partially_solved	partially_solved	
+math-102	2026-12-25	gemini-4-neon-high	unsolved	unsolved	agree
+math-103	2026-12-25	gemini-4-neon-high	unsolved	unsolved	
+physics-256	2026-12-25	glm-5.4	partially_solved	partially_solved	
+math-105	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-067	2026-12-26	gpt-6.3-astra	claimed	claimed	agree
+math-112	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-070	2026-12-26	gpt-6.3-astra	unsolved	solved	
+math-071	2026-12-26	gpt-6.3-astra	claimed	solved	
+math-081	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-075	2026-12-26	gpt-6.3-astra	partially_solved	partially_solved	
+math-121	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-091	2026-12-26	gpt-6.3-astra	partially_solved	partially_solved	
+math-123	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-096	2026-12-26	gpt-6.3-astra	solved	solved	agree
+math-092	2026-12-26	gpt-6.3-astra	claimed	claimed	agree
+math-097	2026-12-26	gpt-6.3-astra	solved	solved	agree
+math-126	2026-12-26	gemini-4-neon-high	solved	solved	agree
+math-101	2026-12-26	gpt-6.3-astra	claimed	claimed	agree
+math-124	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-127	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-103	2026-12-26	gpt-6.3-astra	unsolved	unsolved	
+math-105	2026-12-26	gpt-6.3-astra	unsolved	unsolved	agree
+math-107	2026-12-26	gpt-6.3-astra	solved	solved	agree
+math-129	2026-12-26	gemini-4-neon-high	claimed	solved	
+math-114	2026-12-26	gpt-6.3-astra	partially_solved	partially_solved	
+math-119	2026-12-26	gpt-6.3-astra	claimed	claimed	agree
+math-135	2026-12-26	gemini-4-neon-high	unsolved	unsolved	
+math-136	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-121	2026-12-26	gpt-6.3-astra	claimed	solved	
+math-138	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-123	2026-12-26	gpt-6.3-astra	partially_solved	partially_solved	
+math-140	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-141	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-142	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-145	2026-12-26	gemini-4-neon-high	claimed	claimed	
+math-148	2026-12-26	gemini-4-neon-high	solved	solved	agree
+math-150	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-151	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-149	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-157	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-163	2026-12-26	gemini-4-neon-high	unsolved	unsolved	
+math-164	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-170	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-171	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-174	2026-12-26	gemini-4-neon-high	unsolved	unsolved	
+physics-295	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+physics-279	2026-12-26	gemini-4-neon-high	solved	solved	
+physics-278	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-191	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-189	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-196	2026-12-26	gemini-4-neon-high	unsolved	unsolved	
+math-193	2026-12-26	gemini-4-neon-high	claimed	solved	
+math-200	2026-12-26	gemini-4-neon-high	claimed	solved	
+math-073	2026-12-26	gpt-6.3-astra	claimed	claimed	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-100	2026-12-26	gpt-6.3-astra	solved	solved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-104	2026-12-26	gpt-6.3-astra	partially_solved	partially_solved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-125	2026-12-26	gemini-4-neon-high	claimed	claimed	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-147	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-153	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-188	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-190	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree: 整篇和各条子问题都同判（12-26 核对日志）
+math-199	2026-12-26	gemini-4-neon-high	unsolved	unsolved	
+math-202	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-201	2026-12-26	gemini-4-neon-high	claimed	solved	
+math-205	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-208	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-216	2026-12-26	gemini-4-neon-high	unsolved	partially_solved	
+math-217	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-225	2026-12-26	gemini-4-neon-high	claimed	claimed	
+math-218	2026-12-26	gemini-4-neon-high	unsolved	partially_solved	
+math-235	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-080	2026-12-26	gpt-6.3-astra	claimed	partially_solved	kept: 维持有解决声称。Kimi、Gemini 同判；GPT 因非 F 有限域没覆盖判部分解决，并写明默认代数闭域则是声称。12-26 回一手核过命题文件（限完全域）
+math-139	2026-12-26	gemini-4-neon-high	unsolved	partially_solved	kept: 维持未解决。Gemini 依据的 Binyamini–Novikov–Yakovenko 预印本 2008-08 贴出，早于成书，属「成书前已有答案」拍板项
+math-179	2026-12-26	gemini-4-neon-high	open_direction	partially_solved	kept: 维持开放方向。Gemini 把第 4 段读成可判定问题并以 4×4 解的完全分类（2023、2026）判部分解决；该结果已在 frontier，原文没有完成判据
+math-066	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决。GPT 判问题 1 已否证，依据是成书前的例子（Ebenfelt–Huang–Zaitsev 2002）加它自己的换算；Kimi、Gemini 同判未解决
+math-081	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决。GPT 以单项式情形（Lebl–Peters 2012）和第三间隙（Ji–Yin 2020）判问题 3 部分解决，属对某类对象成立，按 068 先例不升档；Gemini 同判
+math-102	2026-12-26	gpt-6.3-astra	unsolved	solved	kept: 维持未解决。GPT 判已解决的依据 Hambleton–Pedersen 2005 两篇都在成书前，属「成书前已有答案」拍板项；Gemini 同判
+math-112	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决。GPT 把酉性判定单列判已解决（ALTV 算法）；有限算法原则上成书前已有（2002 讲义），Vogan 2026 仍说没有满意的完整描述；Gemini 同判
+math-116	2026-12-25	gemini-4-neon-high	unsolved	unsolved	kept: 维持未解决。GPT 的问题 2、3 靠紧群例子和自己的推导，Korman 文中没有余伴随轨道的陈述；Gemini 与记录逐条相同
+math-116	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决。GPT 的问题 2、3 靠紧群例子和自己的推导，Korman 文中没有余伴随轨道的陈述；Gemini 与记录逐条相同
+math-065	2026-12-26	gpt-6.3-astra	partially_solved	claimed	kept: 维持（问题 1 未解决）。Wang–Yue 只贴出 11 天；Gemini、Kimi、GPT 三家都按门槛 (a) 判声称，属「近几周」拍板项
+math-085	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持（两条有解决声称，整篇未解决）。Gemini、GPT 都判这两条已解决（三份独立重证加 Lean，全是预印本），属「多份独立证明加形式化能否记已解决」拍板项
+math-099	2026-12-26	gpt-6.3-astra	partially_solved	claimed	kept: 维持部分解决。Hu 的全维数证明只贴出 10 天、稿内没有核对声明；Gemini、GPT 都判声称，属「近几周」拍板项
+math-108	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: 维持未解决。自同构群一条是成书前已有答案（Rudakov 1986）；自同态猜想的否证是由蕴含加三维雅可比反例推出的，没有文献明写
+math-109	2026-12-25	gemini-4-neon-high	unsolved	claimed	kept: 维持未解决。Chen–Su–Yang 贴出 13 天，属「近几周」拍板项；Gemini 判声称
+math-111	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	kept: 维持未解决。Ressayre 两篇的预印本（2007-04、2009-03）都在成书前，属「成书前已有答案」拍板项
+math-144	2026-12-26	gemini-4-neon-high	unsolved	partially_solved	kept: 维持未解决。Austin、Towsner 的遍历论证明预印本（2008、2007）在成书前，属「成书前已有答案」拍板项
+physics-286	2026-12-26	gemini-4-neon-high	partially_solved	partially_solved	
+math-237	2026-12-26	gemini-4-neon-high	solved	solved	
+math-083	2026-12-26	gpt-6.3-astra	partially_solved	claimed	kept: 维持部分解决（n=2 未解决）。GPT 据 Yucai Su 的预印本 arXiv:1603.01867 判 n=2 有解决声称；该稿 2016 年起改了 43 版、无发表、早期版本和 2005 年的同一声称都撤回过，陶哲轩 2026-07 和 Adamus–Hajto 2026 仍写二维开放。记录已补上这份声称和不采信的理由
+math-120	2026-12-26	gemini-4-neon-high	unsolved	unsolved	kept: 维持未解决。GPT 以 Li–Wu（平面 5/3≤p≤2，已被 Duke 接收）判几乎处处收敛一条部分解决；只是一段指数、二维也没闭合，Gemini 同判未解决。作者自称 partial resolution，已写进 notes
+math-120	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决。GPT 以 Li–Wu（平面 5/3≤p≤2，已被 Duke 接收）判几乎处处收敛一条部分解决；只是一段指数、二维也没闭合，Gemini 同判未解决。作者自称 partial resolution，已写进 notes
+math-119	2026-12-26	gemini-4-neon-high	claimed	unsolved	kept: 维持有解决声称。Gemini 把求 B 的精确值单列为未解决，没有拿出新文献；原文只提一个猜想，GPT 同判声称
+math-089	2026-12-26	gpt-6.3-astra	claimed	solved	kept: 维持有解决声称，confidence 降为 medium。GPT 判已解决、Gemini 判声称；构造出自 Claude，按别家意见和一手来源定：两家不一致，存在性证明没有评审发表
+math-240	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-244	2026-12-26	gemini-4-neon-high	solved	solved	agree
+math-239	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-122	2026-12-26	gemini-4-neon-high	partially_solved	claimed	adopted: 锥面 n≥6 一条改有解决声称，整篇由部分解决改有解决声称。GPT、Gemini 同判；回一手核过：OpenAI 稿推论 9.3 明写锥面严格范围，Nicola 的定理（2009）把球面估计传到高一维锥面。切片一步不在形式化范围内，已写进 notes
+math-122	2026-12-26	gpt-6.3-astra	partially_solved	claimed	adopted: 锥面 n≥6 一条改有解决声称，整篇由部分解决改有解决声称。GPT、Gemini 同判；回一手核过：OpenAI 稿推论 9.3 明写锥面严格范围，Nicola 的定理（2009）把球面估计传到高一维锥面。切片一步不在形式化范围内，已写进 notes
+math-187	2026-12-26	gemini-4-neon-high	partially_solved	claimed	adopted: 问题 (ii) 改有解决声称，整篇由部分解决改有解决声称。Gemini 同判；三份具名稿件贴出 26–34 天、各自声明负责，光滑情形另有形式化；没有第三方核对 Lipschitz 证明，confidence 记 low
+math-087	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: 丘成桐猜测一条改部分解决，整篇由未解决改部分解决。GPT、Gemini 同判；回一手核过 Liu（Camb. J. Math. 2019）去掉曲率有界条件、Lee–Tam（JDG 2020）称 partial confirmation。同题的 075 猜想 1 同步改
+math-087	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	adopted: 丘成桐猜测一条改部分解决，整篇由未解决改部分解决。GPT、Gemini 同判；回一手核过 Liu（Camb. J. Math. 2019）去掉曲率有界条件、Lee–Tam（JDG 2020）称 partial confirmation。同题的 075 猜想 1 同步改
+math-079	2026-12-26	gpt-6.3-astra	unsolved	solved	adopted: 薄层一条改已解决，整篇由未解决改部分解决（Gemini 的判法；GPT 判整篇已解决，未采纳）。依据 Lu–Rowlett 2012 已评审发表，Krejčiřík 2023 讲义、Exner–Lotoreichik、Krejčiřík–Kříž 把它当既成结果引用；弱点写在 notes
+math-242	2026-12-26	gemini-4-neon-high	unsolved	claimed	
+math-248	2026-12-26	gemini-4-neon-high	unsolved	unsolved	agree
+math-245	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
+math-113	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: 新立「小模的存在」（Humphreys 猜想，Premet 1995 问题 1 第 (ii) 款，原文用引用点名）一条记已解决，整篇由未解决改部分解决。Gemini 判部分解决；回一手核过 Premet–Topley（Adv. Math. 2021）。KW1 大特征、DCKP 两条没有按 Gemini 改
+math-077	2026-12-25	kimi-code/k3.1-pro	unsolved	unsolved	kept: 维持未解决，confidence 降为 low。GPT 以 2014 年光滑 Z 代数情形判部分解决，Gemini、Kimi 都判未解决。取证发现证据里一份预印本已撤稿，已更正，并补 Dao–Quy 2020
+math-077	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	kept: 维持未解决，confidence 降为 low。GPT 以 2014 年光滑 Z 代数情形判部分解决，Gemini、Kimi 都判未解决。取证发现证据里一份预印本已撤稿，已更正，并补 Dao–Quy 2020

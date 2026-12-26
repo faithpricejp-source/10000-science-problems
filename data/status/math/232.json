@@ -1,0 +1,83 @@
+{
+  "id": "math-232",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "爆炸和燃烧时，化学反应只发生在极薄的一层里，而且比气体流动快得多。计算机如果用较粗的网格去算，常会算出一个传播速度完全错误的假波；网格细到能看清反应层，计算量又大得受不了。原文问的是怎样兼顾两者，并说这方面的方法和理论都还很少。这是研究方向，没有「哪一天算做完」的判据。成书后，用粗网格也能算对爆轰波位置的方法有了多种，自适应网格和 GPU 计算也推进了直接分辨反应层的做法，简化模型上还证明了收敛性；但 2024 年的综述仍说，多个反应耦合的方程组还需要更多研究。",
+  "subproblems": [
+    {
+      "name": "刚性燃烧方程组的高效而可靠的计算",
+      "statement": "对带快反应源项的双曲型守恒律方程组（反应欧拉方程组），设计既能分辨最快的化学反应尺度（或在不分辨时仍给出正确的波型和波速）、又能高效模拟整体宏观流动的数值方法，并建立理论分析。",
+      "posed": "如何做到既能分辨最快尺度的化学反应又能以较高的计算效率来模拟整体宏观流动的发展过程, 是燃烧波的数值计算研究中一直没有解决好的难题.",
+      "status": "open_direction",
+      "progress": "单个反应的情形已有几类方法能在粗网格上得到正确波速；多组分、多反应情形有数值算例支持的方法，但低点火温度等情形仍有困难，一般方程组没有查到收敛性证明。"
+    }
+  ],
+  "frontier": "（1）粗网格上算对波速：Wang、舒其望、Yee、Sjögreen 等 2010 年起把亚网格分辨技术用于高阶有限差分，2012 年的二维爆轰算例在 200×40 的粗网格上仍抓到正确的激波位置，而普通分裂格式给出错误速度。Chertock、Chu、Kurganov 2024 年把精确确定性投影法推广到有限反应速度、多组分和二维反应欧拉方程，同时指出点火温度低时仍有困难。（2）高阶、保界：Yan 等 2025 年给出高阶时间隐式的保界间断有限元格式，用亚网格分辨处理刚性源项。（3）直接分辨反应区：Di 等用 h 自适应有限体积法分辨爆轰波前（2021 年卷）；Wang 等 2025 年的 GPU 自适应网格框架在氢气爆轰传播算例上报告总体约 6.5 倍加速。（4）理论：杨春龙、杨小舟对 Majda 简化模型的一种差分格式证明了收敛到弱解，Riemann 问题下收敛到强爆轰波或 CJ 爆轰波（2026 年卷）；这是简化模型，不是完整的燃烧方程组。（5）还缺：Yee 等 2024 年的综述写明，单个反应项已有几种方法能克服波速错误，多个反应项的全耦合非线性方程组还需要更多研究。",
+  "evidence": [
+    {
+      "url": "https://www.mdpi.com/2311-5521/9/11/250",
+      "title": "Yee, Sweby, Sjögreen, Kotov: A Nonlinear Approach in the Quantification of Numerical Uncertainty by High-Order Methods for Compressible Turbulence with Shocks (Fluids 9(11):250, 2024)",
+      "year": 2024,
+      "quote": "There exist several methods that can overcome this difficulty for a single reaction term. For more than a single reaction term in fully coupled nonlinear systems, more research is needed.",
+      "supports": "近年综述对现状的判断：单反应已有办法，多反应耦合仍待研究。"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10535731",
+      "title": "Chertock, Chu, Kurganov: Accurate deterministic projection methods for stiff detonation waves (Commun. Math. Sci. 22(4), 2024)",
+      "year": 2024,
+      "quote": "we extend the ADP method to the (non-extremely) stiff\ncase, multispecies detonation models, and the two-dimensional reactive Euler equations in all of the\naforementioned regimes.",
+      "supports": "欠分辨方法推广到多组分和二维。"
+    },
+    {
+      "url": "https://par.nsf.gov/servlets/purl/10535731",
+      "title": "Chertock, Chu, Kurganov（同上）",
+      "year": 2024,
+      "quote": "illustrate the difficulties one may face when\nthe ignition temperature is low.",
+      "supports": "点火温度低时仍有困难。"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20120011106/downloads/20120011106.pdf",
+      "title": "Wang, Shu, Yee, Sjögreen: High order finite difference methods with subcell resolution for 2D detonation waves（NASA 技术报告，2012）",
+      "year": 2012,
+      "quote": "mesh can still capture the correct shock location",
+      "supports": "二维爆轰在很粗的网格上仍得到正确的激波位置。"
+    },
+    {
+      "url": "https://www.global-sci.com/cicp/article/view/23179",
+      "title": "Yan, Van der Vegt, Xia, Xu: Higher order accurate bounds preserving time-implicit discretizations for the chemically reactive Euler equations (Commun. Comput. Phys. 38(4), 2025)",
+      "year": 2025,
+      "quote": "Harten’s subcell resolution technique is used to deal with stiff source terms in chemically reactive flows.",
+      "supports": "高阶保界隐式间断有限元格式。"
+    },
+    {
+      "url": "https://www.global-sci.com/cicp/article/view/6927",
+      "title": "Di, Hu, Li, Yang: On accurately resolving detonation dynamics by adaptive finite volume method on unstructured grids (Commun. Comput. Phys. 29(2), 2021)",
+      "year": 2021,
+      "quote": "a new h-adaptive method with a feature based a posteriori error estimator",
+      "supports": "自适应网格分辨爆轰波前的进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.02602",
+      "title": "Wang, Zeng, Deiterding, Liang: An efficient GPU-accelerated adaptive mesh refinement framework for high-fidelity compressible reactive flows modeling (arXiv:2506.02602)",
+      "year": 2025,
+      "quote": "hydrogen detonation propagation, we have achieved an overall 6.49x acceleration ratio",
+      "supports": "GPU 自适应网格的加速。"
+    },
+    {
+      "url": "https://www.sciengine.com/sci-open/api/v1/open/file/pdf/8b3385a6ca69aee10cbc2d06454ec9d6",
+      "title": "Yang, Yang: A new finite difference method for strong detonation waves and Chapman-Jouguet detonation waves (Acta Math. Appl. Sin. Engl. Ser., 2026)",
+      "year": 2026,
+      "quote": "For the Riemann problem, convergence to strong detonation wave or to Chapman-Jouguet detonation wave is also proved.",
+      "supports": "Majda 简化模型上的收敛性证明。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki：Detonation（条目不谈数值方法的现状）",
+    "lit.py search（OpenAlex 限流，退到 Crossref）：stiff detonation spurious propagation speed under-resolved numerical method（2010 年起）；stiff source terms detonation capturing under-resolved（2024 年起，按日期，结果无关）",
+    "lit.py arxiv（按日期）：stiff detonation",
+    "tinyfish 4 次：欠分辨爆轰新方法（2024 年起）；Wang–Shu–Yee–Sjögreen 亚网格分辨（2010 年起）；中文检索 燃烧方程组 刚性 爆轰波 虚假波速；Majda 模型格式的收敛性分析（2010 年起）"
+  ],
+  "notes": "判为方向：原文唯一一句「一直没有解决好的难题」问的是怎样兼顾分辨率和效率，没有限定对象、精度或效率指标，定不出哪一天算做完；其余是综述。「熵条件不能排除非物理燃烧波」是困难的说明，不单列。\n若把题目读成「能不能在粗网格上算出正确波速」这个是非问，单反应情形在成书前已有方法（原文自己引了文献 [7]、[8]），不算成书后的进展。\n最容易被反对的一点：把那句话读成具体问题，则应记 unsolved；综述说多反应耦合仍需研究，不会变成 solved。\nWang 等的多组分论文（CICP 2015 年）全文网页被拦（403），未引用。GPU 框架只读了 arXiv 摘要；Yan 等、Di 等只读了期刊页的摘要。加速比是作者自报。"
+}

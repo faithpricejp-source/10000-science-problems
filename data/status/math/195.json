@@ -1,0 +1,143 @@
+{
+  "id": "math-195",
+  "checked_at": "2026-12-25",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "拉姆齐数 r(m,n) 是这样一个人数：只要聚会人数达到它，就必定有 m 个人两两认识，或有 n 个人两两不认识。准确值极难算，原文问的是它随 n 增长的快慢，当时已知的上下界差得很远，能不能改进。成书后两头都有突破。m=n 时，上界的底数第一次降到 4 以下（2023 年预印本，2026 年发表于《数学年刊》），但下界的底数 √2 仍没有动，猜测中的真值 2 也没有证明。固定 m 时，猜测“上界已接近真值”在相差对数因子的意义下得到证明：m=4 是 2024 年发表的，m≥5 是 2026 年的预印本，已被 Erdős 问题列表的维护者写为解决；要精确到常数倍，一般的 m 仍未完成。所以是部分解决。",
+  "subproblems": [
+    {
+      "name": "对角拉姆齐数的估界能否改进",
+      "statement": "已知 (√2/e−ε)·n·√2^n ≤ r(n,n) ≤ n^{−c log n/log log n}·C(2n−2,n−1)（n 充分大）。能否改进其中的上界或下界？",
+      "posed": "上述的两个估界是否可以改进？",
+      "status": "partially_solved",
+      "progress": "上界：能。Campos、Griffiths、Morris、Sahasrabudhe 证明存在 ε>0 使 r(n,n) ≤ (4−ε)^n，是 1935 年以来第一次指数级改进（2023 年 3 月预印本，Annals of Math. 2026 年发表）；Gupta 等人把底数降到约 3.7992（预印本），2026 年下半年一批预印本又声称降到 3 以下。下界：没有动，仍是 1975 年 Spencer 的 √2/e 常数，连比值 r(n,n)/(n·2^{n/2}) 是否趋于无穷都还是悬赏问题。上界那一半已成定理，下界那一半仍开放，所以记部分解决。"
+    },
+    {
+      "name": "对角猜测：r(n,n) 约为 2^n",
+      "statement": "对任意 ε>0，当 n 充分大时 (2−ε)^n ≤ r(n,n) ≤ (2+ε)^n，即 lim r(n,n)^{1/n}=2。",
+      "posed": "有人猜测当 $n$ 充分大时 $r(n,n)$ 在 $(2 - \\epsilon)^n$ 和 $(2 + \\epsilon)^n$ 之间.",
+      "status": "unsolved",
+      "progress": "极限是否存在、等于多少都不知道。经评审的结果只说明底数在 √2 与略小于 4 之间；2026 年 12 月的预印本称上界底数已降到约 2.9711，仍大于 2。"
+    },
+    {
+      "name": "非对角猜测：固定 m 时上界接近真值",
+      "statement": "固定 m≥3，n→∞ 时，r(m,n) 的真实大小接近上界 n^{m−1}/(log n)^{m−2}（m=3 时 Kim 已证两者之比不超过常数）；特别地，下界 c(n/log n)^{(m+1)/2} 可以大幅改进。",
+      "posed": "普遍认可的猜测是上界已经接近真值.",
+      "status": "partially_solved",
+      "progress": "在“相差对数因子”的意义下已证，这正是 Erdős 的一个有名字的猜想（Erdős 问题第 986 题）：m=4 由 Mattheus 与 Verstraete 证明（Annals of Math. 2024，下界 n³/log⁴n）；一般 m 由 Bradač 证明（2026 年 5 月预印本，6 月第 3 版得到 n^{m−1}/(log n)^{2m−4}），第 986 题的页面写明问题因此解决。更早，Bohman 与 Keevash（2010 年发表）只把旧下界提高了一个对数因子的幂。要像 m=3 那样精确到常数倍：m=4 有两份 2026 年 12 月中旬的预印本声称做到；m≥5 目前声称到 (log n)^{o(1)}（OpenAI 的两份稿件），都还没有经过评审。"
+    }
+  ],
+  "frontier": "（1）对角上界：(4−ε)^n 已发表；Gupta 等人约 3.7992^n；2026 年 9 月以来的预印本依次声称 3.69507、约 3.4986、2.9921、2.982453、2.9711，大多有计算机或 AI 参与，还没有经过评审。（2）对角下界：底数 √2 没有任何改进。成书后有进展的是“近对角”情形：Ma、Shen、Xie 对 r(ℓ,Cℓ)（C>1 固定）给出第一个指数级改进的下界（Inventiones 2026），不适用于 C=1。（3）非对角：下界的幂次从 (m+1)/2 提高到正确的 m−1，只差对数因子；对数的准确幂次由 OpenAI 的稿件声称对 m≥5 定出；m=4 的准确数量级 n³/(log n)² 由两份 2026 年 12 月的预印本分别声称证明；上界的常数由 Ma 与 Yang 的预印本声称缩小到 1/(m−2)!。（4）还没有做到的：√2 的改进、对角极限的存在与取值、m≥5 时精确到常数倍的数量级。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.4007/annals.2026.203.3.4",
+      "title": "Campos, Griffiths, Morris, Sahasrabudhe: An exponential improvement for diagonal Ramsey（Ann. of Math. 203 (2026)；Crossref 题录与摘要）",
+      "year": 2026,
+      "quote": "This is the first exponential improvement over the upper bound of Erdős and Szekeres, proved in 1935.",
+      "supports": "对角上界改进已在评审刊物发表。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.05221",
+      "title": "Morris: Some recent results in Ramsey theory（综述，arXiv:2601.05221）",
+      "year": 2026,
+      "quote": "was finally proved only a couple",
+      "supports": "说的是定理 1.1，即 R(k) ≤ (4−ε)^k（综述作者是证明者之一）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.25670",
+      "title": "Chen: On the Ramsey number r(4,t) (arXiv:2612.25670v1，2026-12-16)",
+      "year": 2026,
+      "quote": "The first exponential improvement on the upper bound came in 2023\n with the breakthrough of Campos, Griffiths, Morris and Sahasrabudhe [6], who proved that",
+      "supports": "作者以外的人把对角上界的改进当作既成结果叙述。"
+    },
+    {
+      "url": "https://www.erdosproblems.com/1029",
+      "title": "Bloom: Erdős Problem #1029（无日期，2026-12-25 读取）",
+      "year": 2026,
+      "quote": "which Spencer [Sp75] improved by a factor of $2$ to",
+      "supports": "对角下界的最好结果仍是 Spencer 1975 年的，与原文所列相同。"
+    },
+    {
+      "url": "https://www.erdosproblems.com/77",
+      "title": "Bloom: Erdős Problem #77（2026-02-08 编辑）",
+      "year": 2026,
+      "quote": "perhaps it is $2$ but we have no real evidence for this.",
+      "supports": "r(n,n)^{1/n} 的极限仍列为未解决问题，“等于 2”只是猜测。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.04894",
+      "title": "Chen, Fan, Wang: A new upper bound for diagonal Ramsey numbers R(n, n) (arXiv:2612.04894v2，2026-12-23)",
+      "year": 2026,
+      "quote": "were the first to reduce the exponential base below 4.",
+      "supports": "最近的上界声称（底数约 2.9711）及其前史；仍大于 2。"
+    },
+    {
+      "url": "https://doi.org/10.4007/annals.2024.199.2.8",
+      "title": "Mattheus, Verstraete: The asymptotics of r(4,t)（Ann. of Math. 199 (2024)；Crossref 题录与摘要）",
+      "year": 2024,
+      "quote": "and solves a conjecture of Erdős.",
+      "supports": "m=4 时幂次为 3，只差 log² 因子。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.28793",
+      "title": "Bradač: Off-diagonal Ramsey numbers (arXiv:2605.28793v3)",
+      "year": 2026,
+      "quote": "which matches, up to polylogarithmic factors, the upper bound established over 90 years ago by Erdős and Szekeres.",
+      "supports": "对每个固定 m≥3，下界与上界只差对数因子。"
+    },
+    {
+      "url": "https://www.erdosproblems.com/986",
+      "title": "Bloom: Erdős Problem #986（2026-12-20 编辑）",
+      "year": 2026,
+      "quote": "The lower bound was proved by Bradač [Br26], in particular resolving this problem.",
+      "supports": "作者以外的领域学者维护的问题列表写明已解决；题目即“下界达到 k^{s−1} 除以对数的某个幂”。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.25670",
+      "title": "Chen: On the Ramsey number r(4,t) (arXiv:2612.25670v1，2026-12-16)",
+      "year": 2026,
+      "quote": "shown by Bohman [3] for s = 4 and by Bohman and Keevash [4] for s ≥ 5. For s ≥ 5, Spencer’s\n exponent (s + 1)/2 remained the best known for nearly half a century.",
+      "supports": "2010 年的改进只在对数因子上；幂次直到 2026 年才改进。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.25670",
+      "title": "Chen: On the Ramsey number r(4,t) (arXiv:2612.25670v1，2026-12-16)",
+      "year": 2026,
+      "quote": "Two preprints by OpenAI [27, 28] subsequently established",
+      "supports": "m≥5 的对数幂次声称（后文给出 r(s,t)=t^{s−1}/(log t)^{s−2+o(1)}）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25127",
+      "title": "Shangguan: A tight lower bound for the Ramsey number r(4,t) (arXiv:2612.25127，2026-12-15)",
+      "year": 2026,
+      "quote": "as conjectured by Mattheus and Verstra",
+      "supports": "另一份独立的 m=4 精确数量级声称。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.22250",
+      "title": "Ma, Yang: Improved upper bounds on off-diagonal Ramsey numbers (arXiv:2612.22250)",
+      "year": 2026,
+      "quote": "reducing the leading constant by a factor of $(k-2)!$.",
+      "supports": "非对角上界的常数改进（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.12926",
+      "title": "Ma, Shen, Xie: An exponential improvement for Ramsey lower bounds (arXiv:2507.12926；Inventiones 2026)",
+      "year": 2025,
+      "quote": "This provides the first exponential improvement over the classical lower bound obtained by Erdős in 1947.",
+      "supports": "近对角情形的下界改进（C>1）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki: Ramsey's theorem",
+    "lit.py arxiv（2024 年起，按日期）: diagonal Ramsey numbers upper bound；off-diagonal Ramsey numbers lower bound；diagonal Ramsey lower bound；--id 2303.09521、0908.0429、2306.04007、2407.19026、2507.12926、2612.25127",
+    "lit.py search（OpenAlex 限流，用 Crossref 查发表情况）: An exponential improvement for diagonal Ramsey；The asymptotics of r(4,t)；The early evolution of the H-free process",
+    "tinyfish（2025-06 起）: off-diagonal Ramsey numbers r(s,t) lower bound t^{s-1} polylog fixed s breakthrough 2026",
+    "tinyfish（2026 年起）: diagonal Ramsey numbers new bound 2026 lower bound improvement sqrt(2) …",
+    "tinyfish（2026 年起）: Radziszowski Small Ramsey Numbers dynamic survey revision 18 …",
+    "tinyfish（中文）: 对角拉姆齐数 上界 指数改进 非对角拉姆齐数 r(4,t) 2026 突破",
+    "lit.py fetch: Morris 综述、Bradač、Chen 等预印本、erdosproblems.com 第 77、986、1029 题、Bishnoi 2026-06-18 博客"
+  ],
+  "notes": "原文每一句未决的话落在哪里：“上述的两个估界是否可以改进”对应第 1 条（对角）和第 3 条（非对角的改进是它的猜测的一步，并进第 3 条，不另记一条 solved）；两处猜测对应第 2、3 条。“已知准确值只有 9 个”是背景，不单列；成书后有没有新的两色准确值没有核到一手来源（动态综述 2026 年 4 月第 18 版只见到目录页）。\n第 1 条的另一种读法：只问“能不能改进”，对角上界已改进，照字面可记 solved；但原文的估界含上下两头，下界没动，取严的一档。\n第 3 条的两种读法：“接近真值”若指只差对数因子，Bradač 的结果加第 986 题页面的确认可以记 solved；若照紧接着的 m=3 例子指只差常数倍，则 m=4 只有几天前的预印本，m≥5 还差 (log n)^{o(1)}。取严的一档记部分解决，已证的有名字的命题是 Erdős 问题第 986 题和 m=4 的 Erdős 猜想。\n两份 m=4 的精确结果（12 月 15、16 日）和底数低于 3 的对角上界都是近几周的纯文字或附计算程序的预印本，按规程只写进 frontier。\nAI 参与：第 986 题页面写明，Bradač 稿件从 m−2 调到正确幂次 m−1 是由 OpenAI 的内部模型看出的，作者署名并负责；m≥5 的对数幂次来自 OpenAI 的机构稿件，据第三方整理页说附 Lean 形式化，本次没有打开形式化仓库核对，不作判档依据。\n成书时的基线：Conlon 的对角上界是原文自己引用的；Bohman 关于 m=3、4 的下界改进（对数因子）与成书时间接近，没有核到确切年月；Bohman–Keevash 的一般结果 2009 年 8 月贴出、2010 年发表。\nMorris 综述的 SIAM 版（https://epubs.siam.org/doi/full/10.1137/25M1833369）返回 403，阅读接口额度用完，没读到；https://doi.org/10.4007/annals.2026.203.3.4 的期刊页同样没读到，引文取自 Crossref 摘要。"
+}

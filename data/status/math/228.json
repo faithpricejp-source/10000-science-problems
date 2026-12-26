@@ -1,0 +1,73 @@
+{
+  "id": "math-228",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "多项式方程组的公共零点叫代数簇，是代数几何的基本对象；把多项式换成「分片多项式」（样条，工程上造型用的曲面多半是它），公共零点就叫分片代数簇。这篇希望为它建立一套像代数几何那样的理论和算法：几何特征、不可约分解、计算方法、局部与整体的关系、坐标环等。原文只列了一串研究题目，没有给出可判对错的命题或指标，所以按研究方向记。成书后平面情形（分片代数曲线）的交点个数上界和实交点算法有一批结果，一般维数的理论只有初步框架，专门研究它的主要还是原文作者一系。",
+  "frontier": "（1）代数与几何的对应：朱春钢和王仁宏 2011 年讨论了样条理想与分片代数簇的对应，指出经典的 Hilbert 零点定理对样条环不再成立，只在附加条件下得到相应版本；每个分片代数簇能写成有限多个不可约分片代数簇之并，文中作为此前已有的结果引用。同一篇的结论写明，任意剖分上的 Nöther 型定理、怎样计算分片代数簇的维数仍是公开问题。（2）交点个数：两条分片代数曲线最多有多少个交点（Bezout 数）只有上界。2011 年有人对任意三角剖分给出分片线性曲线的上界，2012 年Lang 与 Xu给出矩形剖分上的上界。（3）计算：Wu 与 Zhang 2011 年给出求两条分片代数曲线实交点的区间迭代算法。（4）2019 年以后查到的相关工作转向样条空间本身：DiPasquale 与 Sottile 2019 年计算网格边为代数曲线弧时二元样条空间在两种极端情形下的维数；2026 年 6 月的一份预印本用 Koszul 同调研究三维超平面配置扇上的样条空间，自称是分析三维贯穿剖分上样条的第一步。没有查到近年关于一般维数分片代数簇不可约分解算法或坐标环系统理论的论文。",
+  "searches": [
+    "lit.py search: piecewise algebraic varieties spline（2009 起）; piecewise algebraic variety（2019 起，按日期）; piecewise algebraic curves Bezout number; zero-dimensional piecewise algebraic variety spline isolating; piecewise algebraic hypersurface spline zero set topology（2016 起）；全部退到 Crossref",
+    "lit.py arxiv: piecewise algebraic varieties; semialgebraic splines; piecewise algebraic curves（按日期，看 2026 年）; lit.py wiki: piecewise algebraic space（是另一个概念）",
+    "tinyfish 6 次：分片代数簇的分解与计算（2009 起）; 中文「分片代数簇 不可约分解 王仁宏 2020..2025」; 2024–2026 年样条与代数几何; 2015 年起的 piecewise algebraic Bezout/Nöther（0 条）; Zhu–Wang 2011 题名; 王仁宏与朱春钢的综述"
+  ],
+  "evidence": [
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0377042711002895",
+      "title": "Zhu, Wang: The correspondence between multivariate spline ideals and piecewise algebraic varieties (J. Comput. Appl. Math. 236 (2011) 793–800)",
+      "year": 2011,
+      "quote": "In this paper, the correspondence between piecewise algebraic varieties and spline ideals is discussed. Furthermore, Hilbert’s Nullstellensatz for the piecewise algebraic variety is also studied.",
+      "supports": "成书后原文作者一方对「坐标环、与多项式环的关系」这一项的推进。"
+    },
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0377042711002895",
+      "title": "Zhu, Wang: The correspondence between multivariate spline ideals and piecewise algebraic varieties (J. Comput. Appl. Math. 236 (2011) 793–800)",
+      "year": 2011,
+      "quote": "Therefore, Hilbert’s Nullstellensatz for classical algebraic geometry does not hold for",
+      "supports": "经典零点定理对样条环不成立，不能照搬代数几何。"
+    },
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0377042711002895",
+      "title": "Zhu, Wang: The correspondence between multivariate spline ideals and piecewise algebraic varieties (J. Comput. Appl. Math. 236 (2011) 793–800)",
+      "year": 2011,
+      "quote": "The Nöther-type theorem for an arbitrary partition and how to compute the dimension for a PAV remain open problems.",
+      "supports": "2011 年时，任意剖分上的 Nöther 型定理和分片代数簇维数的计算仍未解决。"
+    },
+    {
+      "url": "https://doi.org/10.1137/100802104",
+      "title": "Estimate of the Bézout Number for Linear Piecewise Algebraic Curves over Arbitrary Triangulations (SIAM)",
+      "year": 2011,
+      "quote": "This paper gives an upper bound of the Bézout number, the maximum number of intersections between two linear piecewise algebraic curves whose intersections are finite, over arbitrary triangulations.",
+      "supports": "任意三角剖分上分片线性代数曲线交点个数的上界。"
+    },
+    {
+      "url": "https://doi.org/10.1155/2012/473582",
+      "title": "Lang, Xu: An Upper Bound of the Bezout Number for Piecewise Algebraic Curves over a Rectangular Partition",
+      "year": 2012,
+      "quote": "In this paper, an upper bound of the Bezout number for piecewise algebraic curves over a rectangular partition is obtained.",
+      "supports": "矩形剖分上分片代数曲线交点个数的上界。"
+    },
+    {
+      "url": "https://projecteuclid.org/journalArticle/Download?urlid=10.1155/2011/658282",
+      "title": "Wu, Zhang: An Algorithm for Isolating the Real Solutions of Piecewise Algebraic Curves (J. Appl. Math. 2011, 658282)",
+      "year": 2011,
+      "quote": "In this paper, an algorithm is presented to compute the real solutions of two piecewise algebraic curves.",
+      "supports": "计算方法一项：平面上两条分片代数曲线实交点的算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.08438",
+      "title": "DiPasquale, Sottile: Bivariate Semialgebraic Splines (arXiv:1905.08438)",
+      "year": 2019,
+      "quote": "We compute the dimension of the space of semialgebraic splines in two extreme cases.",
+      "supports": "近年相邻工作研究的是样条空间的维数，只在特殊情形有公式。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.18298",
+      "title": "Checa et al.: Trivariate Splines on Fans of Hyperplane Arrangements and Koszul Homology (arXiv:2606.18298)",
+      "year": 2026,
+      "quote": "This is the first step in the analysis of splines on three-dimensional cross-cut partitions, which naturally generalize planar cross-cut partitions.",
+      "supports": "2026 年三维样条空间的分析仍处在起步阶段。"
+    }
+  ],
+  "notes": "判 direction 的理由：原文提出问题的只有末段「有待研究的难题包括……」，列的都是题目（几何特征、不可约分解、计算方法、转换关系、坐标环等），没有命题、对象范围或指标，定不出哪天算做完，因此不立子问题。「照搬代数几何中研究经典代数簇的方法来研究分片代数簇是难以奏效的」是动机，不单列。基线：成书前王仁宏等已有 Nöther 型定理（2004 年）等工作，赖义生、王仁宏、吴金明 2009 年（中文版 2008 年）关于零维含参分片代数簇实零点的论文也与成书同时，不算成书后的进展（后者只见检索摘录，Springer 返回 503，没有引为证据）。2012 年 Acta Math. Sinica 上的 Algebra-geometry of piecewise algebraic varieties、2015 年 J. Comput. Appl. Math. 上的 Bezout 数上界只见到题录或验证码页，未作证据。王仁宏在 2013 年全国计算机数学会议的报告摘要是乱码缓存，未引用。没有查到近年专门评述分片代数簇的综述，所以 confidence 记 medium；2015 年以后「很少有人做」只是检索所见的印象，不是来源的说法。拼音作者名照来源写，不推测汉字。"
+}

@@ -6,12 +6,12 @@
 
 Este repositorio responde a esa pregunta artículo por artículo. A cada artículo le corresponde una ficha: su estado actual, quién lo resolvió, cuándo y cómo, o hasta dónde se ha llegado. Cada afirmación lleva un enlace a la fuente y una cita literal que se puede comprobar.
 
-**Está sin terminar. Lo publicamos para que podamos terminarlo entre todos.** Hay 492 artículos con ficha (toda la física y los primeros 188 de matemáticas). De los demás volúmenes solo hay una lista de títulos.
+**Está sin terminar. Lo publicamos para que podamos terminarlo entre todos.** Hay 548 artículos con ficha (el avance por volumen está en la tabla de abajo). Del resto solo hay una lista de títulos.
 
 ## Dos cosas que pedimos
 
 1. **Revisar las fichas.** Las escribió una IA y ningún especialista las ha repasado línea por línea, así que algunas están mal. Lea las de los temas que conozca. Un veredicto equivocado, un artículo clave que falta, una afirmación que va demasiado lejos: todo ello merece un aviso. Los artículos aún sin revisar se pueden solicitar.
-2. **Resolver lo que está sin resolver.** Si usted (o su IA) resuelve un problema marcado como sin resolver, publique el artículo, el preprint o la demostración formal en un issue y la ficha se actualizará con las mismas reglas. Las 86 entradas marcadas como «Solución anunciada, sin confirmar» son las que más necesitan que alguien del campo las confirme o encuentre el fallo: véase [有解决声称索引.md](有解决声称索引.md).
+2. **Resolver lo que está sin resolver.** Si usted (o su IA) resuelve un problema marcado como sin resolver, publique el artículo, el preprint o la demostración formal en un issue y la ficha se actualizará con las mismas reglas. Las 102 entradas marcadas como «Solución anunciada, sin confirmar» son las que más necesitan que alguien del campo las confirme o encuentre el fallo: véase [有解决声称索引.md](有解决声称索引.md).
 
 Cómo enviar contribuciones: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
 
@@ -19,13 +19,13 @@ Cómo enviar contribuciones: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
 
 | Volumen | Revisados | Resuelto | Solución anunciada, sin confirmar | Parcialmente resuelto | Sin resolver | Línea abierta | Indeterminado |
 |---|---|---|---|---|---|---|---|
-| [数学](数学/README.md) Mathematics | 188 | 7 | 28 | 41 | 98 | 13 | 1 |
+| [数学](数学/README.md) Mathematics | 244 | 9 | 38 | 50 | 123 | 23 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
 Solo índice de títulos, sin empezar: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
-- [已解决索引.md](已解决索引.md): las 89 entradas en las que está resuelto un artículo o uno de sus subproblemas, con el método.
-- [有解决声称索引.md](有解决声称索引.md): las 86 entradas en las que se ha propuesto una solución completa que los especialistas aún no han confirmado.
+- [已解决索引.md](已解决索引.md): las 100 entradas en las que está resuelto un artículo o uno de sus subproblemas, con el método.
+- [有解决声称索引.md](有解决声称索引.md): las 102 entradas en las que se ha propuesto una solución completa que los especialistas aún no han confirmado.
 
 ## Los estados
 

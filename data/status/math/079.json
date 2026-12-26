@@ -2,26 +2,26 @@
   "id": "math-079",
   "checked_at": "2026-12-25",
   "kind": "conjecture",
-  "status": "unsolved",
+  "status": "partially_solved",
   "confidence": "medium",
-  "summary": "取三维空间里一张无限延伸、在远处越来越平的曲面，把它加厚成一层薄壳，让一个粒子只能在壳里运动。问题是：只要曲面不是平面、总的弯曲量有限，粒子是不是一定会被弯曲「困住」，出现能量最低的束缚状态（基态）？原文说总曲率不为正的情形已证，剩下总曲率为正的情形。成书后，原文作者陆志勤与 Rowlett 在 2012 年发表的论文里证明：对每一张这样的曲面，只要层足够薄（薄到什么程度随曲面而定），束缚态一定存在。但如果层的厚度只要求不自相重叠，正总曲率的一般情形仍没有证明，只有高斯曲率处处非负、曲面旋转对称等情形做成了。书上把结论印成「基态不存在」，是笔误，应为「存在」。",
+  "summary": "取三维空间里一张无限延伸、在远处越来越平的曲面，把它加厚成一层薄壳，让一个粒子只能在壳里运动。问题是：只要曲面不是平面、总的弯曲量有限，粒子是不是一定会被弯曲「困住」，出现能量最低的束缚状态（基态）？原文说总曲率不为正的情形已证，剩下总曲率为正的情形。成书后，原文作者陆志勤与 Rowlett 在 2012 年发表的论文里证明：对每一张这样的曲面，只要层足够薄（薄到什么程度随曲面而定），束缚态一定存在，后来同领域的学者把它当作已有结果引用。但如果层的厚度只要求不自相重叠，正总曲率的一般情形仍没有证明，只有高斯曲率处处非负、曲面旋转对称等情形做成了。所以整篇记部分解决。书上把结论印成「基态不存在」，是笔误，应为「存在」。",
   "subproblems": [
     {
       "name": "正总曲率、厚度只受不自交限制的情形（猜想本身）",
       "statement": "设 Σ 是三维欧氏空间中完备非紧的嵌入曲面，不是平面，第二基本形式在无穷远处趋于零，高斯曲率 K 绝对可积，且 K 的积分为正。设 Ω 是到 Σ 距离不超过 a 的点组成的层，a 小于主曲率绝对值上确界的倒数，层不自交。则 Ω 上带 Dirichlet 边界条件的拉普拉斯算子有低于本性谱的特征值，即基态存在。",
       "posed": "所以我们现在只要证明正总曲率的情形就可以了.",
       "status": "unsolved",
-      "progress": "没有查到完整证明，也没有查到反例。Lu–Rowlett（2012）证明高斯曲率处处非负时，对一切容许的厚度成立，去掉了林–陆 2007 年对凸曲面的附加条件；他们另外提出，厚度上界能否只依赖第二基本形式的上确界（文中猜想 2），并写明不能完全证明，困难在于平均曲率可以一直正负振荡到无穷远。陆志勤 2019 年的报告仍把原猜想列为猜想，并宣布了几个加条件的结果：曲率的三阶导数在无穷远趋于零，或第二基本形式按距离的倒数衰减时成立；与 Hua、Wang 合作的结果说总曲率不是 2π 的整数倍时有无穷多个束缚态。这几个 2016 年以后的结果没有查到论文。"
+      "progress": "没有查到完整证明，也没有查到反例。Exner 与 Lotoreichik 2018 年的论文说已有多种一般性结果，但「there is no result general enough to claim that this problem is completely understood」；Krejčiřík 2023 年的讲义列出已知的充分条件后说，除了这些部分进展，这个命题是否完全成立「remains a mystery」。Lu–Rowlett（2012）证明高斯曲率处处非负时，对一切容许的厚度成立，去掉了林–陆 2007 年对凸曲面的附加条件；他们另外提出，厚度上界能否只依赖第二基本形式的上确界（文中猜想 2），并写明不能完全证明，困难在于平均曲率可以一直正负振荡到无穷远。陆志勤 2019 年的报告仍把原猜想列为猜想，并宣布了几个加条件的结果：曲率的三阶导数在无穷远趋于零，或第二基本形式按距离的倒数衰减时成立；与 Hua、Wang 合作的结果说总曲率不是 2π 的整数倍时有无穷多个束缚态。这几个 2016 年以后的结果没有查到论文。"
     },
     {
       "name": "薄层情形（厚度上界可以随曲面而定）",
       "statement": "条件同上，结论改为：存在只与 Σ 有关的正数 α，使得对一切小于 α 的 a，层 Ω 的离散谱非空。Lu–Rowlett 论文把它写作「猜想 1」。",
       "posed": "所以我们现在只要证明正总曲率的情形就可以了.",
-      "status": "claimed",
-      "progress": "开头说明：对光滑一些的曲面（平均曲率的梯度局部平方可积，例如三阶连续可微的曲面），薄层情形成书前就已由 Carron、Exner、Krejčiřík 证明（2003 年预印本，2004 年发表）。成书后的进展是去掉这个光滑性条件：Lu–Rowlett（2011 年预印本，2012 年发表于《数学物理杂志》）证明，对一切二阶连续可微、远处趋平的抛物型曲面，只要层足够薄，离散谱就非空；高斯曲率可积的曲面一定是抛物型的，所以比猜想 1 更强。证明已经评审发表，但解法出自原文作者一方，没有查到别的小组明确复述或重证这条定理，按规程记「声称解决」。"
+      "status": "solved",
+      "progress": "开头说明：对光滑一些的曲面（平均曲率的梯度局部平方可积，例如三阶连续可微的曲面），薄层情形成书前就已由 Carron、Exner、Krejčiřík 证明（2003 年预印本，2004 年发表）。成书后的进展是去掉这个光滑性条件：Lu–Rowlett（2011 年预印本，2012 年发表于《数学物理杂志》）证明，对一切二阶连续可微、远处趋平的抛物型曲面，只要层足够薄，离散谱就非空；高斯曲率可积的曲面一定是抛物型的，所以比猜想 1 更强。证明已经评审发表。作者以外的领域学者把这篇论文的结果当作已成立的来用：Krejčiřík 2023 年的讲义把它列入保证束缚态存在的「其他充分条件」，Exner–Lotoreichik 把它列入束缚态的一般性结果，Krejčiřík–Kříž 2024 年发表的论文说陆志勤等人的工作表明弯曲产生离散谱是普遍现象。"
     }
   ],
-  "frontier": "（1）薄层情形：Lu–Rowlett 定理 1.5 已正式发表。还缺的是作者以外的综述或论文明确把这条定理当作已成立的结果引用；Krejčiřík 与 Kříž 2024 年发表的论文只笼统地说陆志勤等人的工作表明弯曲产生离散谱是普遍现象。查到这样的引用后应改为「已解决」，整篇随之改「部分解决」。（2）一般厚度：高斯曲率处处非负、含一个旋转对称的正总曲率的端、平均曲率平方积分无穷且梯度平方可积这几类已证（后两类在成书前）；正总曲率的一般曲面没有证明，难点是平均曲率在无穷远处反复变号。（3）相关模型：Krejčiřík–Kříž 对把硬壁换成一般约束势的「软层」，证明旋转对称且正总曲率时有无穷多个离散特征值。",
+  "frontier": "（1）薄层情形已解决：Lu–Rowlett 定理 1.5（2012 年正式发表）对每张这样的曲面给出一个随曲面而定的厚度上界，层比它薄就有束缚态。还不知道的是这个上界能否只由第二基本形式的上确界决定（该文猜想 2）。（2）一般厚度：高斯曲率处处非负、含一个旋转对称的正总曲率的端、平均曲率平方积分无穷且梯度平方可积这几类已证（后两类在成书前）；正总曲率的一般曲面没有证明，Krejčiřík 2023 年仍称完整命题是个谜，难点是平均曲率在无穷远处反复变号。（3）相关模型：Krejčiřík–Kříž 对把硬壁换成一般约束势的「软层」，证明旋转对称且正总曲率时有无穷多个离散特征值。",
   "evidence": [
     {
       "url": "https://arxiv.org/pdf/1110.6807",
@@ -77,7 +77,35 @@
       "title": "Krejčiřík, Kříž: Bound states in soft quantum layers（arXiv 全文；Publ. RIMS 60 (2024), 741–766）",
       "year": 2023,
       "quote": "have demonstrated that the existence of discrete spectra due to bending is indeed a robust phenomenon.",
-      "supports": "别的作者对陆志勤等人工作的概括，没有具体说薄层定理或猜想是否已证。"
+      "supports": "作者以外的评审论文把陆志勤等人的工作（含 Lu–Rowlett，文献 [34]）当作已成立的结果。"
+    },
+    {
+      "url": "https://nsa.fjfi.cvut.cz/david/other/Padova.pdf",
+      "title": "Krejčiřík: Spectral geometry of tubes（帕多瓦短期课程讲义，2023 年 6 月 30 日）",
+      "year": 2023,
+      "quote": "For other sufficient conditions in R3 , see [48, 50].",
+      "supports": "作者以外的领域学者把 Lu–Rowlett（文献 [50]）列为已知的充分条件。"
+    },
+    {
+      "url": "https://nsa.fjfi.cvut.cz/david/other/Padova.pdf",
+      "title": "Krejčiřík: Spectral geometry of tubes（帕多瓦短期课程讲义，2023 年 6 月 30 日）",
+      "year": 2023,
+      "quote": "Apart from these partial progresses, the complete validity of (1.15) remains a mystery.",
+      "supports": "已有结果是部分进展，不限厚度的完整命题到 2023 年仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1805.12448",
+      "title": "Exner, Lotoreichik: Spectral asymptotics of the Dirichlet Laplacian on a generalized parabolic layer (arXiv:1805.12448v1；Integral Equations Operator Theory, 2020)",
+      "year": 2018,
+      "quote": "Various general results on the bound states can be found in [CEK04, DEK01, LL07, LR12] and in [EK, Chap. 4].",
+      "supports": "另一组作者把 Lu–Rowlett（[LR12]）列为束缚态的一般性结果。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1805.12448",
+      "title": "Exner, Lotoreichik: Spectral asymptotics of the Dirichlet Laplacian on a generalized parabolic layer (arXiv:1805.12448v1；Integral Equations Operator Theory, 2020)",
+      "year": 2018,
+      "quote": "there is no result general enough to claim that this problem is completely understood.",
+      "supports": "一般情形仍未完全弄清。"
     },
     {
       "url": "https://arxiv.org/abs/2205.04919",
@@ -96,7 +124,8 @@
     "tinyfish（research_paper，2020 年起）: bound states curved quantum layers conjecture 2024 2025 2026（0 条）",
     "tinyfish（2019-01-01 之后）: quantum layers positive total Gauss curvature conjecture recent",
     "tinyfish（research_paper，2013 年起）: Lu Rowlett quantum layers conjecture proved review（查作者以外的确认）",
-    "tinyfish（research_paper，2024 年起）: Dirichlet Laplacian in curved layer positive total curvature infinitely many bound states（没有闭合猜想的结果）"
+    "tinyfish（research_paper，2024 年起）: Dirichlet Laplacian in curved layer positive total curvature infinitely many bound states（没有闭合猜想的结果）",
+    "2026-12-26 查 Lu–Rowlett 的引用：Semantic Scholar 引用清单；tinyfish 4 次；lit.py 读 1802.00321、1602.04990、1805.12448、2006.12045、1303.4753、1303.6844、1606.07273、1404.1764、2304.10575 和 Krejčiřík 2023 年讲义的相关段落"
   ],
-  "notes": "书上猜想的结论印作「则 Ω 的基态不存在」，原文后面引的已证情形，以及作者自己 2007 年预印本里的同一猜想，结论都是基态存在；这里按「存在」判。原文还漏了「Σ 不是平面」的条件（平面层没有离散谱），statement 里补上。厚度怎么读是判定的关键：原文定义层时说「α 是一个很小的正数」，猜想里没有再说厚度。若读成「α 可以随曲面取得足够小」，剩下的情形在成书前对较光滑曲面已有答案（Carron–Exner–Krejčiřík），成书后由 Lu–Rowlett 完全证明，整篇会变成 claimed 或 solved；若读成「一切不自交的厚度」，仍未解决。取后一种读法作猜想本身，理由是作者在 2007 年预印本和 2019 年报告里用同样的话陈述猜想，2019 年还把「存在某个 a」列为部分结果；这是我的推断。因为两种读法都有依据，单列薄层一条，confidence 记 medium。Exner–Kovařík《Quantum Waveguides》（2015）第 4 章可能对薄层定理有评述，Springer 页面 503，没有读到；Exner 2024 年的综述只见到检索摘录，没有引用。Lu–Rowlett 的证明没有逐步核对。"
+  "notes": "书上猜想的结论印作「则 Ω 的基态不存在」，原文后面引的已证情形，以及作者自己 2007 年预印本里的同一猜想，结论都是基态存在；这里按「存在」判。原文还漏了「Σ 不是平面」的条件（平面层没有离散谱），statement 里补上。厚度怎么读是判定的关键：原文定义层时说「α 是一个很小的正数」，猜想里没有再说厚度。若读成「α 可以随曲面取得足够小」，剩下的情形在成书前对较光滑曲面已有答案（Carron–Exner–Krejčiřík），成书后由 Lu–Rowlett 完全证明，整篇是已解决（GPT 二审这样判；Gemini 二审判部分解决）；若读成「一切不自交的厚度」，仍未解决。取后一种读法作猜想本身，理由是作者在 2007 年预印本和 2019 年报告里用同样的话陈述猜想，2019 年还把「存在某个 a」列为部分结果；这是我的推断。因为两种读法都有依据，单列薄层一条，confidence 记 medium。Exner–Kovařík《Quantum Waveguides》（2015）第 4 章可能对薄层定理有评述，Springer 页面 503，没有读到；Exner 2024 年的综述只见到检索摘录，没有引用。Lu–Rowlett 的证明没有逐步核对。\n整篇的部分解决只靠薄层一条。它算有名字的弱形式：Lu–Rowlett 的论文自己把它称为 Conjecture 1，原文定义量子层时也写了「假设 $\\alpha$ 是一个很小的正数」。原文作者陆志勤就是解法提出者之一，所以记已解决靠的不只是论文已经评审发表，还有别的小组的讲义和论文把它当既成结果：Krejčiřík 2023 年讲义、Exner–Lotoreichik、Krejčiřík–Kříž 三处，原句在 evidence 里。这一条起初记有解决声称，2026 年 12 月 26 日专查引用情况后由主会话裁定改档。\n最容易被反对的两点：（1）三处都是连同别的论文一起引用，没有一处单独复述定理 1.5 或「足够薄」这一条件；查过的其他引用论文也只是成组列出文献。（2）Krejčiřík 的讲义列出 Duclos 等人（2001 年）在高斯曲率可积时的充分条件，其中已有「a is small enough」，另说 Carron 等人后来去掉了曲面有极点的限制，都在成书前；讲义没有提 Carron 等人论文里平均曲率梯度局部平方可积的条件。按该论文原文，成书后新增的是去掉这个光滑性条件。\nKrejčiřík–Tiedra de Aldecoa（arXiv:1802.00321，Ann. Henri Poincaré 2018）也合引了 Lu–Rowlett，说抛物型且不平的曲面「always possesses discrete eigenvalues」，但那是概述，没有写厚度限制，不作依据。"
 }

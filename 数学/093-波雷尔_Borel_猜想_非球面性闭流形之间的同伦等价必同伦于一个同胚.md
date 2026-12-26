@@ -1,6 +1,6 @@
 # 波雷尔 (Borel) 猜想: 非球面性闭流形之间的同伦等价必同伦于一个同胚
 
-Borel Conjecture: Any Homotopy Equivalence Between Two Closed Aspherical Manifolds is Homotopic to A Homeomorphism
+Borel Conjecture: Any Homotopy Equivalence Between Two Closed Aspherical Manifolds is Homotopic to A Homeomophism
 
 《10000 个科学难题·数学卷》第 93 篇。原文不在本仓库，下面是核查记录。
 

@@ -1,0 +1,66 @@
+{
+  "id": "math-230",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "要在电脑上算一个伸向无穷远的区域（机翼周围的气流、向外传播的波），得先画一条「人工边界」把区域截断，再在边界上配一个合适的条件，让截断后的解和原来的几乎一样。线性方程的配法已相当成熟；这篇说，非线性方程只有少数特例（Burgers 方程、KPZ 方程、一维三次薛定谔方程等）能写出准确的条件，希望弄清更多方程能不能做、怎么做，并找到较一般的数值方法。原文没有指定哪些方程、做到什么程度算完成，所以按研究方向记。成书后近似条件已推广到一批非线性波动方程和方程组，机器学习也成了另一条路，但仍是一个方程一个方程地做，近年论文仍说非线性使条件难以设计。",
+  "frontier": "（1）近似边界条件：以算子分裂为基础的「统一方法」（把线性项换成单向波算子，再与非线性项合并；2008 年已提出）成书后被逐步推广，2011 年用于非线性波动方程并给出稳定性分析，2017 年用于一般耦合非线性薛定谔方程组，2025 年用于耦合 sine-Gordon 方程组，并证明了简化问题的稳定性和收敛性。（2）准确边界条件：可由变换化成线性的方程做得最彻底，2024 年有人借 Cole–Hopf 变换为 Burgers 方程构造离散透明边界条件。对可积方程，Pelloni 2015 年的综述总结了「统一变换」（Fokas 方法）处理边值问题的进展。（3）绕开人工边界的路线：2023 年的一份预印本用近似解析解生成训练数据，学习从初值和源项到有界区域内解的映射，算了 Burgers 方程和 KdV 方程；2026 年公开的 MLegS 程序用映射 Legendre 谱方法直接求解径向无界区域上的线性和非线性方程。对照成书时：能处理的方程多了，但没有查到对一般非线性方程判断「能否做边界归化」的理论，也没有查到公认的一般方法。",
+  "searches": [
+    "lit.py arxiv: artificial boundary conditions nonlinear unbounded domain（按日期，看 2024–2026 年）; review artificial boundary conditions Schrödinger perfectly matched layers（429）; transparent boundary conditions nonlinear dispersive（429）; lit.py wiki: Perfectly matched layer",
+    "lit.py search: artificial boundary quasilinear elliptic unbounded domain natural boundary（2009 起，退到 Crossref，无相关结果）",
+    "tinyfish 6 次：非线性方程人工边界方法综述（2010 起）; 2024 年起的非线性人工边界条件; 中文「无界区域 非线性偏微分方程 人工边界方法 综述 韩厚德 余德浩」; 2008–2016 年统一方法与非线性波动方程; 准确边界条件与可积方程 Dirichlet-to-Neumann 映射; 2025–2026 年非线性吸收边界与 PML"
+  ],
+  "evidence": [
+    {
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.84.036707",
+      "title": "Li, Wu, Zhang: Local absorbing boundary conditions for nonlinear wave equation on unbounded domain (Phys. Rev. E 84, 036707)",
+      "year": 2011,
+      "quote": "Using the unified approach, which is based on the operator splitting method, we construct the efficient nonlinear local absorbing boundary conditions for the nonlinear wave equation, and give the stability analysis of the resulting boundary conditions.",
+      "supports": "统一方法推广到非线性波动方程。"
+    },
+    {
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.96.063305",
+      "title": "Li, Guo: Numerical solution of the general coupled nonlinear Schrödinger equations on unbounded domains (Phys. Rev. E 96, 063305)",
+      "year": 2017,
+      "quote": "In order to design the local absorbing boundary conditions for the coupled nonlinear Schrödinger equations, we generalize the unified approach previously proposed",
+      "supports": "统一方法（2008 年提出）推广到耦合非线性薛定谔方程组。"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/num.70015",
+      "title": "Li, Chen: Numerical Method and Analysis for the Coupled Sine-Gordon Equations on Unbounded Domains (Numer. Methods Partial Differ. Equ.)",
+      "year": 2025,
+      "quote": "Rigorous analysis of the stability and convergence of the reduced problem is conducted through the introduction of an energy function.",
+      "supports": "耦合 sine-Gordon 方程组的局部人工边界条件，带稳定性和收敛性分析。"
+    },
+    {
+      "url": "https://www.scirp.org/journal/paperinformation?paperid=138599",
+      "title": "Chen, Zhang, Wu: Discrete Transparent Boundary Conditions for Burgers' Equation (Engineering, 2024)",
+      "year": 2024,
+      "quote": "The presence of a nonlinear term in the equation makes it challenging to derive suitable artificial boundary conditions.",
+      "supports": "2024 年仍把非线性列为构造人工边界条件的主要困难；该文借 Cole–Hopf 变换处理 Burgers 方程。"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.1088/0951-7715/28/2/R1/meta",
+      "title": "Pelloni: Advances in the study of boundary value problems for nonlinear integrable PDEs (Nonlinearity 28 (2015) R1)",
+      "year": 2015,
+      "quote": "In this review I summarize some of the most significant advances of the last decade in the analysis and solution of boundary value problems for integrable partial differential equations (PDEs) in two independent variables.",
+      "supports": "可积方程边值问题的理论进展综述。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.02446",
+      "title": "Wang, Wang, Li, Liu: Data Generation-based Operator Learning for Solving Partial Differential Equations on Unbounded Domains (arXiv:2309.02446)",
+      "year": 2023,
+      "quote": "which typically require significant effort, and the presence of nonlinearity in the equation makes such designs even more challenging.",
+      "supports": "非线性方程的人工边界条件仍难设计；该文改用算子学习。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18026",
+      "title": "Lee, Wang: MLegS: A modern mapped Legendre spectral method solver for unbounded domains with parallelization (arXiv:2609.18026)",
+      "year": 2026,
+      "quote": "MLegS is an open-source Modern Fortran code package for solving linear and nonlinear time-dependent partial differential equations on radially unbounded domains.",
+      "supports": "2026 年：不设人工边界、直接用谱方法求解的程序。"
+    }
+  ],
+  "notes": "判 direction 的理由：原文的未决句是「对于更多的非线性偏微分方程是否能够实现边界归化, 如何得到人工边界条件, 以及构造能有效求解无界区域上非线性偏微分方程问题的较一般的数值方法, 至今仍是亟待解决的非常困难的课题」和「如何应用数值方法得到近似人工边界条件仍是一个重要的研究课题」，都没有限定方程、精度或完成判据，因此不立子问题。另一种读法是把前一句当是非问记 unsolved，但「更多的」定不出哪天算做完，按规程取 open_direction。原文举的 Burgers、KPZ、一维三次薛定谔方程是成书前已做成的例子。没有读到正文的：Antoine、Lorin、Tang 2017 年关于薛定谔类方程吸收边界与 PML 的综述（HAL 返回的是防爬虫页，已进缓存但不是正文，未引用）；韩厚德等的专著 Artificial Boundary Method（Springer 503）。各证据只读了摘要，Burgers 一篇读了正文片段。「没有一般方法」是检索未见，不是来源的明文结论。Pelloni 综述讲的是可积方程本身的边值问题，把它看作推求人工边界条件的相关工具是核查者的推断。"
+}

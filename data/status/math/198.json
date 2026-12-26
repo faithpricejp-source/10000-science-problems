@@ -1,0 +1,98 @@
+{
+  "id": "math-198",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "给一个图的每条边涂色，相邻的边不能同色，最少要几种颜色？如果不是大家共用一套颜色，而是每条边各有一张自己的颜色清单，只能从清单里挑，那么每张清单要多长才保证涂得出来？「列表染色猜想」说：答案和共用一套颜色时完全一样。原文还提到一个更强的猜想，把结论推广到所有「无爪图」。成书之后，更多的图类得到验证（例如一批完全图；所有无爪完美图则有 2026 年 10 月的预印本），但两个猜想在一般情形下都没有证明，也没有反例，整篇记为「未解决」。",
+  "subproblems": [
+    {
+      "name": "列表染色猜想（线图；即列表边染色猜想）",
+      "statement": "对任一个图 G，其线图 L(G) 满足 χ_l(L(G)) = χ(L(G))；即列表边色数等于边色数。",
+      "posed": "到目前为止, 这一猜想只有部分结果.",
+      "status": "unsolved",
+      "progress": "仍然开放，没有反例。Galvin 的二部图情形（1995 年）和 Kahn 的渐近结果（1996 年）都是成书前的，原文已写。成书后 Schauz（2014 年，Electron. J. Combin.）证明 p 为奇素数时 K_{p+1} 成立；Jafari 2026 年 8 月的预印本声称 K_{p-1} 和 K_{2p} 也成立。偶数阶完全图的一般情形至今没有解决。"
+    },
+    {
+      "name": "Gravier–Maffray 猜想（无爪图）",
+      "statement": "每一个无爪图 G（不含 K_{1,3} 作为导出子图）都满足 χ_l(G) = χ(G)。它蕴含上一条。",
+      "posed": "Gravier 和 Maffray 于 1997 年提出一个更强的猜想[3]: 每一个无爪图  $G$  都满足  $\\chi_l(G) = \\chi(G)$ .",
+      "status": "unsolved",
+      "progress": "仍然开放，没有反例。无爪完美图这一情形进展最大：Gravier、Maffray、Pastor 证到团数不超过 4；Mishra、Narayanan、Shankar 2026 年 10 月 31 日贴出的预印本声称证明了全部无爪完美图，尚未评审。一般无爪图没有证明。"
+    }
+  ],
+  "frontier": "都是对某类图成立的结果，原文未点名，没有闭合任何一个猜想。线图：K_{p+1}（p 为奇素数，Schauz，2014 年），K_{p-1} 和 K_{2p}（Jafari，2026 年 8 月预印本，证的是更强的在线版本）。无爪图：团数至多 4 的无爪完美图（Gravier、Maffray、Pastor，2015 年贴出）；初等图（Vasudevan、Somasundaram，2026 年 10 月 12 日预印本）；全部无爪完美图（Mishra、Narayanan、Shankar，2026 年 10 月 31 日预印本）。最后一项在 2026 年 6 月的综述里有自己的名称（Conjecture 8.3），被称为走向一般无爪图猜想的中间问题；若它通过评审并被同行当定理引用，第二条和整篇可考虑改为「部分解决」。还缺：偶数阶完全图的一般情形、一般（多重）图的线图，以及非完美的无爪图。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2606.31702",
+      "title": "Vasudevan, Somasundaram, Narayanan: List-Coloring and Chromatic-Choosability – A Dynamic Survey (arXiv:2606.31702)",
+      "year": 2026,
+      "quote": "For every claw-free graph G, χℓ (G) = χ(G).",
+      "supports": "2026 年综述仍把 Gravier–Maffray 的命题列为猜想（Conjecture 8.1）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.31702",
+      "title": "Vasudevan 等（同上，8.2 节）",
+      "year": 2026,
+      "quote": "Several results have been proved in favour of the conjecture.",
+      "supports": "指线图的列表染色猜想（Conjecture 8.5）：2026 年综述只列出对若干图类成立的结果。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.31702",
+      "title": "Vasudevan 等（同上，8.1 节）",
+      "year": 2026,
+      "quote": "The conjecture for claw-free perfect graphs is a natural intermediate problem toward the broader list-coloring conjecture for claw-free graphs.",
+      "supports": "无爪完美图是通向一般无爪图猜想的中间问题。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.22895",
+      "title": "Jafari: The List Edge-Coloring Conjecture for New Infinite Families (arXiv:2608.22895v2)",
+      "year": 2026,
+      "quote": "The unresolved complete graphs therefore have even order.",
+      "supports": "2026 年 9 月，连完全图的情形都还没有全部解决；该文给出两个新的无穷类。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.01068",
+      "title": "Mishra, Narayanan, Shankar: Claw-free perfect graphs are chromatic-choosable (arXiv:2611.01068v1)",
+      "year": 2026,
+      "quote": "We prove that every claw-free perfect graph G satisfies ch(G) = χ(G) = ω(G).",
+      "supports": "无爪完美图情形的证明声称（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.16258",
+      "title": "Vasudevan, Somasundaram: Elementary graphs are chromatic-choosable (arXiv:2610.16258)",
+      "year": 2026,
+      "quote": "confirming for this class the conjecture of Gravier and Maffray that claw-free graphs are chromatic-choosable.",
+      "supports": "初等图这一类成立（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.02576",
+      "title": "Gravier, Maffray, Pastor: On the choosability of claw-free perfect graphs (arXiv:1506.02576)",
+      "year": 2015,
+      "quote": "we prove that the conjecture holds true for every claw-free perfect graph with maximum clique size at most $4$.",
+      "supports": "成书后的较早进展。"
+    },
+    {
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v21i3p43/pdf/",
+      "title": "Schauz: Proof of the List Edge Coloring Conjecture for Complete Graphs of Prime Degree (Electron. J. Combin. 21(3), 2014, #P3.43)",
+      "year": 2014,
+      "quote": "We prove that the list-chromatic index and paintability index of Kp+1 is p, for all odd primes p.",
+      "supports": "K_{p+1} 情形，评审发表。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.22895",
+      "title": "Jafari（同上，摘要）",
+      "year": 2026,
+      "quote": "We prove its stronger online form for two new infinite families, Kp−1 and K2p",
+      "supports": "两个新的无穷类（预印本）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：list edge coloring conjecture；list coloring conjecture line graph；claw-free choice number；list chromatic index",
+    "lit.py wiki：List edge-coloring（返回的是 Edge coloring 条目）",
+    "tinyfish 4 次：列表边染色猜想 2024 年 6 月以后的证明或反例；Gravier–Maffray 猜想的反例、证明或现状；中文「列表染色猜想 无爪图 证明 反例」；2026 年 8 月以后是否有完整证明或反例",
+    "lit.py fetch：arXiv 2606.31702、2611.01068、2608.22895、2610.16258、2610.15132；E-JC 21(3) P3.43",
+    "查了缓存里 openai/math 的 CONTENTS.md 目录（lit.py show）：没有列表边染色猜想或无爪图列表染色的条目"
+  ],
+  "notes": "原文的未决句有两处：「这一猜想只有部分结果」和末段更强的猜想，各立一条；「在哪些图上这两个参数相同呢」是引出猜想的总问，不单列。二部图情形和渐近情形在原文里就是已知结果。\n无爪图一条最接近改档：无爪完美图在 2026 年 6 月的综述里有自己的编号和名称，但证明只有一份不到两个月的预印本，没有评审、没有别人引用，按规程不算已确认的结果，所以不记 partially_solved。\n利益关系：该预印本的致谢写明用 Claude 和 GPT-6 协助推导和形式化部分论证，并称证明由作者手写、核对过；核查者也是 Claude。没有查找或核对它的形式化代码。\n基线：没有查到 2009 年 5 月以前对任何一个猜想的证明或反例。European J. Combin. 2026 年的一篇论文（doi 10.1016/j.ejc.2025.104243）在检索摘录里说该猜想「still widely open」，页面被拦没有读到，不当证据。\n「Talor」也是原书如此。\n核查中误试过一个没有来源的 arXiv 编号（2212.10944），其内容没有看，也没有使用。"
+}

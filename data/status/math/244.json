@@ -1,0 +1,62 @@
+{
+  "id": "math-244",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "solved",
+  "confidence": "high",
+  "summary": "推销员要走遍所有城市再回到起点，怎样走最短？这个问题精确求解极难，于是退而求其次：能不能快速算出一条保证不太差的路线。距离满足三角不等式（绕路不会更近）时，1976 年的 Christofides 算法保证路线不超过最短的 1.5 倍，原文问能不能保证得比 1.5 倍更好。答案是能：Karlin、Klein 和 Oveis Gharan 2020 年给出一个性能比为 1.5 减去一个极小正数（约 10⁻³⁶）的算法，已在评审刊物发表，并被同行当作既成结果引用；2022 年又给出不用随机数的版本。改进量小到没有实用意义，最好能做到多少仍不知道，但原文问的「是否存在」已经有了肯定回答。",
+  "posed": "但是在距离函数仅仅满足三角不等式时, 人们还不知道旅行商问题是否存在一个性能比小于 1.5 的近似算法.",
+  "solution": {
+    "result": "存在。对满足三角不等式的（度量）旅行商问题，有多项式时间的随机近似算法，性能比为 3/2−ε，ε>10⁻³⁶；随后去随机化，得到同样性能比的确定性算法。",
+    "authors": "Anna R. Karlin、Nathan Klein、Shayan Oveis Gharan",
+    "year": 2020,
+    "method": "先解旅行商问题的线性规划松弛（子回路消去松弛），再按最大熵分布随机抽取一棵生成树，代替 Christofides 算法里的最小生成树，最后给奇度顶点配上最小匹配。用强瑞利分布等实稳定多项式工具证明匹配的平均费用比一半略小。2022 年用条件期望法把随机步骤换成确定性步骤。"
+  },
+  "frontier": "原文的「是否存在」已经闭合，下面是后续。（1）改进量极小：2020 年的 ε 略大于 10⁻³⁶，Gurvits、Klein、Leake 2023 年用新的容量下界把它又改进了一点。（2）随机算法之后，2022 年有了确定性算法。（3）最优的性能比仍未知：已知在 P≠NP 之下不能好于 123/122，与 3/2−ε 之间的差距被 2026 年的文献称作近似算法的核心公开问题。这不是原文问的问题。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2007.01409",
+      "title": "Karlin, Klein, Oveis Gharan: A (Slightly) Improved Approximation Algorithm for Metric TSP (Operations Research 72(6), 2024, 2543–2594；引自 arXiv:2007.01409v6)",
+      "year": 2023,
+      "quote": "we give a randomized $3/2-\\epsilon$ approximation algorithm for metric TSP.",
+      "supports": "主结果：度量旅行商问题有性能比小于 1.5 的随机近似算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.06296",
+      "title": "Karlin, Klein, Oveis Gharan: A (Slightly) Improved Deterministic Approximation Algorithm for Metric TSP (arXiv:2212.06296)",
+      "year": 2022,
+      "quote": "to give a deterministic $3/2-\\epsilon$ approximation algorithm for metric TSP for some $\\epsilon > 10^{-36}$.",
+      "supports": "去随机化：确定性算法也能做到同样的性能比。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.07369",
+      "title": "Azar, Panigrahi, Vardi: Online Metric TSP: Beyond the √n Barrier (ICALP 2026；引自 arXiv:2608.07369)",
+      "year": 2026,
+      "quote": "which remained the state-of-the-art for almost 50 years before being eventually improved to 3/2 − ε (for a small ε > 0) in a remarkable recent result of Karlin, Klein, and Oveis Gharan [KKG24].",
+      "supports": "作者以外的人在经评审的会议论文里把它当作既成结果引用；同时说明此前近 50 年 3/2 一直是最好的，即成书时没有答案。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.07369",
+      "title": "Azar, Panigrahi, Vardi（同上）",
+      "year": 2026,
+      "quote": "the current record on the lower bound stands at 123/122 [KLS15]. Resolving this gap remains a central open question in approximation algorithms.",
+      "supports": "后续问题（最优性能比）仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.09072",
+      "title": "Gurvits, Klein, Leake: From Trees to Polynomials and Back Again: New Capacity Bounds with Applications to TSP (arXiv:2311.09072)",
+      "year": 2023,
+      "quote": "this resolution leads to a minor improvement of their approximation factor for metric TSP.",
+      "supports": "性能比的后续小改进。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv --cat cs.DS（按日期，查到 2026 年 12 月）: metric traveling salesman approximation；lit.py arxiv: capacity bounds applications to TSP；lit.py wiki: Travelling salesman problem",
+    "tinyfish（论文，2023 年起，兼查 2024–2026 年进展）: metric TSP approximation ratio below 3/2 Karlin Klein Oveis Gharan improved 2024 2025 2026",
+    "tinyfish: \"A (slightly) improved approximation algorithm for metric TSP\" Operations Research journal（查发表信息）",
+    "tinyfish（中文）: 旅行商问题 近似比 小于1.5 Christofides 改进 Karlin 度量TSP 近似算法 综述",
+    "tinyfish（论文，2005–2010 年，查成书时基线）: metric TSP Christofides 3/2 best known approximation ratio open problem",
+    "lit.py fetch: arXiv 2007.01409、2212.06296、2608.07369；doi.org/10.1287/opre.2022.2338（被站点拦截，没读到）"
+  ],
+  "notes": "原文说「还不知道」的只有一句，就是三角不等式情形下有没有性能比小于 1.5 的算法，所以不拆子问题。原文说的一般情形（距离不满足三角不等式）和欧氏平面情形成书前已有定论，不列。\n基线：2005–2010 年的文献检索没有见到一般度量情形下好于 3/2 的结果；2026 年的论文也说 3/2 保持了近 50 年。维基百科说 2011 年先有图度量这一特殊情形的微小改进，2020 年推广到一般度量。首次贴出是 2020 年 7 月，晚于成书。\n最容易被反对的一点：2020 年的算法是随机的，保证的是期望长度；若要求原文的「近似算法」是确定性的（Christofides 算法就是），答案由 2022 年的去随机化给出，那篇只读了 arXiv 摘要，没有另查发表情况。对随机算法这一结果本身，发表和引用都已满足 solved 的条件，所以不因此降档。\n期刊卷期来自检索结果和引用它的论文的文献表，期刊页面没有读到；主论文只读了摘要。引用方（Azar 等）读的是 arXiv 版，ICALP 2026 的信息来自检索结果。"
+}

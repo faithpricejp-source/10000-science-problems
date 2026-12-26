@@ -1,0 +1,181 @@
+{
+  "id": "math-208",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "有些题找答案很难，但别人给出答案后很容易检查。凡是容易检查的题，是不是也一定有快速的求解办法？这就是「P=NP?」。到 2026 年 12 月它仍未解决：克雷研究所网页仍标「未解决」，复杂性理论专家福特诺的年终回顾称它已是数学里最重要的公开问题。原文还列了四个「不知道有没有快速算法、也不知道是不是最难一类」的具体问题。其中曼哈顿网络问题（用横竖线段把平面上的点连起来，总长最短）在成书后一个月有了答案：它是 NP 完全的，也就是属于最难的一类。大数分解、离散对数、图同构三个仍没有答案，只是上界有改进。所以整篇记为「部分解决」，主问题没有解决。",
+  "subproblems": [
+    {
+      "name": "主问题：P=NP?",
+      "statement": "判定确定型图灵机多项式时间可解的判定问题类 P 与非确定型图灵机多项式时间可解的判定问题类 NP 是否相等。",
+      "posed": "一大批工程人员和程序人员为寻找 NP 完全问题的多项式时间的算法做了很多工作, 但都没有成功",
+      "status": "unsolved",
+      "progress": "没有被接受的证明或否证。2026 年秋天有两类邻近的声称：OpenAI 和 Anthropic 各自公布稿件，声称否定「指数时间假设」（3-SAT 有 2^{o(n)} 时间的算法，仍是超多项式）；两家又各自声称证明了 VP≠VNP（P≠NP 的代数类比）。稿件由 AI 写成，附 Lean 形式化，没有查到期刊评审；截至 12 月 23 日的维基条目说 VP≠VNP 的两份证明都没有经人独立核对。两类结果即使成立，也不判定 P 与 NP 是否相等。"
+    },
+    {
+      "name": "(1) 大正整数因子分解",
+      "statement": "整数分解是否有（经典计算机上的）多项式时间算法，或者是否为 NP 难。",
+      "posed": "我们还不知道若干具有重要应用背景的计算问题的计算复杂性",
+      "status": "unsolved",
+      "progress": "没有公开的多项式时间算法，也没有证明它是 NP 难的。"
+    },
+    {
+      "name": "(2) 离散对数",
+      "statement": "对有限乘法群中给定的 a 与 y=a^x，求 x 是否有多项式时间算法，或者是否为 NP 难。",
+      "posed": "我们还不知道若干具有重要应用背景的计算问题的计算复杂性",
+      "status": "unsolved",
+      "progress": "一般情形没有已知的多项式时间经典算法。椭圆曲线群上 2026 年 12 月有几份预印本声称亚指数时间算法，仍不是多项式时间，也还没有经人独立核对。"
+    },
+    {
+      "name": "(3) 图同构",
+      "statement": "判定两个有限图是否同构：是否有多项式时间算法，或者是否为 NP 完全。",
+      "posed": "该问题显然属于 NP 问题, 但是至今未能找到多项式时间算法, 也没能证明它是 NPC 的",
+      "status": "unsolved",
+      "progress": "Babai 2015 年给出拟多项式时间算法 exp((log n)^{O(1)})，2017 年修补了 Helfgott 发现的漏洞；此前的上界是 exp(O(√(n log n)))。2026 年 11 月有预印本声称改进到 n^{O(log n)}，12 月有预印本声称有限群同构可在群阶的多项式时间内判定，作者说这去掉了图同构进入 P 的一个公认障碍。图同构是否在 P、是否 NP 完全，仍都不知道。"
+    },
+    {
+      "name": "(4) 曼哈顿网络问题",
+      "statement": "给定平面上 n 个点，求总长最短的由水平和垂直线段组成的网络，使每对点之间都有一条长度等于其 L1 距离的路径：该问题是否有多项式算法，或者是否为 NP 难。",
+      "posed": "我们还不知道若干具有重要应用背景的计算问题的计算复杂性",
+      "status": "solved",
+      "progress": "Chin、郭泽宇、孙贺 2009 年 6 月在 SoCG 会议上证明它的判定形式是强 NP 完全的，期刊版 2011 年发表于 Discrete & Computational Geometry。后来的评审论文都当作定论引用。"
+    }
+  ],
+  "frontier": "（1）P 与 NP：福特诺 2026 年 12 月 16 日的年终回顾说 VP≠VNP「无助于解决 P 与 NP」，并预计短期内不会有答案。声称否定指数时间假设的有 OpenAI、Anthropic 两份未经评审的稿件，MIT Hardness Group 的预印本已按「假设为假」展开工作；两家声称的 VP≠VNP 也没有经人独立核对。（2）图同构：拟多项式时间算法（Babai，2015 年预印本，2017 年更正）是成书后最大的进展；2026 年 11 月预印本声称 n^{O(log n)}，12 月 20 日预印本声称群同构在多项式时间内可判定，两者都未经评审。（3）离散对数：2026 年 12 月 Zhang、Kiltz 等人的预印本声称椭圆曲线离散对数有亚指数时间算法，稿件主要由 AI 生成，未经人独立核对。（4）大数分解：没有公开的多项式时间算法。（5）曼哈顿网络：已定为强 NP 完全，除非 P=NP，否则没有多项式算法，也没有完全多项式时间近似方案。",
+  "evidence": [
+    {
+      "url": "https://blog.computationalcomplexity.org/2026/12/2026-complexity-year-in-review.html",
+      "title": "Fortnow: 2026 Complexity Year in Review（Computational Complexity 博客，2026-12-16）",
+      "year": 2026,
+      "quote": "problem has become the most important open problem in mathematics. Don't expect it to be resolved anytime soon.",
+      "supports": "领域专家写明 P 与 NP 问题到 2026 年 12 月仍未解决。"
+    },
+    {
+      "url": "https://blog.computationalcomplexity.org/2026/12/2026-complexity-year-in-review.html",
+      "title": "Fortnow（同上）",
+      "year": 2026,
+      "quote": "While it doesn't help settle the \\(\\mathrm{P}\\) vs \\(\\mathrm{NP}\\) problem",
+      "supports": "VP≠VNP 的结果无助于解决 P 与 NP。"
+    },
+    {
+      "url": "https://www.claymath.org/millennium/p-vs-np/",
+      "title": "Clay Mathematics Institute: P vs NP（问题页，无日期，2026-12-26 读取）",
+      "year": 2026,
+      "quote": "Unsolved P vs NP If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of the P vs NP question.",
+      "supports": "问题的官方页面，状态标签为 Unsolved。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.02650",
+      "title": "MIT Hardness Group 等: ETH is Dead, Long Live SH (arXiv:2611.02650)",
+      "year": 2026,
+      "quote": "were two disproofs of the Exponential Time Hypothesis (ETH), via slightly subexponential algorithms for the classic $k$-Satisfiability problems.",
+      "supports": "指数时间假设的两个否定证明，算法是略低于指数时间，不是多项式时间。"
+    },
+    {
+      "url": "https://i.cs.hku.hk/~chin/paper/mmn-scg10.pdf",
+      "title": "Chin, Guo, Sun: Minimum Manhattan Network is NP-Complete, Discrete Comput. Geom. 45 (2011) 701–722",
+      "year": 2011,
+      "quote": "The minimum Manhattan network problem is strongly NP-complete, and there does not exist an FPTAS for this problem unless P = NP.",
+      "supports": "第 (4) 问的答案（定理 3），期刊正式发表。"
+    },
+    {
+      "url": "https://i.cs.hku.hk/~chin/paper/mmn-scg10.pdf",
+      "title": "Chin, Guo, Sun（同上）",
+      "year": 2011,
+      "quote": "it has been an open question since 1999 whether the MMN problem is NP-hard or not.",
+      "supports": "该问题此前确实未决。"
+    },
+    {
+      "url": "https://zeyuguo.bitbucket.io/papers/mmn.pdf",
+      "title": "Chin, Guo, Sun: Minimum Manhattan Network is NP-Complete（SoCG 2009 会议版）",
+      "year": 2009,
+      "quote": "June 8–10, 2009, Aarhus, Denmark.",
+      "supports": "首次发表的日期：2009 年 6 月，在本书出版月（5 月）之后。"
+    },
+    {
+      "url": "https://arxiv.org/html/1107.1359v1",
+      "title": "Catusse, Chepoi, Nouioua, Vaxès: Bidirected minimum Manhattan network problem (arXiv:1107.1359v1)",
+      "year": 2011,
+      "quote": "Chin, Guo, and Sun [4] recently established that the problem is indeed NP-complete.",
+      "supports": "另一组作者独立引用同一结果。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "title": "Wikipedia: P versus NP problem（2026-12-23 版，VP 与 VNP 一段）",
+      "year": 2026,
+      "quote": "both published proposed AI-aided proofs of VP ≠ VNP, neither having been independently verified.",
+      "supports": "VP≠VNP 的两份声称尚未经独立核对，且是 P 与 NP 的代数类比。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Graph_isomorphism_problem",
+      "title": "Wikipedia: Graph isomorphism problem（2026-12-26 读取）",
+      "year": 2026,
+      "quote": "On January 9, 2017, Babai announced a correction (published in full on January 19) and restored the quasi-polynomial claim, with Helfgott confirming the fix.",
+      "supports": "Babai 算法 2017 年的更正。"
+    },
+    {
+      "url": "https://arxiv.org/html/1107.0901v2",
+      "title": "Das 等: Approximating Minimum Manhattan Networks in Higher Dimensions（ESA 2011；Algorithmica；引自 arXiv:1107.0901v2）",
+      "year": 2011,
+      "quote": "finally settled the complexity of 2D-MMN by proving it NP-hard.",
+      "supports": "作者以外的评审论文把它当作定论引用。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "title": "Wikipedia: P versus NP problem（2026-12-23 版）",
+      "year": 2026,
+      "quote": "The answer is not known, but it is believed that the problem is at least not NP-complete.",
+      "supports": "图同构是否在 P、NP 完全或居中，答案未知。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem",
+      "title": "Wikipedia（同上）",
+      "year": 2026,
+      "quote": "No efficient integer factorization algorithm is known",
+      "supports": "大数分解没有已知的高效算法。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Discrete_logarithm",
+      "title": "Wikipedia: Discrete logarithm（2026-12-21 版）",
+      "year": 2026,
+      "quote": "no efficient (polynomial-time) algorithm is yet known for computing discrete logarithms in general.",
+      "supports": "离散对数一般情形没有已知的多项式时间经典算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.03547",
+      "title": "Babai: Graph Isomorphism in Quasipolynomial Time (arXiv:1512.03547v2)",
+      "year": 2016,
+      "quote": "The best previous bound for GI was $\\exp(O(\\sqrt{n\\log n}))$, where $n$ is the number of vertices (Luks, 1983)",
+      "supports": "图同构的拟多项式时间算法及此前的上界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.01399",
+      "title": "Hajiaghayi, JafariRaviz: Deterministic n^{O(log n)} Graph Isomorphism Algorithm via Inherited Decompositions (arXiv:2611.01399v2)",
+      "year": 2026,
+      "quote": "this is an $n^{O(\\log n)}$-time algorithm for graph isomorphism.",
+      "supports": "2026 年的上界改进（预印本）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.33273",
+      "title": "Qiao, Zhang: Testing isomorphism of finite groups in time polynomial in the group order (arXiv:2612.33273)",
+      "year": 2026,
+      "quote": "The group isomorphism result removes a well-recognised obstacle for putting graph isomorphism in P",
+      "supports": "群同构的多项式时间算法声称；说明图同构本身尚未进入 P。"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-authored-ecc-cryptanalysis-trust-shock",
+      "title": "Cloud Security Alliance: Claims Faster Than Verification: AI-Authored ECC Cryptanalysis（2026-12-18）",
+      "year": 2026,
+      "quote": "It also states that no part of the paper has yet been both checked and understood by a human",
+      "supports": "椭圆曲线离散对数的亚指数声称尚未经人核对。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki 页面：P versus NP problem、Graph isomorphism problem、Discrete logarithm（英文，2026 年 12 月版）",
+    "lit.py arxiv（按日期）：graph isomorphism quasipolynomial；Exponential Time Hypothesis false；group isomorphism polynomial order；elliptic curve discrete logarithm subexponential",
+    "lit.py search（OpenAlex 限流，退到 Crossref）：Minimum Manhattan Network is NP-Complete；Approximating Minimum Manhattan Networks in Higher Dimensions",
+    "tinyfish 6 次：曼哈顿网络 NP 完全（英文）；P versus NP 2026 年现状与声称；图同构多项式算法 2025–2026；大数分解与离散对数 2026 年 11–12 月的声称；中文「最小曼哈顿网络问题 NP完全 郭泽宇 孙贺 2008 2009」（查基线）；Fortnow 的 2026 年终回顾"
+  ],
+  "notes": "原文说「还没做到、还不知道」的句子：NP 完全问题的多项式算法「都没有成功」归主问题；「我们还不知道若干……计算复杂性」下列的 (1)–(4) 各立一条，(1)(2)(4) 没有各自的「不知道」原句，posed 都抄这句总起。Smale 的零点判定表述是 P=NP 的一个等价代表，不单列；「量子计算机能否在多项式时间内求解 NP 完全问题」是原文用「例如，可以问」举的例子，没有说成未决，不单列（也仍未解决）；参数复杂性是研究途径，不单列。\n整篇的「部分解决」只靠 (4) 曼哈顿网络一条撑着：它是原文明列的四个「还不知道复杂性」的具体问题之一，有自己的完成判据，不是里程碑或背景。主问题 P=NP? 没有任何部分解决；若只看题名，整篇应读作「未解决」。\n基线：本书 2009 年 5 月出版，曼哈顿网络的证明首次发表于 SoCG 2009（2009 年 6 月 8–10 日），只晚一个月，按出版月为界的规则算成书后；论文被会议录用应在 6 月之前；没有查到 6 月以前公开贴出的版本，但这只是一次中文、一次英文检索的否定结果，所以 confidence 记 medium。若算作成书时的基线，这一条不再是成书后的进展，整篇会变成 unsolved。另须说明：科学网 2009 年 6 月的报道说这道题是朱洪教授给本科生开设的题目，朱洪也是本文撰稿人之一，论文作者里没有他；「已解决」依据的是期刊发表和别的小组的评审论文引用，不靠他一方的说法。\n离散对数一条，原文写「任何有限乘法群」；公开的最好结果都针对具体的群，按「一般情形有无多项式算法」判。\n图同构的群同构预印本（12 月 20 日）和 n^{O(log n)} 预印本都只读了摘要。Babai 的算法没有查到期刊完整版，但这一条不论如何都不影响档位。\n利益关系：核查者是 Claude；指数时间假设的否定和 VP≠VNP 的稿件各有一份来自 Anthropic，另一份来自 OpenAI，这里只当进展引用，依据的是福特诺和 MIT Hardness Group 的文字，不影响任何一条的档位。两家的稿件都没有打开核对，形式化范围也没有核。"
+}

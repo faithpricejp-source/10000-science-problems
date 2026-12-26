@@ -1,0 +1,110 @@
+{
+  "id": "math-242",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "summary": "线性规划是在一组线性不等式限制下求最大值的问题，用途极广。已知的快速算法，步数都会随输入数字的位数增长。原文问：有没有一种算法，步数只取决于变量和约束的个数（「强多项式时间算法」）？单纯形法有没有保证步数为多项式的走法（「转轴规则」）？2026 年 11 月 24 日 OpenAI 公布稿件，声称第一个问题的答案是「有」，有理数输入的情形附有 Lean 机器证明（核查者没有自己编译）；同日另一篇稿件声称推翻多项式 Hirsch 猜想，由此可推出沿顶点走的单纯形法没有多项式转轴规则。两篇都只贴出一个月、没有评审、没有具名的人负责。第一个问题因形式化完整，记「已有解决声称」；第二个问题还要靠另外的推理，专家对它算不算回答了转轴规则问题也有分歧，仍记「未解决」，所以整篇按规则记「未解决」。",
+  "subproblems": [
+    {
+      "name": "强多项式时间算法",
+      "statement": "是否存在求解一般线性规划的算法，四则运算步数以变量数、约束数的多项式为界，与输入字长无关，且运算中的数的长度以 n、m、L 的多项式为界（数据为整数或有理数）。",
+      "posed": "至于是否存在运算步数与问题输入字长无关, 而只与问题的维数 (如 $m, n$ 等) 有关的多项式时间算法 (强多项式时间算法) 是目前线性规划研究领域最基础与最重要的问题",
+      "status": "claimed",
+      "progress": "肯定的声称。OpenAI 2026 年 11 月 24 日的稿件给出确定性算法，对任意实系数步数为维数的多项式，有理数据的中间数位长为输入长度的多项式。有理数情形的可行性和最优化两条定理附 Lean 证明，陈述里同时写明步数界和位长界，与原文的定义相符。没有期刊评审，也没有具名的人负责。"
+    },
+    {
+      "name": "单纯形法的多项式转轴规则",
+      "statement": "单纯形法是否存在一种转轴规则，使转轴次数在最坏情形下以问题规模的多项式为界。",
+      "posed": "是否存在多项式时间的单纯形转轴规则, 目前仍是悬而未决的问题.",
+      "status": "unsolved",
+      "progress": "有否定方向的新声称，未作定论。OpenAI 同日另一篇稿件称存在图直径超多项式的简单有理多面体（多项式 Hirsch 猜想不成立）；若成立，只在可行顶点间沿棱走的单纯形法，不论用什么转轴规则，从某些起点出发都要走超多项式步。形式化的是图距离的命题，不是转轴规则的命题；Huiberts 记录了专家对它是否回答原问题的分歧。此前的进展是对一个个具体规则或规则类证明了指数下界。"
+    }
+  ],
+  "frontier": "（1）强多项式算法：成书后先有特殊情形的进展，如每行或每列至多两个非零元的线性规划（Dadush 等，2024 年）。2026 年 11 月 24 日 OpenAI 的稿件声称解决一般情形，并附有理数情形的 Lean 证明。已有的反应：Fearnley（12 月 1 日预印本）用人写的方式讲解了其中一个关键部件；Li、Tang、Fang（12 月 9 日预印本）声称在同一框架下把运算次数降到 O(nm²+m⁵⁰)；MOSEK 的说明文章把核心步骤列为「工作假设」，写明没有独立验证。还缺：期刊评审、具名专家对全文的确认、任意实数输入情形的形式化。若经评审发表并被别人当定理引用，应改成 solved。（2）转轴规则：Baligács、Disser、Mosis（12 月 22 日预印本）称 Hirsch 猜想的否定已经否定地回答了这个问题；Huiberts（12 月 12 日）说这个推论在数学上没有争议，但它是否排除「单纯形法」要看怎样定义单纯形法和起始顶点的选法。若稿件得到确认，并且专家公认它回答了转轴规则问题，应改判。更早的结果：Disser 等人 2025 年对成类的排序型规则给出统一的下界。",
+  "evidence": [
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026",
+      "title": "OpenAI: Strongly polynomial linear programming（2026 年 11 月 24 日，稿件目录页说明）",
+      "year": 2026,
+      "quote": "A deterministic algorithm solves an explicitly given linear program with arbitrary real coefficients in strongly polynomial time, answering Smale’s ninth problem.",
+      "supports": "强多项式算法的声称。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/380.md",
+      "title": "openai/math：lean/docs/380.md（形式化范围说明，无日期）",
+      "year": 2026,
+      "quote": "Instruction counts are polynomial in $m+d$, and stored rationals have bit length polynomial in the input bit length.",
+      "supports": "形式化同时覆盖步数界和位长界，限有理数输入，与原文的定义相符。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/OAI/Optimization/LinearProgramming/Optimization.lean",
+      "title": "openai/math：OAI/Optimization/LinearProgramming/Optimization.lean（无日期）",
+      "year": 2026,
+      "quote": "theorem strongly_polynomial_optimization : StronglyPolynomialOptimization :=",
+      "supports": "主定理在库中的证明入口。"
+    },
+    {
+      "url": "https://docs.mosek.com/whitepapers/strong_poly_explain.pdf",
+      "title": "MOSEK: Unpacking OpenAI's strongly polynomial linear programming method（2026 年 12 月）",
+      "year": 2026,
+      "quote": "does not independently verify that Smale’s ninth problem has been resolved.",
+      "supports": "同行尚未独立确认。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.02217",
+      "title": "Fearnley: How OpenAI Solved the L∞-Norm Contraction Problem in Polynomial Time (arXiv:2612.02217)",
+      "year": 2026,
+      "quote": "which resolves Smale’s 9th problem",
+      "supports": "作者以外的学者复述这一结果，并讲解其中一个部件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.37748",
+      "title": "Baligács, Disser, Mosis: Finding the sink of an acyclic unique sink orientation takes superpolynomial time (arXiv:2612.37748)",
+      "year": 2026,
+      "quote": "answered this question negatively, showing that even a shortest path from a given vertex to the optimum may have superpolynomial length.",
+      "supports": "转轴规则问题的否定说法；这份预印本只贴出四天。"
+    },
+    {
+      "url": "https://sophie.huiberts.me/blog/2026/interpretation",
+      "title": "Huiberts: Interpretations of the Hirsch conjecture（作者博客，2026 年 12 月 12 日）",
+      "year": 2026,
+      "quote": "There are multiple camps of interpretation each with their own respectable opinions, depending largely on what counts as 'a simplex method'.",
+      "supports": "专家对 Hirsch 猜想的否定是否回答单纯形法复杂度问题有分歧。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.16684",
+      "title": "Disser, Loho, Maat, Mosis: Lower bounds for ranking-based pivot rules (arXiv:2512.16684)",
+      "year": 2025,
+      "quote": "The existence of a polynomial pivot rule for the simplex method for linear programming, policy iteration for Markov decision processes, and strategy improvement for parity games each are prominent open problems in their respective fields.",
+      "supports": "2025 年底转轴规则问题仍公认未解决。"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/380.md",
+      "title": "OpenAI 仓库：第 380 组 Lean 形式化说明",
+      "year": 2026,
+      "quote": "A family of simple rational polytopes disproves the polynomial Hirsch conjecture.",
+      "supports": "多项式 Hirsch 猜想被否定的声称。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.15390",
+      "title": "Li, Tang, Fang（arXiv:2612.15390）",
+      "year": 2026,
+      "quote": "later extended to matrices with at most two nonzeros per row or column (Dadush et al., 2024b)",
+      "supports": "转述 Dadush 等 2024 年的特殊情形进展。"
+    },
+    {
+      "url": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
+      "title": "Gil Kalai 博客：The polynomial Hirsch conjecture is false",
+      "year": 2026,
+      "quote": "does not rule out the existence of a strongly polynomial vertex-following algorithm for LP",
+      "supports": "专家（Ilan Adler）对 Hirsch 猜想之否定能推出什么的保留意见。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：strongly polynomial linear programming；simplex pivot rule polynomial",
+    "tinyfish 6 次：Smale 第九问题 2025–2026 年；转轴规则（2025 年起论文）；OpenAI 稿件的形式化与专家反应；Hirsch 猜想的否定与转轴规则；中文检索（强多项式时间算法 斯梅尔第九问题 转轴规则）；2009 年以前的综述（查基线）",
+    "lit.py fetch：OpenAI 稿件目录页、lean/docs/380.md、LinearProgramming.lean、Hirsch.lean、Feasibility.lean、Optimization.lean；arXiv 2612.15390、2612.02217、2612.37748、2611.26830；MOSEK 说明文章；Huiberts 博客；isitsolved 与 vibemathed 的条目（只当线索）；维基百科 Smale's problems（缓存）"
+  ],
+  "notes": "原文说「未决」的有两句，各立一条：末段的强多项式算法，第三段的转轴规则。\n第一条记 claimed，走门槛 (b)：主定理的陈述已读。陈述文件自己定义了一台有理数 RAM 机器（四则运算、比较、寻址、跳转指令），断言存在一个固定程序，对一切 m,d≥1 和有理数据，指令数不超过 c(m+d+1)^e，所存有理数的位长以输入位长的多项式为界，输出可行点或不可行证书，最优化版另输出原始—对偶最优解或无界方向。这与原文第二段给出的定义（数据为整数或有理数、步数只依赖 n 和 m、每步的数长有多项式界）一致，所以「只覆盖有理数」对原文不是多加的条件；稿件声称的任意实数情形没有形式化。机器模型由仓库定义，不是 Mathlib 现成的概念。补充说明里「关键概念是仓库自己定义的，不算」的先例是 065，那里从形式化的对象推到原命题的几步不在形式化范围内；这里的机器模型、步数界和位长界都直接写在定理陈述里，内容是通行定义，没有藏额外条件，与 141、142、147、174 记 claimed 的情形相同。若认为 065 那条同样适用，第一条应改记 unsolved，整篇仍是 unsolved。陈述文件里的 sorry 是比对程序的占位；库中的证明入口文件没有 sorry，它所依赖的大量文件没有逐个读，核查者没有自己编译。\n第三方重跑：mathvet 的缓存记录（10 月）早于这篇稿件，没有这一条；isitsolved.com 记录在 11 月 28 日从源码编译通过两条定理、只用标准公理，vibemathed 也记录了对陈述的核对，两者都是追踪站，只当线索，所以 confidence 记 low。\n若没有第二条，整篇就是 claimed。\n第二条取严的一档，记 unsolved：稿件没有具名的人负责；Lean 里的命题是图距离，推到转轴规则还要一步论证；沿用它的 Baligács–Disser–Mosis 预印本只贴出四天；Kalai 11 月 28 日的博客则说新结果意味着没有哪条转轴规则能保证多项式步，同时引述 Adler 的保留；Huiberts 记录 Adler 等人认为它不排除别的顶点跟踪算法。另一种读法：形式化定理给出一个目标函数，其最小、最大顶点之间的图距离超多项式，简单多面体上转轴就是沿棱走一步，若认为这一步只是按定义翻译，则第二条是 claimed，整篇也是 claimed（这一推断是核查者自己的，未经人核对）。\n基线：2009 年以前的综述都把两个问题列为未决，没有查到成书前的解答。\n利益关系：核查者是 Claude；OpenAI 一方的来源是公司公布的稿件和代码仓库，不是评审论文。Li–Tang–Fang 的预印本写明用 GPT-6 Astra 协助并核对证明，Fearnley 的附录由 ChatGPT 撰写。\n稿件 PDF 只在第三方镜像上读了部分正文，没有引用；GitHub 上另一篇稿件（Hirsch）的 PDF 抓取返回 429，没读到，只读了它的 Lean 陈述。237 篇讲的是线性的 Hirsch 猜想，成书后已被 Santos 否定，与这里的多项式 Hirsch 猜想不是同一命题，两篇不冲突。\nDadush 等 2024 年的结果依据 Li–Tang–Fang 的转述。"
+}

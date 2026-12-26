@@ -1,0 +1,74 @@
+{
+  "id": "math-227",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "low",
+  "posed": "那么当偏微分方程为非线性且解有间断时，“高精度”格式在什么意义下仍然保持高精度呢？这仍然是一个尚未解决的问题。",
+  "summary": "计算气流、水波这类问题时，解里会突然出现跳跃（激波）。为光滑情形设计的高精度算法，遇到跳跃后按通常的误差算法只剩一阶精度。对线性方程，人们早已证明高精度其实还在，只是藏在「和光滑函数相乘再积分」得到的平均量里，处理一下就能取出来。原文问：非线性方程出现激波时，高精度还在不在，在什么意义上还在？原文作者 2012 年再次写明这仍是公开问题。没有查到之后有人给出一般的数学证明；2023 年的数值实验反而显示，常用的几种带限制器的格式，在激波影响到的区域里连这种平均意义下也只剩一阶。",
+  "frontier": "原文作者舒其望 2012 年在 Notices of the AMS 上重述：数值解在什么意义下高精度、能不能把高阶信息提取出来，数学上仍不清楚。成书后的进展以数值研究为主。Chu、Kovyrkina、Kurganov、Ostapenko（2023 年）在浅水方程上实测三种格式：激波形成前都达到设计精度；形成后，受激波影响的区域里逐点和积分收敛阶都下降，二阶中心迎风格式和五阶 A-WENO 的 W^{-1,1}（一种负范数）收敛阶降到一阶，只有不加非线性限制的三阶 Rusanov 型格式仍约为二阶。他们据此把两类格式组合起来，在激波附近不振荡、在远离激波处保持较高精度。Kolotilov、Ostapenko、Khandeeva（2025 年）的五阶格式在线性化意义下不含非线性限制，后来的论文引述它在解的所有光滑部分都保持空间五阶，包括受激波影响的区域。理论方面，Sun–Fode 的预印本（2013 年）对只含一个已形成激波的标量方程，把激波追踪放进间断 Galerkin 格式，给出高阶误差估计；这属于原文已排除的「能精确计算间断位置」的特殊情形。Giesselmann–Sikstel（2025 年）用局部残差的负范数给出严格的后验误差估计，但只针对一阶有限体积格式。这些结果说明「高精度信息是否保留」可能取决于格式，但格式比较都来自数值实验，不是证明。没有查到适用于一般非线性问题的定理。",
+  "searches": [
+    "lit.py arxiv: 前两条长检索式（nonlinear conservation laws shock high order accuracy post-processing 等）遇 429 失败；后来重试 shock high-order accuracy nonlinear conservation law convergence rate proof（0 条）、shock accuracy high-order、negative-order norm conservation laws、shock influence convergence（按日期看到 2026-12），没有相关的一般定理",
+    "lit.py search: negative-order norm nonlinear conservation laws shocks high order accuracy（2019 起）；Negative-order norm estimates … Ji Xu Ryan（均退到 Crossref）",
+    "lit.py wiki: Shock-capturing method",
+    "tinyfish（论文，2010 起）: high order scheme nonlinear conservation laws discontinuous solution high order accuracy negative norm post-processing shock theory open problem Shu",
+    "tinyfish（论文，2024 起）: proof high-order accuracy recovery from numerical solutions of nonlinear hyperbolic conservation laws with shocks moments weak norm error estimate",
+    "tinyfish（论文，2019 起）: high order numerical methods shocks reduce to first order accuracy downstream … still an open / open problem",
+    "tinyfish（论文，2019 起）: Kurganov Ostapenko shock-capturing schemes convergence rate reduced accuracy in shock influence areas combined schemes",
+    "tinyfish（中文）: 非线性双曲守恒律 间断解 高精度格式 高阶精度 负范数 后处理 误差估计 尚未解决",
+    "tinyfish（论文，2024 起）: theorem: formally high-order schemes … shock, high-order accuracy in weak or negative norm, rigorous convergence rate proof",
+    "lit.py arxiv: accuracy past shocks finite difference nonlinear / nonlinear conservation laws discontinuous solutions hidden accuracy / Shu open problems conservation laws schemes / conservation laws shocks high-order error estimate（后者找到 Sun–Fode）"
+  ],
+  "evidence": [
+    {
+      "url": "https://scholar.archive.org/work/5qbehzzgunaedjncmp2m3ejjmy/access/wayback/http://www.ams.org/journals/notices/201205/rtx120500615p.pdf",
+      "title": "Shu, Efficient algorithms for solving partial differential equations with discontinuous solutions, Notices of the AMS 59(5)（存档副本）",
+      "year": 2012,
+      "quote": "hyperbolic PDEs, it is still an open problem",
+      "supports": "原文作者成书后重申：非线性情形高阶格式是否、在什么意义下高精度，仍是公开问题"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.10960",
+      "title": "Chu, Kovyrkina, Kurganov, Ostapenko, Experimental Convergence Rate Study for Three Shock-Capturing Schemes（Numer. Methods PDE 2023）",
+      "year": 2023,
+      "quote": "after the shock formation, a part of the computed solutions is affected by shock propagation and both the pointwise and integral convergence rates reduce there.",
+      "supports": "激波形成后收敛阶下降（数值实验）"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.10960",
+      "title": "同上（摘要后半）",
+      "year": 2023,
+      "quote": "reduce to the first order, the RBM scheme, which utilizes a linear stabilization, is clearly second-order accurate.",
+      "supports": "负范数意义下，带非线性稳定机制的两种格式降到一阶，RBM 格式仍为二阶"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.10960",
+      "title": "同上（全文）",
+      "year": 2023,
+      "quote": "these schemes are typically only formally high-order as they produce O(1) errors in the vicinities of discontinuities.",
+      "supports": "现状：有间断时这些格式通常只是形式上高阶"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.18908",
+      "title": "Chu, Feng, Kolotilov, Kurganov, Ostapenko, Novel Adaptive Schemes for Hyperbolic Conservation Laws（v3，2026-04-09）",
+      "year": 2026,
+      "quote": "scheme is very accurate since it is fifth-order accurate",
+      "supports": "引述 2025 年的五阶拟线性格式：在光滑部分（含受激波影响的区域）保持空间五阶"
+    },
+    {
+      "url": "https://academic.oup.com/imajna/article-abstract/46/1/400/8069419",
+      "title": "Giesselmann, Sikstel, A-posteriori error estimates for systems of hyperbolic conservation laws via computing negative norms of local residuals（IMA J. Numer. Anal.，2025-03 在线）",
+      "year": 2025,
+      "quote": "error estimates for first-order finite-volume approximations of nonlinear systems of hyperbolic conservation laws in one spatial dimension.",
+      "supports": "有负范数的严格估计，但只针对一阶格式"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.2519",
+      "title": "Sun, Fode, A Discontinuous Galerkin - Front Tracking Scheme and its Optimal^2 Error Estimation（预印本，读到摘要）",
+      "year": 2013,
+      "quote": "This manuscript generalizes the problem to the case of a piecewise smooth solution containing one fully developed shock.",
+      "supports": "成书后的严格误差估计只覆盖单个激波且要追踪激波位置的特殊情形"
+    }
+  ],
+  "notes": "整篇按原文那一个总问判：原文明写「仍然是一个尚未解决的问题」，后面「没有一个数学理论来证明……」「只是我们还不知道怎样描述和提取这些信息」是同一问题的另外几种说法，不另立子问题。也可读成研究方向（原文末句说「严格数学理论的研究」），那样整篇记 open_direction；因为原文点明了具体的数学问题，没有这样记。\n「仍未解决」的最近一处直接说法是 2012 年的，出自原文作者本人。2019 年以后的来源只说明数值上的现状，没有一句明写「一般理论仍缺」；「没有查到证明」是检索结果，不等于没有，所以 confidence 记 low。\n检索限制：arXiv 检索接口一度持续 429，后来恢复；OpenAlex 限流；Springer 页面 503；ams.org 上舒其望文章的原址返回 403，读的是 scholar.archive.org 的存档副本。\n查到题录而没有读到正文、因此没有当证据的：Ji–Xu–Ryan（J. Sci. Comput. 2013）和 Meng–Ryan（Numer. Math. 2017、IMA J. Numer. Anal. 2018 前后）对非线性守恒律的间断 Galerkin 方法给出负范数或差商估计，检索摘录显示至少前者针对光滑解；若属实，它们没有触及原文问的间断解。\n基线：线性情形的结果（Lax–Mock 1978 等）和「事先知道间断位置」的特殊情形，原文自己已写明在成书前就有。"
+}

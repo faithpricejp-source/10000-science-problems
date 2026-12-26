@@ -1,10 +1,10 @@
 {
   "id": "math-077",
-  "checked_at": "2026-12-25",
+  "checked_at": "2026-12-26",
   "kind": "question",
   "status": "unsolved",
-  "confidence": "medium",
-  "summary": "局部上同调模是从一个环、环里的一个理想和一个模造出来的对象，通常「太大」，不能由有限多个元素生成。Huneke 猜测它至少还有一点有限性：与它相伴的素理想（可以看成它的「支撑」分成的各块）只有有限个。成书时已知一般的环上有反例，原文于是问两件事：在哪些环上猜想成立；就算相伴素理想有无限个，其中极小的那些是不是总有限。第二问在 2026 年 7 月有了否定的答案：Bhatt 与马林泉造出极小素理想有无限个的例子，包括一个 6 维的局部环；目前只有预印本，记「声称解决」。第一问没有完整的分类，但图景已很清楚：光滑 Z 代数和一大类非分歧正则环上成立（前者 2014 年正式发表）；而「一切正则局部环上都成立」这一猜想，2026 年 4 月被马林泉的预印本用分歧正则局部环的反例否定。",
+  "confidence": "low",
+  "summary": "局部上同调模是从一个环、环里的一个理想和一个模造出来的对象，通常「太大」，不能由有限多个元素生成。Huneke 猜测它至少还有一点有限性：与它相伴的素理想（可以看成它的「支撑」分成的各块）只有有限个。成书时已知一般的环上有反例，原文于是问两件事：在哪些环上猜想成立；就算相伴素理想有无限个，其中极小的那些是不是总有限。第二问在 2026 年 7 月有了否定的答案：Bhatt 与马林泉造出极小素理想有无限个的例子，包括一个 6 维的局部环；目前只有预印本，记「声称解决」。第一问没有完整的分类：光滑 Z 代数和一大类非分歧正则环上成立（前者 2014 年正式发表）；而「一切正则局部环上都成立」这一猜想，2026 年 4 月马林泉的预印本给出了分歧正则局部环上的反例，声称否定了它，还没有独立确认。",
   "subproblems": [
     {
       "name": "极小相伴素理想的个数是否有限",
@@ -18,17 +18,17 @@
       "statement": "设 R 是任意正则局部环（包括混合特征的分歧情形），I 是理想。H^i_I(R) 是否只有有限多个相伴素理想？文献中称为 Huneke 猜想（局部情形）和 Lyubeznik 猜想（一般正则环）。原文只说包含域的正则局部环已证。",
       "posed": "在什么环上, 这个猜想成立?",
       "status": "claimed",
-      "progress": "预印本给出否定答案。马林泉（arXiv:2604.10964，2026 年 4 月，11 月第 3 版）构造了 12 维的分歧完备正则局部环，它的一个局部上同调模有无限多个相伴素理想，并指出这否定了 Huneke 1992 年文中的猜想 5.2。此前成立的情形不受影响：含域的正则局部环、非分歧混合特征的正则局部环（都在成书前），以及下面一条列出的成书后结果。"
+      "progress": "预印本给出否定答案。马林泉（arXiv:2604.10964，2026 年 4 月，11 月第 3 版）构造了 12 维的分歧完备正则局部环，它的一个局部上同调模有无限多个相伴素理想，并指出这否定了 Huneke 1992 年文中的猜想 5.2。还没有独立确认：Bhattacharyya 2026 年 11 月的预印本说自己的一个推论与这个反例不一致。此前成立的情形不受影响：含域的正则局部环、非分歧混合特征的正则局部环（都在成书前），以及下面一条列出的成书后结果。"
     },
     {
       "name": "在哪些环上猜想成立（分类）",
       "statement": "刻画使所有局部上同调模都只有有限多个相伴素理想的 Noether 环。原文没有限定范围，定不出完成判据。",
       "posed": "在什么环上, 这个猜想成立?",
       "status": "open_direction",
-      "progress": "没有完整刻画，成立的范围在扩大。Bhatt、Blickle、Lyubeznik、Singh、张文亮证明光滑 Z 代数上成立（《数学发明》2014 年）；Murayama 2025 年预印本证明，有限 Krull 维的优秀正则环 R，只要对每个素数 p，R/pR 正则且 F 有限，就成立。"
+      "progress": "没有完整刻画，成立的范围在扩大。Bhatt、Blickle、Lyubeznik、Singh、张文亮证明光滑 Z 代数上成立（《数学发明》2014 年）；Dao 与 Quy 证明正特征下有限 F-表示型或奇异轨迹有限的环上成立（《名古屋数学杂志》2020 年）；Murayama 2025 年预印本证明，有限 Krull 维的优秀正则环 R，只要对每个素数 p，R/pR 正则且 F 有限，就成立。"
     }
   ],
-  "frontier": "（1）极小素理想的个数：否定答案只有预印本。作者两人都是这一领域的专家，对正确性负责；他们声明例子来自与 ChatGPT 的交互，经作者修改、简化并写成论文。没有查到形式化验证，也没有查到别的学者在经评审的论文里引用或复述。正式发表，或有独立专家把它当作定理使用之后，应改记「已解决」。维数上还没定的是 4 维非局部环和 5 维局部环。（2）正则局部环：分歧情形的反例也只有预印本，证明只有两页，把两个已知例子拼在一起；Bhattacharyya 2026 年 11 月的预印本已把它当作已知结果引用，另一篇预印本称在别的维数造出同类例子。（3）仍成立的范围：光滑 Z 代数（2014 年已发表）；优秀、局部非分歧、有限 Krull 维的正则环（2025 年预印本）。（4）完整刻画哪些环上有限性成立，没有答案。",
+  "frontier": "（1）极小素理想的个数：否定答案只有预印本。作者两人都是这一领域的专家，对正确性负责；他们声明例子来自与 ChatGPT 的交互，经作者修改、简化并写成论文。没有查到形式化验证，也没有查到别的学者在经评审的论文里引用或复述。正式发表，或有独立专家把它当作定理使用之后，应改记「已解决」。维数上还没定的是 4 维非局部环和 5 维局部环。（2）正则局部环：分歧情形的反例也只有预印本，证明只有两页，把两个已知例子拼在一起；还没有独立确认。Bhattacharyya 2026 年 11 月的预印本（arXiv:2611.10064）复述了这个反例，但又说自己的推论 2 与它不一致，两者哪一边有误没有查到说明；他另一篇称在别的维数造出同类例子的预印本，已因证明有错于 2026 年 11 月 24 日撤稿。（3）仍成立的范围：光滑 Z 代数（2014 年已发表）；优秀、局部非分歧、有限 Krull 维的正则环（2025 年预印本）；正特征下，有限 F-表示型或奇异轨迹有限的环（Dao 与 Quy，Nagoya Math. J. 2020 年）。（4）完整刻画哪些环上有限性成立，没有答案。",
   "evidence": [
     {
       "url": "https://arxiv.org/abs/2607.28096",
@@ -84,14 +84,21 @@
       "title": "Bhattacharyya: Finiteness of local cohomology modules over arbitrary regular local rings (arXiv:2611.10064)",
       "year": 2026,
       "quote": "Recently, in [12] it is shown that in ramified regular local rings, there exist examples of local cohomology modules with ifinitely many associated primes.",
-      "supports": "别的作者把马林泉的反例当作已知结果引用（也是预印本）。"
+      "supports": "复述了马林泉的反例（引的是第 2 版），但同一篇稿件又称自己的推论 2 与它不一致，所以不算确认。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.10064",
+      "title": "Bhattacharyya（同上，引言；[12] 即马林泉 arXiv:2604.10964）",
+      "year": 2026,
+      "quote": "This is not consistent with the result obtained in [12]",
+      "supports": "作者自己写明推论 2（极小素理想都由同一组正则参数的一部分生成时，相伴素理想有限）与马林泉的反例不一致。"
     },
     {
       "url": "https://arxiv.org/abs/2611.26655",
-      "title": "Bhattacharyya: Local cohomology module with infinitely many associated primes over ramified regular local rings of the least possible dimensions (arXiv:2611.26655)",
+      "title": "Bhattacharyya: Local cohomology module with infinitely many associated primes over ramified regular local rings of the least possible dimensions (arXiv:2611.26655v2，已撤稿)",
       "year": 2026,
-      "quote": "In this paper we construct examples of local cohomology modules with infinitely many associated primes over ramified regular local rings of two different ring dimensions.",
-      "supports": "另一篇预印本称在别的维数造出同类例子。"
+      "quote": "Some error is detected in the proof. So I withdraw it.",
+      "supports": "这篇称在别的维数造出同类例子的预印本，已由作者于 2026 年 11 月 24 日撤稿，不作依据。"
     },
     {
       "url": "https://arxiv.org/abs/1304.4692",
@@ -99,6 +106,13 @@
       "year": 2013,
       "quote": "This settles a crucial outstanding case of a conjecture of Lyubeznik asserting this finiteness for local cohomology modules of all regular rings.",
       "supports": "光滑 Z 代数上有限性成立。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.00421",
+      "title": "Dao, Quy: On the associated primes of local cohomology (arXiv:1602.00421v2；Nagoya Math. J. 237 (2020))",
+      "year": 2016,
+      "quote": "gives affirmative answers for a problem of Huneke in many new classes of rings in positive characteristic",
+      "supports": "正特征下，有限 F-表示型或奇异轨迹有限的环上有限性成立。"
     },
     {
       "url": "https://arxiv.org/abs/2506.17875",
@@ -117,7 +131,8 @@
     "tinyfish（research_paper，2015 年起）: local cohomology module support not Zariski closed counterexample infinitely many minimal associated primes",
     "tinyfish（research_paper，2023 年起）: finiteness of associated primes local cohomology regular ring mixed characteristic ramified 2025 2026",
     "tinyfish（2026-07-01 之后）: 查 Bhatt–Ma 结果有没有别人引用或确认，只见预印本页面和第三方追踪站",
-    "tinyfish（research_paper，2010 年以前）: Huneke Katz Marley On the support of local cohomology（基线）"
+    "tinyfish（research_paper，2010 年以前）: Huneke Katz Marley On the support of local cohomology（基线）",
+    "二审后补查（2026-12-26）：重取 2611.26655 摘要页（已撤稿）；复读 2611.10064 引言、注 2、注 4；lit.py arxiv: Dao Quy associated primes local cohomology"
   ],
-  "notes": "基线：成书前没有人回答第二问。Huneke–Katz–Marley 2009 年的论文只给肯定的部分结果，Bhatt–Ma 2026 年的引言也说在此之前问题一直开放。判法：「极小相伴素理想是否有限」是原文明写的问题，反例算完整的否定解决；只有预印本、没有作者以外的经评审确认，按规程记 claimed。「正则局部环」一条原文没有点名，按「文献里有自己名字的情形」单列；原文自己提到含域的正则局部环已证，剩下的混合特征情形正是这个问题的主要部分。Lyubeznik 对非分歧混合特征的证明是 2000 年，成书前就有，原文没有提。光滑 Z 代数一类（2014 年已正式发表）属于「对某一类环成立」，没有单列成已解决的子问题，写进进展；若认为它是 Lyubeznik 猜想的关键情形而应单列，整篇会变成 partially_solved，这是最容易有争议的一点。整篇由 claimed、claimed、open_direction 按规则取 unsolved；极小素理想那条一旦正式发表并被引用，整篇应改 partially_solved。原文「等等仍是…感兴趣的问题」没有别的具体命题。利益关系：反例的 AI 辅助来自 OpenAI 的模型，信息来源是两位作者论文里的声明，不是公司公告；没有查到 Anthropic 参与。马林泉那篇的正文没有 AI 使用声明。我读了 Ma 的两页证明，没有看出问题，但没有核对它引用的 Datta–Switala–Zhang 命题；Bhatt–Ma 的证明没有逐步核对。Bhattacharyya 2611.26655 的 PDF 抓取返回 404，只读到摘要页，没有核对它的例子；该文题名称「最小可能维数」，未经核实，没有采用。Huneke–Katz–Marley 的期刊页面被拦（403），只见到检索摘录，基线的引文改取 Bhatt–Ma 引言的转述。"
+  "notes": "基线：成书前没有人回答第二问。Huneke–Katz–Marley 2009 年的论文只给肯定的部分结果，Bhatt–Ma 2026 年的引言也说在此之前问题一直开放。判法：「极小相伴素理想是否有限」是原文明写的问题，反例算完整的否定解决；只有预印本、没有作者以外的经评审确认，按规程记 claimed。「正则局部环」一条原文没有点名，按「文献里有自己名字的情形」单列；原文自己提到含域的正则局部环已证，剩下的混合特征情形正是这个问题的主要部分。Lyubeznik 对非分歧混合特征的证明是 2000 年，成书前就有，原文没有提。光滑 Z 代数一类（2014 年已正式发表）属于「对某一类环成立」，没有单列成已解决的子问题，写进进展；若认为它是 Lyubeznik 猜想的关键情形而应单列，整篇会变成 partially_solved，这是最容易有争议的一点。整篇由 claimed、claimed、open_direction 按规则取 unsolved；极小素理想那条一旦正式发表并被引用，整篇应改 partially_solved。原文「等等仍是…感兴趣的问题」没有别的具体命题。利益关系：反例的 AI 辅助来自 OpenAI 的模型，信息来源是两位作者论文里的声明，不是公司公告；没有查到 Anthropic 参与。马林泉那篇的正文没有 AI 使用声明。我读了 Ma 的两页证明，没有看出问题，但没有核对它引用的 Datta–Switala–Zhang 命题；Bhatt–Ma 的证明没有逐步核对。Bhattacharyya 2611.26655 已撤稿（摘要页写明证明有错），原先依据它写的话已删。他的 2611.10064 说自己的推论 2 与马林泉的反例不一致；只核到这句话，没有判断哪一边有误，这不改变「声称解决」一档，但说明反例还没有得到确认。Huneke–Katz–Marley 的期刊页面被拦（403），只见到检索摘录，基线的引文改取 Bhatt–Ma 引言的转述。二审：GPT 把「在哪些环上成立」判为部分解决，依据是 2014 年《数学发明》的光滑 Z 代数情形，整篇随之判部分解决；Gemini 和 Kimi 都把这一问判为开放方向，整篇判未解决。这里维持未解决：光滑 Z 代数是「对某一类环成立」，只写进进展。"
 }

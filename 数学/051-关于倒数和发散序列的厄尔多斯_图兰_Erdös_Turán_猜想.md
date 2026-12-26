@@ -1,6 +1,6 @@
 # 关于倒数和发散序列的厄尔多斯-图兰 (Erdös-Turán) 猜想
 
-Erdős-Turán Conjecture on Sequence with The Sum of Reciprocals Divergent
+Erdös-Turán Conjecture on Sequence with The Sum of Reciprocals Divergent
 
 《10000 个科学难题·数学卷》第 51 篇。原文不在本仓库，下面是核查记录。
 

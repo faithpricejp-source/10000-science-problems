@@ -1,0 +1,111 @@
+{
+  "id": "math-204",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "把一张图（点和连线）每次删去一个点，得到一叠“牌”；只看这叠牌、不看点的名字，能不能唯一还原出原图？重构猜想说：只要图至少有三个点就能。这个猜想到 2026 年底仍未证明，也没有找到反例；计算机逐一核对到 13 个点都成立。原文另外点名的两件事，即二分图类是否都能重构、亏格和边色数等参数能否从牌里读出，也没有查到成书后有定论，所以整篇记为「未解决」。",
+  "subproblems": [
+    {
+      "name": "重构猜想",
+      "statement": "任一至少含有三个顶点的有限（简单无向）图都是可重构的，即与它亚同构的图都与它同构。",
+      "posed": "但是由于这个问题的难度太大, 因此猜想本身至今尚未得到解决.",
+      "status": "unsolved",
+      "progress": "没有证明，也没有反例。McKay（2022 年）用计算机验证到 13 个点；Monikandan 和 Balakumar（2014 年）把猜想化归到直径为 2 或自身与补图直径都是 3 的几类块。2023、2025 年的两篇牛津博士论文和 2026 年的预印本都仍写明没有一般证明。"
+    },
+    {
+      "name": "二分图类的可重构性",
+      "statement": "是否每一个至少有三个顶点的二分图都是可重构的。",
+      "posed": "但是还有许多重要的图类, 例如二分图类等, 它们的可重构性还不能确定.",
+      "status": "unsolved",
+      "progress": "只有子类做成：Kiyomi、Saitoh、Uehara 证明二分置换图可重构（2010 年会议版，2012 年期刊版）。2026 年 Tsoukalas 等报告了一个由 AI 给出、经形式化验证的「弱」二分图重构定理，但用的是另一种牌（关联矩阵删行删列），还要求图双连通、各顶点类型互不相同，不是原文的命题。"
+    },
+    {
+      "name": "亏格、边色数、自同构群等参数的可重构性",
+      "statement": "任意两个亚同构的图，亏格是否相同、边色数是否相同、自同构群是否相同。",
+      "posed": "但是还有许多重要的参数, 如亏格、边色数、自同构群等的可重构性尚不能确定.",
+      "status": "unsolved",
+      "progress": "没有查到成书后对这三个参数中任何一个的证明或反例。只有间接的情况：平面性（亏格为 0）能从牌里识别是成书前的结果，但平面图本身是否都可重构到 2023 年仍不知道。"
+    }
+  ],
+  "frontier": "（1）计算验证：McKay 2022 年把图的重构猜想和更强的「集合」版本都验证到 13 个点。（2）图类：二分置换图（2010–2012 年）、区间正则图（2014 年）等加入可重构的行列；2026 年 11 月有预印本处理只有两种牌的图。平面图、最大度有界的图、二分图整类仍未定。（3）由不完整的牌读出信息：例如平面图缺少一定比例的牌时，仍能还原各点的度数（Tan，2023 年）。",
+  "evidence": [
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:5b6d514c-241f-4a77-8fa2-55fd069df278/files/dbg257f65g",
+      "title": "Tan: Graph reconstruction and structure（牛津大学博士论文）",
+      "year": 2023,
+      "quote": "the fact that planar graphs are not yet known to be reconstructible in the classical setting is seen as a serious obstruction to settling the Kelly-Ulam Reconstruction Conjecture.",
+      "supports": "2023 年猜想未决，平面图这样基本的图类也未定。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:20d85c21-c0ae-4a4c-9dec-af456d9eafd2/files/dn583xv89g",
+      "title": "Tamitegama: Problems on colourings and reconstruction（牛津大学博士论文）",
+      "year": 2025,
+      "quote": "The Reconstruction Conjecture has a long history and was proved in some special cases, but the general statement is still open",
+      "supports": "2025 年的论文写明一般命题仍未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.06692",
+      "title": "Bérczi: Evolving Local Corrections for Global Constructions in Combinatorics (arXiv:2603.06692v1)",
+      "year": 2026,
+      "quote": "Many special families are known to be reconstructible (for example trees and regular graphs), but no general proof is known.",
+      "supports": "2026 年 3 月仍无一般证明；该文把二分图重构当作实验对象，只提出猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2102.01942",
+      "title": "McKay: Reconstruction of small graphs and digraphs（Australas. J. Combin. 83, 2022；引自 arXiv:2102.01942v4）",
+      "year": 2022,
+      "quote": "We describe computer searches that prove the graph reconstruction conjecture for graphs with up to 13 vertices and some limited classes on larger sizes.",
+      "supports": "计算机验证到 13 个点。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s1793830912500395",
+      "title": "Kiyomi, Saitoh, Uehara: Bipartite permutation graphs are reconstructible (Discrete Math. Algorithms Appl.)",
+      "year": 2012,
+      "quote": "We give a proof that bipartite permutation graphs are reconstructible.",
+      "supports": "二分图中只有子类被证明。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GraphReconstructionConjecture.html",
+      "title": "MathWorld: Graph Reconstruction Conjecture",
+      "year": 2026,
+      "quote": "concerns a structured bipartite incidence-deletion graph deck and assumes that the graph is biconnected and has pairwise distinct vertex types",
+      "supports": "2026 年的「弱二分图重构定理」所加的条件，说明它不是原文的二分图问题。"
+    },
+    {
+      "url": "https://doi.org/10.7151/dmgt.1746",
+      "title": "Monikandan, Balakumar: A reduction of the graph reconstruction conjecture (Discuss. Math. Graph Theory 34)",
+      "year": 2014,
+      "quote": "Reconstruction Conjecture (RC) asserts that all graphs on at least three vertices are reconstructible. In this paper, we prove that interval-regular graphs and some new classes of graphs are reconstructible",
+      "supports": "新的可重构图类和化归。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2102.08679",
+      "title": "Groenland, Johnston, Kupavskii, Meeks, Scott, Tan: Reconstructing the degree sequence of a sparse graph from a partial deck (arXiv:2102.08679v2)",
+      "year": 2022,
+      "quote": "The Reconstruction Conjecture remains open, even for basic classes of graphs such as planar graphs and graphs of bounded maximum degree.",
+      "supports": "猜想开放，平面图和最大度有界的图也未定。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:5b6d514c-241f-4a77-8fa2-55fd069df278/files/dbg257f65g",
+      "title": "Tan（同上）",
+      "year": 2023,
+      "quote": "In particular, it is possible to reconstruct the degree sequence of planar graphs with a linear number of missing cards.",
+      "supports": "缺牌时仍能读出部分信息。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.13728",
+      "title": "Zinchenko: Two Types of Cards in Kelly-Ulam Conjecture (arXiv:2611.13728)",
+      "year": 2026,
+      "quote": "It was possible to prove that graphs with this property are uniquely reconstructed by their card deck.",
+      "supports": "只有两种牌的图可重构（预印本）。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki：Reconstruction conjecture；New digraph reconstruction conjecture",
+    "lit.py arxiv：graph reconstruction conjecture（按日期）；reconstruction conjecture bipartite；reconstructible vertex-deleted deck genus（0 条）；Ulam reconstruction conjecture proof（按日期）",
+    "lit.py search：Monikandan Balakumar reconstruction of bipartite graphs；graph reconstruction bipartite graphs with diameter（2009 年起；OpenAlex 限流，退到 Crossref）",
+    "tinyfish 6 次：2024–2026 年的证明或反例；二分图与各参数的现状（2 次）；2025 年 6 月以后的 AI 证明消息；2009 年起亏格、边色数、自同构群的重构；中文检索一次"
+  ],
+  "notes": "原文说「还没做到」的有三句，各立一条。参数一条把亏格、边色数、自同构群并在一起，因为原文是同一句话，而三者都没有查到结果；这一条没有找到近年来源直接写明「仍未知」，只是检索不到结论，所以整篇信心记 medium。若猜想成立，后两条都自动成立。\n二分图：Bérczi 的文献表列有「S. Monikandan and J. Balakumar. Reconstruction of bipartite graphs. Australasian J. Combin. 53 (2012)」，检索没有找到这篇，只找到同两位作者 2014 年的化归论文；Bérczi 只在文献表列出、未见正文引用它，Kiyomi 等 2012 年的已知图类清单里也没有二分图。\n组合数学电子期刊网站上有一份题为「An elementary proof of the reconstruction conjecture」的 PDF（ejc-sample.pdf），那是投稿模板的示例文字，不是真的证明。\nMathWorld 的条目是二手描述，Tsoukalas 等的原文没有读。追踪站 VibeMathed 有一条 2026 年 11 月的条目，说谷歌的 Cogentic 系统声称证明了边数不少于 1000n 时的「边重构猜想」；那是删边的另一个猜想，只当线索，没有写进进展。\n平面性可识别的成书前结果指 Biliński、Kwon、Yu（J. Combin. Theory Ser. B 97，2007 年），只见到题录。"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "math-235",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "有限元方法把区域切成小块、在每块上用多项式逼近方程的解。人们从 20 世纪 70 年代起猜测：用 p 次多项式时，网格点上的精度会特别高，达到 2p 阶。原文说矩形区域泊松方程只证到 p=3，并问 p=6 之类对不对；又问三角形网格、别的方程和三维是否也如此，以及「外推」办法在这些情形能否成功。矩形情形已由陈传淼、胡淑芳证明，对任意次数成立（2009 年 11 月投稿，2013 年刊出），后来的论文称这个猜想已经解决。其余几问没有查到完整答案，所以整篇记「部分解决」。",
+  "subproblems": [
+    {
+      "name": "矩形区域泊松方程的 2p 猜想",
+      "statement": "对矩形区域上的泊松方程（齐次 Dirichlet 边界）和矩形网格，解充分光滑时，任意次数 p 的双 p 次矩形有限元解在网格点上有 2p 阶精度（允许对数因子）。",
+      "posed": "对更大的 $p$, 仍是悬案, 所以称为 $2p$ 猜想. 有没有反例, 例如 $p = 6$ 对不对?",
+      "status": "solved",
+      "progress": "肯定解决。陈传淼、胡淑芳在 Mathematics of Computation 发表证明：对双 k 次矩形元，解属于 W^{2k,∞} 时，节点误差为 O(h^{2k})|ln h|，k 任意，因此 p=6 也对，没有反例。编辑部 2009 年 11 月 23 日收稿，在成书之后。曹外香、张智民、邹青松在 SIAM J. Numer. Anal. 2015 年的论文里写明该猜想已经解决。"
+    },
+    {
+      "name": "三角形网格上的 2p 阶精度",
+      "statement": "区域剖分为三角形网格时，p 次有限元解在网格点上是否也有 2p 阶精度。",
+      "posed": "当求解区域被剖分为三角形网格, 在网格点上也有 $2p$ 阶精度吗?",
+      "status": "undetermined",
+      "progress": "没有查到对任意 p 的证明或反例，也没有查到近年文献直接说它仍开放。"
+    },
+    {
+      "name": "四阶椭圆或一阶双曲方程的 2p 阶精度",
+      "statement": "把泊松方程换成四阶椭圆方程或一阶双曲方程，p 次有限元解在网格点上是否有 2p 阶精度。",
+      "posed": "当方程为四阶椭圆或一阶双曲呢? 当问题为三维呢? 目前无法回答",
+      "status": "undetermined",
+      "progress": "一阶双曲：曹外香、张智民、邹青松证明一维线性双曲方程的间断 Galerkin 方法在顺风点有 2k+1（或 2k+1/2）阶超收敛。这是另一种有限元方法，只有一维，不等于回答原问。胡宏伶、陈传淼 2015 年对双 k 次时空全间断有限元证明右 Radau 点比最优阶高一阶，也不是 2p 阶。四阶椭圆没有查到相应结果。"
+    },
+    {
+      "name": "三维情形的 2p 阶精度",
+      "statement": "三维问题的 p 次有限元解在网格点上是否有 2p 阶精度。",
+      "posed": "当方程为四阶椭圆或一阶双曲呢? 当问题为三维呢? 目前无法回答",
+      "status": "undetermined",
+      "progress": "没有查到三维对任意 p 的证明或反例。2025 年 Huang、Zhang 的预印本证明均匀四面体网格上二次元有超收敛，是具体次数、特殊网格的结果。"
+    },
+    {
+      "name": "四阶椭圆或一阶双曲方程的节点外推",
+      "statement": "方程为四阶椭圆或一阶双曲时，低次有限元解的外推能否在网格点上直接达到高阶精度，不需后处理。",
+      "posed": "当方程为四阶椭圆或一阶双曲, 有限元外推在网格点上也能成功吗?",
+      "status": "undetermined",
+      "progress": "检索没有找到对题的证明或反例。"
+    },
+    {
+      "name": "三维非均匀四面体网格上的外推",
+      "statement": "三维情况下，初始剖分为非均匀四面体网格时，有限元外推能否成功。",
+      "posed": "在三维情况下, 当初始剖分为非均匀四面体网格时, 有限元外推成功吗?",
+      "status": "undetermined",
+      "progress": "检索没有找到对题的证明或反例。"
+    },
+    {
+      "name": "非正规网格与高阶精度的结合",
+      "statement": "研究哪些有限元能在自适应的非正规网格上保持高阶精度，特别是初始剖分为非均匀三角形网格时的可能性。",
+      "posed": "特别要研究初始剖分为非均匀三角形网格时高阶精度的可能性.",
+      "status": "open_direction",
+      "progress": "原文只说需要研究，没有完成判据；没有专门统计这一方向的进展。"
+    }
+  ],
+  "frontier": "（1）矩形网格泊松方程的 2p 猜想已对任意次数证明（陈传淼、胡淑芳，2013 年刊出）；曹外香、张智民、邹青松 2015 年又证明有限体积方法也有同样的 2k 阶节点精度。（2）一阶双曲：一维线性方程的间断 Galerkin 方法在顺风点有 2k+1 或 2k+1/2 阶精度，双 k 次时空全间断有限元只证到右 Radau 点高一阶（2015 年），都不是原文所指的一般情形。（3）三维：2025 年的预印本得到均匀四面体网格上二次元的超收敛。（4）还缺：三角形网格、四阶椭圆方程和三维的任意次数 2p 阶结果，以及四阶、双曲和三维非均匀四面体网格上外推的证明或反例；这些都没有查到定论。",
+  "evidence": [
+    {
+      "url": "https://doi.org/10.1090/s0025-5718-2012-02653-6",
+      "title": "Chen, Hu: The highest order superconvergence for bi-k degree rectangular elements at nodes: a proof of 2k-conjecture (Math. Comp. 82, 2013, 1337–1355；摘要记录)",
+      "year": 2012,
+      "quote": "based on Element Orthogonality Analysis (EOA), correction techniques and tensor product",
+      "supports": "对任意 k 证明双 k 次矩形元在节点有 O(h^{2k})|ln h| 的误差，并给出方法。"
+    },
+    {
+      "url": "https://web.archive.org/web/2020/https://www.ams.org/journals/mcom/2013-82-283/S0025-5718-2012-02653-6/",
+      "title": "Chen, Hu（同上，AMS 期刊文章页存档）",
+      "year": 2012,
+      "quote": "Received by editor(s): November 23, 2009",
+      "supports": "收稿在成书（2009 年 5 月）之后。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1401.0372",
+      "title": "Cao, Zhang, Zou: Is 2k-conjecture valid for finite volume methods? (arXiv:1401.0372v1；SIAM J. Numer. Anal. 2015)",
+      "year": 2014,
+      "quote": "This conjecture was settled (see [12]) recently after almost 40 years.",
+      "supports": "作者以外的评审论文写明猜想已解决，文献 [12] 即 Chen–Hu；上文所指正是矩形网格泊松方程的双 k 次有限元。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1401.0372",
+      "title": "Cao, Zhang, Zou（同上，摘要）",
+      "year": 2014,
+      "quote": "at each vertex of the underlying rectangular mesh, the bi-k degree finite volume solution approximates the exact solution with an order O(h2k )",
+      "supports": "推广到有限体积方法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1311.6938",
+      "title": "Cao, Zhang, Zou: Superconvergence of discontinuous Galerkin methods for linear hyperbolic equations (arXiv:1311.6938；SIAM J. Numer. Anal. 2014)",
+      "year": 2013,
+      "quote": "we study superconvergence properties of the discontinuous Galerkin (DG) method for one-dimensional linear hyperbolic equation when upwind fluxes are used.",
+      "supports": "一阶双曲方程的相关进展，限一维和间断 Galerkin 方法。"
+    },
+    {
+      "url": "https://doi.org/10.4208/aamm.2014.m615",
+      "title": "Hu, Chen: Superconvergence of bi-k degree time-space fully discontinuous finite element for first-order hyperbolic equations (Adv. Appl. Math. Mech. 7(3), 2015)",
+      "year": 2015,
+      "quote": "prove a superconvergence result at right Radau points, which is one order higher than the optimal convergence rate.",
+      "supports": "一阶双曲方程上同一作者的结果只高一阶，且是间断有限元。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.12407",
+      "title": "Huang, Zhang: Superconvergent quadriatic finite element on uniform tetrahedral meshes (arXiv:2506.12407)",
+      "year": 2025,
+      "quote": "of the $P_2$ Lagrange finite element on uniform tetrahedral meshes.",
+      "supports": "三维情形的近年进展，限二次元和均匀四面体网格。"
+    }
+  ],
+  "searches": [
+    "lit.py search（OpenAlex 限流，退到 Crossref）：2k-conjecture 证明论文题名；biharmonic 节点外推；四面体网格外推；三角形高次元节点超收敛（2015 年起）；基线：Superconvergence in high-order Galerkin finite element methods（原文文献 [7]，只有题录）；中文：陈传淼 矩形元 最高阶超收敛 2k 猜想（最新 2008 年，没有任意次数的证明）",
+    "lit.py arxiv：2k superconvergence nodes finite element（按日期，最新到 2026 年 1 月）；2k-conjecture finite volume；extrapolation finite element（按日期，最新到 2026 年 12 月）；双曲、双调和、三角形网格三条各返回 0 条；另有三条被限流（429）",
+    "lit.py wiki：Superconvergence（条目很短，没有谈此猜想）；中文 超收敛（没有对应条目）",
+    "tinyfish 6 次：2k 猜想证明论文；三角形网格节点超收敛（2009 年起）；三维和四阶（2012 年起，0 条）；2k 猜想被引用情况（2012 年起）；外推（2009 年起）；三角形、三维、双调和现状（2018 年起）",
+    "lit.py fetch：arXiv 1401.0372、1311.6938、2506.12407；AMS 文章页存档；JCM 2026 年一篇的文章页；sciengine 上 Zhang–Zou 综述；AAMM 2015 年 Hu–Chen；JCM 2014 年 Li–Guan–Mao（各向异性矩形网格的一般收敛与超收敛，摘要没提节点 2p 阶）"
+  ],
+  "notes": "整篇的部分解决只靠第一条撑着：它是原文第 1 节标题里的猜想本身，原文明说对更大的 p「仍是悬案」，不是里程碑或背景。\n记 solved 的依据：已在评审期刊发表；另一组作者的评审论文把它当既成结果写明「settled」（读的是 arXiv 版）。Chen–Hu 只读到摘要，全文没读到（AMS 现行网页和 ResearchGate 都拦截）。证明带对数因子 |ln h|，解须属于 W^{2k,∞}，通行说法仍称证明了 2k 猜想。最容易被反对的一点就是这个对数因子和光滑性条件。\n成书前基线：原文自己说 2007、2008 年已有人向 p=4 推进；该证明 2009 年 11 月 23 日收稿，没有查到 2009 年 5 月以前的任意次数证明。另用中文题名和原文文献 [7] 的题名各查一次，见到 2008 年以前的陈传淼、朱起定等人的矩形元、三角形元超收敛论文，题名都不是任意次数的 2p 阶证明，但只见题录，没有摘要；文献 [10]（朱起定 2008 年专著）没有读到。所以「成书后才证明」主要靠收稿日期和原文自己的说法。\n第二到第六条记 undetermined 而不是 unsolved：只是检索不到，没有找到近年文献直接说这些问题仍开放；arXiv 和 OpenAlex 当天限流，检索不完整。若按「没有查到解决就算开放」判，这几条是 unsolved，整篇仍是 partially_solved。\n原文把四阶、双曲、三维连着问，用同一句「目前无法回答」，这里拆成方程类型和维数两条。第 2 节里「有限元外推几乎点点不成功」的反例是成书前的结果，不列。\n中文检索只用了 lit.py（tinyfish 六次已用完）。\n读不到、因此没有用上的：Springer 上 Hu 等 2021 年（Calcolo）和 He–Zhang–Zou 2017 年（Numer. Math.）两篇、陈传淼 1999 年三角形元论文，都是 503。\n证据里 AMS 存档页的网址是把检索结果给出的文章地址改成 /journals/mcom/ 路径后得到的，不是页面上直接给的链接；页面能打开，题名、作者、DOI 都对得上。检索给出的原地址套存档后只有募捐横幅。"
+}

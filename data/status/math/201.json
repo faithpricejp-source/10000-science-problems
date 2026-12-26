@@ -1,0 +1,96 @@
+{
+  "id": "math-201",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "claimed",
+  "confidence": "medium",
+  "summary": "一个图里如果没有「割边」（删掉就让图断开的边），能不能总找到一组圈，使每条边恰好被走两次？双圈覆盖猜想说能。2026 年 7 月 10 日 OpenAI 公布了一份很短的完整证明，说明证明由其模型 GPT-5.6 生成，并附上 Lean 形式化。随后 Geelen、Oum 等图论学者各自重写了完整证明，Carmesin 公开写明「证明是对的」并另做了一份形式化。因为还没有查到评审期刊发表，也没有查到评审论文把它当定理引用，按规程记为「声称已解决」。",
+  "posed": "于是  $k = 1$ , 即圈的二次覆盖问题已成为遗留的最后一个“硬核桃”.",
+  "solution": {
+    "result": "声称肯定解决：每个有限的无割边图都有双圈覆盖，而且只用 8 个偶子图（各点度数为偶数的边集，可拆成圈）就够。",
+    "authors": "OpenAI（稿件署机构名，写明证明出自 GPT-5.6 Sol Ultra）；Jim Geelen、Sang-il Oum 分别以本人名义写出完整证明",
+    "year": 2026,
+    "method": "先化到每点恰有三条边的图。由 Jaeger 与 Kilpatrick 的定理，给每条边标一个 F₂³ 中的非零向量，使每点处三个向量之和为零。再设法把每条边的向量换成 F₂³ 中的一对元素，使每个元素在每点处出现零次或两次；这归结为 F₂ 上的一个线性方程组，用对偶论证说明它总有解。每个元素对应的边集就是一个偶子图，合起来每条边恰好用两次。"
+  },
+  "frontier": "已有的确认：Geelen（2026 年 7 月 16 日）和 Oum（7 月 17 日，8 月 1 日第三版）各写出完整证明的预印本；Carmesin 7 月 21 日在 Matroid Union 上写明证明正确，并列出几份互相独立的 Lean 形式化（他与 Bajpai、Okur 一份，OpenAI 一份，Guo 做了核心论证）；9 月以后的几篇预印本已在提到它，其中 Zerafa 只说「最近宣布」。还缺：评审期刊发表，或评审论文、领域学者的综述与问题列表把它当作已成立的定理。出现其中一样就应改成 solved。仍然开放的更强命题（原文提到强嵌入猜想，没有提 5-双圈覆盖）：强嵌入猜想对一般图仍开放，三正则图的情形随本定理成立；5-双圈覆盖猜想仍开放。",
+  "evidence": [
+    {
+      "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+      "title": "OpenAI: A proof of the cycle double cover conjecture（公司公布的稿件，2026 年 7 月 10 日，未经评审）",
+      "year": 2026,
+      "quote": "Theorem 1.1. Every finite bridgeless undirected graph has a cycle double cover.",
+      "supports": "主定理与原文猜想一致。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.15399",
+      "title": "Geelen: OpenAI's proof of the Cycle Double Cover Theorem (arXiv:2607.15399)",
+      "year": 2026,
+      "quote": "Theorem 1.1 (Cycle Double Cover Theorem). Every bridgeless graph",
+      "supports": "具名图论学者写出完整证明，称之为定理。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.16356",
+      "title": "Oum: A proof of the cycle double cover conjecture by OpenAI: An exposition (arXiv:2607.16356v3)",
+      "year": 2026,
+      "quote": "Theorem 1. Every bridgeless graph has a cycle double cover.",
+      "supports": "另一位图论学者独立写出完整证明并加以改动。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.16356",
+      "title": "Oum（同上）",
+      "year": 2026,
+      "quote": "Conjecture 2 remains open for general graphs and Theorem 1 proves Con-",
+      "supports": "强嵌入猜想对一般图仍开放，三正则图的情形由本定理得出。"
+    },
+    {
+      "url": "https://matroidunion.org/?p=6255",
+      "title": "Carmesin: The cycle double cover theorem（The Matroid Union，2026 年 7 月 21 日）",
+      "year": 2026,
+      "quote": "First, to answer the most immediate question: yes, the proof is correct.",
+      "supports": "领域学者的公开确认（博客）。"
+    },
+    {
+      "url": "https://matroidunion.org/?p=6255",
+      "title": "Carmesin（同上）",
+      "year": 2026,
+      "quote": "Finally, the proof has already been formalised independently several times in Lean 4.",
+      "supports": "有公布方以外的独立形式化。"
+    },
+    {
+      "url": "https://github.com/openai/cdc-lean/blob/main/CDCLean/Main.lean",
+      "title": "openai/cdc-lean：CDCLean/Main.lean（主定理）",
+      "year": 2026,
+      "quote": "theorem cycleDoubleCover_of_bridgeless",
+      "supports": "形式化主定理：有限、无割边、无自环的重图都有双圈覆盖，除此没有别的前提。"
+    },
+    {
+      "url": "https://github.com/openai/cdc-lean/blob/main/VERIFICATION.md",
+      "title": "openai/cdc-lean：VERIFICATION.md（公布方的检查记录，2026 年 7 月 9 日）",
+      "year": 2026,
+      "quote": "In particular, there is no project-specific axiom and no native-decision axiom.",
+      "supports": "没有 sorry 和自定义公理（公布方自己的记录）。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.28118",
+      "title": "Zerafa: A tris of perfect matchings in bridgeless claw-free cubic graphs (arXiv:2609.28118)",
+      "year": 2026,
+      "quote": "A proof of the cycle double cover conjecture was recently announced, yielding an $8$-cycle double cover for every bridgeless graph. The stronger $5$-cycle double cover conjecture, which is still open,",
+      "supports": "2026 年 9 月同行的说法；更强的 5-双圈覆盖猜想仍开放。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.10618",
+      "title": "Zhang: Some Early Results by Tutte Regarding the Cycle Double Cover Conjecture in 1948 (arXiv:2609.10618)",
+      "year": 2026,
+      "quote": "has long stood as one of the central and most challenging open problems in graph theory.",
+      "supports": "原文作者张存铨 2026 年 9 月的短文，只说 OpenAI「宣布」了证明，没有评价对错。"
+    }
+  ],
+  "searches": [
+    "tinyfish 6 次：2026 年的证明；2024 年以后「已证 / 仍开放」；Lean 形式化；引用该定理的期刊论文（没有查到）；2026 年 8 月以后的综述与问题列表（没有查到评审来源）；2009 年以前的证明（查基线）",
+    "lit.py arxiv（按日期，25 条）：cycle double cover conjecture；cycle double cover theorem OpenAI；--id 1202.0569",
+    "lit.py wiki：Cycle double cover",
+    "lit.py fetch：OpenAI 稿件；arXiv 2607.15399、2607.16356、2609.10618；Matroid Union；MathOverflow 问题 513149；Carmesin 主页；openai/cdc-lean 的 README、VERIFICATION、Main、GeneralGraph、CycleDecomposition",
+    "lit.py wiki 中文维基「圈双覆盖猜想」：无对应条目"
+  ],
+  "notes": "原文说「还没做到」的就是 k=1（每条边恰好覆盖两次）这一件，即猜想本身，不拆子问题。原文提到的强嵌入猜想只作背景（该猜想推出双圈覆盖），原文没有说它尚未证明，不单列。原文列的已知图族和「最小反例」的性质都是成书前的结果。\n不记 solved 的理由：没有评审期刊论文；讲解预印本、博客、Lean 形式化按规程都不算「同行公认」。最容易被反对的一点：多位知名图论学者已逐行写过证明、又有互相独立的形式化，实际可信度很高，把它看作已解决也说得通。\n形式化自查：Main.lean 的主定理陈述已读；图定义为有限、无自环、允许重边的图，「无割边」定义为没有只含一条边的割，圈定义为极小的非空偶边集，都与通行定义一致。自环本身就是圈，取两次即可，去掉自环不影响结论（核查者自己的推断，未经人核对）。核查者没有自己编译，也没有读到 Carmesin 等人那一份的代码。\n基线：没有查到 2009 年 5 月以前的证明。2012 年 Souza 的预印本 arXiv:1202.0569 也声称给出构造性证明，只见到摘要，没有查到任何人确认，同行此后仍称猜想开放，本条的判定不依赖它。\n利益关系：核查者是 Claude；证明来自 OpenAI，一手来源是公司公布的稿件和仓库，不是评审论文。\nclaimed 的依据不只是公布方自己的机器检查：Geelen 与 Oum 7 月已以本人名义写出并公开完整证明（门槛 (c)），Carmesin 等人另有独立的形式化，所以 confidence 记 medium 而不是 low。"
+}

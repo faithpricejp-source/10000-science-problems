@@ -1,0 +1,125 @@
+{
+  "id": "math-205",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "high",
+  "summary": "给一张图的每条边定一个方向、标一个小于 k 的正整数，使每个点流进流出的总量相等，这叫 k-流。塔特（Tutte）猜想：没有“割边”的图都有 5-流；不含彼得森图结构的还有 4-流；要删至少 4 条边才能断开的图有 3-流。这三个猜想到 2026 年底都仍未解决。但原文说「人们甚至无法证明」的弱 3-流猜想，即是否存在一个常数 t 使连通程度达到 t 的图都有 3-流，已由 Thomassen 在 2012 年证明（t=8），次年改进到 t=6。所以整篇记为「部分解决」。",
+  "subproblems": [
+    {
+      "name": "5-流猜想",
+      "statement": "每个无割边的图都有 5-流。",
+      "posed": "5-流猜想(5-flow conjecture) 每个无割边的图都有 5-流.",
+      "status": "unsolved",
+      "progress": "对一般图最好的结果仍是原文已提到的 Seymour 6-流定理（1981 年）。2025 年 12 月的预印本把它称作三个流猜想里最重要的一个，仍作猜想陈述；2026 年 10 月底的预印本写明 Tutte 的三个流猜想都还未解决。"
+    },
+    {
+      "name": "4-流猜想",
+      "statement": "无割边的图若不能经删点、删边、收缩边得到 Peterson（Petersen）图，则有 4-流。",
+      "posed": "4-流猜想(4-flow conjecture) 设  $G$  为无割边图. 如果通过任意多次的删点、删边、收缩边均无法从  $G$  得到 Peterson 图, 则  $G$  有 4-流.",
+      "status": "unsolved",
+      "progress": "一般情形未决。每个点恰连三条边（三次图）的情形，1997–2016 年间的几篇论文合起来被广泛认为已经证明，但有一部分没有正式发表，而且主要工作在成书前。2025 年 Inoue 等证明了能画在环面上的图的加强版本；2026 年 7 月的预印本证明了排除 Petersen 图任一真子式的情形。"
+    },
+    {
+      "name": "3-流猜想",
+      "statement": "每个 4-边连通图有 3-流。",
+      "posed": "这便是著名的3-流猜想(3-flow conjecture): 每个4-边连通图有3-流. 该猜想至今尚无实质性的进展.",
+      "status": "unsolved",
+      "progress": "边连通度的要求从「没有任何常数」降到 6（Lovász、Thomassen、Wu、Zhang，2013 年），离 4 还差两步；Kochol 在成书前已证明只需处理 5-边连通图。2026 年 9 月 Li 和 Li 证明了没有 6 到 40 条边的割的情形；12 月仍有论文把它当未决猜想。"
+    },
+    {
+      "name": "弱 3-流猜想",
+      "statement": "存在常数 t，使每个 t-边连通图都有 3-流（Jaeger 1988 年提出）。",
+      "posed": "人们甚至无法证明是否存在一个常数  $t$  使得每个  $t$ -边连通图有3-流.",
+      "status": "solved",
+      "progress": "肯定解决。Thomassen 2012 年证明 t=8 就够；Lovász、Thomassen、Wu、Zhang 2013 年改进到 t=6。"
+    }
+  ],
+  "frontier": "（1）弱 3-流猜想已成定理：t=8（2012 年），t=6（2013 年）。（2）3-流猜想本身只剩 5-边连通图这一档。2026 年的进展：禁止某些大小的边割的图（9 月），以及把 t=6 推广到带符号的图（12 月）。（3）4-流猜想：环面图的加强版（2025 年），排除 Petersen 图真子式的图（2026 年 7 月预印本）；三次图情形被广泛接受，但未完全发表。（4）5-流猜想：没有查到比 6-流定理更强的一般结果。",
+  "evidence": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0095895611000955",
+      "title": "Thomassen: The weak 3-flow conjecture and the weak circular flow conjecture (J. Combin. Theory Ser. B 102, 521–529)",
+      "year": 2012,
+      "quote": "For k=3 the edge-connectivity 8 suffices. This implies the weak 3-flow conjecture proposed in 1988 by Jaeger",
+      "supports": "弱 3-流猜想的证明（t=8）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.42099",
+      "title": "Ahanjideh, Kovács: On nowhere-zero 3-flows in Cayley graphs on groups of order p²n (arXiv:2610.42099)",
+      "year": 2026,
+      "quote": "He proposed three conjectures on integer flows in graphs, all of which are still open.",
+      "supports": "2026 年 10 月底三个流猜想都未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.08377",
+      "title": "Li, Li: Nowhere-zero 3-flows in graphs with forbidden edge-cuts (arXiv:2609.08377)",
+      "year": 2026,
+      "quote": "proved that k = 8 suffices in the weak conjecture",
+      "supports": "作者以外的人把 Thomassen 的定理当既成结果引用，指明是 Jaeger 的弱 3-流猜想。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.18923",
+      "title": "DeVos, Nurse, Šámal (arXiv:2512.18923)",
+      "year": 2025,
+      "quote": "It was proved to hold for 6-edge-connected graphs (2013) by",
+      "supports": "t=6 的改进（Lovász、Thomassen、Wu、Zhang，2013 年）被当既成定理引用。"
+    },
+    {
+      "url": "https://arxiv.org/html/2210.12103",
+      "title": "Almost all 9-regular graphs have a modulo-5 orientation (arXiv:2210.12103)",
+      "year": 2022,
+      "quote": "For a significant period of time it was not known whether or not there exists a fixed constant",
+      "supports": "说明弱 3-流猜想长期未知，后由 Thomassen 证明。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2512.18923",
+      "title": "DeVos, Nurse, Šámal: Nowhere-zero 8-flows in 3-edge-connected signed graphs (arXiv:2512.18923)",
+      "year": 2025,
+      "quote": "It was shown (1997-2016), and widely accepted, although not completely published, that the 4-flow conjecture holds for cubic graphs",
+      "supports": "4-流猜想只在三次图上被认为成立，且未完全发表。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.08377",
+      "title": "Li, Li: Nowhere-zero 3-flows in graphs with forbidden edge-cuts (arXiv:2609.08377)",
+      "year": 2026,
+      "quote": "when edge-cuts of size $5$ are permitted, Tutte's $3$-flow conjecture holds for graphs with no edge-cut of any size from $6$ to $k$, where $k$ is an absolute constant. In fact, $k=40$ suffices",
+      "supports": "3-流猜想 2026 年的部分进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.07002",
+      "title": "Inoue, Kawarabayashi, Miyashita, Mohar, Sonobe: Three-edge-coloring (Tait coloring) cubic graphs on the torus (arXiv:2505.07002)",
+      "year": 2025,
+      "quote": "We show that a 2-edge connected graph embedded in the torus admits a nowhere-zero 4-flow unless it is Petersen-like",
+      "supports": "4-流猜想在环面图上的加强版。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.22267",
+      "title": "Pintér: Nowhere-zero 4-flows in graphs excluding a proper minor of the Petersen graph (arXiv:2607.22267)",
+      "year": 2026,
+      "quote": "for every proper minor $R$ of $P$, every finite bridgeless $R$-minor-free graph admits a nowhere-zero $4$-flow.",
+      "supports": "4-流猜想的部分进展。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38388",
+      "title": "Lu, Tian, Wu: Nowhere-zero 3-flows in 6-edge-connected signed graphs (arXiv:2612.38388)",
+      "year": 2026,
+      "quote": "we lower this bound from $8$ to $6$ by proving that every $6$-edge-connected flow-admissible signed graph admits a nowhere-zero $3$-flow.",
+      "supports": "带符号图上的推广（12 月 23 日的预印本，里程碑）。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.08377",
+      "title": "Li, Li（同上）",
+      "year": 2026,
+      "quote": "is equivalent to its restriction to 5-edge-connected graphs.",
+      "supports": "3-流猜想只需处理 5-边连通图（Kochol 的定理，2001 年）。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：nowhere-zero 5-flow conjecture；3-flow conjecture；Tutte 4-flow conjecture；doublecross cubic graphs；3-edge-colouring apex cubic graphs（0 条）；nowhere-zero 4-flow torus cubic graphs",
+    "lit.py search：Thomassen weak 3-flow conjecture（OpenAlex 限流，退到 Crossref）；lit.py wiki：Nowhere-zero flow",
+    "lit.py show：openai/math 目录、README、history，圈双重覆盖条目（查有没有流猜想的新稿件，没有看到）",
+    "tinyfish 5 次：2025 年 6 月以来 5-流、3-流猜想的证明消息；2024 年起的流猜想论文；三次图 4-流情形的发表情况；Thomassen 2012 年论文；中文检索一次"
+  ],
+  "notes": "整篇的部分解决只靠弱 3-流猜想一条撑着：它是原文单独命名（「弱3-流猜想」）并明说「人们甚至无法证明」的命题，不是里程碑。基线：Thomassen 的论文 2012 年 3 月刊出（DOI 编号带 2011.09），在成书之后；成书前只有边连通度随顶点数对数增长的结果（Alon–Linial–Meshulam 1991 年，Lai–Zhang 1992 年，见 arXiv:2210.12103 引言）。引用它的两篇读的是 arXiv 版。\n4-流猜想的三次图情形在文献里有自己的名字（Tutte 三边着色猜想），原文没有点名。没有据此把 4-流一条记 partially_solved：归约和尖顶图情形的证明在成书前就已宣布，尖顶图部分至今未见正式发表，成书后完成的只是双交叉图情形（2016 年）。另一种读法是记 partially_solved，整篇状态不变。\n「弱 3-流猜想与有限域上的堆垒基的存在性有关」是背景说明，不单列。\n相邻的圈双重覆盖猜想 2026 年 7 月由 OpenAI 宣布证明，来源是公司公告和稿件，本篇没有核对；它不是原文的问题，也推不出上面三个猜想（核查者自己的推断，未经人核对）。\n\n5-流和 4-流两条的 posed 抄的是原文印出的猜想本身，原文没有另写「尚未证明」。"
+}

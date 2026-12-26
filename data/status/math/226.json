@@ -1,0 +1,70 @@
+{
+  "id": "math-226",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "非负矩阵分解是把一张全是非负数的大表，近似写成两张小得多的非负表的乘积，常用来从图像、文本里提取「组成部分」。原文说现有算法都是一步步局部改进，没有一种能保证找到误差最小的那个解。成书后理论上弄清了不少：如果要求分解严丝合缝、而且小表的宽度固定，已有多项式时间算法；数据满足「可分离」条件时也有。但对一般数据求误差最小的近似，通用算法仍只保证停在驻点；2026 年 10 月的一份预印本证明，宽度只取 2 时求最优解就已是强 NP 难。所以一般情形很可能不存在既高效又保证最优的算法。原文没有说清要做到什么程度才算解决，这里按研究方向记。",
+  "frontier": "精确分解（原文问题 (1)）：Arora 等人 2011 年 11 月（STOC 2012）给出内维数 k 固定时的多项式时间算法，Moitra 2012 年把运行时间改进到 (mn)^{O(k²)}；他们同时证明，若能做到 (mn)^{o(k)}，3-SAT 就有亚指数算法，所以改进余地不大。近似分解（原文问题 (2)）：k 固定时已有带误差保证的多项式时间算法，前提是存在足够准确的非负分解，但它不保证取到最小误差。可分离的矩阵：对 m、n、k 都是多项式时间，且能容忍一定噪声。负面结果：k 作为输入时精确分解是 NP 难（Vavasis，成书前预印本）；Vandaele 的预印本（2026 年 10 月）证明 k=2 时求 Frobenius 范数下的最优近似就是强 NP 难，而 k=1 可由截断奇异值分解得到。该文写明，常用的乘性更新和交替最小二乘类算法至多保证收敛到驻点。",
+  "searches": [
+    "lit.py wiki: Non-negative matrix factorization",
+    "lit.py arxiv: Computing a nonnegative matrix factorization provably / nonnegative matrix factorization polynomial time algorithm / … global optimality / exact nonnegative matrix factorization algorithm / nonnegative rank existential theory reals；另按日期排序查 nonnegative matrix factorization global；nonnegative rank universality Shitov",
+    "lit.py arxiv --id: 1111.0952、0708.4149、1205.0044",
+    "tinyfish（论文，2024 起）: nonnegative matrix factorization certified global optimum algorithm branch and bound exact NMF 2024 2025 2026",
+    "tinyfish（论文，2014 起）: survey nonnegative matrix factorization complexity open problem fixed rank Frobenius norm approximation polynomial time optimal solution Gillis",
+    "tinyfish（论文，2010 起）: global optimization nonnegative matrix factorization Frobenius norm fixed rank PTAS / polynomial time / global minimum",
+    "tinyfish（中文）: 非负矩阵分解 全局最优 算法 NP难 多项式时间 可分离 综述"
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2610.21874",
+      "title": "Vandaele, Strong NP-Hardness of Rank-2 Nonnegative Matrix Factorization（v1 全文，2026-10-15）",
+      "year": 2026,
+      "quote": "are local methods: at best, they guarantee convergence to stationary points",
+      "supports": "现状：标准算法仍不保证全局最优"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.21874",
+      "title": "Vandaele, Strong NP-Hardness of Rank-2 Nonnegative Matrix Factorization（摘要）",
+      "year": 2026,
+      "quote": "We prove that computing a best rank-$2$ NMF in the Frobenius norm is strongly NP-hard.",
+      "supports": "原文问题 (2) 在 k=2 时就难"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.04875",
+      "title": "Gillis, Saha, Sicilia, Vandaele, On the Complexity of Entrywise Power Matrix Factorization（全文）",
+      "year": 2026,
+      "quote": "but can be solved in polynomial time in the exact case",
+      "supports": "作者以外的学者把「k 固定时精确分解可在多项式时间内做」当既成事实"
+    },
+    {
+      "url": "https://arxiv.org/abs/1111.0952",
+      "title": "Arora, Ge, Kannan, Moitra, Computing a Nonnegative Matrix Factorization -- Provably（STOC 2012）",
+      "year": 2011,
+      "quote": "We give a polynomial-time algorithm for exact and approximate NMF for every constant $r$.",
+      "supports": "k 固定时精确分解和带保证的近似分解"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.0044",
+      "title": "Moitra, A Singly-Exponential Time Algorithm for Computing Nonnegative Rank",
+      "year": 2012,
+      "quote": "This is the first exact algorithm that runs in time singly-exponential in $r$.",
+      "supports": "运行时间的改进"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1401.5226",
+      "title": "Gillis, The Why and How of Nonnegative Matrix Factorization（综述）",
+      "year": 2014,
+      "quote": "near-separable NMF, that can be solved efficiently (that is, in polynomial time), even in the presence of noise",
+      "supports": "可分离情形的多项式时间算法"
+    },
+    {
+      "url": "https://arxiv.org/abs/0708.4149",
+      "title": "Vavasis, On the complexity of nonnegative matrix factorization（原文文献 [5]）",
+      "year": 2007,
+      "quote": "(2) that it is NP-hard; and (3) that a polynomial-time local search heuristic exists.",
+      "supports": "成书前基线"
+    }
+  ],
+  "notes": "原文只有一句说还没做到：「目前存在的算法都是基于局部改进或贪婪算法……这其中没有一种算法能够保证解的最优化性」，接在问题 (2)（近似分解）后面；全文末句只说理论研究和算法发展「将会继续活跃」。\n为什么记 open_direction：这句话定不出哪一天算做完。不限运行时间，保证最优的算法在理论上成书前就有；要求多项式时间，则在 P≠NP 之下一般情形做不到，而原文自己已引用 NP 难的结果。\n另外两种读法：把那句话读成「求有保证的高效算法」这个具体问题，整篇记 unsolved；再把问题 (1) 在 k 固定时的多项式时间算法（STOC 2012，后来的论文当既成事实引用）当作部分解决，整篇记 partially_solved。后一种没有采用，因为原文没有点名「k 固定」，而且原文说没做到的是近似问题的最优性。可分离情形属于「只对某一类对象成立」，只写进 frontier。\n成书时的基线：若不计运行时间，保证最优的算法在理论上早就有，Arora 等人写明在他们之前 k 固定时已知的只有指数时间算法和没有正确性保证的局部搜索；所以原文的话应理解为「没有实际可用的、保证最优的算法」。这一理解是核查者的推断。\nVandaele 的稿件是两个多月前的预印本，未经评审；它提到 2026 年 9 月另有一份 AI 生成的同类证明，未经人审，没有采用。即使不算这份稿件，判档不变。\n若认为强 NP 难就等于对「能否有高效的最优算法」作了否定回答，则要以 P≠NP 为前提，属条件结果，也不能记已解决。"
+}

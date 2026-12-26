@@ -1,0 +1,114 @@
+{
+  "id": "math-220",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "给定一个平面上的多项式微分方程（向量场），它的有些解曲线恰好是代数曲线，叫不变代数曲线。原文问：能不能写出一个算法，对每个给定的向量场算出这些曲线次数的上界？知道了上界，就能用机械计算判断方程有没有「好写」的解。只凭向量场的次数给不出上界，这在成书前就清楚；「算法版」成书后仍没有完成。2025 年的期刊论文仍说代数可积性的判定问题没有解决。2026 年 12 月 19 日有一份预印本声称能判定有理首次积分是否存在，但只贴出一周、没有评审；它自己也写明，没有有理首次积分时，它不给出剩下那有限条不变曲线的次数上界，所以即使它正确，原文的问题也没有答完。",
+  "subproblems": [
+    {
+      "name": "求所有不变代数曲线次数上界的算法",
+      "statement": "给出一个算法：输入互素的 P,Q∈C[x,y]（向量场 X=P∂/∂x+Q∂/∂y），输出一个数，使 X 的每条（不可约）不变代数曲线的次数都不超过它。",
+      "posed": "虽然我们无法知道不变代数曲线的次数的上界, 但是由 Darboux 定理只要我们能够找到足够多的不变代数曲线那么我们就能够求出有理首次积分.",
+      "status": "unsolved",
+      "progress": "没有查到对一切平面向量场都适用的算法。已有的结果都带限制：约化奇点时只出现一个 dicritical 例外除子的情形（Galindo–Monserrat，2011 年预印本）；一般型、且由非等平凡纤维化给出的叶状结构，次数由叶状结构次数和曲线亏格控制（Pereira–Svaldi 2019，Vassiliadis 2025）；有 Liouvillian 首次积分而没有有理首次积分的叶状结构，一定有次数受控的不变代数曲线（摘要只保证有这样的曲线，没有说所有不变曲线都受控；Cousin–Lins Neto–Pereira 2016）。2026 年 12 月的预印本若成立，只覆盖有有理首次积分的一半：它写明没有曲线束时不给孤立不变曲线的界。"
+    },
+    {
+      "name": "判定给定的平面向量场有没有有理首次积分",
+      "statement": "给出一个算法，判断给定的平面多项式向量场是否存在非常数的有理函数 f(x,y)，在每条积分曲线上取常值。",
+      "posed": "因而也有人将判断给定的平面向量场是否存在有理首次积分问题称为 Poincaré 问题.",
+      "status": "unsolved",
+      "progress": "没有经过确认的判定算法。预先给定次数上界时有高效算法（Chèze 2011；Bostan 等 2013 年预印本）；预先给定曲线亏格时，Galindo 等 2025 年的期刊论文能判定多项式首次积分，有理首次积分除一种情形外也能判定，同一篇文章仍说一般问题没有解决。2026 年 12 月 19 日Bo Huang、Kefeng Liu、Liangdi Zhang 的预印本声称对系数为代数数的向量场给出完整的判定算法，只贴出 7 天，未经评审，按规程写进进展，不改档。"
+    }
+  ],
+  "frontier": "（1）给定次数上界 N 时，有理首次积分和 Darboux 多项式（即不变曲线的方程）可以用线性代数高效算出，并有 Maple 实现；2017 年推广到 Darboux 型、Liouvillian 和 Riccati 型首次积分。困难仍是上界从哪里来。（2）给定亏格：Pereira 与 Svaldi 描述了 d 次叶状结构中，有纤维亏格不超过 g 的有理首次积分的那些；Vassiliadis 2025 年预印本给出对 g 线性的界；Galindo 等 2025 年给出给定亏格时的判定算法。（3）只有一个 dicritical 除子的叶状结构，次数上界和判定都已做成。（4）2026 年 12 月 19 日的预印本 arXiv:2612.32200 声称：对系数为代数数的平面叶状结构，可以判定有没有有理首次积分，有就算出来。它若得到评审和独立确认，第二条子问题应改成「已解决」；第一条仍缺「没有有理首次积分时，那有限条不变曲线的次数上界」。",
+  "evidence": [
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0022039625004930",
+      "title": "Galindo 等: Algebraic integrability with bounded genus (J. Differential Equations 440, 113466)",
+      "year": 2025,
+      "quote": "Nowadays the algebraic integrability problem for complex planar polynomial vector fields remains unsolved.",
+      "supports": "2025 年期刊论文：判定平面多项式向量场代数可积性（有没有有理首次积分）的问题仍未解决。"
+    },
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0022039625004930",
+      "title": "Galindo 等: Algebraic integrability with bounded genus (J. Differential Equations 440, 113466)",
+      "year": 2025,
+      "quote": "However, an upper bound is known when the reduction of the singularities of the foliation on the complex projective plane has only one dicritical exceptional divisor",
+      "supports": "已知上界的一类：只有一个 dicritical 例外除子。"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.32200v1",
+      "title": "Huang, Liu, Zhang: The Poincaré problem for rational first integrals (arXiv:2612.32200v1, 2026-12-19)",
+      "year": 2026,
+      "quote": "gives no bound for isolated invariant curves in the absence of a pencil.",
+      "supports": "最新预印本自述的范围：没有有理首次积分（没有曲线束）时，不给出不变曲线的次数上界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32200",
+      "title": "Huang, Liu, Zhang: The Poincaré problem for rational first integrals (arXiv:2612.32200v1, 2026-12-19)",
+      "year": 2026,
+      "quote": "We give an algorithm to decide whether a plane foliation defined over the algebraic numbers admits a rational first integral.",
+      "supports": "该预印本的声称：判定有理首次积分是否存在，限代数数系数。"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.32200v1",
+      "title": "Huang, Liu, Zhang: The Poincaré problem for rational first integrals (arXiv:2612.32200v1, 2026-12-19)",
+      "year": 2026,
+      "quote": "The authors used ChatGPT for preliminary proof development, numerical experiments, and proofreading, and OpenAI Codex to revise the exposition, cross-references, and typesetting. The authors take full responsibility for the content of this article.",
+      "supports": "AI 参与的程度与作者负责的声明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.08388",
+      "title": "Vassiliadis: Explicit bounds on foliated surfaces and the Poincaré problem (arXiv:2511.08388)",
+      "year": 2025,
+      "quote": "We obtain a bound on the degree of general leaves of foliations of general type, which is linear in $g$.",
+      "supports": "带亏格、限一般型的界，不是原文的算法问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.06932",
+      "title": "Pereira, Svaldi: Effective algebraic integration in bounded genus (Algebraic Geometry 6, 2019)",
+      "year": 2016,
+      "quote": "we describe the Zariski closure of the set of foliations on the projective plane of degree d admitting rational first integrals with fibers having geometric genus bounded by g.",
+      "supports": "亏格有界时的有效积分。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1604.05276",
+      "title": "Cousin, Lins Neto, Pereira: Toward Effective Liouvillian Integration (arXiv:1604.05276)",
+      "year": 2016,
+      "quote": "foliations on the projective plane admitting a Liouvillian first integral but not admitting a rational first integral always have invariant algebraic curves of degree bounded by a function of the degree of the foliation",
+      "supports": "Liouvillian 可积情形：存在次数受控的不变曲线。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1110.2973",
+      "title": "Galindo, Monserrat: The Poincaré Problem, algebraic integrability and dicritical divisors (arXiv:1110.2973)",
+      "year": 2011,
+      "quote": "We solve the Poincaré problem for plane foliations with only one dicritical divisor.",
+      "supports": "特殊一类叶状结构的解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.2778",
+      "title": "Bostan, Chèze, Cluzeau, Weil: Efficient Algorithms for Computing Rational First Integrals and Darboux Polynomials of Planar Polynomial Vector Fields (arXiv:1310.2778)",
+      "year": 2013,
+      "quote": "We present fast algorithms for computing rational first integrals with bounded degree of a planar polynomial vector field.",
+      "supports": "给定次数上界时的算法。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.08225",
+      "title": "Chèze, Combot: Symbolic Computations of First Integrals for Polynomial Vector Fields (arXiv:1710.08225)",
+      "year": 2017,
+      "quote": "we get new algorithms for computing, if it exists, a rational, Darbouxian, Liouvillian or Riccati first integral with bounded degree of a polynomial planar vector field",
+      "supports": "推广到其他类型的首次积分，仍以给定次数为前提。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）: Poincaré problem foliations degree invariant；Poincaré problem algebraic integration；invariant algebraic curves planar vector field algorithm；rational first integral decidable",
+    "tinyfish（research_paper，2023 年起）: Poincaré problem degree bound invariant algebraic curves foliations plane algorithm decide rational first integral open problem",
+    "tinyfish: Poincaré problem algebraic integrability foliations decidable undecidable solved 2025 2026（2024–2026 年进展）",
+    "tinyfish（research_paper，2015 年起）: planar polynomial vector field bound degree … \"no algorithm\" OR \"not known\"（0 条）",
+    "tinyfish: 平面多项式向量场 不变代数曲线 次数 上界 庞加莱问题 有理首次积分 判定 算法（没有相关中文进展）",
+    "tinyfish（2026-06 起）: Huang Liu Zhang \"Poincaré problem for rational first integrals\"（没有看到评审或别人确认）",
+    "lit.py search（2000 年起，基线）: algorithm decide algebraic solutions planar vector field foliation …（OpenAlex 限流，退到 Crossref；只见给定次数的算法）"
+  ],
+  "notes": "拆法：第一条是原文修正后的问题「能否给出一个算法求出给定平面向量场的所有不变曲线的次数的一个上界」，posed 抄的是原文说「无法知道上界」的那句。第二条是原文点名的同名问题，posed 那句只说有人把它叫 Poincaré 问题，没有直说未解决；单列是因为它有自己的完成判据，近年文献也以它为 Poincaré 问题，而且两条的进度可能分开。不单列的话整篇仍是 unsolved。\n为什么 arXiv:2612.32200 不记 claimed：只贴出 7 天、只有文字稿、没有形式化、没有查到别人确认，按「最近几周的预印本」一条处理。若改记 claimed，因第一条仍开放，整篇还是 unsolved。它只讨论代数数系数，原文写的是复系数，但算法必须能表示输入，这个限制不大（核查者自己的推断，未经人核对）。证明没有逐步核对，只读了引言、定理陈述、推论 1.2 的说明和结论。AI 参与情况来自论文自述，用的是 OpenAI 的产品。\n容易混的：有论文说 Poincaré 问题「没有解」，指的是只凭叶状结构次数和奇点类型给界的强形式，由 Lins Neto 的例子否定，原文文献 [6] 已写明，属成书前基线。Vassiliadis 摘要说「给出 Poincaré 问题的一个解」，指带亏格的 Cerveau–Lins Neto 表述，不是原文的问题。\n原文第一段举出的 y=xⁿ 是 x∂/∂x+ny∂/∂y 的不变曲线，说明界不能只依赖次数，与现行文献一致。基线：没有查到 2009 年 5 月以前给出原文所问算法的工作，只见给定次数时的算法。原文列举的四项应用（中心条件、宇宙动力系统、无穷小对称、代数函数解）是动机，没有单列。\n没读到的：Proximity Analysis on Holomorphic Foliations（https://link.springer.com/article/10.1007/s12346-026-01648-0，2026-12-10），Springer 返回 503，没有当证据。"
+}

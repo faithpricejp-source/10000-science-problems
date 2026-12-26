@@ -1,0 +1,110 @@
+{
+  "id": "math-231",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "科学计算最后大多要解一个巨大的线性方程组，未知数可以有上亿个，所以关键是最少要花多少工作量。这篇列出的未决问题有：解一个一般的方程组理论上最少要多少次运算；怎样让目前最快的「多重网格法」也适用于强不定的 Helmholtz 方程（高频波动）这类难题；不依赖网格信息的「代数多重网格法」缺少理论证明；以及怎样把它推广到更多问题。到 2026 年底，前三个都有进展但都没有解决：一般方程组的最低工作量仍不知道，代数多重网格的收敛理论在 2026 年专家整理的公开问题清单上仍被列为待证。最后一个是没有终点的研究方向。",
+  "subproblems": [
+    {
+      "name": "一般线性方程组的最低运算量",
+      "statement": "求解一个一般的 n 阶线性代数方程组，至少需要多少次运算（作为 n 的函数，最优的阶是多少）。",
+      "posed": "从理论上讲，求解一个一般的线性方程组最少需要多少工作量是一个悬而未决的问题.",
+      "status": "unsolved",
+      "progress": "一般情形的已知算法工作量由矩阵乘法指数 ω 决定。原文引用的上界是 2.376，2026 年 8 月的一份预印本称降到 2.371177（此前最好的是 2.371339），最优值仍不知道。特殊情形有突破：Peng 与 Vempala 2020 年证明，条件数不太大的稀疏方程组可以比矩阵乘法更快地求解（非零元为 n 的近线性量级时约为 n 的 2.332 次方）。"
+    },
+    {
+      "name": "多重网格法用于强不定 Helmholtz 方程等更广泛的问题",
+      "statement": "把多重网格法有效地（保持接近最优的工作量）用到更广泛的问题，原文点名的例子是强不定的 Helmholtz 方程。",
+      "posed": "如何将多重网格法有效地应用于更广泛的问题 (比如强不定的 Helmholtz 方程) 是有待更深入研究的难题.",
+      "status": "unsolved",
+      "progress": "标准多重网格对高频 Helmholtz 方程不收敛，通行办法是加复数位移后当预条件子，但位移会妨碍可扩展性。Dwarka 与 Vuik 2023 年给出二维的独立多重网格求解器，工作量随波数线性增长。Yovel 与 Treister 2026 年 4 月的预印本用实数位移修正最粗网格，在二维和三维非均匀地质介质的数值算例里做到收敛速度与波数无关，但只是三层循环，并要求每个波长约 11–12 个网格点，摘要没有给出一般的收敛证明。"
+    },
+    {
+      "name": "代数多重网格法（AMG）的理论论证",
+      "statement": "为代数多重网格算法建立严格的理论：在不使用几何网格信息的条件下，证明多层算法一致收敛并达到最优工作量。",
+      "posed": "然而, 对于几乎所有的代数多重网格算法, 其理论论证仍然是一个有待解决的问题.",
+      "status": "unsolved",
+      "progress": "两层方法的理论已较完整，许进超与 Zikatanov 在 2017 年发表的长篇综述中作了统一整理，但同一综述写明，不用几何信息的多层 AMG 的严格收敛理论仍是「广泛开放的问题」。对特定一类矩阵，Napov 与 Notay 2012 年给出有收敛速度保证的聚合型 AMG（非奇异对称 M 矩阵且行和非负）。2025 年秋 Simons 研究所研讨会整理的公开问题集（2026 年 8 月更新）仍把「对一类 M 型矩阵证明 AMG 达到近线性工作量」列为待证。2026 年 11 月的一份预印本为一种新的聚合型 AMG 证明收敛速度与规模无关，仍只限两层和同一类 M 矩阵。"
+    },
+    {
+      "name": "把 AMG 推广到更一般的问题",
+      "statement": "把代数多重网格法推广到 Poisson 型以外的更一般的方程，例如先化成适合 AMG 的问题再求解。",
+      "posed": "另外, 如何推广这类方法到更一般的问题, 更是一个目前重大的研究课题.",
+      "status": "open_direction",
+      "progress": "没有限定对象和指标，按方向记。成书后有针对 Stokes 方程的整体式 AMG 预条件子（2025 年发表）、面向不定 Helmholtz 方程的 AMG 尝试（2026 年发表）等工作。"
+    }
+  ],
+  "frontier": "一般方程组：矩阵乘法指数的上界从原文的 2.376 降到约 2.3713，另有预印本称到 2.371177（2026 年 8 月，Google DeepMind 与 Alman、Vassilevska Williams 等合作的预印本，用优化算法和 AlphaEvolve），真正的最低工作量仍未知；稀疏且条件数不太大的方程组已能比矩阵乘法更快地求解。Helmholtz 方程：2023 年和 2026 年的多重网格求解器在数值算例中分别做到工作量随波数线性增长、收敛速度与波数无关，但适用条件有限，一般的理论保证没有查到。AMG 理论：两层理论成形，对一类 M 矩阵有带保证的算法，一般的多层收敛理论仍开放，2026 年的公开问题集仍把它作为猜想提出。",
+  "searches": [
+    "lit.py wiki: Computational complexity of matrix multiplication; lit.py arxiv: matrix multiplication exponent、algebraic multigrid convergence（均按日期，看到 2026 年 12 月）; Napov Notay algebraic multigrid guaranteed convergence（0 条）",
+    "lit.py search: An algebraic multigrid method with guaranteed convergence rate（2010 起，退到 Crossref）",
+    "tinyfish 6 次：2024–2026 年矩阵乘法指数与线性方程组复杂度; Xu–Zikatanov 的 AMG 综述; 2023 年起不定 Helmholtz 方程的多重网格; 2023 年起 AMG 收敛理论; 2026 年是否有人解决 Simons 清单里的 AMG 问题; 中文「求解线性代数方程组 最优算法 代数多重网格 理论 许进超」"
+  ],
+  "evidence": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication",
+      "title": "Wikipedia: Computational complexity of matrix multiplication",
+      "year": 2026,
+      "quote": "The optimal number of field operations needed to multiply two square n × n matrices up to constant factors is still (as of November 2026) unknown.",
+      "supports": "决定一般求解工作量的矩阵乘法复杂度至今未知。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.16884",
+      "title": "Dupont et al.: Improving the matrix multiplication exponent with modern optimization and AlphaEvolve (arXiv:2608.16884)",
+      "year": 2026,
+      "quote": "Our combined approach yields an upper bound of $\\omega$ < 2.371177, improving the previous best bound of 2.371339.",
+      "supports": "2026 年 8 月的新上界 2.371177。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.10254",
+      "title": "Peng, Vempala: Solving Sparse Linear Systems Faster than Matrix Multiplication (arXiv:2007.10254v2)",
+      "year": 2021,
+      "quote": "Improving on this has been an open problem even for sparse linear systems with poly$(n)$ condition number.",
+      "supports": "一般情形停在矩阵乘法的工作量；该文对稀疏情形做到更快。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.13476",
+      "title": "Dwarka, Vuik: Stand-alone Multigrid for Helmholtz Revisited (arXiv:2308.13476)",
+      "year": 2023,
+      "quote": "Getting standard multigrid to work efficiently for the high-frequency Helmholtz equation has been an open problem in applied mathematics for years.",
+      "supports": "多重网格用于高频 Helmholtz 方程长期是公开问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.19501",
+      "title": "Yovel, Treister: Scalable Multigrid Solver for the Helmholtz Equation: Real-Shifted Coarse Grid Correction (arXiv:2604.19501)",
+      "year": 2026,
+      "quote": "We show that this real-shifted coarse grid correction leads to a scalable 3-level method, for problems with 12 grid points per wavelength on the fine grid",
+      "supports": "2026 年的最新进展及其适用条件。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1611.01917",
+      "title": "Xu, Zikatanov: Algebraic Multigrid Methods (Acta Numerica 26 (2017) 591–721; arXiv:1611.01917)",
+      "year": 2016,
+      "quote": "orous multilevel convergence theory for an AMG without using geometric infor- mation is still a widely open problem.",
+      "supports": "原文作者本人的综述：不用几何信息的多层 AMG 收敛理论仍开放。"
+    },
+    {
+      "url": "https://doi.org/10.1137/100818509",
+      "title": "Napov, Notay: An Algebraic Multigrid Method with Guaranteed Convergence Rate (SIAM J. Sci. Comput., 2012)",
+      "year": 2012,
+      "quote": "We present an algebraic multigrid method which has a guaranteed convergence rate for the class of nonsingular symmetric M-matrices with nonnegative row sum.",
+      "supports": "对一类矩阵有带收敛保证的 AMG。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.05394",
+      "title": "Amsel et al.: Linear Systems and Eigenvalue Problems: Open Questions from a Simons Workshop (arXiv:2602.05394v3)",
+      "year": 2026,
+      "quote": "The conjecture we propose here is to prove the O(n) complexity of a multigrid method for a general class of linear systems",
+      "supports": "2026 年 8 月更新的公开问题集仍把 AMG 的最优复杂度证明列为猜想。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.16920",
+      "title": "Fan, Hu, Huang, Xu: CF-UAMG (arXiv:2611.16920)",
+      "year": 2026,
+      "quote": "We also prove uniform two-grid convergence of CF-UAMG with a convergence bound independent of the matrix size for symmetric positive definite M-matrices with nonnegative row sums.",
+      "supports": "2026 年底的新证明仍限于两层方法和一类 M 矩阵。"
+    }
+  ],
+  "notes": "四条都来自原文自己的未决句。Helmholtz 一条也可以读成方向（「更广泛的问题」「更深入研究」），这里因原文点名了具体方程而记 unsolved，两种读法下整篇都是 unsolved。Yovel–Treister 的预印本只读了摘要，「没有一般收敛证明」指摘要未提，不是核对全文后的结论。AMG 理论一条没有记部分解决：Napov–Notay 是「对一类矩阵成立」，原文未点名，按规程只写进进展。一般求解的工作量由矩阵乘法指数决定，依据是 Peng–Vempala 摘要中的「in the general setting, the bit complexity of solving an n×n linear system is Õ(n^ω)」；这是上界，是否为下界未另查。2.371177 一文是 AI 系统（AlphaEvolve）辅助的预印本，作者含 Google DeepMind 人员；具名作者共同署名，文中说用有理数精确运算核验了上界，验证代码「正在准备」公开；没有见到形式化验证、期刊评审或独立专家确认。它只改进上界，不影响判档。Falgout 等的不定 Helmholtz AMG 论文（SIAM J. Sci. Comput., 2026）和 Stokes 整体式 AMG 论文（2025）只见题录与检索摘录，HAL 全文返回防爬虫页，未作证据。末段「如何根据问题的特殊性，提出……最优的算法……是……持久的重要的研究课题」和「减少一般稀疏矩阵带宽是 NP-完全问题」分别是总论和背景，不单列。FFT、快速多极法、H-矩阵是已有方法的介绍。维基百科页是核查时用 lit.py wiki 重新取的；当时检查过，没有别的记录引用这一页。"
+}

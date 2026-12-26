@@ -1,0 +1,122 @@
+{
+  "id": "math-224",
+  "checked_at": "2026-12-26",
+  "kind": "direction",
+  "status": "open_direction",
+  "confidence": "medium",
+  "summary": "Rota-Baxter 代数是带有一个「抽象积分」算子的代数：算子满足分部积分那样的恒等式。原文列出三个有待研究的方向：没有任何额外关系的（自由）交换 Rota-Baxter 代数内部结构是什么样；其中哪些子对象（理想）的递增序列必定停下来；这套理论怎样和物理、量子群里的量子杨-Baxter 方程挂钩。三条都没有「哪一天算做完」的判据。十几年来第三条进展最大：群和 Hopf 代数上的 Rota-Baxter 算子已能系统地给出杨-Baxter 方程的解；第一条有新的构造和分类结果；第二条只在最简单的整数情形查到零星结果，没有查到一般答案。",
+  "subproblems": [
+    {
+      "name": "(1) 自由交换 Rota-Baxter 代数的结构",
+      "statement": "弄清自由交换 Rota-Baxter 代数（由粘合洗牌代数扩张得到）作为环的结构，特别是系数环为整数环或有限域时。",
+      "posed": "它在有理数域上是由 Lyndon 字生成的多项式代数，但在整数环或有限域上就相当复杂.",
+      "status": "open_direction",
+      "progress": "基线：Guo–Xie 2008 年 7 月的预印本（即原文文献 [7]）已对一大类粘合洗牌代数和自由交换 Rota-Baxter 代数、多种系数环给出结构定理，早于成书。成书后：2013 年用 Gröbner–Shirshov 基重新给出自由交换对象的线性基；Guo–Yu 把整数环上的自由 Rota-Baxter 代数（即初始对象）的 Rota-Baxter 理想作了分类研究；Guo–Yu–Zhao 把单生成元的自由交换非幺 Rota-Baxter 代数与左弱合成拟对称函数对应起来。没有查到覆盖所有系数环的完整结构定理。"
+    },
+    {
+      "name": "(2) 链条件问题",
+      "statement": "自由交换 Rota-Baxter 代数中，怎样的一类理想满足升链条件（递增的理想序列必终止）。",
+      "posed": "(2) 链条件问题 自由交换 Rota-Baxter 代数中怎样的理想满足升链条件？",
+      "status": "open_direction",
+      "progress": "基线是郭锂 2002 年的论文（原文文献 [4]）。成书后只查到间接的一步：Guo–Yu 用「上升集」刻画整数环上最小的自由 Rota-Baxter 代数的 Rota-Baxter 理想，并定出权为零时的素 Rota-Baxter 理想。没有查到像微分代数里 Ritt–Raudenbush 基定理那样，对一般自由交换 Rota-Baxter 代数指明「该用哪一类理想」的结果。"
+    },
+    {
+      "name": "(3) 与量子杨-Baxter 方程的关系",
+      "statement": "量子杨-Baxter 方程应该怎样与 Rota-Baxter 代数或其量子推广联系。",
+      "posed": "一个自然的问题是量子杨 -Baxter 方程应该怎样与 Rota-Baxter 代数或其量子推广联系?",
+      "status": "open_direction",
+      "progress": "已有两条成形的联系。其一，把 Rota-Baxter 算子搬到群和 Hopf 代数上：每个 Rota-Baxter 群给出一个斜左 brace（Bardakov–Gubarev 2021），相对 Rota-Baxter 群与斜左 brace 互相给出（Rathee–Singh 2023），而后者给出杨-Baxter 方程的集合论解；Li–Sheng–Tang（2022）在余交换 Hopf 代数上做了同类构造。其二，辫化的 Rota-Baxter 代数：Guo–Li（2019）用量子洗牌、量子拟洗牌积构造了自由对象，走的正是原文提示的「洗牌代数的量子化」一路。上面这些结果多限于余交换 Hopf 代数或集合论型的解。"
+    }
+  ],
+  "frontier": "三条都是研究方向，按里程碑记。最实质的是第三条：2021 年起，群上的 Rota-Baxter 算子与斜左 brace 的对应建立，2025 年已有 338 页的专著把 Rota-Baxter 群列为研究量子杨-Baxter 方程集合论解的核心结构之一；Hopf 代数上的推广和辫化 Rota-Baxter 代数的自由对象也已构造。第一条有整数情形的分类和与拟对称函数的对应。第二条（哪类理想满足升链条件）没有查到一般性的答案，是三条里推进最少的。",
+  "searches": [
+    "lit.py arxiv: Rota-Baxter Yang-Baxter braided / Rota-Baxter groups skew braces / mixable shuffle algebra structure / post-Hopf algebras relative Rota-Baxter / braided Rota-Baxter algebras quantum / free commutative Rota-Baxter algebra（另按日期排序看 2024–2026 年）",
+    "lit.py arxiv: ascending chain condition Rota-Baxter；Rota-Baxter Noetherian（均 0 条）",
+    "lit.py search: free commutative Rota-Baxter algebra ideals chain condition（2010 起，OpenAlex 限流，退到 Crossref）；Ascending chain conditions in Baxter algebras",
+    "lit.py wiki: Rota-Baxter algebra；中文维基没有对应条目",
+    "tinyfish（论文，2024 起）: quantum Yang-Baxter equation Rota-Baxter operators Hopf algebra solutions 2025",
+    "tinyfish（论文，2009 起）: ascending chain condition ideals free commutative Rota-Baxter algebra Noetherian Hilbert basis theorem",
+    "tinyfish（论文，2010 起）: free commutative Rota-Baxter algebras ring structure prime ideals classification positive characteristic",
+    "tinyfish（网页，中文）: Rota-Baxter 代数 自由交换 理想 升链条件 量子杨-Baxter方程 研究进展"
+  ],
+  "evidence": [
+    {
+      "url": "https://arxiv.org/abs/2506.23175",
+      "title": "Bardakov, Elhamdadi, Singh, Yang-Baxter Equation and Related Algebraic Structures（专著，338 页）",
+      "year": 2025,
+      "quote": "This monograph offers a concise introduction to the algebraic theory of such solutions, focusing on key structures including skew braces, quandles, racks, and Rota-Baxter groups, which have emerged as central objects in this framework.",
+      "supports": "第三条：Rota-Baxter 群已成为研究量子杨-Baxter 方程集合论解的核心结构之一"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.00428",
+      "title": "Bardakov, Gubarev, Rota-Baxter groups, skew left braces, and the Yang-Baxter equation（v2；J. Algebra 596 (2022)）",
+      "year": 2022,
+      "quote": "It is shown that every Rota-Baxter group gives rise to a skew left brace. Moreover, every skew left brace can be injectively embedded into a Rota-Baxter group.",
+      "supports": "第三条：Rota-Baxter 群与斜左 brace 的联系"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.00922",
+      "title": "Rathee, Singh, Relative Rota-Baxter groups and skew left braces（Forum Math. 2024）",
+      "year": 2023,
+      "quote": "We prove that every relative Rota-Baxter group gives rise to a skew left brace, and conversely, every skew left brace arises from a relative Rota-Baxter group.",
+      "supports": "第三条：相对 Rota-Baxter 群与斜左 brace 互相给出，后者给出杨-Baxter 方程的集合论解"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.12174",
+      "title": "Li, Sheng, Tang, Post-Hopf algebras, relative Rota-Baxter operators and solutions of the Yang-Baxter equation（J. Noncommut. Geom. 18 (2024)）",
+      "year": 2022,
+      "quote": "A novel property is that a cocommutative post-Hopf algebra gives rise to a generalized Grossman-Larsson product, which leads to a subadjacent Hopf algebra and can be used to construct solutions of the Yang-Baxter equation.",
+      "supports": "第三条：Hopf 代数上的推广给出杨-Baxter 方程的解"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.02843",
+      "title": "Guo, Li, Braided Rota-Baxter algebras, quantum quasi-shuffle algebras and braided dendriform algebras",
+      "year": 2019,
+      "quote": "Applying the quantum shuffle and quantum quasi-shuffle products, we construct free objects in the categories of braided Rota-Baxter algebras and braided dendriform algebras, under the commutativity condition.",
+      "supports": "第三条：量子洗牌积给出（辫化意义下的）自由 Rota-Baxter 代数，正是原文提示的路线"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.00936",
+      "title": "Guo, Yu, Characteristics of Rota-Baxter Algebras",
+      "year": 2015,
+      "quote": "By studying its properties, we classify Rota-Baxter characteristics in the homogenous case and relate Rota-Baxter characteristics in general to the homogeneous case through initial ideals.",
+      "supports": "第一、二条：初始 Rota-Baxter 代数的 Rota-Baxter 理想的分类研究"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.00936",
+      "title": "Guo, Yu, Characteristics of Rota-Baxter Algebras（v1 正文；PDF 首页另印有编译日期 2021 年 4 月）",
+      "year": 2015,
+      "quote": "Since Z satisfies the ascending chain condition on ideals, I has only finite ascend steps",
+      "supports": "第二条：整数环上最简单情形里，每个 Rota-Baxter 理想只有有限个上升步"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.06030",
+      "title": "Guo, Yu, Zhao, Rota--Baxter algebras and left weak composition quasi-symmetric functions",
+      "year": 2016,
+      "quote": "When composition is replaced by left weak composition (LWC), we obtain the concept of LWC monomial quasi-symmetric functions and the resulting space of LWC quasi-symmetric functions.",
+      "supports": "第一条：自由交换 Rota-Baxter 代数与拟对称函数推广的对应"
+    },
+    {
+      "url": "https://arxiv.org/abs/1301.5018",
+      "title": "Qiu, Gröbner-Shirshov Bases for Commutative Algebras with Multiple Operators and Free Commutative Rota-Baxter Algebras",
+      "year": 2013,
+      "quote": "the Gröbner-Shirshov bases and linear bases of free commutative Rota-Baxter algebra",
+      "supports": "第一条：用 Gröbner–Shirshov 基重新得到自由交换对象的线性基"
+    },
+    {
+      "url": "https://arxiv.org/abs/0807.2267",
+      "title": "Guo, Xie, Structure theorems of mixable shuffle algebras and free commutative Rota-Baxter algebras（v2，原文文献 [7]）",
+      "year": 2008,
+      "quote": "we obtain structure theorems for a large class of mixable shuffle algebras and free commutative Rota-Baxter algebras with various coefficient rings.",
+      "supports": "第一条的成书前基线"
+    },
+    {
+      "url": "https://doi.org/10.1142/s0218196702001152",
+      "title": "Guo, Ascending chain conditions in free Baxter algebras, Internat. J. Algebra Comput. 12（原文文献 [4]，读到摘要）",
+      "year": 2002,
+      "quote": "We investigate ascending chain conditions both for ideals and for Baxter ideals.",
+      "supports": "第二条的成书前基线"
+    }
+  ],
+  "notes": "原文说这三个是「有待解决」的基本问题，但逐条看都没有完成判据：(1) 问结构；(2) 问「怎样的理想」，没有给出候选的理想类；(3) 问「应该怎样联系」。因此三条都记 open_direction。若把 (2) 读成一个具体问题，它应记 unsolved，整篇随之变为 unsolved；若把 (3) 读成「能否建立联系」，成书后的结果已给出肯定答案，但原文问的是怎样联系，没有这样判。没有查到 (2) 的一般答案，只说明所做检索没有找到（arXiv 检索返回 0 条，OpenAlex 限流）。多数文献只读了摘要；Guo–Yu 一文读了正文的相关段落。「Ritt–Raudenbush 基定理」作为类比是核查者自己加的说明，不是引自上述来源。"
+}

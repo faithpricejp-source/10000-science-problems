@@ -1,0 +1,140 @@
+{
+  "id": "math-234",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "high",
+  "summary": "计算激波（气体里压力、速度突然跳变的地方）的程序用得很广，但网格越来越细时，算出来的结果是否一定趋于真实的解，多数情形没有证明。原文列出缺口：常用的差分格式用于方程组、二维和三维问题、初始扰动很大的情形、高阶格式，以及多维不规则网格上解的起伏能否控制住。成书后有不少进展，例如可以在算完之后检验误差，光滑解的误差估计也更完整；但 2023 年专家综述仍说，最基本的 Godunov 格式遇到激波时还缺严格的收敛分析。五个缺口都没有补上。",
+  "subproblems": [
+    {
+      "name": "常用差分格式用于一维方程组的收敛性",
+      "statement": "对一维 n×n 严格双曲型守恒律方程组和小变差初值，证明 Glimm 格式以外的常用全离散差分格式（迎风、Lax-Friedrichs、Godunov 等）收敛到熵解。",
+      "posed": "第一, 它的方法十分特殊, 只适用于 Glimm 格式, 而对于有更为广泛应用的其他差分格式不适用.",
+      "status": "unsolved",
+      "progress": "Bressan、Chiri、Shen（2021 年发表）称全离散格式的收敛性仍是一个主要的未决问题；已有结果靠补偿列紧，只适用于 2×2 方程组，或限于特殊的一类方程组。成书前（2006 年）已知 Godunov 格式会把总变差放大任意倍，常规的先验估计走不通。他们改做事后误差估计：算完以后若检验到总变差仍小，就能界定误差。"
+    },
+    {
+      "name": "多维方程组",
+      "statement": "对空间维数 d≥2 的双曲型守恒律方程组（如 Euler 方程组），证明差分或有限体积格式收敛到间断的熵解。",
+      "posed": "第二, 只限于一维问题.",
+      "status": "unsolved",
+      "progress": "Euler 方程组的有限体积格式已证明收敛到更弱意义的「耗散测度值解」，在光滑解存在期间强收敛到光滑解；2026 年 12 月的预印本给出最优一阶误差估计，多维情形须假定数值解一致有界，而且只针对光滑解。对含激波的弱解没有查到收敛证明。"
+    },
+    {
+      "name": "大初值",
+      "statement": "去掉初值变差充分小的限制，对一般 n×n 方程组（超出一个或两个方程的情形）建立格式的收敛性。",
+      "posed": "第三, 只限于 “小初值”, 即初值的变差必须充分小, 也即每一物理量在各处都差不多相等.",
+      "status": "unsolved",
+      "progress": "Bressan 2023 年综述写明：大初值时总变差是否一直有界是困难的未决问题；一般 n×n 方程组 L∞ 解的存在性也基本未解决。没有查到大初值下格式收敛的一般结果。"
+    },
+    {
+      "name": "多维不规则网格上的总变差估计",
+      "statement": "对多维（单个）守恒律方程，证明某个格式在非均匀（一般非结构）网格上的数值解具有一致有界的总变差。",
+      "posed": "尽管精确解具有有界变差, 现在还未能证明任何一个格式在非均匀网格上的解具有同样的性质.",
+      "status": "unsolved",
+      "progress": "Eymard 等 2022 年写明：一般非直角网格上合适的 BV 估计似乎无法得到，迎风格式即使对线性方程也有不满足总变差不增的反例；收敛性改用「弱 BV」估计绕过。直角坐标的非均匀网格上 BV 估计是成书前（约 1980 年）就有的，不算成书后的进展。"
+    },
+    {
+      "name": "高阶格式在激波附近的收敛性",
+      "statement": "为 TVD、ENO、WENO 等高阶格式建立含激波解的收敛性理论，达到与低阶（单调）格式理论相当的完整程度。",
+      "posed": "然而, 在激波附近, 它们的收敛性理论是不完整的, 还不足以与低阶格式的相应理论媲美.",
+      "status": "unsolved",
+      "progress": "Fjordholm、Mishra、Tadmor（2012 年）构造了任意高阶的熵稳定 TeCNO 格式，在假定数值解有界时证明了一维情形收敛；Chatterjee、Fjordholm（2020 年）把二阶、半离散情形推广到多维，仍要假定数值解有界。作者说严格的收敛结果只有少数。"
+    }
+  ],
+  "frontier": "（1）一维方程组：成书后主要进展是 Bressan、Chiri、Shen（2021 年）的事后误差估计，适用于 Godunov、Lax-Friedrichs 等格式，前提是算完后检验到总变差仍小；先验的收敛证明仍缺，Godunov 格式放大总变差的反例是主要障碍。Bressan 与合作者又证明，方程组有严格凸熵时，小变差熵解的唯一性不再需要附加的正则性条件。（2）多维 Euler 方程组：有限体积格式收敛到耗散测度值解，有光滑解时强收敛；Brunk、Lukáčová-Medviďová、Yu（2026 年 12 月 13 日预印本）给出半离散有限体积格式对光滑解的最优一阶误差估计（多维须假定数值解有界），不涉及激波。（3）高阶格式：熵稳定 TeCNO 格式有带条件的收敛定理，二阶情形推广到多维。（4）不规则网格：BV 估计仍没有，用弱 BV 估计和过程解证明单个方程的收敛。还缺：总变差或其他紧性估计，以及大初值方程组解的存在理论。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2310.16707",
+      "title": "Bressan: One-dimensional hyperbolic conservation laws: past and future (arXiv:2310.16707；J. Hyperbolic Differ. Equ. 2024)",
+      "year": 2023,
+      "quote": "While this is easy to implement numerically, a rigorous convergence analysis of this scheme is still lacking, for general solutions containing shocks.",
+      "supports": "专家综述：Godunov 格式对含激波解的收敛分析仍缺。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.16707",
+      "title": "Bressan（同上，第 7 节）",
+      "year": 2023,
+      "quote": "or fully discrete numerical schemes, no a priori BV bounds are currently available.",
+      "supports": "全离散格式没有先验 BV 估计。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.16707",
+      "title": "Bressan（同上，第 8 节）",
+      "year": 2023,
+      "quote": "for solutions with large initial data it is a hard open question to decide whether the total variation remains bounded for all times.",
+      "supports": "大初值情形连解的总变差有界都未解决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2010.00428",
+      "title": "Bressan, Chiri, Shen: A posteriori error estimates for numerical solutions to hyperbolic conservation laws (arXiv:2010.00428v1；Arch. Ration. Mech. Anal. 2021)",
+      "year": 2020,
+      "quote": "A major remaining open problem is the convergence of fully discrete approximations, such as the Lax-Friedrichs or the Godunov scheme",
+      "supports": "明说全离散格式的收敛性未决。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2010.00428",
+      "title": "Bressan, Chiri, Shen（同上）",
+      "year": 2020,
+      "quote": "They apply only to 2 × 2 systems, and do not yield information about uniqueness or convergence rates.",
+      "supports": "已有补偿列紧结果的范围。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.16707",
+      "title": "Bressan（同上，第 7 节）",
+      "year": 2023,
+      "quote": "The recent paper [25] has shown that, for a system endowed with a strictly convex entropy, these additional regularity conditions are not needed to achieve uniqueness",
+      "supports": "有严格凸熵时，唯一性不再需要附加正则性条件。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.132.pdf",
+      "title": "Eymard, Gallouët, Herbin, Latché: Finite volume schemes and Lax–Wendroff consistency (C. R. Mécanique, 2022)",
+      "year": 2022,
+      "quote": "In the general case of a non-Cartesian mesh, a suitable BV estimate seems out of reach",
+      "supports": "一般网格上的 BV 估计仍没有。"
+    },
+    {
+      "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.5802/crmeca.132.pdf",
+      "title": "Eymard 等（同上）",
+      "year": 2022,
+      "quote": "On 1D or multiD Cartesian uniform or non-uniform meshes",
+      "supports": "直角坐标的非均匀网格上早有一致 BV 估计（引 Kuznetsov、Crandall–Majda）。"
+    },
+    {
+      "url": "https://www.numdam.org/item/10.1051/m2an/2019090.pdf",
+      "title": "Chatterjee, Fjordholm: Convergence of second-order, entropy stable methods for multi-dimensional conservation laws (ESAIM: M2AN 54, 2020)",
+      "year": 2020,
+      "quote": "but only a few rigorous convergence results are available, particularly in multiple space dimensions.",
+      "supports": "高阶格式的收敛理论仍不完整。"
+    },
+    {
+      "url": "https://www.numdam.org/item/10.1051/m2an/2019090.pdf",
+      "title": "Chatterjee, Fjordholm（同上，摘要）",
+      "year": 2020,
+      "quote": "we use compensated compactness to prove convergence to a weak solution satisfying at least one entropy condition",
+      "supports": "二阶熵稳定格式在多维的收敛结果，以数值解有界为前提。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.20360",
+      "title": "Brunk, Lukáčová-Medviďová, Yu: Optimal-order error estimates for finite volume schemes for hyperbolic systems of conservation laws (arXiv:2612.20360v1)",
+      "year": 2026,
+      "quote": "We consider semi-discrete finite volume schemes for nonlinear hyperbolic systems of conservation laws.",
+      "supports": "2026 年 12 月的最新进展，只针对光滑解。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2612.20360",
+      "title": "Brunk, Lukáčová-Medviďová, Yu（同上，引言）",
+      "year": 2026,
+      "quote": "leading to convergence towards a dissipative measure-valued solution and strong convergence to a strong solution on its lifespan.",
+      "supports": "多维 Euler 方程组目前能证到的程度。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki：Godunov's scheme",
+    "lit.py arxiv（按日期）：Godunov scheme convergence hyperbolic systems total variation（0 条）；Godunov scheme conservation laws convergence（math.NA）",
+    "tinyfish 6 次：n×n 方程组 Godunov、Lax-Friedrichs 收敛（2019 年起）；多维非均匀网格 BV 估计或反例（不限年份，兼查基线）；高阶熵稳定格式收敛（2023 年起）；Bressan 全离散格式收敛（2023 年起）；大初值整体存在综述（2020 年起）；高阶格式收敛证明（2012 年起）",
+    "lit.py fetch：arXiv 2010.00428、2310.16707、2612.20360、1906.02973、2412.15730；C. R. Mécanique crmeca.132；Numdam m2an 2019090",
+    "中文：lit.py search 双曲型守恒律 差分格式 收敛性 间断解（2010 年起，OpenAlex 限流退到 Crossref，只见具体格式的论文，没有对题的收敛定理）；wiki 中文 双曲守恒律（没有对应条目）"
+  ],
+  "notes": "原文「Glimm 理论有三方面的局限性」和其后两段各立一条，共五条；「双曲型方程组间断解的数值方法在理论上期待着新的突破」是总的展望，不单列；「对于方程组没有恰当的熵条件……停留在子序列」原文说已由 Bressan 解决，不列。\n不规则网格一条：照字面读「非均匀网格」，直角坐标的非均匀网格上成书前约 1980 年已有 BV 估计（Eymard 等引 Kuznetsov、Crandall–Majda），原文的「任何一个格式……还未能证明」就不成立；原文上下文讲的是有限体积和间断有限元方法，这里按非结构网格理解。若按今天有没有公认答案判：照字面读，直角坐标网格上有成书前就有的肯定答案，这条会是 solved，整篇会变成 partially_solved；按非结构网格读，这条仍是 unsolved，整篇不变。迎风格式不满足总变差不增的反例不等于否证「总变差有界」。\n核查者的推断：大初值下解的存在性本身未解决，格式收敛的一般定理也就难有。Bressan 综述推论 7.1 还说，有严格凸熵时，总变差保持小、满足近似熵不等式的近似解有统一的收敛速度，但速度的具体形式仍是他列的未决问题。\n成书前基线：Godunov 格式 BV 不稳定的反例 2006 年；半离散迎风格式的收敛 2003 年；特殊一类方程组的 Godunov 格式收敛也是成书前的结果（2010.00428 引言的文献 [14]；年份凭记忆，约 2000 年）。\nTeCNO 一维收敛的说法转引自 Chatterjee、Fjordholm 的引言（原话说 d=1 的特殊情形，须假定数值解有界）。2412.15730（Euler 方程组的热力学相容格式收敛到耗散弱解）只读了摘要，未列证据。"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "math-197",
+  "checked_at": "2026-12-26",
+  "kind": "conjecture",
+  "status": "partially_solved",
+  "confidence": "medium",
+  "summary": "拉丁方就是 n×n 的方格，填 n 种符号，每行每列各出现一次（数独去掉九宫格的条件）。能不能从中挑出 n 个格子，既不同行、不同列，符号也都不同？这叫横截。原文的两个猜想是：n 为奇数时总能挑出 n 个；不论 n 是多少，总能挑出至少 n-1 个。第二个猜想在 2023 年由 Montgomery 对所有足够大的 n 证明，后来的评审论文和综述都把它当作定理引用，但「足够大」以下的 n 还没有覆盖；第一个猜想（奇数阶有完整横截）仍未解决。所以整篇记为「部分解决」。",
+  "subproblems": [
+    {
+      "name": "猜想 1（Ryser 猜想，奇数阶）",
+      "statement": "每个奇数阶拉丁方都有一个拉丁横截；等价地，n 为奇数时 K_{n,n} 的任意 1-因子分解都有异色完美匹配。",
+      "posed": "除此之外, 这两个猜想的研究尚无大的进展.",
+      "status": "unsolved",
+      "progress": "仍然开放，对足够大的奇数 n 也没有证明。由 Montgomery 的定理，足够大的奇数阶拉丁方总有 n-1 个格子的部分横截，只差 1。Sudakov 的综述说补上这一格看来需要新的想法。猜想后半「横截个数与阶数同奇偶」在奇数阶不成立、在偶数阶成立，原文已说明，是成书前的结果，不单列。"
+    },
+    {
+      "name": "猜想 2（Brualdi–Stein 猜想，n-1 个格子）",
+      "statement": "每个 n 阶拉丁方都有一个阶数至少为 n-1 的部分拉丁横截；等价地，K_{n,n} 的任意 1-因子分解都有至少 n-1 条边的异色匹配。",
+      "posed": "除此之外, 这两个猜想的研究尚无大的进展.",
+      "status": "partially_solved",
+      "progress": "n 充分大的情形已证（奇数、偶数阶都包括）：Montgomery，arXiv:2310.19779，2023 年 10 月。论文没有查到期刊版，但 Electronic Journal of Combinatorics 2026 年的评审论文、Sudakov 2024 年的综述都把它当作已成立的定理。没有对全部 n 的证明，中小阶数的一般情形仍未覆盖。"
+    }
+  ],
+  "frontier": "部分横截的下界：成书前是 n-O(log² n)（Shor 1982 年，Hatami 和 Shor 2008 年更正）；Keevash、Pokrovskiy、Sudakov、Yepremyan 改进到 n-O(log n/log log n)；Montgomery 2023 年对充分大的 n 达到 n-1。2026 年 9 月 Tang 和 Zhao 的预印本进一步给出 n-1 格部分横截个数的精确估计。相关进展：随机拉丁方几乎都能整个分解成横截（Bowtell、Montgomery，2025 年预印本）。还缺：猜想 1 对大奇数 n 的证明（目前差一个格子），以及两个猜想在「充分大」以下各阶的证明。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2310.19779",
+      "title": "Montgomery: A proof of the Ryser-Brualdi-Stein conjecture for large even n (arXiv:2310.19779v1)",
+      "year": 2023,
+      "quote": "Here, we show, for sufficiently large n, that every Latin square of order n has a transversal with n − 1 cells.",
+      "supports": "猜想 2 对充分大的 n 成立。"
+    },
+    {
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i2p20/pdf/",
+      "title": "Dai, Divoux, Kelly: Entropy Bounds for Perfect Matchings in Bipartite Hypergraphs (Electron. J. Combin. 33(2), 2026, #P2.20)",
+      "year": 2026,
+      "quote": "Montgomery [20] recently verified that this is true for large even n, a significant milestone",
+      "supports": "作者以外的评审论文把 Montgomery 的结果当作已成立的结果引用。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.13945",
+      "title": "Sudakov: Restricted subgraphs of edge-colored graphs and applications（综述，arXiv:2412.13945v1）",
+      "year": 2024,
+      "quote": "For every sufficiently large n, every proper edge coloring of the complete graph Kn,n with n colors contains a rainbow matching of size n − 1. While this confirms the conjecture for even n, it falls short of the conjecture by an additive constant 1 when n is odd.",
+      "supports": "领域学者的综述以定理形式陈述，并说明奇数阶仍差一格。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2611.13274",
+      "title": "Shokri, Akbari: On the Chromatic Number of Cayley Tables of Dihedral Groups (arXiv:2611.13274)",
+      "year": 2026,
+      "quote": "Both conjectures remain open in general, although Montgomery [7] recently proved Conjecture 1.3 for all sufficiently large n.",
+      "supports": "2026 年 11 月：两个猜想一般情形仍开放，猜想 2（该文 Conjecture 1.3）对充分大的 n 已证。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.11006",
+      "title": "Tang, Zhao: Counting Near-Spanning Matchings in Latin Squares and Steiner Triple Systems (arXiv:2609.11006v2)",
+      "year": 2026,
+      "quote": "Montgomery [25] proved the n − 1 assertion for all sufficiently large Latin squares.",
+      "supports": "2026 年沿用并加强 Montgomery 的定理；同一段说明了下界的历史。"
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/54426",
+      "title": "Montgomery: Recent progress in the study of Latin squares（欧洲数学大会文集）",
+      "year": 2026,
+      "quote": "The current state of the art is a result of the current author [33] that every Latin square of order n contains a partial transversal with n",
+      "supports": "作者自己的综述：现状停在 n-1，奇数阶的完整横截没有证明。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.19779",
+      "title": "Montgomery（同上，摘要）",
+      "year": 2023,
+      "quote": "Keevash, Pokrovskiy, Sudakov and Yepremyan recently improved the long-standing best known bounds towards this conjecture",
+      "supports": "Montgomery 之前一步的改进。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.05438",
+      "title": "Bowtell, Montgomery: Almost every Latin square has a decomposition into transversals (arXiv:2501.05438)",
+      "year": 2025,
+      "quote": "if a Latin square of order $n$ is chosen uniformly at random then with high probability it has a decomposition into transversals.",
+      "supports": "随机拉丁方的相关进展。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv（按日期）：Ryser-Brualdi-Stein conjecture；Latin square transversal conjecture；transversals in Latin squares",
+    "lit.py wiki：Transversal in Latin square Ryser conjecture；lit.py search：Hatami–Shor 的下界论文（查基线）",
+    "tinyfish 4 次：奇数阶 2024 年 6 月以后有没有证明；Montgomery 论文的发表情况；大奇数阶 2025–2026 年论文；中文「拉丁方 横截 Ryser猜想」",
+    "lit.py fetch：arXiv 2310.19779、2609.11006、2412.13945、2611.13274、2609.08624；E-JC 33(2) P2.20；Montgomery 的个人简历和欧洲数学大会综述",
+    "查了缓存里 openai/math 的 CONTENTS.md 目录（lit.py show）：只有 Ryser 关于超图覆盖的另一个猜想，与本篇无关"
+  ],
+  "notes": "原文说「还没做到」的只有末句「除此之外, 这两个猜想的研究尚无大的进展」，管两个猜想，两条子问题的 posed 都抄它。\n整篇的部分解决只靠猜想 2 一条撑着：它是原文标明的第二个猜想，不是里程碑。它记 partially_solved 而不是 solved，因为 Montgomery 只证了充分大的 n；这个情形在文献里有自己的说法（论文题名即「RBS 猜想对大偶数 n 的证明」），并被明确称作原猜想的情形。\n该论文没有查到期刊版：作者 2026 年 7 月的简历里仍没有列出期刊，2026 年 9 月的论文仍按预印本引用；认可的依据是评审论文和专家综述都当定理引用。最容易被反对的一点：E-JC 那句话说的是「大偶数 n」，而原文猜想 2 不分奇偶；Montgomery 的摘要和定理对奇偶都成立，Shokri–Akbari 和 Tang–Zhao 也这样转述。\n基线：Shor 1982 年的证明有误，Hatami 和 Shor 2008 年更正，常数随之变大，原文仍引旧常数 5.53（出自核查者的记忆，只查到两篇论文的题录，更正一事有 Tang–Zhao 转述为证）。成书前没有查到 n-1 的证明。\n检索到 mathdiscoveries.org 上 2026 年 12 月的一份稿件讨论奇数阶猜想，从摘要看没有声称证明一般情形，未采用。\n另一种读法：原文没有点名「n 充分大」这个情形。若严格要求原文点名，或认为「充分大」只是进展而不算有名字的情形，猜想 2 和整篇都是 unsolved。这里取 partially_solved，是因为文献明确把它称作对原猜想（大 n）的证明；因为这是判断，confidence 只记 medium。"
+}

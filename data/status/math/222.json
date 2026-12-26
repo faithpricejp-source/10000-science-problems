@@ -1,0 +1,100 @@
+{
+  "id": "math-222",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "差分方程是用「下一步」与「这一步」的关系写成的方程，例如递推式。一组代数差分方程的解集总可以拆成有限块不可约的部分，这在 20 世纪 30 年代就证明了，但没有算法能真正拆出来。原文问的是怎么拆、怎么算出「强不可约升列」这种能代表一块的数据，并提了一个弱一些的问题。2019 年由原文作者之一参与写的综述仍说不知道怎样做这个分解；成书后只对一类特殊方程（二项式差分理想）做出了算法。没有查到弱问题的答案。",
+  "subproblems": [
+    {
+      "name": "不可约分解的算法",
+      "statement": "给出一个算法，把一组代数差分方程的解集分解为有限个不可约差分代数簇的并。",
+      "posed": "但是这一结果的构造性算法一直未能给出，即:给出一个算法将差分代数方程的解集分解为不可约差分代数簇.",
+      "status": "unsolved",
+      "progress": "2019 年的综述写明，到那时仍不知道怎样把差分多项式组的零点集分解为凝聚、强不可约差分升列的并（即素分解），能算出的只是真不可约升列。2014 年 Gao、Huang、Yuan（含本文两位撰稿人）对有限生成的完备二项式差分理想给出了分解算法，只是一类特殊情形。"
+    },
+    {
+      "name": "强不可约升列的计算",
+      "statement": "给出一个算法计算（判定）强不可约差分升列；或证明这个问题不可判定。",
+      "posed": "但是, 如何计算强不可约升列还是一个公开问题.",
+      "status": "unsolved",
+      "progress": "与上一条紧密相关，2019 年综述同一句话说明没有做到。没有查到对这个问题本身的不可判定性证明；2019 年 Pogudin、Scanlon、Wibmer 对序列环中差分方程得到了不可判定性结果，设定不同。"
+    },
+    {
+      "name": "弱问题：真不可约升列的零点集是纯的",
+      "statement": "证明：对真不可约升列 AS，Zero(SAT(AS)) 是纯差分代数簇，即可以分解为维数与阶数都相同的不可约差分代数簇。",
+      "posed": "因此, 我们提出一个弱一些的问题",
+      "status": "undetermined",
+      "progress": "没有查到证明或反例，也没有查到成书后有文献专门讨论它。2019 年综述讲到真不可约升列时只列出它是正则的、零点集不空，以及由它做零点分解，没有提到纯性。"
+    }
+  ],
+  "frontier": "（1）成书时的基线：Gao、Luo、Yuan 等人（含本文两位撰稿人）的特征列方法（期刊版 2009 年 3 月，预印本 2006 年）能把差分多项式组的零点集分解成真不可约升列的零点集之并，并解决完备理想成员问题；微分–差分混合情形的论文刊于 2009 年 9 月，预印本也在成书前。（2）2014 年：对二项式差分理想，给出了判定自反、素、完备等性质以及分解为自反素理想之交的算法。（3）2019 年综述：一般情形的素分解仍不知道怎么做；多个差分算子的情形连完备理想成员问题也没有解决。（4）相邻方向：2017 年 Ovchinnikov、Pogudin、Scanlon 给出序列环中差分方程消元的有效界；2019 年 Pogudin 等得到序列中差分方程的普适性与不可判定性结果。它们都没有给出不可约分解的算法。",
+  "evidence": [
+    {
+      "url": "http://mmrc.iss.ac.cn/~weili/papers/survey.pdf",
+      "title": "Li, Yuan: Elimination Theory in Differential and Difference Algebra (J. Syst. Sci. Complex. 32, 287–316)",
+      "year": 2019,
+      "quote": "Up to now, we do not know how to decompose the zero set of a difference polynomial sys- tem into the union of coherent and strong irreducible difference chains (prime decomposition).",
+      "supports": "2019 年综述：不可约（素）分解仍不会算，前两条子问题未解决。"
+    },
+    {
+      "url": "http://mmrc.iss.ac.cn/~weili/papers/survey.pdf",
+      "title": "Li, Yuan: Elimination Theory in Differential and Difference Algebra (J. Syst. Sci. Complex. 32, 287–316)",
+      "year": 2019,
+      "quote": "we can test and compute the proper irreducible chains",
+      "supports": "能计算的是较弱的真不可约升列，与原文所述基线一致。"
+    },
+    {
+      "url": "http://mmrc.iss.ac.cn/~weili/papers/survey.pdf",
+      "title": "Li, Yuan: Elimination Theory in Differential and Difference Algebra (J. Syst. Sci. Complex. 32, 287–316)",
+      "year": 2019,
+      "quote": "However, it is still an open problem to solve the perfect ideal membership problem in the partial difference case.",
+      "supports": "偏差分情形更基本的问题也未解决。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1404.7580",
+      "title": "Gao, Huang, Yuan: Binomial Difference Ideal and Toric Difference Variety (arXiv:1404.7580)",
+      "year": 2014,
+      "quote": "An algorithm is given to decompose a finitely generated perfect binomial difference ideal as the intersection of reflexive prime binomial difference ideals.",
+      "supports": "二项式这一特殊类的分解算法。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0747717108001120",
+      "title": "Gao, Luo, Yuan: A characteristic set method for ordinary difference polynomial systems (J. Symbolic Comput. 44(3), 242–260)",
+      "year": 2009,
+      "quote": "we propose an algorithm to decompose the zero set of a finite set of difference polynomials into the union of zero sets of certain ascending chains. This decomposition algorithm is implemented and used to solve the perfect ideal membership problem",
+      "supports": "成书时基线（原文文献 [2] 的期刊版，2009 年 3 月）：只分解为某类升列的零点集。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0747717109000145",
+      "title": "Gao, van der Hoeven, Yuan 等: Characteristic set method for differential–difference polynomial systems (J. Symbolic Comput. 44(9), 1137–1163)",
+      "year": 2009,
+      "quote": "We introduce the concepts of coherent, regular, proper irreducible, and strongly irreducible ascending chains and study their properties.",
+      "supports": "原文文献 [3] 的期刊版（2009 年 9 月）；摘要没有声称不可约分解。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.03239",
+      "title": "Pogudin, Scanlon, Wibmer: Solving difference equations in sequences: Universality and Undecidability (arXiv:1909.03239)",
+      "year": 2019,
+      "quote": "On the undecidability side, we show that the following problems are undecidable:",
+      "supports": "相邻方向：在序列环中，根差分理想成员等问题不可判定；设定与原文不同。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.01412",
+      "title": "Ovchinnikov, Pogudin, Scanlon: Effective difference elimination and Nullstellensatz (J. Eur. Math. Soc. 22, 2020)",
+      "year": 2017,
+      "quote": "We prove effective Nullstellensatz and elimination theorems for difference equations in sequence rings.",
+      "supports": "相邻方向：有效消元。"
+    }
+  ],
+  "searches": [
+    "lit.py arxiv: characteristic set ordinary difference polynomial systems；difference varieties irreducible decomposition；algebraic difference equations decidable；strong irreducible difference ascending chain；difference algebra perfect ideal prime decomposition algorithm；effective difference elimination；unmixed decomposition difference ideals；Cohn difference kernels dimension order components；binomial difference ideals toric；solving difference equations sequences universality undecidability 等",
+    "tinyfish（research_paper）: irreducible decomposition of difference varieties algorithm strong irreducible difference ascending chain …",
+    "tinyfish（2024–2026 年进展）: decomposition of algebraic difference equations solution set into irreducible difference varieties algorithm undecidable open problem 2024 2025 2026（没有相关新结果）",
+    "tinyfish（research_paper，2009 年起）: proper irreducible difference ascending chain saturation ideal zero set unmixed components same dimension and order …（查弱问题，没有命中）",
+    "tinyfish: 差分代数簇 不可约分解 算法 强不可约升列 差分多项式系统 特征列 高小山 袁春明（没有相关中文进展）",
+    "lit.py search（2010 年起）: decomposition perfect difference ideals unmixed proper irreducible chain（OpenAlex 限流，退到 Crossref，无相关结果）",
+    "lit.py fetch: Li–Yuan 2019 综述 PDF；两篇 JSC 2009 论文页（只读到摘要和文献表）；Zhang–Gao 的偏差分升列论文"
+  ],
+  "notes": "弱问题记 undetermined：三次检索没有命中专门讨论纯性的文献，既没有证明也没有反例，也没有近年文献说它仍开放。若按「没有查到解决就算开放」读，它是 unsolved；两种读法整篇都是 unsolved。\n2019 年综述的作者之一袁春明就是本文撰稿人，另一位 Wei Li 是高小山的合作者（两人合写过微分 Chow 形式的论文），所以「仍不知道」出自提出问题的一方，但它是发表在期刊上的专门综述，对「没有解决」这种陈述够用。2019 年以后没有查到新的综述，近七年的状况只靠检索没有命中来判断，所以 confidence 记 medium。\n二项式差分理想的分解是「对某一类对象成立」，原文未点名，只进 frontier，不据此记部分解决。\n原文「很多关于差分方程的问题是不可判定的，所以计算强不可约升列也可能不可判定」是作者的猜测，没有单列。\n基线：文献 [2] 的期刊版 2009 年 3 月刊出，在成书前；只读到摘要，全文 PDF 抓取被拦（403），不能完全排除其中讨论过纯性。"
+}

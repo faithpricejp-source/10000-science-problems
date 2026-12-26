@@ -1,0 +1,83 @@
+{
+  "id": "math-233",
+  "checked_at": "2026-12-26",
+  "kind": "question",
+  "status": "unsolved",
+  "confidence": "medium",
+  "summary": "用计算机解三维的电磁场、受力这类方程时，解在棱角附近变化剧烈。有一种办法（hp 方法）在该细的地方把网格加密、在光滑的地方提高多项式次数，误差可以按指数速度下降；但成书时只在事先知道哪里有奇点、人工排好网格时证明了这一点。原文问：能不能设计一个自己判断怎么加密的算法，也达到这个最佳速度？成书后，一维和二维的泊松类问题上有了带证明的这类算法（二维还留有缺口），三维算例也常能看到指数收敛；但没有查到对三维椭圆问题或电磁场问题的证明，仍未解决。",
+  "posed": "如何设计一个自适应的 $hp$ 方法, 达到上面的指数收敛的最佳逼近精度, 成为一个具有重要意义的待解决的问题.",
+  "frontier": "（1）最接近的结果：Canuto、Nochetto、Stevenson、Verani（2015 年预印本，Numer. Math. 2017 年）设计了 hp-AFEM，证明一维和二维情形收敛且实例最优，因此最佳逼近误差指数下降时，算法输出的误差也指数下降。作者自己说一维理论完整，二维还有未决之处：中间步骤的自由度不能保证最优，缩减误差所需的迭代次数随多项式次数增长。二维部分只处理泊松方程。（2）同一组作者 2016 年研究只提高次数时怎样得到与次数无关的误差缩减（二维泊松方程）。（3）实用策略：Daniel、Ern、Smears、Vohralík（2018 年）给出每步误差缩减率的可计算保证上界，指数收敛是数值观察到的。（4）先验理论：Schötzau、Schwab（2015 年）对轴向平行多面体证明了预先设计网格的 hp 有限元指数收敛，这不是自适应算法。（5）三维和电磁：Sluzalec 等 2022 年在三维 Fichera 角问题上用神经网络指导加密，保持了自适应 hp 方法的指数收敛（数值结果）；Chaumont-Frelet 给出旋度-旋度问题上不随多项式次数变坏的后验误差估计，是电磁情形的关键部件，但不是最优收敛的证明。（6）2024 年 Hovemann 的论文仍说，这类方法的严格收敛证明近来只有少数结果。还缺：三维椭圆问题和 Maxwell 方程的自适应 hp 算法，附指数收敛的证明。",
+  "evidence": [
+    {
+      "url": "https://arxiv.org/pdf/2403.14388",
+      "title": "Hovemann: Quarklet characterizations for bivariate Bessel-potential spaces on the unit square via tensor products (arXiv:2403.14388；J. Fourier Anal. Appl. 2025)",
+      "year": 2024,
+      "quote": "when it comes to the theoretical analysis and to rigorous convergence proofs only a few results have been found recently.",
+      "supports": "2024 年对现状的说法：自适应 p、hp 方法的严格收敛证明仍很少。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1503.03996",
+      "title": "Canuto, Nochetto, Stevenson, Verani: Convergence and optimality of hp-AFEM (arXiv:1503.03996v1；Numer. Math. 135, 2017)",
+      "year": 2015,
+      "quote": "acts as a coarsening step. We prove convergence and instance optimality.",
+      "supports": "一维、二维 hp 自适应算法的收敛性和实例最优性。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1503.03996",
+      "title": "Canuto 等（同上）",
+      "year": 2015,
+      "quote": "The theory is complete for n = 1 but there are a couple of pending issues for n = 2, which we discuss below.",
+      "supports": "二维仍有未决之处。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1503.03996",
+      "title": "Canuto 等（同上，Remark 5.2）",
+      "year": 2015,
+      "quote": "This result is not satisfactory because the number of iterations grows more than quadratically with the maximal polynomial degree.",
+      "supports": "二维情形迭代次数随多项式次数增长。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1712.09821",
+      "title": "Daniel, Ern, Smears, Vohralík: An adaptive hp-refinement strategy with computable guaranteed bound on the error reduction factor (arXiv:1712.09821v2)",
+      "year": 2018,
+      "quote": "The first optimality result we are aware of is by Canuto et al. [8], where an important ingredient is the hp-coarsening routine by Binev [9, 10].",
+      "supports": "别的作者确认：成书后的 Canuto 等是他们所知的第一个最优性结果。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.04104",
+      "title": "Canuto, Nochetto, Stevenson, Verani: On p-robust saturation for hp-AFEM (arXiv:1611.04104)",
+      "year": 2016,
+      "quote": "The resulting adaptive method can be turned into an instance optimal $hp$-adaptive method by the addition of a coarsening routine.",
+      "supports": "与次数无关的误差缩减的后续研究。"
+    },
+    {
+      "url": "https://doi.org/10.1142/s0218202515500438",
+      "title": "Schötzau, Schwab: Exponential convergence for hp-version and spectral finite element methods for elliptic problems in polyhedra (Math. Models Methods Appl. Sci., 2015)",
+      "year": 2015,
+      "quote": "We establish exponential convergence of conforming hp-version and spectral finite element methods for second-order, elliptic boundary-value problems with constant coefficients and homogeneous Dirichlet boundary conditions in bounded, axiparallel polyhedra.",
+      "supports": "三维先验（非自适应）指数收敛。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.05844",
+      "title": "Sluzalec 等: Quasi-optimal hp-finite element refinements towards singularities via deep neural network prediction (arXiv:2209.05844)",
+      "year": 2022,
+      "quote": "We test our method on three-dimensional Fichera and two-dimensional L-shaped domain problems.",
+      "supports": "三维情形的指数收敛是数值验证。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.07552",
+      "title": "Chaumont-Frelet: A simple equilibration procedure leading to polynomial-degree-robust a posteriori error estimators for the curl-curl problem (arXiv:2108.07552；Math. Comp. 2023)",
+      "year": 2021,
+      "quote": "They are reliable and efficient, and the error estimates are polynomial-degree-robust.",
+      "supports": "电磁（旋度-旋度）问题上不随次数变坏的后验估计。"
+    }
+  ],
+  "searches": [
+    "lit.py wiki：hp-FEM",
+    "lit.py arxiv（按日期）：hp-AFEM（只有 4 条，最新的 2022 年，没有三维或 Maxwell 的最优性结果）；adaptive hp finite element exponential convergence（最新到 2026 年 12 月，没有对题结果）；hp adaptive finite element Maxwell（最新到 2026 年 9 月，没有对题结果）",
+    "lit.py search（OpenAlex 限流）：convergence and optimality of hp-AFEM；exponential convergence of hp-version discontinuous Galerkin elliptic problems in polyhedra（Crossref）",
+    "tinyfish 6 次：三维 hp 自适应指数收敛的证明（2023 年起）；三维 Maxwell 的 hp 自适应（2015 年起）；基线检索（2009 年以前，Dörfler–Heuveline、Binev）；中文检索；三维最优指数收敛是否仍开放（2020 年起）；On p-robust saturation for hp-AFEM（核对出处）",
+    "lit.py fetch：arXiv 1503.03996、2402.07273（2024 年自适应有限元综述）、1712.09821、2403.14388、2501.05311、1611.04104、2108.07552、2209.05844"
+  ],
+  "notes": "原文题目和正文都限定三维椭圆与电磁场问题，所以按三维判。椭圆和电磁两种情形在原文里是同一个待解决的问题，没有拆开。\n成书后的二维结果是「原文未点名」的情形：原文只说 Schwab 研究过二维方法，没有把二维列成待证的命题，所以写进 frontier，不据此记 partially_solved。另一种读法：若把那句「如何设计一个自适应的 hp 方法」读成不限维数，二维泊松方程的实例最优性可算部分解决，整篇会变成 partially_solved；从严取 unsolved。\n原文没有明说要「证明」。若只要求数值上看到指数收敛，三维自适应 hp 程序在成书前就有（原文自己引了文献 [3]），原文仍称待解决，可见要的是有保证的方法。\n成书前基线：Dörfler、Heuveline 2007 年证明了一维情形的收敛（检索摘录提到能恢复最优指数收敛，未读全文）；没有查到三维的证明。2011 年 Bürg 和 Dörfler 的高维收敛结果只在别人的文献表里见到，未读。\n「没有三维证明」是检索不到，不是哪篇文献直接说的；2024 年 Acta Numerica 综述（arXiv:2402.07273）几乎不谈 hp 方法，只在文献表里出现。\n\n读不到：Springer 上 Dahlke 等 2024 年论文的 PDF（503）。\n2019 年 Antonietti、Canuto、Verani 有一篇间断有限元的自适应 hp 方法收敛性与最优性论文，题名写明限一维（只见题录）。\narXiv:2402.07273 的编号是核查者凭记忆给出后直接抓取的，不是检索得到；页面确是该综述，只在本条 notes 提到，没有列为证据。"
+}
