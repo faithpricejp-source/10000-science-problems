@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Русский](README.ru.md)
 
-*10000 wissenschaftliche Probleme* (《10000 个科学难题》, *10000 Selected Problems in Sciences*, Science Press, Peking, seit 2009 in Einzelbänden erschienen) ist eine Reihe, in der Forschende aus den einzelnen Fachgebieten die damals offenen Probleme beschrieben haben. Die 10000 ist der Name der Reihe, keine Zählung: Die elf hier erfassten Bände enthalten insgesamt 3177 Artikel (der Band Biologie ist noch nicht aufgenommen). Mehr als zehn Jahre später stellt sich die Frage: Welche davon sind gelöst, für welche gibt es eine noch nicht bestätigte Antwort, und welche sind weiterhin offen?
+*10000 wissenschaftliche Probleme* (《10000 个科学难题》, *10000 Selected Problems in Sciences*, Science Press, Peking, seit 2009 in Einzelbänden erschienen) ist eine Reihe, in der Forschende aus den einzelnen Fachgebieten die damals offenen Probleme beschrieben haben. Die 10000 ist der Name der Reihe, keine Zählung: Die zwölf hier erfassten Bände enthalten insgesamt 3370 Artikel. Mehr als zehn Jahre später stellt sich die Frage: Welche davon sind gelöst, für welche gibt es eine noch nicht bestätigte Antwort, und welche sind weiterhin offen?
 
 Dieses Repository beantwortet diese Frage Artikel für Artikel. Zu jedem Artikel gibt es einen Eintrag: den heutigen Stand, wer das Problem wann und wie gelöst hat, oder wie weit man bisher gekommen ist. Jede Aussage ist mit einem Link zur Quelle und einem wörtlichen, nachprüfbaren Zitat belegt.
 
@@ -22,7 +22,7 @@ Wie Sie etwas einreichen, steht in [CONTRIBUTING.de.md](CONTRIBUTING.de.md).
 | [数学](数学/README.md) Mathematics | 188 | 7 | 28 | 41 | 98 | 13 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
-Nur Titelverzeichnis, noch nicht begonnen: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science.
+Nur Titelverzeichnis, noch nicht begonnen: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
 - [已解决索引.md](已解决索引.md): die 89 Einträge, bei denen ein Artikel oder eines seiner Teilprobleme gelöst ist, mit Angabe der Methode.
 - [有解决声称索引.md](有解决声称索引.md): die 86 Einträge, bei denen eine vollständige Lösung vorgelegt, aber von der Fachwelt noch nicht bestätigt wurde.

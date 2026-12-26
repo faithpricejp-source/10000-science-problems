@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-『10000개의 과학 난제』(《10000 个科学难题》, *10000 Selected Problems in Sciences*, 과학출판사, 베이징, 2009년부터 권별로 출간)는 각 분야의 연구자들이 당시 풀리지 않은 문제를 직접 정리한 총서입니다. ‘10000’은 총서의 이름일 뿐 실제 편수가 아닙니다. 여기서는 그중 11권, 모두 3177편을 다룹니다(생물학 권은 아직 포함되지 않았습니다). 십수 년이 지난 지금, 그중 무엇이 해결되었고, 무엇이 답은 나왔지만 아직 확인되지 않았으며, 무엇이 여전히 열려 있을까요?
+『10000개의 과학 난제』(《10000 个科学难题》, *10000 Selected Problems in Sciences*, 과학출판사, 베이징, 2009년부터 권별로 출간)는 각 분야의 연구자들이 당시 풀리지 않은 문제를 직접 정리한 총서입니다. ‘10000’은 총서의 이름일 뿐 실제 편수가 아닙니다. 여기서는 그중 12권, 모두 3370편을 다룹니다. 십수 년이 지난 지금, 그중 무엇이 해결되었고, 무엇이 답은 나왔지만 아직 확인되지 않았으며, 무엇이 여전히 열려 있을까요?
 
 이 저장소는 그 질문에 한 편씩 답합니다. 글마다 기록이 하나씩 있으며, 현재 상태가 어떤지, 누가 언제 어떻게 해결했는지, 또는 어디까지 진전되었는지를 적습니다. 모든 주장에는 출처 링크와 대조해 볼 수 있는 원문 그대로의 인용문이 붙어 있습니다.
 
@@ -22,7 +22,7 @@
 | [数学](数学/README.md) Mathematics | 188 | 7 | 28 | 41 | 98 | 13 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
-제목 목록만 있고 아직 시작하지 않은 권: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science.
+제목 목록만 있고 아직 시작하지 않은 권: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
 - [已解决索引.md](已解决索引.md): 글 전체 또는 그 하위 문제 중 하나가 해결된 89건과 그 해결 방법.
 - [有解决声称索引.md](有解决声称索引.md): 완전한 해결이 제시되었지만 아직 동료 연구자들의 확인을 받지 못한 86건.

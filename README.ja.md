@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-『10000 个科学难题』（*10000 Selected Problems in Sciences*、科学出版社、北京、2009 年から分冊で刊行）は、各分野の研究者が当時未解決だった問題を書き下ろした叢書です。「10000」は叢書の名前であって実際の篇数ではありません。ここで扱うのはそのうち 11 巻、あわせて 3177 篇です（生物学巻はまだ含まれていません）。十数年たった今、どれが解決され、どれに未確認の解答があり、どれが未解決のままなのでしょうか。
+『10000 个科学难题』（*10000 Selected Problems in Sciences*、科学出版社、北京、2009 年から分冊で刊行）は、各分野の研究者が当時未解決だった問題を書き下ろした叢書です。「10000」は叢書の名前であって実際の篇数ではありません。ここで扱うのはそのうち 12 巻、あわせて 3370 篇です。十数年たった今、どれが解決され、どれに未確認の解答があり、どれが未解決のままなのでしょうか。
 
 このリポジトリは、その問いに一篇ずつ答えます。各篇に一つの記録があり、現在の状態、誰がいつどの方法で解決したか、あるいはどこまで進んでいるかを記します。結論にはすべて出典のリンクと、照合できる原文どおりの引用を付けています。
 
@@ -22,7 +22,7 @@
 | [数学](数学/README.md) Mathematics | 188 | 7 | 28 | 41 | 98 | 13 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
-題目の一覧だけで未着手の巻：[化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science。
+題目の一覧だけで未着手の巻：[化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology。
 
 - [已解决索引.md](已解决索引.md)：篇全体またはその小問題が解決済みの 89 件と、その解決方法。
 - [有解决声称索引.md](有解决声称索引.md)：完全な解決が公表されたが、まだ同分野の研究者に確認されていない 86 件。

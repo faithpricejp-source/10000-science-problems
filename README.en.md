@@ -2,7 +2,7 @@
 
 [中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-*10000 Selected Problems in Sciences* (《10000 个科学难题》, Science Press, Beijing, published volume by volume from 2009) is a series in which researchers in each field wrote up the problems that were open at the time. The 10000 is the name of the series, not a count: the 11 volumes covered here hold 3177 articles (the biology volume is not included yet). More than a decade later, which of them have been solved, which have an answer that is not yet confirmed, and which are still open?
+*10000 Selected Problems in Sciences* (《10000 个科学难题》, Science Press, Beijing, published volume by volume from 2009) is a series in which researchers in each field wrote up the problems that were open at the time. The 10000 is the name of the series, not a count: the 12 volumes covered here hold 3370 articles. More than a decade later, which of them have been solved, which have an answer that is not yet confirmed, and which are still open?
 
 This repository answers that question article by article. Each article gets one record: its status today, who solved it, when and how, or how far things have got. Every claim carries a source link and a verbatim quote that can be checked.
 
@@ -22,7 +22,7 @@ How to submit: [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 | [数学](数学/README.md) Mathematics | 188 | 7 | 28 | 41 | 98 | 13 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
-Title index only, not started: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science.
+Title index only, not started: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
 - [已解决索引.md](已解决索引.md): the 89 entries where an article or one of its sub-problems is solved, with the method.
 - [有解决声称索引.md](有解决声称索引.md): the 86 entries where a complete solution has been put forward but not yet confirmed by peers.
