@@ -11,7 +11,7 @@ Ce dépôt répond à cette question article par article. À chaque article corr
 ## Deux choses que nous demandons
 
 1. **Vérifier les fiches.** Elles ont été rédigées par une IA et aucun spécialiste ne les a relues ligne à ligne ; certaines sont donc fausses. Lisez celles des sujets que vous connaissez. Un verdict erroné, un article important oublié, une affirmation excessive : tout cela mérite d'être signalé. Les articles pas encore vérifiés peuvent être pris en charge.
-2. **Résoudre ce qui ne l'est pas.** Si vous (ou votre IA) résolvez un problème marqué comme non résolu, publiez l'article, la prépublication ou la preuve formelle dans une issue, et la fiche sera mise à jour selon les mêmes règles. Les 102 entrées marquées « Solution annoncée, non confirmée » sont celles qui ont le plus besoin qu'un spécialiste les confirme ou trouve la faille : voir [有解决声称索引.md](有解决声称索引.md).
+2. **Résoudre ce qui ne l'est pas.** Si vous (ou votre IA) résolvez un problème marqué comme non résolu, publiez l'article, la prépublication ou la preuve formelle dans une issue, et la fiche sera mise à jour selon les mêmes règles. Les 101 entrées marquées « Solution annoncée, non confirmée » sont celles qui ont le plus besoin qu'un spécialiste les confirme ou trouve la faille : voir [有解决声称索引.md](有解决声称索引.md).
 
 Comment contribuer : [CONTRIBUTING.fr.md](CONTRIBUTING.fr.md).
 
@@ -19,13 +19,13 @@ Comment contribuer : [CONTRIBUTING.fr.md](CONTRIBUTING.fr.md).
 
 | Volume | Vérifiés | Résolu | Solution annoncée, non confirmée | Partiellement résolu | Non résolu | Direction ouverte | Indéterminé |
 |---|---|---|---|---|---|---|---|
-| [数学](数学/README.md) Mathematics | 244 | 9 | 38 | 50 | 123 | 23 | 1 |
+| [数学](数学/README.md) Mathematics | 244 | 9 | 37 | 51 | 123 | 23 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
 Liste des titres seulement, pas encore commencé : [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
 - [已解决索引.md](已解决索引.md) : les 100 entrées pour lesquelles un article ou l'un de ses sous-problèmes est résolu, avec la méthode.
-- [有解决声称索引.md](有解决声称索引.md) : les 102 entrées pour lesquelles une solution complète a été proposée mais pas encore confirmée par les pairs.
+- [有解决声称索引.md](有解决声称索引.md) : les 101 entrées pour lesquelles une solution complète a été proposée mais pas encore confirmée par les pairs.
 
 ## Les statuts
 

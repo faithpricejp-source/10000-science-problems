@@ -11,7 +11,7 @@ This repository answers that question article by article. Each article gets one 
 ## Two things we are asking for
 
 1. **Check the records.** They were written by an AI, and no domain expert has gone through them line by line, so some of them are wrong. Read the ones you know. A wrong verdict, a missing key paper, a claim that goes too far: all are worth reporting. Articles not yet checked can be claimed.
-2. **Solve what is unsolved.** If you (or your AI) solve a problem marked unsolved, post the paper, preprint or formal proof in an issue, and the record will be updated under the same rules. The 102 entries marked "claimed, unconfirmed" most need someone in the field to confirm them or find the gap: see [有解决声称索引.md](有解决声称索引.md).
+2. **Solve what is unsolved.** If you (or your AI) solve a problem marked unsolved, post the paper, preprint or formal proof in an issue, and the record will be updated under the same rules. The 101 entries marked "claimed, unconfirmed" most need someone in the field to confirm them or find the gap: see [有解决声称索引.md](有解决声称索引.md).
 
 How to submit: [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 
@@ -19,13 +19,13 @@ How to submit: [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
 
 | Volume | Checked | Solved | Claimed, unconfirmed | Partially solved | Unsolved | Open direction | Undetermined |
 |---|---|---|---|---|---|---|---|
-| [数学](数学/README.md) Mathematics | 244 | 9 | 38 | 50 | 123 | 23 | 1 |
+| [数学](数学/README.md) Mathematics | 244 | 9 | 37 | 51 | 123 | 23 | 1 |
 | [物理学](物理学/README.md) Physics | 304 | 11 | 3 | 44 | 184 | 62 | 0 |
 
 Title index only, not started: [化学](化学/README.md) Chemistry, [天文学](天文学/README.md) Astronomy, [地球科学](地球科学/README.md) Earth science, [海洋科学](海洋科学/README.md) Marine science, [交通运输科学](交通运输科学/README.md) Transportation science, [制造科学](制造科学/README.md) Manufacturing science, [信息科学](信息科学/README.md) Information science, [医学](医学/README.md) Medicine, [农业科学](农业科学/README.md) Agricultural science, [生物学](生物学/README.md) Biology.
 
 - [已解决索引.md](已解决索引.md): the 100 entries where an article or one of its sub-problems is solved, with the method.
-- [有解决声称索引.md](有解决声称索引.md): the 102 entries where a complete solution has been put forward but not yet confirmed by peers.
+- [有解决声称索引.md](有解决声称索引.md): the 101 entries where a complete solution has been put forward but not yet confirmed by peers.
 
 ## The statuses
 

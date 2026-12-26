@@ -125,7 +125,7 @@
 | 119 | [布洛克 (Bloch) 常数](119-布洛克_Bloch_常数.md) | Bloch Constant | 有解决声称，待确认 |
 | 120 | [博克纳-里斯 (Bochner-Riesz) 乘子问题](120-博克纳_里斯_Bochner_Riesz_乘子问题.md) | Bochner-Riesz Multiplier Problem | 未解决 |
 | 121 | [布伦南 (Brennan) 猜测](121-布伦南_Brennan_猜测.md) | The Brennan Conjecture | 有解决声称，待确认 |
-| 122 | [傅里叶 (Fourier) 变换的限制性问题](122-傅里叶_Fourier_变换的限制性问题.md) | Restriction Problem of The Fourier Transform | 有解决声称，待确认 |
+| 122 | [傅里叶 (Fourier) 变换的限制性问题](122-傅里叶_Fourier_变换的限制性问题.md) | Restriction Problem of The Fourier Transform | 部分解决 |
 | 123 | [朱莉娅 (Julia) 集的分形维数](123-朱莉娅_Julia_集的分形维数.md) | Fractal Dimensions of Julia Sets | 部分解决 |
 | 124 | [挂谷 (Kakeya) 问题](124-挂谷_Kakeya_问题.md) | Kakeya Problem | 部分解决 |
 | 125 | [Koebe 问题](125-Koebe_问题.md) | Koebe Problem | 有解决声称，待确认 |

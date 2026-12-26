@@ -75,7 +75,7 @@ Kac-Weisfeiler's Conjectures in The Representation Theory of Modular Lie Algebra
   > Modular representations of truncated current Lie algebras | Topley, Lewis | Chaffe | 6/6/2026
 
 备注：整篇的「部分解决」只靠「小模的存在」一条撑着。它算原文自己提出的未决问题，理由是原文用引用点了名：「对何种限制李代数具有 KW 性质（见 Premet [7] 第 114 页所提问题 1 和 2）」。Gemini 二审判整篇部分解决，主会话回一手来源取证后裁决照改。
-核对过程：看了 Premet 1995 年论文第 114 页的扫描页（哥廷根数字化中心，图像不在 lit.py 缓存里，所以没有列为证据）。抄录：Question 1. For which restricted Lie algebras L are the following true? (i) Any irreducible L-module with p-character χ ∈ L* has dimension divisible by p^{(dim L − dim L_χ)/2}；(ii) For any χ ∈ L*, there exists an irreducible g-module with p-character χ whose dimension equals p^{(dim L − dim L_χ)/2}. Question 2 问对哪些限制李代数，「ρ 达到最大维数」与「χ(ρ) 是中心的谱的光滑点」等价。Premet–Topley 引言说它回答的问题出自这一页，对上的是问题 1 第 (ii) 款。
+核对过程：看了 Premet 1995 年论文第 114 页（哥廷根数字化中心的期刊页面，图像不在 lit.py 缓存里，所以没有列为证据）。抄录：Question 1. For which restricted Lie algebras L are the following true? (i) Any irreducible L-module with p-character χ ∈ L* has dimension divisible by p^{(dim L − dim L_χ)/2}；(ii) For any χ ∈ L*, there exists an irreducible g-module with p-character χ whose dimension equals p^{(dim L − dim L_χ)/2}. Question 2 问对哪些限制李代数，「ρ 达到最大维数」与「χ(ρ) 是中心的谱的光滑点」等价。Premet–Topley 引言说它回答的问题出自这一页，对上的是问题 1 第 (ii) 款。
 最容易被反对的一点：问题 1 问的是「哪些限制李代数」，Premet–Topley 只在标准简约代数群的李代数上闭合了第 (ii) 款，没有回答整个问题 1（Shi 2026 年也把问题 1 读成一般刻画）。所以只把有自己名字的这一情形（Humphreys 猜想）单列为已解决，一般刻画仍记开放方向。若认为引用不等于点名、这只是某一类对象上的结果，整篇应退回未解决。
 Chaffe–Topley 的接收状态取自期刊主页的已接收论文表（会更新的页面，没有固定网址），Shi 的文献表也写明已被该刊接收。
 Premet 的另一问（问题 2）：W(2) 上成立，是成书前的结果；检索摘录说 Brown 与 Goodearl 2002 年的讲义对半单群的李代数证实了 Premet 的一个猜想，也在成书前；页面打不开，它对应问题 2 是核查者的推断；一般情形没有查到答案。

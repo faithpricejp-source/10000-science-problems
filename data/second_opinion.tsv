@@ -463,8 +463,8 @@ math-089	2026-12-26	gpt-6.3-astra	claimed	solved	kept: 维持有解决声称，c
 math-240	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
 math-244	2026-12-26	gemini-4-neon-high	solved	solved	agree
 math-239	2026-12-26	gemini-4-neon-high	claimed	claimed	agree
-math-122	2026-12-26	gemini-4-neon-high	partially_solved	claimed	adopted: 锥面 n≥6 一条改有解决声称，整篇由部分解决改有解决声称。GPT、Gemini 同判；回一手核过：OpenAI 稿推论 9.3 明写锥面严格范围，Nicola 的定理（2009）把球面估计传到高一维锥面。切片一步不在形式化范围内，已写进 notes
-math-122	2026-12-26	gpt-6.3-astra	partially_solved	claimed	adopted: 锥面 n≥6 一条改有解决声称，整篇由部分解决改有解决声称。GPT、Gemini 同判；回一手核过：OpenAI 稿推论 9.3 明写锥面严格范围，Nicola 的定理（2009）把球面估计传到高一维锥面。切片一步不在形式化范围内，已写进 notes
+math-122	2026-12-26	gemini-4-neon-high	partially_solved	claimed	kept: 维持部分解决（锥面 n≥6 未解决）。GPT、Gemini 都判锥面有解决声称（OpenAI 稿推论 9.3 加 Nicola 2009 的定理）；稿件只署机构名、切片一步不在形式化范围内、没有别人写出锥面结论，三条门槛都不占。12-26 一度采纳后改回，另一种读法写在 notes，并入拍板项
+math-122	2026-12-26	gpt-6.3-astra	partially_solved	claimed	kept: 维持部分解决（锥面 n≥6 未解决）。GPT、Gemini 都判锥面有解决声称（OpenAI 稿推论 9.3 加 Nicola 2009 的定理）；稿件只署机构名、切片一步不在形式化范围内、没有别人写出锥面结论，三条门槛都不占。12-26 一度采纳后改回，另一种读法写在 notes，并入拍板项
 math-187	2026-12-26	gemini-4-neon-high	partially_solved	claimed	adopted: 问题 (ii) 改有解决声称，整篇由部分解决改有解决声称。Gemini 同判；三份具名稿件贴出 26–34 天、各自声明负责，光滑情形另有形式化；没有第三方核对 Lipschitz 证明，confidence 记 low
 math-087	2026-12-25	gemini-4-neon-high	unsolved	partially_solved	adopted: 丘成桐猜测一条改部分解决，整篇由未解决改部分解决。GPT、Gemini 同判；回一手核过 Liu（Camb. J. Math. 2019）去掉曲率有界条件、Lee–Tam（JDG 2020）称 partial confirmation。同题的 075 猜想 1 同步改
 math-087	2026-12-26	gpt-6.3-astra	unsolved	partially_solved	adopted: 丘成桐猜测一条改部分解决，整篇由未解决改部分解决。GPT、Gemini 同判；回一手核过 Liu（Camb. J. Math. 2019）去掉曲率有界条件、Lee–Tam（JDG 2020）称 partial confirmation。同题的 075 猜想 1 同步改
